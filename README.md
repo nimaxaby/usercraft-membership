@@ -1,6 +1,6 @@
 # UserCraft Membership — WordPress Membership Plugin
 
-[![Version](https://img.shields.io/badge/version-1.1.2-blue.svg)](https://wordpress.org/plugins/usercraft-membership/)
+[![Version](https://img.shields.io/badge/version-1.1.2-blue.svg)](https://github.com/nimaxaby/usercraft-membership/releases/latest)
 [![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-blue.svg)](https://wordpress.org/plugins/usercraft-membership/)
 [![PHP](https://img.shields.io/badge/PHP-7.4--8.4-purple.svg)](https://php.net)
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL--2.0--or--later-green.svg)](LICENSE)
@@ -17,6 +17,7 @@ WordPress users, roles and metadata, with no extra tables and no page builder.
 - **Plugin on WordPress.org:** <https://wordpress.org/plugins/usercraft-membership/>
 - **Website, documentation and add-ons:** <https://usercraft.org>
 - **Translations:** <https://translate.wordpress.org/projects/wp-plugins/usercraft-membership/>
+- **Installable package:** [Releases](https://github.com/nimaxaby/usercraft-membership/releases/latest) — `usercraft-membership.zip`
 
 If you are looking for a WordPress membership plugin that adds user profiles,
 a member directory and members-only content without slowing the site down,
