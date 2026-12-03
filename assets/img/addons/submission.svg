@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-hidden="true">
+  <title>Front-end submissions</title>
+  <defs>
+    <linearGradient id="ucg-submission" x1="6" y1="44" x2="42" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c2410c"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <path d="M28 5H15a3 3 0 0 0-3 3v32a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3V13Z" fill="url(#ucg-submission)" fill-opacity=".18" stroke="none"/>
+  <g fill="none" stroke="url(#ucg-submission)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 5H15a3 3 0 0 0-3 3v32a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3V13Z"/>
+    <path d="M28 5v8h7"/>
+    <path d="M24 36V23"/>
+    <path d="m18.5 28.5 5.5-5.5 5.5 5.5"/>
+  </g>
+</svg>

@@ -1,0 +1,411 @@
+# Translation of Plugins - UserCraft Membership - Development Readme (trunk) in Italian
+# This file is distributed under the same license as the Plugins - UserCraft Membership - Development Readme (trunk) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: +0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: it_IT\n"
+"Project-Id-Version: Plugins - UserCraft Membership - Development Readme (trunk)\n"
+
+#. Short description.
+#, gp-priority: high
+msgid "Membership plugin for WordPress with front-end user registration, profiles, member directory, account management and content restriction."
+msgstr "Plugin di membership per WordPress con registrazione utenti nel front-end, profili, directory membri, gestione account e restrizione contenuti."
+
+#. Plugin name.
+#, gp-priority: high
+msgid "UserCraft Membership"
+msgstr "UserCraft Membership"
+
+#. Found in faq paragraph.
+msgid "No. UserCraft contains zero tracking or telemetry. It only connects to third parties if you explicitly install and configure one of the separate add-ons: Social Login (Google, Facebook, GitHub, Telegram) or the paid Captcha add-on (reCAPTCHA, Turnstile, hCaptcha)."
+msgstr "No. UserCraft non contiene alcun tracciamento o telemetria. Si connette a terze parti solo se installi e configuri esplicitamente uno degli add-on separati: Social Login (Google, Facebook, GitHub, Telegram) o l'add-on Captcha a pagamento (reCAPTCHA, Turnstile, hCaptcha)."
+
+#. Found in faq paragraph.
+msgid "Deactivating removes nothing. When deleting the plugin, user accounts and uploads are always preserved. Plugin settings and forms are only wiped if you explicitly enable the \\\"Data removal on uninstall\\\" toggle under <em>UserCraft → Settings → General</em>."
+msgstr "La disattivazione non rimuove nulla. Eliminando il plugin, gli account utente e i caricamenti vengono sempre conservati. Le impostazioni e i moduli del plugin vengono cancellati solo se abiliti esplicitamente l'interruttore \\\"Data removal on uninstall\\\" sotto <em>UserCraft → Settings → General</em>."
+
+#. Found in faq paragraph.
+msgid "Yes. It ships complete catalogues in 11 languages besides English, including Persian and Arabic, with right-to-left layouts where the language asks for one. Translations are delivered by WordPress.org as language packs, so they follow the site language automatically."
+msgstr "Sì. Fornisce cataloghi completi in 11 lingue oltre all'inglese, incluso persiano e arabo, con layout da destra a sinistra dove la lingua lo richiede. Le traduzioni vengono consegnate da WordPress.org come pacchetti lingua, quindi seguono automaticamente la lingua del sito."
+
+#. Found in faq paragraph.
+msgid "You can restrict any post or page from the WordPress block editor sidebar, use shortcodes (<code>[usercraft_loggedin]</code>), or set visibility rules on nav menu items under <em>Appearance → Menus</em>."
+msgstr "Puoi limitare qualsiasi articolo o pagina dalla barra laterale dell'editor a blocchi di WordPress, usare shortcode (<code>[usercraft_loggedin]</code>), o impostare regole di visibilità sugli elementi del menu di navigazione sotto <em>Appearance → Menus</em>."
+
+#. Found in faq paragraph.
+msgid "Yes. Under <strong>UserCraft → Forms</strong>, you can edit any form, reorder fields, add custom fields, set required rules and define conditional visibility."
+msgstr "Sì. Sotto <strong>UserCraft → Forms</strong>, puoi modificare qualsiasi modulo, riordinare i campi, aggiungere campi personalizzati, impostare regole obbligatorie e definire la visibilità condizionale."
+
+#. Found in faq paragraph.
+msgid "No. UserCraft uses native WordPress <code>wp_users</code> and <code>wp_usermeta</code> tables. No redundant database tables are created for users, ensuring maximum compatibility and fast queries."
+msgstr "No. UserCraft usa le tabelle native di WordPress <code>wp_users</code> e <code>wp_usermeta</code>. Non vengono create tabelle di database ridondanti per gli utenti, garantendo massima compatibilità e query veloci."
+
+#. Found in faq paragraph.
+msgid "No specific theme is required. UserCraft is built for most modern WordPress block and classic themes. All front-end templates can also be overridden inside your child theme (<code>your-theme/usercraft/</code>)."
+msgstr "Non è richiesto alcun tema specifico. UserCraft è costruito per la maggior parte dei temi WordPress moderni a blocchi e classici. Tutti i template del front-end possono anche essere sovrascritti nel tuo tema figlio (<code>your-theme/usercraft/</code>)."
+
+#. Found in faq paragraph.
+msgid "Yes. The core plugin is free and complete on its own, with no feature locked or limited and no licence check. The optional add-ons are separate plugins downloaded from usercraft.org. Captcha is sold as a paid add-on; the other add-ons are available from the same site."
+msgstr "Sì. Il plugin principale è gratuito e completo da solo, senza funzionalità bloccate o limitate e senza controllo della licenza. Gli add-on opzionali sono plugin separati scaricati da usercraft.org. Captcha è venduto come add-on a pagamento; gli altri add-on sono disponibili dallo stesso sito."
+
+#. Found in faq header.
+msgid "Does the plugin send data to external servers?"
+msgstr "Il plugin invia dati a server esterni?"
+
+#. Found in faq header.
+msgid "What happens to data if I deactivate or delete the plugin?"
+msgstr "Cosa succede ai dati se disattivo o elimino il plugin?"
+
+#. Found in faq header.
+msgid "Does UserCraft support multiple languages and RTL?"
+msgstr "UserCraft supporta più lingue e RTL?"
+
+#. Found in faq header.
+msgid "How does content restriction work?"
+msgstr "Come funziona la restrizione dei contenuti?"
+
+#. Found in faq header.
+msgid "Can I customize the fields on registration and profile forms?"
+msgstr "Posso personalizzare i campi dei moduli di registrazione e profilo?"
+
+#. Found in faq header.
+msgid "Are member accounts stored in a separate table?"
+msgstr "Gli account dei membri sono memorizzati in una tabella separata?"
+
+#. Found in faq header.
+msgid "Does UserCraft require a specific WordPress theme?"
+msgstr "UserCraft richiede un tema WordPress specifico?"
+
+#. Found in faq header.
+msgid "Is UserCraft free?"
+msgstr "UserCraft è gratuito?"
+
+#. Found in installation list item.
+msgid "(Optional) Install any modular add-on zips from <strong>UserCraft → Add-ons</strong> or upload them as standard WordPress plugins."
+msgstr "(Opzionale) Installa qualsiasi zip di add-on modulare da <strong>UserCraft → Add-ons</strong> o caricali come plugin standard di WordPress."
+
+#. Found in installation list item.
+msgid "Go to <strong>UserCraft → Settings</strong> to choose your registration approval flow, password complexity rules, and color palette."
+msgstr "Vai a <strong>UserCraft → Settings</strong> per scegliere il flusso di approvazione della registrazione, le regole di complessità della password e la palette di colori."
+
+#. Found in installation list item.
+msgid "UserCraft automatically generates essential pages (Login, Register, Profile, Account, Directory, Password Reset) with shortcodes configured."
+msgstr "UserCraft genera automaticamente le pagine essenziali (Login, Register, Profile, Account, Directory, Password Reset) con shortcode configurati."
+
+#. Found in installation list item.
+msgid "Activate the plugin through the <em>Plugins</em> menu in WordPress."
+msgstr "Attiva il plugin tramite il menu <em>Plugins</em> in WordPress."
+
+#. Found in installation list item.
+msgid "In the WordPress Admin go to <em>Plugins → Add New → Upload Plugin</em> and upload the plugin's zip file. Installing by hand works too: upload the plugin's folder to your <code>/wp-content/plugins/</code> directory."
+msgstr "Nell'amministrazione di WordPress vai a <em>Plugins → Add New → Upload Plugin</em> e carica il file zip del plugin. L'installazione manuale funziona anche: carica la cartella del plugin nella tua directory <code>/wp-content/plugins/</code>."
+
+#. Found in description paragraph.
+msgid "Neither add-on is required, and nothing is sent while it is switched off or left unconfigured."
+msgstr "Nessuno degli add-on è richiesto, e nulla viene inviato mentre è disattivato o non configurato."
+
+#. Found in description paragraph.
+msgid "UserCraft itself contacts no outside service. Two optional add-ons do, and only after the site owner configures them:"
+msgstr "UserCraft stesso non contatta alcun servizio esterno. Due add-on opzionali lo fanno, e solo dopo che il proprietario del sito li configura:"
+
+#. Found in description paragraph.
+msgid "Official add-on information and downloads: https://usercraft.org"
+msgstr "Informazioni e download degli add-on ufficiali: https://usercraft.org"
+
+#. Found in description paragraph.
+msgid "The add-ons are separate plugins, downloaded from usercraft.org and installed like any other WordPress plugin. A paid add-on carries its shop's public key, verifies the shop's answer offline, and the key is pasted on the <em>Add-ons</em> screen by a site administrator."
+msgstr "Gli add-on sono plugin separati, scaricati da usercraft.org e installati come qualsiasi altro plugin WordPress. Un add-on a pagamento porta la chiave pubblica del suo negozio, verifica la risposta del negozio offline, e la chiave viene incollata nella schermata <em>Add-ons</em> da un amministratore del sito."
+
+#. Found in description paragraph.
+msgid "Everything below is a separate plugin you install only if you want it. None of it is required: the features above are the plugin on its own. The core is complete and free, with no feature locked, limited or disabled, and it never checks a licence."
+msgstr "Tutto ciò che segue è un plugin separato che installi solo se lo desideri. Nessuno è obbligatorio: le funzionalità sopra sono il plugin di per sé. Il core è completo e gratuito, senza alcuna funzionalità bloccata, limitata o disabilitata, e non verifica mai una licenza."
+
+#. Found in description paragraph.
+msgid "Designed for site owners who want real membership features without bloat, UserCraft gives you front-end registration, customizable profiles, searchable member directories, a unified account portal and granular content restriction. It is lightweight, secure and developer-friendly, with built-in moderation, privacy controls and a modular add-on ecosystem for when you need more."
+msgstr "Progettato per i proprietari di siti che vogliono vere funzionalità di membership senza bloat, UserCraft ti offre registrazione nel front-end, profili personalizzabili, directory membri ricercabili, un portale account unificato e restrizione granulare dei contenuti. È leggero, sicuro e developer-friendly, con moderazione integrata, controlli della privacy e un ecosistema di add-on modulare per quando ne hai bisogno di più."
+
+#. Found in description paragraph.
+msgid "UserCraft turns your WordPress site into a complete membership and community platform without heavy page builders or separate user tables. Everything integrates natively with standard WordPress users, roles and metadata, so it stays lightweight, fast and compatible with the rest of your stack."
+msgstr "UserCraft trasforma il tuo sito WordPress in una piattaforma completa di membership e community senza page builder pesanti o tabelle utente separate. Tutto si integra nativamente con utenti, ruoli e metadati standard di WordPress, quindi rimane leggero, veloce e compatibile con il resto del tuo stack."
+
+#. Found in description list item.
+msgid "Documentation and add-ons: https://usercraft.org"
+msgstr "Documentazione e add-on: https://usercraft.org"
+
+#. Found in description list item.
+msgid "Email: support@usercraft.org"
+msgstr "Email: support@usercraft.org"
+
+#. Found in description list item.
+msgid "Website: https://usercraft.org"
+msgstr "Sito web: https://usercraft.org"
+
+#. Found in description list item.
+msgid "<strong>Captcha</strong> (the <em>UserCraft — Captcha</em> add-on, a paid add-on sold separately). Once the owner picks a service and adds its keys, the registration, sign-in, lost-password and submission forms send the visitor's CAPTCHA response token and IP address to that service to be checked. Google reCAPTCHA: https://policies.google.com/privacy and https://policies.google.com/terms. Cloudflare Turnstile: https://www.cloudflare.com/privacypolicy/ and https://www.cloudflare.com/website-terms/. hCaptcha: https://www.hcaptcha.com/privacy and https://www.hcaptcha.com/terms."
+msgstr "<strong>Captcha</strong> (l'add-on <em>UserCraft — Captcha</em>, un add-on a pagamento venduto separatamente). Una volta che il proprietario sceglie un servizio e aggiunge le sue chiavi, i moduli di registrazione, accesso, password dimenticata e invio inviano il token di risposta CAPTCHA e l'indirizzo IP del visitatore a quel servizio per la verifica. Google reCAPTCHA: https://policies.google.com/privacy e https://policies.google.com/terms. Cloudflare Turnstile: https://www.cloudflare.com/privacypolicy/ e https://www.cloudflare.com/website-terms/. hCaptcha: https://www.hcaptcha.com/privacy e https://www.hcaptcha.com/terms."
+
+#. Found in description list item.
+msgid "<strong>Social sign-in</strong> (the <em>UserCraft — Social sign-in</em> add-on). Once the owner adds application credentials for Google, Facebook, GitHub or Telegram, a member may sign in with that provider. The provider receives the sign-in request and the callback address, and returns the account id, name, avatar and email address the member allowed it to share. Google: https://policies.google.com/privacy and https://policies.google.com/terms. Facebook: https://www.facebook.com/privacy/policy and https://www.facebook.com/legal/terms. GitHub: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement and https://docs.github.com/site-policy/github-terms/github-terms-of-service. Telegram: https://telegram.org/privacy and https://telegram.org/tos."
+msgstr "<strong>Accesso social</strong> (l'add-on <em>UserCraft — Social sign-in</em>). Una volta che il proprietario aggiunge le credenziali dell'applicazione per Google, Facebook, GitHub o Telegram, un membro può accedere con quel provider. Il provider riceve la richiesta di accesso e l'indirizzo di callback, e restituisce l'id dell'account, il nome, l'avatar e l'indirizzo email che il membro ha consentito di condividere. Google: https://policies.google.com/privacy e https://policies.google.com/terms. Facebook: https://www.facebook.com/privacy/policy e https://www.facebook.com/legal/terms. GitHub: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement e https://docs.github.com/site-policy/github-terms/github-terms-of-service. Telegram: https://telegram.org/privacy e https://telegram.org/tos."
+
+#. Found in description list item.
+msgid "<code>[usercraft_logout]</code> – Direct logout link."
+msgstr "<code>[usercraft_logout]</code> – Link di logout diretto."
+
+#. Found in description list item.
+msgid "<code>[usercraft_search_form]</code> – Member search input."
+msgstr "<code>[usercraft_search_form]</code> – Campo di ricerca membri."
+
+#. Found in description list item.
+msgid "<code>[usercraft_show_content roles=\\\"usercraft_member,editor\\\"]</code>...<code>[/usercraft_show_content]</code> – Restrict by specific roles."
+msgstr "<code>[usercraft_show_content roles=\\\"usercraft_member,editor\\\"]</code>...<code>[/usercraft_show_content]</code> – Limita per ruoli specifici."
+
+#. Found in description list item.
+msgid "<code>[usercraft_loggedout]</code>...<code>[/usercraft_loggedout]</code> – Content visible only to logged-out visitors."
+msgstr "<code>[usercraft_loggedout]</code>...<code>[/usercraft_loggedout]</code> – Contenuto visibile solo ai visitatori non autenticati."
+
+#. Found in description list item.
+msgid "<code>[usercraft_loggedin]</code>...<code>[/usercraft_loggedin]</code> – Content visible only to logged-in members."
+msgstr "<code>[usercraft_loggedin]</code>...<code>[/usercraft_loggedin]</code> – Contenuto visibile solo ai membri autenticati."
+
+#. Found in description list item.
+msgid "<code>[usercraft_password_reset]</code> – Password reset request and recovery form."
+msgstr "<code>[usercraft_password_reset]</code> – Modulo di richiesta e recupero password."
+
+#. Found in description list item.
+msgid "<code>[usercraft_directory]</code> – Searchable member directory."
+msgstr "<code>[usercraft_directory]</code> – Directory membri ricercabile."
+
+#. Found in description list item.
+msgid "<code>[usercraft_account]</code> – Member account settings dashboard."
+msgstr "<code>[usercraft_account]</code> – Dashboard impostazioni account membro."
+
+#. Found in description list item.
+msgid "<code>[usercraft_profile]</code> – Front-end user profile."
+msgstr "<code>[usercraft_profile]</code> – Profilo utente nel front-end."
+
+#. Found in description list item.
+msgid "<code>[usercraft_register]</code> – Front-end registration form."
+msgstr "<code>[usercraft_register]</code> – Modulo di registrazione nel front-end."
+
+#. Found in description list item.
+msgid "<code>[usercraft_login]</code> – Front-end login form."
+msgstr "<code>[usercraft_login]</code> – Modulo di accesso nel front-end."
+
+#. Found in description list item.
+msgid "<strong>Support &amp; Tickets</strong>: Member support tickets, staff replies and secure attachments inside the account area."
+msgstr "<strong>Supporto e ticket</strong>: Ticket di supporto dei membri, risposte dello staff e allegati sicuri all'interno dell'area account."
+
+#. Found in description list item.
+msgid "<strong>Easy Digital Downloads</strong>: Sales, orders and customer downloads inside the member area."
+msgstr "<strong>Easy Digital Downloads</strong>: Vendite, ordini e download dei clienti all'interno dell'area membri."
+
+#. Found in description list item.
+msgid "<strong>Recipe Submissions</strong>: Front-end recipe publishing fully compatible with WP Recipe Maker."
+msgstr "<strong>Invio ricette</strong>: Pubblicazione di ricette nel front-end pienamente compatibile con WP Recipe Maker."
+
+#. Found in description list item.
+msgid "<strong>Front-End Submissions</strong>: Allow members to submit and edit blog posts directly from the front end, with a moderation queue."
+msgstr "<strong>Invii dal front-end</strong>: Consenti ai membri di inviare e modificare articoli del blog direttamente dal front-end, con una coda di moderazione."
+
+#. Found in description list item.
+msgid "<strong>Social Links</strong>: Social profile icons and link badges for all major networks."
+msgstr "<strong>Link sociali</strong>: Icone profilo social e badge link per tutte le reti principali."
+
+#. Found in description list item.
+msgid "<strong>Social Sign-In</strong>: Fast login via Google, Facebook, GitHub and Telegram using your own OAuth credentials."
+msgstr "<strong>Accesso social</strong>: Accesso rapido tramite Google, Facebook, GitHub e Telegram usando le tue credenziali OAuth."
+
+#. Found in description list item.
+msgid "<strong>Verification</strong>: Blue-check verification request queue, document reviews and held edits."
+msgstr "<strong>Verifica</strong>: Coda richieste di verifica blue-check, revisioni documenti e modifiche in sospeso."
+
+#. Found in description list item.
+msgid "<strong>Ratings &amp; Trophies</strong>: 5-star ratings for posts and members with gamified achievement badges."
+msgstr "<strong>Valutazioni e trofei</strong>: Valutazioni a 5 stelle per articoli e membri con badge di risultato gamificati."
+
+#. Found in description list item.
+msgid "<strong>Bookmarks</strong>: Let members save posts and recipes to a private bookmarks tab."
+msgstr "<strong>Segnalibri</strong>: Consenti ai membri di salvare articoli e ricette in una scheda segnalibri privata."
+
+#. Found in description list item.
+msgid "<strong>Online Status</strong>: Real-time presence indicator on member profiles and directory cards, with a per-member opt-out."
+msgstr "<strong>Stato online</strong>: Indicatore di presenza in tempo reale sui profili dei membri e sulle schede della directory, con opt-out per membro."
+
+#. Found in description list item.
+msgid "<strong>Captcha</strong> (a paid add-on, sold separately): Support for Google reCAPTCHA (v2/v3), Cloudflare Turnstile and hCaptcha, with per-form switches and fail-open behaviour on outages."
+msgstr "<strong>Captcha</strong> (un add-on a pagamento, venduto separatamente): Supporto per Google reCAPTCHA (v2/v3), Cloudflare Turnstile e hCaptcha, con interruttori per modulo e comportamento fail-open in caso di interruzioni."
+
+#. Found in description list item.
+msgid "<strong>Lightweight &amp; Privacy-Focused</strong>: No external tracking, no telemetry, no remote scripts and no database bloat. Verification files are kept secure outside the public uploads folder, and uploads are MIME-checked."
+msgstr "<strong>Leggero e incentrato sulla privacy</strong>: Nessun tracciamento esterno, nessuna telemetria, nessuno script remoto e nessun gonfiore del database. I file di verifica sono mantenuti al sicuro fuori dalla cartella pubblica dei caricamenti, e i caricamenti vengono verificati per MIME."
+
+#. Found in description list item.
+msgid "<strong>Translated, RTL Included</strong>: Complete catalogues in 11 languages besides English — Persian, Arabic, German, Spanish, French, Italian, Japanese, Portuguese, Russian, Turkish and Simplified Chinese — with right-to-left layouts where the language asks for one. Published through translate.wordpress.org, so WordPress delivers them as language packs. The language is the one WordPress resolves for the request, so the site language or a multilingual plugin is all it takes; the plugin has no language setting of its own."
+msgstr "<strong>Tradotto, RTL incluso</strong>: Cataloghi completi in 11 lingue oltre all'inglese — persiano, arabo, tedesco, spagnolo, francese, italiano, giapponese, portoghese, russo, turco e cinese semplificato — con layout da destra a sinistra dove la lingua lo richiede. Pubblicato tramite translate.wordpress.org, quindi WordPress li consegna come pacchetti lingua. La lingua è quella che WordPress risolve per la richiesta, quindi la lingua del sito o un plugin multilingua è tutto ciò che serve; il plugin non ha un'impostazione della lingua propria."
+
+#. Found in description list item.
+msgid "<strong>Front-End Forms &amp; Shortcodes</strong>: Drop registration, login, profile, account, directory and password reset forms anywhere with shortcodes, plus a Gutenberg block for any form."
+msgstr "<strong>Moduli e shortcode del front-end</strong>: Posiziona moduli di registrazione, accesso, profilo, account, directory e reset password ovunque con shortcode, più un blocco Gutenberg per qualsiasi modulo."
+
+#. Found in description list item.
+msgid "<strong>Content Restriction &amp; Access Rules</strong>: Protect posts, pages, directories, menu items or content blocks for guests, members or specific user roles, turning restricted content into a reason to join."
+msgstr "<strong>Restrizione contenuti e regole di accesso</strong>: Proteggi articoli, pagine, directory, voci di menu o blocchi di contenuto per ospiti, membri o ruoli utente specifici, trasformando il contenuto limitato in un motivo per iscriversi."
+
+#. Found in description list item.
+msgid "<strong>Searchable Member Directories</strong>: Responsive grid and list views with real-time AJAX filtering, keyword search, role filters and sorting, so visitors find the right member fast."
+msgstr "<strong>Directory membri ricercabili</strong>: Viste griglia e lista responsive con filtro AJAX in tempo reale, ricerca per parola chiave, filtri per ruolo e ordinamento, così i visitatori trovano rapidamente il membro giusto."
+
+#. Found in description list item.
+msgid "<strong>Account Management</strong>: A single front-end portal where members update personal info, change passwords, toggle privacy, manage email notifications and export or close their account."
+msgstr "<strong>Gestione account</strong>: Un unico portale front-end dove i membri aggiornano le informazioni personali, cambiano password, attivano/disattivano la privacy, gestiscono le notifiche email ed esportano o chiudono il loro account."
+
+#. Found in description list item.
+msgid "<strong>Member Profiles</strong>: Front-end profiles with avatars, cover photos with focal-point selection, a bio/about tab, activity tabs and clean <code>/member/username/</code> URLs members are proud to share."
+msgstr "<strong>Profili membri</strong>: Profili front-end con avatar, foto di copertina con selezione del punto focale, una scheda bio/about, schede attività e URL puliti <code>/member/username/</code> di cui i membri sono orgogliosi di condividere."
+
+#. Found in description list item.
+msgid "<strong>Flexible Registration Flows</strong>: Choose auto-approve, email confirmation with expiring hashed tokens, or manual admin review. Built-in honeypot and time-based anti-spam protection keep bots out without frustrating real visitors."
+msgstr "<strong>Flussi di registrazione flessibili</strong>: Scegli approvazione automatica, conferma email con token hashed in scadenza, o revisione manuale admin. La protezione honeypot e anti-spam basata sul tempo integrata tiene fuori i bot senza frustrare i visitatori reali."
+
+#. Found in description list item.
+msgid "<strong>Visual Front-End Form Builder</strong>: Build Registration, Login, Profile and Password Reset forms visually. Supports 20+ field types, instant username availability checking and conditional logic, so your forms match your community instead of the other way around."
+msgstr "<strong>Costruttore visivo di moduli front-end</strong>: Costruisci moduli di registrazione, accesso, profilo e reset password visivamente. Supporta 20+ tipi di campo, verifica istantanea della disponibilità del nome utente e logica condizionale, così i tuoi moduli si adattano alla tua community e non viceversa."
+
+#. Found in description list item.
+msgid "<strong>Native Members &amp; Roles</strong>: Custom Member (<code>usercraft_member</code>) and Pending (<code>usercraft_pending</code>) roles with per-role permissions for directory visibility, upload rights, posting permissions and account deletion. Includes a built-in admin moderation queue to approve, reject and deactivate members."
+msgstr "<strong>Membri e ruoli nativi</strong>: Ruoli personalizzati Member (<code>usercraft_member</code>) e Pending (<code>usercraft_pending</code>) con permessi per ruolo per visibilità directory, diritti di caricamento, permessi di pubblicazione ed eliminazione account. Include una coda di moderazione admin integrata per approvare, rifiutare e disattivare i membri."
+
+#. Found in description header.
+msgid "Support"
+msgstr "Supporto"
+
+#. Found in description header.
+msgid "External services"
+msgstr "Servizi esterni"
+
+#. Found in description header.
+msgid "Shortcodes"
+msgstr "Shortcode"
+
+#. Found in description header.
+msgid "Optional add-ons (separate plugins, not part of this one)"
+msgstr "Add-on opzionali (plugin separati, non parte di questo)"
+
+#. Found in description header.
+msgid "Key Features"
+msgstr "Funzionalità chiave"
+
+#. Screenshot description.
+msgid "Settings: membership rules, registration approval and the pages the forms use."
+msgstr "Impostazioni: regole di membership, approvazione della registrazione e le pagine che i moduli usano."
+
+#. Screenshot description.
+msgid "Members in the admin: every account with its role, status and the actions on it."
+msgstr "Membri nell'admin: ogni account con il suo ruolo, stato e le azioni su di esso."
+
+#. Screenshot description.
+msgid "The account area: details, password, privacy, notifications and account removal."
+msgstr "L'area account: dettagli, password, privacy, notifiche e rimozione account."
+
+#. Screenshot description.
+msgid "A member profile: cover photo, avatar, tabs and the about text the member wrote."
+msgstr "Un profilo membro: foto di copertina, avatar, schede e il testo about scritto dal membro."
+
+#. Screenshot description.
+msgid "The member directory: search, role and country filters, and sort controls."
+msgstr "La directory membri: ricerca, filtri per ruolo e paese, e controlli di ordinamento."
+
+#. Screenshot description.
+msgid "The registration form, with the password rules checked as the member types."
+msgstr "Il modulo di registrazione, con le regole della password verificate mentre il membro digita."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "First public release: front-end registration, profiles, member directories, account portal, content restriction and an add-on layer."
+msgstr "Prima release pubblica: registrazione nel front-end, profili, directory membri, portale account, restrizione contenuti e un layer di add-on."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add-ons screen: the licence badge says enough; a sentence is shown only when it explains why there is no update."
+msgstr "Schermata add-on: il badge della licenza dice abbastanza; una frase viene mostrata solo quando spiega perché non c'è un aggiornamento."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add-ons screen: an update offer with no download address is remembered for fifteen minutes, not half a day."
+msgstr "Schermata add-on: un'offerta di aggiornamento senza indirizzo di download viene ricordata per quindici minuti, non mezza giornata."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add-ons screen: a licence is confirmed before a release is looked up, so a key entered a moment ago is not answered with “this site cannot download it yet”."
+msgstr "Schermata add-on: una licenza viene confermata prima di cercare un release, quindi una chiave inserita un momento fa non riceve risposta “questo sito non può ancora scaricarlo”."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Removed the Add-ons screen's private updater. The core no longer asks a shop for a release, downloads one or unpacks one — nothing on that screen writes to <code>wp-content</code>, which is what WordPress.org guideline 8 asks of a plugin in the directory."
+msgstr "Rimosso l'updater privato della schermata add-on. Il core non chiede più un release a un negozio, non ne scarica né ne estrae uno — nulla su quella schermata scrive in <code>wp-content</code>, che è ciò che la guideline 8 di WordPress.org chiede a un plugin nella directory."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add-on updates moved to Dashboard → Updates: WordPress installs them from each add-on's own <code>Update URI</code>, with its own backup, maintenance mode and rollback."
+msgstr "Gli aggiornamenti degli add-on sono stati spostati in Dashboard → Updates: WordPress li installa dal proprio <code>Update URI</code> di ogni add-on, con il proprio backup, modalità manutenzione e rollback."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The text domain is now <code>usercraft-membership</code>, the plugin's own slug: the strings in the plugin directory's translation system are the ones this build reads, and the catalogues in <code>languages/</code> are found under that name."
+msgstr "Il text domain è ora <code>usercraft-membership</code>, lo slug proprio del plugin: le stringhe nel sistema di traduzione della directory del plugin sono quelle che questa build legge, e i cataloghi in <code>languages/</code> si trovano sotto quel nome."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The plugin no longer calls <code>load_plugin_textdomain()</code>: WordPress loads the language packs the directory delivers. The catalogues in <code>languages/</code> are no longer part of the directory package."
+msgstr "Il plugin non chiama più <code>load_plugin_textdomain()</code>: WordPress carica i pacchetti lingua che la directory consegna. I cataloghi in <code>languages/</code> non fanno più parte del pacchetto della directory."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Removed the Custom CSS box from the appearance screen. Styling belongs in the Customizer or the site editor, and a plugin that stores arbitrary CSS is what the directory's code rules ask us not to ship."
+msgstr "Rimosso il box Custom CSS dalla schermata appearance. Lo styling appartiene al Customizer o all'editor del sito, e un plugin che memorizza CSS arbitrario è ciò che le regole di codice della directory ci chiedono di non distribuire."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed a translation bridge that could exhaust the request's memory: the bridge re-entered itself when it looked a string up in the plugin's own catalogue, which is every string on a site whose language has no catalogue yet."
+msgstr "Corretto un ponte di traduzione che poteva esaurire la memoria della richiesta: il ponte si ri-entrava in se stesso quando cercava una stringa nel catalogo proprio del plugin, che è ogni stringa su un sito la cui lingua non ha ancora un catalogo."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Every identifier the plugin stores now carries its full <code>usercraft_</code> prefix — the two member roles, member and post metadata, form fields, the two post types, AJAX actions and nonces — instead of the two letters <code>uc_</code>, which the plugin directory asks a plugin to extend to at least four. Existing sites are carried over on the first request after the update: nothing is overwritten, and members keep their roles, verification flags, covers and bookmarks, while the forms, the directory and the role-restricted posts, menus and settings they already had keep working under the new names."
+msgstr "Ogni identificatore che il plugin memorizza ora porta il prefisso completo <code>usercraft_</code> — i due ruoli membro, i metadati membro e articolo, i campi del modulo, i due tipi di articolo, le azioni AJAX e i nonce — invece delle due lettere <code>uc_</code>, che la directory del plugin chiede a un plugin di estendere ad almeno quattro. I siti esistenti vengono trasferiti alla prima richiesta dopo l'aggiornamento: nulla viene sovrascritto, e i membri mantengono i loro ruoli, flag di verifica, copertine e segnalibri, mentre i moduli, la directory e gli articoli, menu e impostazioni limitati al ruolo che avevano già continuano a funzionare con i nuovi nomi."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed a PHP warning in the member directory search when the directory settings had not been read yet."
+msgstr "Corretto un avviso PHP nella ricerca della directory membri quando le impostazioni della directory non erano ancora state lette."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The Telegram widget's button settings travel as data attributes, and the social-handle logo list no longer needs a <code>&lt;script type=\\\\\\\"application/json\\\\\\\"&gt;</code> block."
+msgstr "Le impostazioni del pulsante del widget Telegram viaggiano come attributi dati, e la lista dei loghi social-handle non ha più bisogno di un blocco <code>&lt;script type=\\\\\\\"application/json\\\\\\\"&gt;</code>."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Everything the plugin prints is escaped where it is printed, through one allow-list instead of <code>phpcs:ignore</code> comments on individual echoes; <code>script</code> is no longer part of it, and the Telegram sign-in widget is built in the footer from a marker rather than passed through the filtered markup."
+msgstr "Tutto ciò che il plugin stampa è escaped dove viene stampato, tramite una allow-list invece dei commenti <code>phpcs:ignore</code> sugli echo individuali; <code>script</code> non fa più parte di essa, e il widget di accesso Telegram è costruito nel footer da un marker piuttosto che passato attraverso il markup filtrato."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The show-password eye now sits on the side opposite the one the password starts from, measured from the field itself rather than the page: on a right-to-left site whose theme forces inputs to left-to-right it no longer covers the dots, and the field keeps room for it on that same side."
+msgstr "L'occhio show-password ora si trova sul lato opposto a quello da cui parte la password, misurato dal campo stesso anziché dalla pagina: su un sito da destra a sinistra il cui tema forza gli input da sinistra a destra non copre più i punti, e il campo mantiene spazio per esso sullo stesso lato."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The appearance font setting is validated as a font-family list before it reaches the inline stylesheet: a value that is not a comma-separated list of names — anything carrying <code>;</code>, braces, parentheses or a backslash — is dropped rather than written into the CSS."
+msgstr "L'impostazione del font di appearance viene validata come lista di font-family prima di raggiungere il foglio di stile inline: un valore che non è una lista di nomi separati da virgola — qualsiasi cosa che porti <code>;</code>, parentesi graffe, parentesi o backslash — viene scartato anziché scritto nel CSS."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The <code>[usercraft_loggedin]</code>, <code>[usercraft_loggedout]</code> and <code>[usercraft_show_content]</code> shortcodes return their enclosed content through the same allow-list the templates use, instead of handing back whatever <code>do_shortcode()</code> produced."
+msgstr "Gli shortcode <code>[usercraft_loggedin]</code>, <code>[usercraft_loggedout]</code> e <code>[usercraft_show_content]</code> restituiscono il loro contenuto racchiuso tramite la stessa allow-list che i template usano, invece di restituire qualsiasi cosa <code>do_shortcode()</code> abbia prodotto."

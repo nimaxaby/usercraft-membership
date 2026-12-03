@@ -1,0 +1,214 @@
+/**
+ * Easy Digital Downloads, in the site's own colours.
+ *
+ * EDD ships a complete front end with a palette of its own. On a site that has
+ * chosen its colours — and especially on a dark one — a cart that arrives in
+ * white and orange does not read as part of the same shop. Everything here
+ * reads a Usercraft custom property, so the palette preset, an inherited theme
+ * palette and the dark palette all apply without a second stylesheet.
+ *
+ * Loaded only when EDD is active (see src/Edd.php). Selectors are EDD's own and
+ * are prefixed with `#edd_`/`.edd_` on purpose: this file exists to meet EDD's
+ * markup where it is, not to re-style the shop.
+ */
+
+/* Surfaces and text ------------------------------------------------------ */
+
+#edd_checkout_wrap,
+.edd_downloads_list,
+.edd_download,
+.edd_purchase_history_wrapper,
+.edd_user_info,
+.edd-cart-details,
+.edd-cart-adjustment,
+#edd_user_history,
+.edd-receipt {
+	background: var(--uc-bg, #fff);
+	color: var(--uc-text, #1f2933);
+}
+
+.edd_download_inner,
+#edd_checkout_form_wrap,
+.edd_form,
+.edd_error,
+.edd_success,
+.edd_warning,
+.edd_info,
+.edd-cart-saving-button,
+.edd_cart_item {
+	background: var(--uc-bg-soft, #f7f8fa);
+	border: 1px solid var(--uc-border, #e2e8f0);
+	color: var(--uc-text, #1f2933);
+}
+
+.edd_download_title,
+.edd_download_title a,
+#edd_checkout_wrap h2,
+#edd_checkout_wrap h3,
+#edd_checkout_wrap legend,
+.edd_purchase_history_wrapper h2 {
+	color: var(--uc-text, #1f2933);
+}
+
+.edd_price,
+.edd_download_price,
+.edd-cart-item-price,
+.edd_cart_item_price,
+.edd_cart_subtotal,
+.edd_cart_total,
+#edd_checkout_cart .edd_cart_amount {
+	color: var(--uc-primary, #2563eb);
+	font-weight: 700;
+}
+
+.edd_download_excerpt,
+.edd_download_notes,
+.edd_cart_item_name .edd_currency,
+.edd_purchase_history_wrapper .edd_purchase_details {
+	color: var(--uc-text-muted, #6b7280);
+}
+
+/* Tables: cart, checkout summary, purchase history ------------------------ */
+
+#edd_checkout_cart,
+#edd_user_history,
+.edd-table,
+table.edd-table {
+	width: 100%;
+	border-collapse: collapse;
+	background: var(--uc-bg, #fff);
+	color: var(--uc-text, #1f2933);
+	border: 1px solid var(--uc-border, #e2e8f0);
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+/* The receipt's own table gets a clearly drawn outline (the shared rule above
+ * is faint on the receipt page) and its value column hugs the reading start in
+ * RTL instead of the table's left edge. */
+#edd_purchase_receipt {
+	border: 1px solid var(--uc-border-strong, #c6ccd7);
+}
+
+#edd_purchase_receipt td,
+#edd_purchase_receipt th {
+	text-align: start;
+}
+
+#edd_checkout_cart th,
+#edd_user_history th,
+.edd-table th {
+	background: var(--uc-bg-sunken, #eef2f7);
+	color: var(--uc-text, #1f2933);
+	font-weight: 600;
+	text-align: start;
+	padding: .7rem .9rem;
+	border-bottom: 1px solid var(--uc-border, #e2e8f0);
+}
+
+#edd_checkout_cart td,
+#edd_user_history td,
+.edd-table td {
+	padding: .7rem .9rem;
+	border-bottom: 1px solid var(--uc-border, #e2e8f0);
+	color: var(--uc-text, #1f2933);
+}
+
+#edd_checkout_cart tr:last-child td,
+#edd_user_history tr:last-child td {
+	border-bottom: 0;
+}
+
+/* Forms and buttons ------------------------------------------------------ */
+
+#edd_checkout_form_wrap fieldset {
+	border: 1px solid var(--uc-border, #e2e8f0);
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+#edd_checkout_form_wrap label,
+#edd_checkout_form_wrap .edd-description {
+	color: var(--uc-text, #1f2933);
+}
+
+#edd_checkout_form_wrap .edd-description {
+	color: var(--uc-text-muted, #6b7280);
+}
+
+#edd_checkout_form_wrap input[type="text"],
+#edd_checkout_form_wrap input[type="email"],
+#edd_checkout_form_wrap input[type="tel"],
+#edd_checkout_form_wrap input[type="number"],
+#edd_checkout_form_wrap input[type="password"],
+#edd_checkout_form_wrap select,
+#edd_checkout_form_wrap textarea,
+.edd_form input[type="text"],
+.edd_form input[type="email"],
+.edd_form select,
+.edd_form textarea {
+	background: var(--uc-bg, #fff);
+	border: 1px solid var(--uc-border, #e2e8f0);
+	border-radius: 8px;
+	color: var(--uc-text, #1f2933);
+	padding: .5rem .7rem;
+}
+
+#edd_checkout_form_wrap input:focus,
+#edd_checkout_form_wrap select:focus,
+#edd_checkout_form_wrap textarea:focus {
+	border-color: var(--uc-primary, #2563eb);
+	outline: 2px solid color-mix(in srgb, var(--uc-primary, #2563eb) 25%, transparent);
+	outline-offset: 1px;
+}
+
+.edd-submit,
+#edd-purchase-button,
+input.edd-submit,
+.edd-add-to-cart,
+.edd_go_to_checkout {
+	background: var(--uc-primary, #2563eb);
+	border: 0;
+	border-radius: 8px;
+	color: var(--uc-primary-contrast, #fff);
+	font-weight: 600;
+	padding: .6rem 1.1rem;
+}
+
+.edd-submit:hover,
+.edd-submit:focus,
+#edd-purchase-button:hover,
+.edd-add-to-cart:hover {
+	background: var(--uc-primary-hover, #1d4ed8);
+	color: var(--uc-primary-contrast, #fff);
+}
+
+/* Messages: EDD colours these green and red without asking --------------- */
+
+.edd_success,
+#edd_checkout_form_wrap .edd_success {
+	background: color-mix(in srgb, var(--uc-success, #2f9e44) 12%, var(--uc-bg, #fff));
+	border-color: color-mix(in srgb, var(--uc-success, #2f9e44) 35%, transparent);
+	color: var(--uc-success-text, #227231);
+}
+
+.edd_error,
+#edd_checkout_form_wrap .edd_error,
+.edd_errors {
+	background: color-mix(in srgb, var(--uc-danger, #e03131) 12%, var(--uc-bg, #fff));
+	border-color: color-mix(in srgb, var(--uc-danger, #e03131) 35%, transparent);
+	color: var(--uc-danger-text, #b32727);
+}
+
+.edd_warning {
+	background: color-mix(in srgb, var(--uc-warning, #f08c00) 14%, var(--uc-bg, #fff));
+	border-color: color-mix(in srgb, var(--uc-warning, #f08c00) 35%, transparent);
+	color: var(--uc-warning-text, #8a5200);
+}
+
+/* A download's cover sits on EDD's own background until told otherwise. */
+.edd_download_image img,
+.edd_download_inner img {
+	border-radius: 10px;
+	background: var(--uc-bg-sunken, #eef2f7);
+}

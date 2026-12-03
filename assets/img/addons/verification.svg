@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-hidden="true">
+  <title>Verification</title>
+  <defs>
+    <linearGradient id="ucg-verification" x1="6" y1="44" x2="42" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <path d="m24 4 5.2 4 6.5-.4 2.4 6 5.3 3.9-1.9 6.2 1.9 6.2-5.3 3.9-2.4 6-6.5-.4L24 44l-5.2-4-6.5.4-2.4-6-5.3-3.9 1.9-6.2-1.9-6.2 5.3-3.9 2.4-6 6.5.4Z" fill="url(#ucg-verification)" fill-opacity=".2" stroke="none"/>
+  <g fill="none" stroke="url(#ucg-verification)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m24 4 5.2 4 6.5-.4 2.4 6 5.3 3.9-1.9 6.2 1.9 6.2-5.3 3.9-2.4 6-6.5-.4L24 44l-5.2-4-6.5.4-2.4-6-5.3-3.9 1.9-6.2-1.9-6.2 5.3-3.9 2.4-6 6.5.4Z"/>
+    <path d="m17.4 24.2 4.7 4.7 8.5-9.7"/>
+  </g>
+</svg>

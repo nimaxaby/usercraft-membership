@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-hidden="true">
+  <title>Recipes</title>
+  <defs>
+    <linearGradient id="ucg-recipes" x1="6" y1="44" x2="42" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a21caf"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+  </defs>
+  <path d="M15.5 21.5a7.2 7.2 0 1 1 4.2-13 7.6 7.6 0 0 1 8.6 0 7.2 7.2 0 1 1 4.2 13v14.3a2.8 2.8 0 0 1-2.8 2.8H18.3a2.8 2.8 0 0 1-2.8-2.8Z" fill="url(#ucg-recipes)" fill-opacity=".2" stroke="none"/>
+  <g fill="none" stroke="url(#ucg-recipes)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15.5 21.5a7.2 7.2 0 1 1 4.2-13 7.6 7.6 0 0 1 8.6 0 7.2 7.2 0 1 1 4.2 13v14.3a2.8 2.8 0 0 1-2.8 2.8H18.3a2.8 2.8 0 0 1-2.8-2.8Z"/>
+    <path d="M15.5 31h17"/>
+  </g>
+</svg>

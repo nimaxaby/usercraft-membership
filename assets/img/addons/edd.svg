@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-hidden="true">
+  <title>Easy Digital Downloads</title>
+  <defs>
+    <linearGradient id="ucg-edd" x1="6" y1="44" x2="42" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="32" height="32" rx="10" fill="url(#ucg-edd)" fill-opacity=".18" stroke="none"/>
+  <g fill="none" stroke="url(#ucg-edd)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 20h18l-2 15H17l-2-15Z"/>
+    <path d="M20 20V15a4 4 0 0 1 8 0v5"/>
+    <path d="M24 24v7m-3-3 3 3 3-3"/>
+  </g>
+</svg>

@@ -1,0 +1,6900 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: UserCraft 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/usercraft-membership/\n"
+"POT-Creation-Date: 2026-11-21 20:20+0000\n"
+"PO-Revision-Date: 2026-10-30 08:17+0000\n"
+"Last-Translator: UserCraft\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: UserCraft\n"
+
+#: src/Access.php:42 src/Access.php:315 src/Admin/Menus_Admin.php:54
+msgid "Everyone (including visitors)"
+msgstr "所有人（包括访客）"
+
+#: src/Access.php:43 src/Access.php:592 src/Admin/Settings.php:187
+msgid "Signed-in members only"
+msgstr "仅已登录会员"
+
+#: src/Access.php:44
+msgid "Signed-out visitors only"
+msgstr "仅未登录访客"
+
+#: src/Access.php:45
+msgid "Selected roles only"
+msgstr "仅选定角色"
+
+#: src/Access.php:66
+msgid "No restriction"
+msgstr "无限制"
+
+#: src/Access.php:162
+msgid "UserCraft access"
+msgstr "UserCraft 访问权限"
+
+#: src/Access.php:193
+msgid "Allowed roles"
+msgstr "允许的角色"
+
+#: src/Access.php:297
+msgid "This content is available to visitors who are not signed in."
+msgstr "此内容面向未登录的访客开放。"
+
+#: src/Access.php:301
+msgid "This content is available to members only."
+msgstr "此内容仅面向会员开放。"
+
+#: src/Access.php:302 src/Access.php:578 src/Form.php:219 src/Profile.php:607
+#: templates/account/login-required.php:24 templates/parts/form.php:44
+msgid "Sign in"
+msgstr "登录"
+
+#: src/Access.php:305
+msgid "You do not have permission to view this content."
+msgstr "您没有权限查看此内容。"
+
+#: src/Access.php:316
+msgid "Signed-in members"
+msgstr "已登录会员"
+
+#: src/Access.php:317
+msgid "Signed-out visitors"
+msgstr "未登录访客"
+
+#: src/Access.php:323 src/Admin/Settings.php:1748
+msgid "Administrators"
+msgstr "管理员"
+
+#: src/Access.php:406 src/Admin/Feedback_Admin.php:56
+#: src/Admin/Settings.php:336 src/Builtin.php:184
+msgid "Website"
+msgstr "网站"
+
+#: src/Access.php:407 src/Admin/Settings.php:342
+msgid "Location"
+msgstr "位置"
+
+#: src/Access.php:408 src/Admin/Settings.php:347 src/Builtin.php:189
+msgid "Phone number"
+msgstr "电话号码"
+
+#: src/Access.php:573
+msgid "The member directory is available to visitors who are not signed in."
+msgstr "会员目录面向未登录的访客开放。"
+
+#: src/Access.php:577
+msgid "The member directory is available to signed-in members only."
+msgstr "会员目录仅面向已登录会员开放。"
+
+#: src/Access.php:581
+msgid "You do not have permission to view the member directory."
+msgstr "您没有权限查看会员目录。"
+
+#: src/Access.php:591 src/Admin/Settings.php:186
+msgid "Everyone"
+msgstr "所有人"
+
+#: src/Access.php:593 src/Admin/Settings.php:188
+msgid "Only selected roles"
+msgstr "仅限选定角色"
+
+#: src/Access.php:594
+msgid "Only me and the site owner"
+msgstr "仅我和站点所有者"
+
+#: src/Account.php:40 src/Account.php:242 src/Admin/Settings.php:301
+msgid "Account details"
+msgstr "账号详情"
+
+#: src/Account.php:44 src/Admin/Settings.php:302 src/Builtin.php:53
+#: src/Builtin.php:107
+msgid "Password"
+msgstr "密码"
+
+#: src/Account.php:48 src/Admin/Settings.php:303
+#: templates/account/tab-privacy.php:53
+msgid "Privacy"
+msgstr "隐私"
+
+#: src/Account.php:52 src/Admin/Settings.php:304
+#: templates/submission/my-posts.php:26
+msgid "My posts"
+msgstr "我的文章"
+
+#: src/Account.php:56 src/Admin/Settings.php:305 src/Admin/Settings.php:328
+#: src/Profile.php:498 templates/account/tab-bookmarks.php:16
+#: templates/profile/tab-bookmarks.php:24
+msgid "Bookmarks"
+msgstr "书签"
+
+#: src/Account.php:60 src/Admin/Settings.php:306
+#: templates/account/tab-verification.php:25
+msgid "Verification"
+msgstr "验证"
+
+#: src/Account.php:64 src/Admin/Settings.php:307
+#: templates/account/tab-notifications.php:22
+msgid "Notifications"
+msgstr "通知"
+
+#: src/Account.php:68 src/Admin/Settings.php:308
+#: templates/account/tab-delete.php:19
+msgid "Delete account"
+msgstr "删除账号"
+
+#: src/Account.php:114 templates/account/tab-privacy.php:66
+msgid "Hide my profile from members of lower levels"
+msgstr "对较低等级的会员隐藏我的个人资料"
+
+#: src/Account.php:115 templates/account/tab-privacy.php:78
+msgid "Show my profile in member directories"
+msgstr "在会员目录中显示我的个人资料"
+
+#: src/Account.php:116 templates/account/tab-privacy.php:87
+msgid "Show my bookmarks on my profile"
+msgstr "在我的个人资料中显示我的书签"
+
+#: src/Account.php:117 templates/account/tab-privacy.php:99
+msgid "Show other members whether I am online"
+msgstr "向其他会员显示我是否在线"
+
+#: src/Account.php:120
+msgid "Account and security emails"
+msgstr "账号与安全电子邮件"
+
+#: src/Account.php:121
+msgid "Direct messages"
+msgstr "私信"
+
+#: src/Account.php:122
+msgid "Replies to my content"
+msgstr "对我的内容的回复"
+
+#: src/Account.php:232
+msgid ""
+"Your last change is waiting for the site owner. Your current details are "
+"shown below."
+msgstr "您的最新更改正在等待站点所有者审核。您当前的详细信息如下所示。"
+
+#: src/Account.php:245 src/Admin/Settings.php:723 src/Form.php:229
+msgid "Save changes"
+msgstr "保存更改"
+
+#: src/Account.php:371 src/Account.php:515
+msgid "Your current password is incorrect."
+msgstr "您的当前密码不正确。"
+
+#: src/Account.php:374 src/Auth.php:1656 src/Auth.php:2011
+msgid "The passwords do not match."
+msgstr "两次输入的密码不匹配。"
+
+#: src/Account.php:498
+msgid "Account deletion is disabled on this site."
+msgstr "本站已禁用账户删除。"
+
+#: src/Account.php:503
+msgid "You are not allowed to delete your account."
+msgstr "您无权删除自己的账户。"
+
+#: src/Account.php:508
+msgid "Administrators cannot delete their own account here."
+msgstr "管理员不能在此删除自己的账户。"
+
+#: src/Account.php:520
+msgid "Please type DELETE to confirm."
+msgstr "请输入 DELETE 以确认。"
+
+#: src/Addon/Addon.php:854 src/Admin/Addons_Admin.php:530
+#: src/Admin/Admin.php:380 src/Admin/Admin.php:1117 src/Admin/Settings.php:805
+#: src/Admin/Settings.php:1941 src/Admin/Settings.php:2258
+#: src/Admin/Settings.php:2448 src/Admin/Users_Admin.php:222 src/Ajax.php:313
+#: src/Migrator.php:972 src/Profile.php:389 src/Profile.php:416
+#: src/Transfer.php:185 src/Transfer.php:211 src/Transfer.php:355
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1235
+msgid "You are not allowed to do this."
+msgstr "您没有权限执行此操作。"
+
+#: src/Addon/Addon.php:933
+#, php-format
+msgid "%1$s requires UserCraft %2$s or newer (you have %3$s)."
+msgstr "%1$s 需要 UserCraft %2$s 或更高版本（您使用的是 %3$s）。"
+
+#: src/Addon/Addon_Settings.php:105
+msgid "Save settings"
+msgstr "保存设置"
+
+#: src/Admin/Addons_Admin.php:316
+msgid "UserCraft add-ons"
+msgstr "UserCraft 扩展"
+
+#: src/Admin/Addons_Admin.php:319
+msgid "Add-on settings saved."
+msgstr "扩展设置已保存。"
+
+#: src/Admin/Addons_Admin.php:332
+msgid "No add-ons are installed yet."
+msgstr "尚未安装任何扩展。"
+
+#: src/Admin/Addons_Admin.php:337
+#, php-format
+msgid ""
+"Drop an add-on folder into %s (create it if needed) or ship a plugin that "
+"calls usercraft_register_addon()."
+msgstr "将扩展文件夹拖入 %s（如果需要请创建该文件夹），或发布调用了 usercraft_register_addon() 的插件。"
+
+#: src/Admin/Addons_Admin.php:342
+msgid "Read the add-on guide"
+msgstr "阅读扩展指南"
+
+#: src/Admin/Addons_Admin.php:393
+msgid "Active"
+msgstr "已启用"
+
+#: src/Admin/Addons_Admin.php:395
+msgid "Inactive"
+msgstr "未启用"
+
+#: src/Admin/Addons_Admin.php:398
+msgid "Licensed"
+msgstr "已获授权"
+
+#: src/Admin/Addons_Admin.php:400
+msgid "No licence"
+msgstr "未获授权"
+
+#: src/Admin/Addons_Admin.php:407
+#, php-format
+msgid "By %s"
+msgstr "作者：%s"
+
+#: src/Admin/Addons_Admin.php:410
+#, php-format
+msgid "Needs UserCraft %s or newer"
+msgstr "需要 UserCraft %s 或更高版本"
+
+#: src/Admin/Addons_Admin.php:413
+#, php-format
+msgid "Tested up to %s"
+msgstr "已测试至 %s"
+
+#: src/Admin/Addons_Admin.php:434
+#, php-format
+msgid "Version %s is available."
+msgstr "版本 %s 可用。"
+
+#: src/Admin/Addons_Admin.php:440
+msgid "Download update"
+msgstr "下载更新"
+
+#: src/Admin/Addons_Admin.php:441
+msgid "Download it, then install it from Plugins → Add New → Upload Plugin."
+msgstr "请先下载，然后通过 Plugins → Add New → Upload Plugin 安装。"
+
+#: src/Admin/Addons_Admin.php:445
+msgid "This site cannot download it yet."
+msgstr "本站暂时无法下载。"
+
+#: src/Admin/Addons_Admin.php:469
+msgid "Settings and details"
+msgstr "设置与详情"
+
+#: src/Admin/Addons_Admin.php:485
+#, php-format
+msgid "Configure in Settings: %s"
+msgstr "在“设置”中配置：%s"
+
+#: src/Admin/Addons_Admin.php:489
+msgid ""
+"This add-on is active and running. It has no extra configuration fields."
+msgstr "此附加组件已启用并正在运行。它没有额外的配置项。"
+
+#: src/Admin/Addons_Admin.php:505
+msgid "Get add-on"
+msgstr "获取扩展"
+
+#: src/Admin/Addons_Admin.php:513
+msgid "Building an add-on"
+msgstr "开发扩展"
+
+#: src/Admin/Addons_Admin.php:515
+msgid "Extend Usercraft\\Addon\\Addon and set the slug, name and version."
+msgstr "继承 Usercraft\\Addon\\Addon 并设置别名、名称和版本。"
+
+#: src/Admin/Addons_Admin.php:516
+msgid ""
+"Register it with usercraft_register_addon( new My_Addon() ) from your plugin"
+" file."
+msgstr "在您的插件文件中使用 usercraft_register_addon( new My_Addon() ) 进行注册。"
+
+#: src/Admin/Addons_Admin.php:517
+msgid ""
+"Use add_profile_tab(), add_account_tab(), add_field(), add_shortcode() or "
+"plain WordPress hooks inside init()."
+msgstr ""
+"在 init() 中使用 add_profile_tab()、add_account_tab()、add_field()、add_shortcode()"
+" 或原生 WordPress 钩子。"
+
+#: src/Admin/Addons_Admin.php:537
+msgid "Invalid add-on settings request."
+msgstr "无效的扩展设置请求。"
+
+#: src/Admin/Admin.php:304
+msgid "Some UserCraft add-ons are not licensed and will not receive updates:"
+msgstr "部分 UserCraft 附加组件未获授权，将不会收到更新："
+
+#: src/Admin/Admin.php:306
+msgid "Enter a licence key"
+msgstr "请输入许可证密钥"
+
+#: src/Admin/Admin.php:327
+msgid "Some pages on this site already look like UserCraft screens."
+msgstr "此网站上的某些页面看起来已是 UserCraft 界面。"
+
+#: src/Admin/Admin.php:328
+msgid ""
+"UserCraft did not create a second page for these screens. You can use the "
+"pages below — the forms another plugin put on them are replaced with "
+"UserCraft’s own forms, and the previous content is saved so it can be "
+"restored — or keep the pages as they are and let UserCraft create new ones."
+msgstr ""
+"UserCraft 未为这些界面创建第二个页面。您可以直接使用下方页面（其他插件放置在其中的表单将被替换为 UserCraft "
+"自己的表单，且原有内容会被保存以便恢复），或者保留这些页面并让 UserCraft 创建新页面。"
+
+#: src/Admin/Admin.php:336
+#, php-format
+msgid "%1$s — “%2$s”%3$s"
+msgstr "%1$s —《%2$s》%3$s"
+
+#: src/Admin/Admin.php:342 src/Admin/Settings.php:1453
+msgid "Edit page"
+msgstr "编辑页面"
+
+#: src/Admin/Admin.php:352
+msgid "Use these pages and replace their forms (migrate to UserCraft)"
+msgstr "使用这些页面并替换其表单（迁移至 UserCraft）"
+
+#: src/Admin/Admin.php:355
+msgid "Keep them and create new UserCraft pages"
+msgstr "保留原页面并创建新的 UserCraft 页面"
+
+#: src/Admin/Admin.php:359
+msgid "Decide later"
+msgstr "稍后决定"
+
+#: src/Admin/Admin.php:362
+msgid "Choose pages myself"
+msgstr "自行选择页面"
+
+#: src/Admin/Admin.php:389
+msgid "That question was already answered."
+msgstr "该问题已回答。"
+
+#: src/Admin/Admin.php:404
+msgid ""
+"The choice has been postponed. Whenever you are ready, open UserCraft → "
+"Settings → Pages to use these pages or to create new ones."
+msgstr "选择已被推迟。当您准备好时，请前往 UserCraft → 设置 → 页面 以使用这些页面或创建新页面。"
+
+#: src/Admin/Admin.php:424
+#, php-format
+msgid ""
+"%1$s existing pages are now UserCraft screens: %2$s. The forms that were on "
+"them are replaced, and the previous content is saved so it can be restored "
+"from UserCraft → Settings → Pages."
+msgstr ""
+"%1$s 个现有页面现已成为 UserCraft 界面：%2$s。原有的表单已被替换，先前的内容已保存，可从 UserCraft → 设置 → 页面 "
+"进行恢复。"
+
+#: src/Admin/Admin.php:434
+#, php-format
+msgid ""
+"These screens could not take the existing page and still wait for one: %s. "
+"Pick a page for them on Settings → Pages."
+msgstr "这些界面无法使用现有页面，仍需指定一个页面：%s。请前往 设置 → 页面 为其选择页面。"
+
+#: src/Admin/Admin.php:465
+#, php-format
+msgid ""
+"New UserCraft pages were created for %1$s screens: %2$s. The pages that "
+"already existed were left exactly as they were."
+msgstr "已为 %1$s 个界面创建了新的 UserCraft 页面：%2$s。先前已存在的页面保持原样。"
+
+#: src/Admin/Admin.php:522 src/Admin/Admin.php:535 src/Admin/Admin.php:995
+#: src/Blocks.php:75 src/Privacy.php:72 src/Privacy.php:87 src/Privacy.php:131
+msgid "UserCraft"
+msgstr "UserCraft"
+
+#: src/Admin/Admin.php:548
+msgid "Dashboard"
+msgstr "仪表盘"
+
+#: src/Admin/Admin.php:549 src/Admin/Admin.php:1030 src/Admin/Settings.php:355
+msgid "Forms"
+msgstr "表单"
+
+#: src/Admin/Admin.php:550
+msgid "Member directories"
+msgstr "会员目录"
+
+#: src/Admin/Admin.php:550 src/Admin/Settings.php:565
+msgid "Directories"
+msgstr "目录"
+
+#: src/Admin/Admin.php:551 src/Admin/Settings.php:165
+#: src/Admin/Users_Admin.php:89 src/Config.php:79 src/Config.php:80
+#: src/Setup.php:190
+msgid "Members"
+msgstr "会员"
+
+#: src/Admin/Admin.php:555 src/Admin/Verifications_Admin.php:60
+#: src/Requests.php:80
+msgid "Verification requests"
+msgstr "验证申请"
+
+#: src/Admin/Admin.php:555
+msgid "Verifications"
+msgstr "验证"
+
+#: src/Admin/Admin.php:557 src/Admin/Profile_Changes_Admin.php:63
+#: src/Requests.php:74
+msgid "Profile changes"
+msgstr "资料更改"
+
+#: src/Admin/Admin.php:558 src/Admin/Admin.php:687
+msgid "Settings"
+msgstr "设置"
+
+#: src/Admin/Admin.php:559
+msgid "Tools"
+msgstr "工具"
+
+#: src/Admin/Admin.php:560 src/Admin/Migration.php:63
+msgid "Migrate to UserCraft"
+msgstr "迁移至 UserCraft"
+
+#: src/Admin/Admin.php:560
+msgid "Migrate"
+msgstr "迁移"
+
+#: src/Admin/Admin.php:561 src/Admin/Admin.php:941 src/Admin/Admin.php:1034
+msgid "Add-ons"
+msgstr "扩展"
+
+#: src/Admin/Admin.php:562 src/Admin/Feedback_Admin.php:40
+msgid "Contact and feedback"
+msgstr "联系与反馈"
+
+#: src/Admin/Admin.php:640
+msgid "Checking this page…"
+msgstr "正在检查此页面…"
+
+#: src/Admin/Admin.php:641
+msgid ""
+"The status of this page could not be determined, so saving is off. Choose "
+"the page again to retry."
+msgstr "无法确定此页面的状态，因此已禁用保存。请重新选择页面以重试。"
+
+#: src/Admin/Admin.php:643
+#, php-format
+msgid ""
+"This page also contains a form from another plugin: %s. Choose what happens "
+"to it, then save. Nothing is changed until you choose."
+msgstr "此页面还包含来自另一个插件的表单：%s。请选择处理方式，然后保存。在您做出选择之前不会更改任何内容。"
+
+#: src/Admin/Admin.php:644
+msgid "Replace the existing form"
+msgstr "替换现有表单"
+
+#: src/Admin/Admin.php:645
+msgid "Add UserCraft’s form as well"
+msgstr "同时添加 UserCraft 的表单"
+
+#: src/Admin/Admin.php:646 templates/profile/about-add.php:52
+msgid "Cancel"
+msgstr "取消"
+
+#: src/Admin/Admin.php:663
+msgid "Field key"
+msgstr "字段键名"
+
+#: src/Admin/Admin.php:664 src/Admin/Forms_Admin.php:275
+msgid "Label"
+msgstr "标签"
+
+#: src/Admin/Admin.php:665 src/Admin/Forms_Admin.php:266
+#: src/Admin/Forms_Admin.php:528
+msgid "Type"
+msgstr "类型"
+
+#: src/Admin/Admin.php:666 src/Admin/Forms_Admin.php:327
+msgid "Required"
+msgstr "必填"
+
+#: src/Admin/Admin.php:667 src/Admin/Forms_Admin.php:245 src/Fields.php:963
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1188
+msgid "Remove"
+msgstr "移除"
+
+#: src/Admin/Admin.php:668
+msgid "Remove this field?"
+msgstr "是否移除此字段？"
+
+#: src/Admin/Admin.php:724 src/Blocks.php:136
+#, php-format
+msgid "UserCraft: %s"
+msgstr "UserCraft：%s"
+
+#: src/Admin/Admin.php:741
+msgid "UserCraft requests"
+msgstr "UserCraft 请求"
+
+#: src/Admin/Admin.php:753
+msgid "Nothing is waiting for a decision."
+msgstr "没有待决事项。"
+
+#: src/Admin/Admin.php:942
+msgid ""
+"Every feature beyond the core ships as its own package: each adds its own "
+"settings tab, and a site switches them on one at a time."
+msgstr "核心功能之外的各项功能均作为独立的包提供：每个功能都会添加自己的设置标签页，且网站可逐个开启它们。"
+
+#: src/Admin/Admin.php:997
+msgid ""
+"Membership, profiles, directories and front-end publishing for WordPress."
+msgstr "适用于 WordPress 的会员资格、个人资料、会员目录和前端发布功能。"
+
+#: src/Admin/Admin.php:1007
+#, php-format
+msgid ""
+"One or more UserCraft screens still need a page, so their forms cannot be "
+"used yet. %s"
+msgstr "一个或多个 UserCraft 界面仍需要分配页面，因此其表单暂不可用。%s"
+
+#: src/Admin/Admin.php:1008
+msgid "Choose the pages"
+msgstr "选择页面"
+
+#: src/Admin/Admin.php:1018
+msgid "Users on this site"
+msgstr "此网站上的用户"
+
+#: src/Admin/Admin.php:1022
+msgid "Members awaiting review"
+msgstr "待审核会员"
+
+#: src/Admin/Admin.php:1026
+msgid "Decisions waiting"
+msgstr "待决事项"
+
+#: src/Admin/Admin.php:1041
+msgid "Awaiting your decision"
+msgstr "等待您的决定"
+
+#: src/Admin/Admin.php:1045
+msgid "Shortcodes"
+msgstr "短代码"
+
+#: src/Admin/Admin.php:1049 src/Admin/Directories_Admin.php:207
+#: src/Admin/Directories_Admin.php:280 src/Admin/Forms_Admin.php:150
+#: src/Admin/Forms_Admin.php:529
+msgid "Shortcode"
+msgstr "短代码"
+
+#: src/Admin/Admin.php:1050
+msgid "What it does"
+msgstr "功能说明"
+
+#: src/Admin/Admin.php:1051
+msgid "Page"
+msgstr "页面"
+
+#: src/Admin/Admin.php:1057
+msgid "Login form"
+msgstr "登录表单"
+
+#: src/Admin/Admin.php:1058
+msgid "Registration form"
+msgstr "注册表单"
+
+#: src/Admin/Admin.php:1059
+msgid "Password reset flow"
+msgstr "密码重置流程"
+
+#: src/Admin/Admin.php:1060
+msgid "Member profile (add mode=\"edit\" to edit)"
+msgstr "会员个人资料（添加 mode=\"edit\" 进行编辑）"
+
+#: src/Admin/Admin.php:1061
+msgid "Account area with tabs"
+msgstr "带标签页的账户中心"
+
+#: src/Admin/Admin.php:1062
+msgid "Member directory with search"
+msgstr "带搜索功能的会员目录"
+
+#: src/Admin/Admin.php:1063
+msgid "Front-end post submission"
+msgstr "前端文章提交"
+
+#: src/Admin/Admin.php:1064
+msgid "The current member’s posts"
+msgstr "当前会员的文章"
+
+#: src/Admin/Admin.php:1065
+msgid "WP Recipe Maker recipe submission"
+msgstr "WP Recipe Maker 食谱提交"
+
+#: src/Admin/Admin.php:1097
+msgid "Maintenance"
+msgstr "维护"
+
+#: src/Admin/Admin.php:1102
+msgid "Re-create missing default forms and directories"
+msgstr "重新创建缺失的默认表单和目录"
+
+#: src/Admin/Admin.php:1103
+msgid "Existing forms, directories and member data are kept."
+msgstr "保留现有的表单、目录和会员数据。"
+
+#: src/Admin/Bookmarks_Admin.php:76
+msgid "UserCraft bookmark button"
+msgstr "UserCraft 书签按钮"
+
+#: src/Admin/Bookmarks_Admin.php:102
+msgid ""
+"Bookmarks are switched off on the settings screen, so no button is printed."
+msgstr "设置页面中已关闭书签功能，因此不会显示按钮。"
+
+#: src/Admin/Bookmarks_Admin.php:107
+msgid "Show the button"
+msgstr "显示按钮"
+
+#: src/Admin/Bookmarks_Admin.php:109 src/Admin/Forms_Admin.php:91
+#: src/Admin/Forms_Admin.php:101
+msgid "Site default"
+msgstr "网站默认"
+
+#: src/Admin/Bookmarks_Admin.php:110
+msgid "Always show"
+msgstr "总是显示"
+
+#: src/Admin/Bookmarks_Admin.php:111
+msgid "Hide on this one"
+msgstr "在此页隐藏"
+
+#: src/Admin/Bookmarks_Admin.php:116
+msgid "Where it sits"
+msgstr "显示位置"
+
+#: src/Admin/Bookmarks_Admin.php:121 src/Admin/Bookmarks_Admin.php:136
+#, php-format
+msgid "Site default (%s)"
+msgstr "网站默认（%s）"
+
+#: src/Admin/Bookmarks_Admin.php:131
+msgid "Button design"
+msgstr "按钮设计"
+
+#: src/Admin/Bookmarks_Admin.php:149
+#, php-format
+msgid ""
+"The button text, icon and colours live in Settings → Bookmarks. Use %s to "
+"place the button exactly where you want it."
+msgstr "按钮文本、图标和颜色位于 设置 → 书签 中。使用 %s 将按钮精准放置在您所需的位置。"
+
+#: src/Admin/Directories_Admin.php:56
+msgid "Directory settings"
+msgstr "目录设置"
+
+#: src/Admin/Directories_Admin.php:72
+msgid "Follow the site-wide setting"
+msgstr "遵循全站设置"
+
+#: src/Admin/Directories_Admin.php:95 src/Admin/Settings.php:1834
+msgid "Average rating"
+msgstr "平均评分"
+
+#: src/Admin/Directories_Admin.php:99
+msgid "Members per page"
+msgstr "每页会员数"
+
+#: src/Admin/Directories_Admin.php:103
+msgid "Who can see this directory"
+msgstr "谁可以查看此目录"
+
+#: src/Admin/Directories_Admin.php:112 src/Admin/Menus_Admin.php:100
+#: src/Admin/Settings.php:1764
+msgid "Roles allowed"
+msgstr "允许的角色"
+
+#: src/Admin/Directories_Admin.php:121
+msgid "A directory can narrow the site-wide rule, never widen it."
+msgstr "目录只能缩小全站规则的适用范围，不能扩大范围。"
+
+#: src/Admin/Directories_Admin.php:125 src/Admin/Directories_Admin.php:281
+#: src/Admin/Settings.php:582
+msgid "Layout"
+msgstr "布局"
+
+#: src/Admin/Directories_Admin.php:128
+msgid "Grid of cards"
+msgstr "卡片网格"
+
+#: src/Admin/Directories_Admin.php:129
+msgid "List rows"
+msgstr "列表行"
+
+#: src/Admin/Directories_Admin.php:134
+msgid "Roles shown"
+msgstr "显示的角色"
+
+#: src/Admin/Directories_Admin.php:143
+msgid ""
+"Leave everything unchecked to use the roles allowed in each role’s UserCraft"
+" settings."
+msgstr "不勾选任何选项以使用各个角色的 UserCraft 设置中允许的角色。"
+
+#: src/Admin/Directories_Admin.php:148
+msgid "Search filters"
+msgstr "搜索筛选器"
+
+#: src/Admin/Directories_Admin.php:161
+msgid "Card fields"
+msgstr "卡片字段"
+
+#: src/Admin/Directories_Admin.php:172
+msgid ""
+"Leave every box empty to follow the site-wide list on Settings → Members. "
+"Ticking any box gives this directory its own list."
+msgstr "留空所有输入框以遵循 设置 → 会员 中的全站列表。勾选任何复选框将赋予此目录独立的列表。"
+
+#: src/Admin/Directories_Admin.php:177
+msgid "Sorting"
+msgstr "排序"
+
+#: src/Admin/Directories_Admin.php:181
+msgid "Show sorting controls"
+msgstr "显示排序控件"
+
+#: src/Admin/Directories_Admin.php:184
+msgid "Default order"
+msgstr "默认顺序"
+
+#: src/Admin/Directories_Admin.php:194
+msgid "Behaviour"
+msgstr "行为"
+
+#: src/Admin/Directories_Admin.php:198
+msgid "Show the search form"
+msgstr "显示搜索表单"
+
+#: src/Admin/Directories_Admin.php:202
+msgid "Link member cards to their profiles"
+msgstr "将会员卡片链接至其个人资料"
+
+#: src/Admin/Feedback_Admin.php:32
+msgid "Site"
+msgstr "站点"
+
+#: src/Admin/Feedback_Admin.php:33
+msgid "Topic"
+msgstr "主题"
+
+#: src/Admin/Feedback_Admin.php:34 src/Admin/Verifications_Admin.php:78
+msgid "Message"
+msgstr "消息"
+
+#: src/Admin/Feedback_Admin.php:37
+msgid "Feedback about UserCraft"
+msgstr "关于 UserCraft 的反馈"
+
+#: src/Admin/Feedback_Admin.php:41
+msgid ""
+"Choose a direct contact method. Email opens your own email app with the site"
+" address and blank topic and message fields; nothing is sent by UserCraft."
+msgstr "选择直接联系方式。电子邮件会打开您自己的电子邮件应用，其中包含站点地址以及空白的主题和正文栏位；UserCraft 不会发送任何内容。"
+
+#: src/Admin/Feedback_Admin.php:45 src/Admin/Feedback_Admin.php:55
+#: src/Admin/Users_Admin.php:111 src/Builtin.php:47
+msgid "Email"
+msgstr "电子邮件"
+
+#: src/Admin/Feedback_Admin.php:46
+msgid ""
+"This opens your configured email application. Review the draft and send it "
+"yourself; UserCraft never sends feedback in the background."
+msgstr "这会打开您配置好的电子邮件应用程序。请检查草稿并自行发送；UserCraft 绝不会在后台发送反馈。"
+
+#: src/Admin/Feedback_Admin.php:47
+msgid "Write an email"
+msgstr "撰写电子邮件"
+
+#: src/Admin/Feedback_Admin.php:48
+msgid ""
+"The draft includes only this site’s address and blank fields for a topic and"
+" message. Do not include passwords, API keys or other secrets."
+msgstr "草稿仅包含此站点的地址以及用于主题和正文的空白栏位。请勿包含密码、API 密钥或其他机密信息。"
+
+#: src/Admin/Feedback_Admin.php:52
+msgid "Contact UserCraft directly"
+msgstr "直接联系 UserCraft"
+
+#: src/Admin/Feedback_Admin.php:53
+msgid "These external links do not use this site’s mail setup."
+msgstr "这些外部链接不使用此站点的邮件设置。"
+
+#: src/Admin/Forms_Admin.php:56
+msgid "Form settings"
+msgstr "表单设置"
+
+#: src/Admin/Forms_Admin.php:57 src/Admin/Forms_Admin.php:530
+msgid "Fields"
+msgstr "字段"
+
+#: src/Admin/Forms_Admin.php:80
+msgid "Form type"
+msgstr "表单类型"
+
+#: src/Admin/Forms_Admin.php:89
+msgid "Role after registration"
+msgstr "注册后的角色"
+
+#: src/Admin/Forms_Admin.php:99 src/Admin/Settings.php:78
+msgid "Registration approval"
+msgstr "注册审核"
+
+#: src/Admin/Forms_Admin.php:109
+msgid "Template"
+msgstr "模板"
+
+#: src/Admin/Forms_Admin.php:111
+msgid "Default"
+msgstr "默认"
+
+#: src/Admin/Forms_Admin.php:126
+msgid "Redirect after submit"
+msgstr "提交后重定向"
+
+#: src/Admin/Forms_Admin.php:127
+msgid "Leave empty for the default redirect"
+msgstr "留空以使用默认重定向"
+
+#: src/Admin/Forms_Admin.php:132
+msgid "Post type"
+msgstr "文章类型"
+
+#: src/Admin/Forms_Admin.php:140
+msgid "Status of new posts"
+msgstr "新文章状态"
+
+#: src/Admin/Forms_Admin.php:158
+msgid ""
+"This is a shipped form. Changing its type may break the shortcodes that rely"
+" on it (for example [usercraft_login])."
+msgstr "这是一个内置表单。更改其类型可能会损坏依赖它的短代码（例如 [usercraft_login]）。"
+
+#: src/Admin/Forms_Admin.php:178
+msgid ""
+"Every field is its own card. Inside a card the settings are grouped: what "
+"the visitor sees, the choices of a dropdown, then the rules and visibility. "
+"Pick a predefined field, or choose “Custom field” and type a key to create "
+"your own."
+msgstr ""
+"每个字段都是独立的卡片。卡片内部的设置已分组：访客看到的内容、下拉列表的选项，以及规则与可见性。请选择预定义字段，或选择《自定义字段》并输入键名来创建您自己的字段。"
+
+#: src/Admin/Forms_Admin.php:192
+msgid "Add field"
+msgstr "添加字段"
+
+#: src/Admin/Forms_Admin.php:193
+msgid "Add custom field"
+msgstr "添加自定义字段"
+
+#: src/Admin/Forms_Admin.php:241 src/Admin/Settings.php:1782
+msgid "Field"
+msgstr "字段"
+
+#: src/Admin/Forms_Admin.php:243 src/Admin/Settings.php:1017
+msgid "Move up"
+msgstr "上移"
+
+#: src/Admin/Forms_Admin.php:244 src/Admin/Settings.php:1018
+msgid "Move down"
+msgstr "下移"
+
+#: src/Admin/Forms_Admin.php:250
+msgid "What the visitor sees"
+msgstr "访客看到的内容"
+
+#: src/Admin/Forms_Admin.php:253
+msgid "Predefined field"
+msgstr "预定义字段"
+
+#: src/Admin/Forms_Admin.php:258
+msgid "— Custom field —"
+msgstr "— 自定义字段 —"
+
+#: src/Admin/Forms_Admin.php:280
+msgid "Placeholder"
+msgstr "占位符"
+
+#: src/Admin/Forms_Admin.php:281
+msgid "Shown inside the box"
+msgstr "显示在输入框内"
+
+#: src/Admin/Forms_Admin.php:285
+msgid "Help text"
+msgstr "帮助文本"
+
+#: src/Admin/Forms_Admin.php:286
+msgid "Shown under the field"
+msgstr "显示在字段下方"
+
+#: src/Admin/Forms_Admin.php:292
+msgid "Choices"
+msgstr "选项"
+
+#: src/Admin/Forms_Admin.php:295
+msgid "Where the options come from"
+msgstr "选项来源"
+
+#: src/Admin/Forms_Admin.php:304
+msgid "Taxonomy"
+msgstr "分类法"
+
+#: src/Admin/Forms_Admin.php:309
+msgid "Option list"
+msgstr "选项列表"
+
+#: src/Admin/Forms_Admin.php:314
+msgid ""
+"Dropdown, multi-select and radio fields need options. Pick a taxonomy (for "
+"example wprm_course) to list the terms of WP Recipe Maker, or type the "
+"options yourself as key=Label pairs separated by commas."
+msgstr ""
+"下拉列表、多选和单选字段需要提供选项。选择一个分类法（例如 wprm_course）以列出 WP Recipe Maker "
+"的分类项目，或自行输入用逗号分隔的 key=Label（键名=标签）对作为选项。"
+
+#: src/Admin/Forms_Admin.php:319
+msgid "Rules and visibility"
+msgstr "规则与可见性"
+
+#: src/Admin/Forms_Admin.php:322
+msgid "Validation callback (optional)"
+msgstr "验证回调（可选）"
+
+#: src/Admin/Forms_Admin.php:328
+msgid "Public"
+msgstr "公开"
+
+#: src/Admin/Forms_Admin.php:329
+msgid "Directory"
+msgstr "目录"
+
+#: src/Admin/Forms_Admin.php:343
+msgid "Typed by hand"
+msgstr "手动输入"
+
+#: src/Admin/Forms_Admin.php:344
+msgid "Taxonomy terms"
+msgstr "分类法项目"
+
+#: src/Admin/Forms_Admin.php:345
+msgid "Country list"
+msgstr "国家/地区列表"
+
+#: src/Admin/Forms_Admin.php:346
+msgid "Member roles"
+msgstr "会员角色"
+
+#: src/Admin/Menus_Admin.php:91
+msgid "Visible to"
+msgstr "可见范围"
+
+#: src/Admin/Migration.php:65
+msgid ""
+"Give the accounts that are already in this database a UserCraft membership, "
+"and bring along what their old membership plugin kept about them."
+msgstr "为此数据库中现有的账户赋予 UserCraft 会员资格，并同步迁移其旧会员插件保存的信息。"
+
+#: src/Admin/Migration.php:70
+msgid ""
+"Nothing is deleted and nothing is overwritten: a value this site already has"
+" wins, the role an account already has is kept, and running the same "
+"migration twice changes nothing the second time. Administrators are never "
+"turned into members."
+msgstr ""
+"不会删除或覆盖任何内容：此网站已有的值优先保留，账户原有的角色予以保留，重复运行相同的迁移第二次不会更改任何内容。管理员绝不会被转换为会员。"
+
+#: src/Admin/Migration.php:76
+msgid "Where the members come from"
+msgstr "会员来源"
+
+#: src/Admin/Migration.php:77
+msgid "Accounts"
+msgstr "账户"
+
+#: src/Admin/Migration.php:78
+msgid "Already migrated"
+msgstr "已迁移"
+
+#: src/Admin/Migration.php:79
+msgid "Waiting"
+msgstr "等待中"
+
+#: src/Admin/Migration.php:80
+msgid "Start"
+msgstr "开始"
+
+#: src/Admin/Migration.php:95
+msgid "No data from this plugin was found here."
+msgstr "未在此处找到来自此插件的数据。"
+
+#: src/Admin/Migration.php:112
+msgid "Role to import"
+msgstr "要导入的角色"
+
+#: src/Admin/Migration.php:114
+msgid "— Choose a role —"
+msgstr "— 选择角色 —"
+
+#: src/Admin/Migration.php:127
+#, php-format
+msgid "Continue (%1$s of %2$s)"
+msgstr "继续（%1$s / %2$s）"
+
+#: src/Admin/Migration.php:135
+msgid "Import members"
+msgstr "导入成员"
+
+#: src/Admin/Migration.php:149
+#, php-format
+msgid ""
+"One press imports up to %s accounts, so a large site is never cut off by a "
+"timeout; press Continue until every account has been read."
+msgstr "点击一次最多可导入 %s 个账户，因此大型站点绝不会因超时中断；请点击“继续”，直至所有账户读取完毕。"
+
+#: src/Admin/Migration.php:156
+msgid "What comes along"
+msgstr "附带导入的内容"
+
+#: src/Admin/Migration.php:158
+msgid ""
+"WordPress alone only holds a name, an email and a biography. Everything else"
+" a membership plugin kept about a member is read here too — when the source "
+"still has it."
+msgstr "单纯的 WordPress 仅保存姓名、电子邮箱和个人简介。只要源数据仍然存在，会员插件此前保存的所有其他成员信息也都会在此处读取。"
+
+#: src/Admin/Migration.php:163 src/Admin/Settings.php:543
+msgid "Data"
+msgstr "数据"
+
+#: src/Admin/Migration.php:164
+msgid "Where it comes from"
+msgstr "数据来源"
+
+#: src/Admin/Migration.php:177
+msgid ""
+"An add-on that stores something of its own about a member can join in "
+"through the usercraft_migration_extras filter, so a shared feature added "
+"later is carried over without changing this screen."
+msgstr ""
+"如果扩展自行保存了某些成员数据，可通过 usercraft_migration_extras "
+"过滤器接入，以便后续添加的共享功能无需修改此页面即可直接迁移。"
+
+#: src/Admin/Migration.php:191
+msgid "Account state and role"
+msgstr "账户状态与角色"
+
+#: src/Admin/Migration.php:192
+msgid ""
+"The membership plugin’s own status, mapped to approved, pending, unconfirmed"
+" or deactivated."
+msgstr "会员插件自身的状态，映射为已批准、待审、未确认或已停用。"
+
+#: src/Admin/Migration.php:195
+msgid "Profile details"
+msgstr "个人资料详情"
+
+#: src/Admin/Migration.php:196
+msgid ""
+"First and last name, biography, phone, city, country and website, read from "
+"the user record and the plugin’s own tables."
+msgstr "名字、姓氏、个人简介、电话、城市、国家/地区和网站，从用户记录及插件自带的数据表中读取。"
+
+#: src/Admin/Migration.php:199
+msgid "Profile photo and cover"
+msgstr "个人资料照片与封面"
+
+#: src/Admin/Migration.php:200
+msgid ""
+"The photo and cover attachment ids, plus the point of the cover that was "
+"chosen to stay visible."
+msgstr "头像与封面的附件 ID，以及选定的封面可见焦点。"
+
+#: src/Admin/Migration.php:203
+msgid "Social network links"
+msgstr "社交网络链接"
+
+#: src/Admin/Migration.php:204
+msgid ""
+"The networks the source plugin stored on the account; a link that already "
+"exists here is left alone."
+msgstr "源插件在账户中保存的社交网络；此处已存在的链接将保持不变。"
+
+#: src/Admin/Migration.php:207
+msgid "Bookmarks and saved pages"
+msgstr "书签与已保存的页面"
+
+#: src/Admin/Migration.php:208
+msgid ""
+"Saved posts and pages from the Favorites plugin’s table, added to the "
+"member’s UserCraft bookmarks."
+msgstr "从 Favorites 插件的数据表中获取已保存的文章和页面，并添加至成员的 UserCraft 书签中。"
+
+#: src/Admin/Migration.php:211
+msgid "Points and trophies"
+msgstr "积分与奖杯"
+
+#: src/Admin/Migration.php:212
+msgid ""
+"myCred and GamiPress point totals, and the achievements BadgeOS or GamiPress"
+" awarded, kept for the member’s profile and for any add-on that shows them."
+msgstr ""
+"myCred 和 GamiPress 的积分总数，以及 BadgeOS 或 GamiPress 授予的成就，保留用于成员的个人资料及显示这些内容的扩展。"
+
+#: src/Admin/Migration.php:215
+msgid "Profile settings"
+msgstr "个人资料设置"
+
+#: src/Admin/Migration.php:216
+msgid ""
+"Privacy and notification choices the source stored, kept as UserCraft member"
+" settings when the member has not chosen one here yet."
+msgstr "源存储的隐私和通知选项；若成员尚未在此处进行选择，将保留为 UserCraft 成员设置。"
+
+#: src/Admin/Migration.php:219
+msgid "Submitted posts"
+msgstr "已提交的文章"
+
+#: src/Admin/Migration.php:220
+msgid ""
+"Posts and pages the member already wrote stay theirs: authorship is not "
+"touched, and the count is recorded so the account tab is right from the "
+"first visit."
+msgstr "成员已撰写的文章和页面仍归其所有：作者身份不会受到变更，系统将记录数量，确保账户标签页自首次访问起即显示正确。"
+
+#: src/Admin/Profile_Changes_Admin.php:68
+msgid ""
+"A verified member’s profile only changes after you approve it. The profile "
+"keeps its current details while a request waits, and the member is told by "
+"email when you decide."
+msgstr "已验证成员的个人资料仅在经您批准后才会更新。申请等待期间，个人资料将保持当前状态；做出决定后，系统将通过电子邮件通知该成员。"
+
+#: src/Admin/Profile_Changes_Admin.php:72
+msgid "No profile changes are waiting right now."
+msgstr "当前没有等待审核的个人资料变更。"
+
+#: src/Admin/Profile_Changes_Admin.php:77 src/Admin/Users_Admin.php:110
+#: src/Admin/Verifications_Admin.php:77 src/Roles.php:64
+msgid "Member"
+msgstr "成员"
+
+#: src/Admin/Profile_Changes_Admin.php:78
+msgid "Requested changes"
+msgstr "申请的变更"
+
+#: src/Admin/Profile_Changes_Admin.php:79
+msgid "Requested"
+msgstr "申请时间"
+
+#: src/Admin/Profile_Changes_Admin.php:80 src/Admin/Verifications_Admin.php:80
+msgid "Decision"
+msgstr "决定"
+
+#: src/Admin/Profile_Changes_Admin.php:97 src/Admin/Verifications_Admin.php:93
+msgid "Edit member"
+msgstr "编辑成员"
+
+#: src/Admin/Profile_Changes_Admin.php:99 src/Admin/Verifications_Admin.php:95
+#: templates/account/account.php:85 templates/directory/card-grid.php:106
+#: templates/directory/card-list.php:107
+msgid "View profile"
+msgstr "查看个人资料"
+
+#: src/Admin/Profile_Changes_Admin.php:115 src/Admin/Users_Admin.php:155
+#: src/Admin/Users_Admin.php:164 src/Admin/Verifications_Admin.php:108
+msgid "Approve"
+msgstr "批准"
+
+#: src/Admin/Profile_Changes_Admin.php:116
+msgid "Decline"
+msgstr "拒绝"
+
+#: src/Admin/Profile_Changes_Admin.php:177
+msgid "Removed"
+msgstr "已移除"
+
+#: src/Admin/Settings.php:56 src/Pages.php:1533 src/Pages.php:1565
+msgid "— Select a page —"
+msgstr "— 选择页面 —"
+
+#: src/Admin/Settings.php:63
+msgid "General"
+msgstr "常规"
+
+#: src/Admin/Settings.php:66
+msgid "Default member role"
+msgstr "默认成员角色"
+
+#: src/Admin/Settings.php:69
+msgid ""
+"Role assigned when a registration form does not specify one. Roles that can "
+"manage the site — administrator and editor — are not offered, because this "
+"role is what anybody who registers receives."
+msgstr "注册表单未指定角色时分配的角色。能够管理站点的角色（管理员和编辑）不在提供之列，因为此角色是任何注册人员都会收到的角色。"
+
+#: src/Admin/Settings.php:72
+msgid "Site registration"
+msgstr "站点注册"
+
+#: src/Admin/Settings.php:74
+msgid "Allow new members to register"
+msgstr "允许新成员注册"
+
+#: src/Admin/Settings.php:75
+msgid ""
+"This is the site’s registration switch. The first time the plugin runs it "
+"reads the setting WordPress already had; from then on you change it here, "
+"and UserCraft keeps WordPress’s own setting in step with it."
+msgstr ""
+"这是站点的注册开关。插件首次运行时会读取 WordPress 已有的设置；此后您可在此处更改，UserCraft 将保持 WordPress "
+"自身设置与其同步。"
+
+#: src/Admin/Settings.php:83
+msgid "Show the WordPress admin bar to members"
+msgstr "向成员显示 WordPress 管理员工具栏"
+
+#: src/Admin/Settings.php:87
+msgid "Let members delete their own account"
+msgstr "允许成员删除自己的账户"
+
+#: src/Admin/Settings.php:91
+msgid "Terms and conditions"
+msgstr "条款与条件"
+
+#: src/Admin/Settings.php:93
+msgid "Members must tick “I agree” before they can register"
+msgstr "成员必须勾选“我同意”才能注册"
+
+#: src/Admin/Settings.php:94
+msgid ""
+"Turn this off to keep the checkbox on the form without blocking "
+"registration. The checkbox itself is only shown when the registration form "
+"contains a “terms” field."
+msgstr "关闭此项可在表单上保留复选框的同时不阻止注册。复选框本身仅在注册表单包含“条款”字段时显示。"
+
+#: src/Admin/Settings.php:97
+msgid "Terms and conditions page"
+msgstr "条款与条件页面"
+
+#: src/Admin/Settings.php:100
+msgid "Linked from the checkbox label on the registration form."
+msgstr "链接自注册表单上复选框标签。"
+
+#: src/Admin/Settings.php:103
+msgid "Privacy policy page"
+msgstr "隐私政策页面"
+
+#: src/Admin/Settings.php:106
+msgid "Linked next to the terms page on the registration form."
+msgstr "链接至注册表单上条款页面旁。"
+
+#: src/Admin/Settings.php:109
+msgid "Minimum password length"
+msgstr "密码最小长度"
+
+#: src/Admin/Settings.php:111
+msgid ""
+"Passwords shorter than this are rejected on registration, password reset and"
+" when changing the password. Any value from 4 to 64."
+msgstr "在注册、密码重置和更改密码时，短于此长度的密码将被拒绝。可设为 4 到 64 之间的任意值。"
+
+#: src/Admin/Settings.php:114
+msgid "Passwords must contain a capital letter"
+msgstr "密码必须包含大写字母"
+
+#: src/Admin/Settings.php:116
+msgid "Require at least one A-Z letter"
+msgstr "要求至少包含一个 A-Z 字母"
+
+#: src/Admin/Settings.php:119
+msgid "Passwords must contain a number"
+msgstr "密码必须包含数字"
+
+#: src/Admin/Settings.php:121
+msgid "Require at least one digit"
+msgstr "要求至少包含一个数字"
+
+#: src/Admin/Settings.php:124
+msgid "Passwords must contain a special character"
+msgstr "密码必须包含特殊字符"
+
+#: src/Admin/Settings.php:126
+msgid "Require at least one symbol such as ! ? @ #"
+msgstr "要求至少包含一个符号，例如 ! ? @ #"
+
+#: src/Admin/Settings.php:129 src/Auth.php:767
+msgid "English letters, numbers and symbols only"
+msgstr "仅限英文字母、数字和符号"
+
+#: src/Admin/Settings.php:131
+msgid "Reject passwords typed in another alphabet"
+msgstr "拒绝使用其他字母表输入的密码"
+
+#: src/Admin/Settings.php:132
+msgid ""
+"On by default, and it also asks for at least one English letter. Turn it off"
+" to let a member choose a password in their own alphabet; the number and "
+"capital-letter rules above then no longer require Latin letters."
+msgstr "默认开启，且要求至少包含一个英文字母。关闭此项可允许成员使用其自身语言的字母表设置密码；届时上述数字和大写字母规则将不再强制要求拉丁字母。"
+
+#: src/Admin/Settings.php:135
+msgid "Password rules"
+msgstr "密码规则"
+
+#: src/Admin/Settings.php:137
+msgid ""
+"The rules you tick are checked one by one under the password box as the "
+"member types, on registration, password reset and the Change password "
+"screen. Sign-in asks for an existing password and shows no rules."
+msgstr "成员在注册、密码重置和“更改密码”页面输入密码时，勾选的规则将在密码框下方逐条检查。登录页面要求输入现有密码，不显示规则。"
+
+#: src/Admin/Settings.php:140
+msgid "Password help text"
+msgstr "密码帮助文本"
+
+#: src/Admin/Settings.php:142
+msgid ""
+"Replaces the rules text under a password field when you want your own "
+"wording. Leave empty to list the rules."
+msgstr "当您希望使用自定义文案时，将替换密码字段下方的规则文本。留空则列出规则。"
+
+#: src/Admin/Settings.php:145
+msgid "Anti-spam honeypot + submit delay"
+msgstr "反垃圾邮件蜜罐 + 提交延迟"
+
+#: src/Admin/Settings.php:149
+msgid "Minimum seconds before a form can be submitted"
+msgstr "允许提交表单的最少秒数"
+
+#: src/Admin/Settings.php:153
+msgid "Data removal on uninstall"
+msgstr "卸载时清除数据"
+
+#: src/Admin/Settings.php:155
+msgid ""
+"Delete every UserCraft option, role, page and member meta when the plugin is"
+" deleted"
+msgstr "删除插件时删除所有 UserCraft 选项、角色、页面和成员元数据"
+
+#: src/Admin/Settings.php:156
+msgid ""
+"Off by default, so uninstalling never touches your members, pages or "
+"settings."
+msgstr "默认关闭，因此卸载绝不会影响您的成员、页面或设置。"
+
+#: src/Admin/Settings.php:161
+msgid "Pages"
+msgstr "页面"
+
+#: src/Admin/Settings.php:168 src/Admin/Settings.php:548
+msgid "Public profiles"
+msgstr "公开资料"
+
+#: src/Admin/Settings.php:170
+msgid "Give members a public profile page"
+msgstr "为成员提供公开的个人资料页面"
+
+#: src/Admin/Settings.php:171
+msgid ""
+"On by default, so a member who joins has a profile to link to. Turn it off "
+"and a member has an account page and nothing else: “View profile” is hidden "
+"from the account, profile addresses open the account page, and the plugin "
+"never creates a profile page of its own."
+msgstr ""
+"默认开启，新成员加入后就有可链接的个人资料页。关闭后成员只剩账户页：“查看个人资料”会从账户中隐藏，个人资料地址会打开账户页，插件也不会自行创建个人资料页。"
+
+#: src/Admin/Settings.php:174
+msgid "Profile URL base"
+msgstr "个人资料 URL 前缀"
+
+#: src/Admin/Settings.php:176
+msgid "Example: \"member\" produces /member/username/."
+msgstr "示例：\"member\" 将生成 /member/username/。"
+
+#: src/Admin/Settings.php:179
+msgid "Use pretty profile URLs"
+msgstr "使用伪静态个人资料 URL"
+
+#: src/Admin/Settings.php:183
+msgid "Profile visibility for everybody"
+msgstr "所有人的个人资料可见性"
+
+#: src/Admin/Settings.php:190
+msgid ""
+"The floor every profile stands on. A member may still hide from the role "
+"levels below their own, but never from a level at or above it, and never "
+"from the site owner or an editor."
+msgstr "所有个人资料的基础可见度。成员仍可向低于其自身角色级别的用户隐藏，但绝不能向同级或高级别的用户隐藏，也不能向站点所有者或编辑隐藏。"
+
+#: src/Admin/Settings.php:193
+msgid "Roles that see profiles by default"
+msgstr "默认允许查看个人资料的角色"
+
+#: src/Admin/Settings.php:196
+msgid ""
+"Used when the visibility above is “Only selected roles”. Leave every box "
+"empty to let all signed-in members view profiles."
+msgstr "当上述可见性设置为“仅选定角色”时使用。取消勾选所有复选框可允许所有已登录成员查看个人资料。"
+
+#: src/Admin/Settings.php:199
+msgid "Members per directory page"
+msgstr "每个目录页面的成员数"
+
+#: src/Admin/Settings.php:203
+msgid "Name shown for members"
+msgstr "成员显示的名称"
+
+#: src/Admin/Settings.php:206
+msgid "Their display name"
+msgstr "他们的显示名称"
+
+#: src/Admin/Settings.php:207
+msgid "First name and last name"
+msgstr "名字和姓氏"
+
+#: src/Admin/Settings.php:208
+msgid "First name only"
+msgstr "仅名字"
+
+#: src/Admin/Settings.php:209
+msgid "Last name only"
+msgstr "仅姓氏"
+
+#: src/Admin/Settings.php:210
+msgid "Their nickname"
+msgstr "他们的昵称"
+
+#: src/Admin/Settings.php:211
+msgid "Their username"
+msgstr "他们的用户名"
+
+#: src/Admin/Settings.php:213
+msgid ""
+"Used on profiles, member cards and the account header. The member’s own "
+"display name stays untouched in WordPress."
+msgstr "用于个人资料、成员卡片和账户页头。成员在 WordPress 中的原有显示名称将保持不变。"
+
+#: src/Admin/Settings.php:216
+msgid "Member card details"
+msgstr "成员卡片详情"
+
+#: src/Admin/Settings.php:219
+msgid ""
+"The photo and the name always show. These are the extra lines under them — "
+"one per member who filled the field in, and none for a field a visitor may "
+"not see. The average rating line carries a star, the average and the number "
+"of votes, and draws nothing while member rating is switched off or until "
+"somebody has voted. A directory that picks its own list on its own screen "
+"uses that list instead."
+msgstr ""
+"照片和名称始终显示。以下是位于其下方的额外行——为填写了该字段的成员显示一行，对于访客无权查看的字段则不显示。平均评分行包含星级、平均分和投票数；在成员评分功能关闭或有人投票前，该行不显示任何内容。在其自定义界面上选择了独立列表的目录将改为使用该列表。"
+
+#: src/Admin/Settings.php:222
+msgid "Profile photo size (pixels)"
+msgstr "个人资料照片尺寸（像素）"
+
+#: src/Admin/Settings.php:224
+msgid ""
+"For example 40 draws a 40×40 photo. Values from 24 to 320; smaller screens "
+"scale it down on their own."
+msgstr "例如 40 将生成 40×40 的照片。取值范围为 24 到 320；较小的屏幕会自动等比缩小。"
+
+#: src/Admin/Settings.php:227
+msgid "Profile photo upload"
+msgstr "个人头像上传"
+
+#: src/Admin/Settings.php:229
+msgid "Let members upload and change their profile photo"
+msgstr "允许成员上传和更改个人头像"
+
+#: src/Admin/Settings.php:230
+msgid ""
+"Turn this off to keep the photos members already have and stop new ones: the"
+" picker is replaced by a line saying uploads are closed, and a file sent by "
+"hand is refused. The cover has its own switch below."
+msgstr ""
+"关闭此项会保留会员已有的照片并停止上传新照片：选择器位置改为一行“上传已关闭”的提示，手动发送的文件也会被拒绝。封面照片在下方有单独的开关。"
+
+#: src/Admin/Settings.php:233
+msgid "Cover upload"
+msgstr "封面上传"
+
+#: src/Admin/Settings.php:235
+msgid "Let members upload and change a cover photo"
+msgstr "允许成员上传和更改封面照片"
+
+#: src/Admin/Settings.php:236
+msgid ""
+"Turn this off to keep the covers members already have and stop new ones. The"
+" profile photo has its own switch above."
+msgstr "关闭此项会保留会员已有的封面照片并停止上传新的。资料照片在上方有单独的开关。"
+
+#: src/Admin/Settings.php:239
+msgid "Show covers"
+msgstr "显示封面"
+
+#: src/Admin/Settings.php:241
+msgid "Show the covers members already uploaded"
+msgstr "显示成员已上传的封面"
+
+#: src/Admin/Settings.php:242
+msgid ""
+"Turn this off to hide every existing cover without deleting anything. "
+"Members can find one again on their own profile."
+msgstr "关闭此项可隐藏所有现有封面且不删除任何内容。成员可在其个人资料中重新设置。"
+
+#: src/Admin/Settings.php:245
+msgid "Default cover"
+msgstr "默认封面"
+
+#: src/Admin/Settings.php:247
+msgid ""
+"Shown for a member without a cover. Paste the address of an image, or the "
+"attachment id from the Media library."
+msgstr "为没有封面的成员显示。粘贴图像网址或媒体库中的附件 ID。"
+
+#: src/Admin/Settings.php:250
+msgid "Cover shape on desktop"
+msgstr "桌面端封面形状"
+
+#: src/Admin/Settings.php:255
+msgid "Cover shape on a tablet (up to 1024px)"
+msgstr "平板端封面形状（最高 1024px）"
+
+#: src/Admin/Settings.php:260
+msgid "Cover shape on a phone (up to 600px)"
+msgstr "手机端封面形状（最高 600px）"
+
+#: src/Admin/Settings.php:265
+msgid "Profile page width"
+msgstr "个人资料页面宽度"
+
+#: src/Admin/Settings.php:269
+msgid "Profile width unit"
+msgstr "个人资料宽度单位"
+
+#: src/Admin/Settings.php:272 src/Admin/Settings.php:284
+#: src/Admin/Settings.php:376
+msgid "Pixels"
+msgstr "像素"
+
+#: src/Admin/Settings.php:273 src/Admin/Settings.php:285
+#: src/Admin/Settings.php:377
+msgid "Percent"
+msgstr "百分比"
+
+#: src/Admin/Settings.php:277
+msgid "Account page width"
+msgstr "账户页面宽度"
+
+#: src/Admin/Settings.php:281
+msgid "Account width unit"
+msgstr "账户宽度单位"
+
+#: src/Admin/Settings.php:289
+msgid "Search engine indexing"
+msgstr "搜索引擎索引"
+
+#: src/Admin/Settings.php:291
+msgid "Ask search engines not to index member profiles"
+msgstr "请求搜索引擎不要索引成员个人资料"
+
+#: src/Admin/Settings.php:292
+msgid ""
+"Adds a noindex rule to every public profile while the directory page itself "
+"stays indexable."
+msgstr "为每个公开个人资料添加 noindex 规则，同时目录页面本身仍保持可被索引。"
+
+#: src/Admin/Settings.php:295
+msgid "Account tabs"
+msgstr "账户标签页"
+
+#: src/Admin/Settings.php:310
+msgid ""
+"Tick a tab to show it, and use the arrows to choose where it sits in the "
+"list above the tabs. A tab that is not ticked never appears. Under each tab,"
+" tick the options it should offer: an option that is not ticked is hidden "
+"from members and the value they saved before is kept."
+msgstr ""
+"勾选标签页以进行显示，并使用箭头在标签页上方的列表中调整其位置。未勾选的标签页绝不会显示。在每个标签页下，勾选其应提供的选项：未勾选的选项将对成员隐藏，且其此前保存的值将被保留。"
+
+#: src/Admin/Settings.php:321
+msgid "Profile tabs"
+msgstr "个人资料标签页"
+
+#: src/Admin/Settings.php:325 src/Profile.php:486
+msgid "About"
+msgstr "关于"
+
+#: src/Admin/Settings.php:326 src/Profile.php:490
+msgid "Posts"
+msgstr "文章"
+
+#: src/Admin/Settings.php:327 src/Profile.php:494
+msgid "Comments"
+msgstr "评论"
+
+#: src/Admin/Settings.php:338
+msgid "Show the member’s website on their profile"
+msgstr "在成员的个人资料中显示其网站"
+
+#: src/Admin/Settings.php:339
+msgid ""
+"The website a member adds under “Social networks” on their profile form. An "
+"address saved by the old website box stays where it is and shows under the "
+"same switch."
+msgstr "成员在其个人资料表单的“社交网络”下添加的网站。由旧网站输入框保存的地址将保留在原处，并在同一开关控制下显示。"
+
+#: src/Admin/Settings.php:344
+msgid "Show the member’s city and country on their profile"
+msgstr "在成员的个人资料中显示其城市和国家/地区"
+
+#: src/Admin/Settings.php:349
+msgid "Show the member’s phone number on their profile"
+msgstr "在成员的个人资料中显示其电话号码"
+
+#: src/Admin/Settings.php:350
+msgid ""
+"Only the member can fill the number in, and only members who choose to share"
+" it with the site have one. Turn this off to keep every number out of the "
+"public profile."
+msgstr "仅成员本人可填写该号码，且只有选择与站点共享的成员才拥有该号码。关闭此项可防止任何号码显示在公开个人资料中。"
+
+#: src/Admin/Settings.php:358
+msgid "Form layout"
+msgstr "表单布局"
+
+#: src/Admin/Settings.php:361
+msgid "One field per row"
+msgstr "每行一个字段"
+
+#: src/Admin/Settings.php:362
+msgid "Two columns"
+msgstr "两列"
+
+#: src/Admin/Settings.php:363
+msgid "Three columns"
+msgstr "三列"
+
+#: src/Admin/Settings.php:365
+msgid ""
+"Applies to the sign-in, registration and profile forms. Long fields keep a "
+"row of their own, and a phone always shows one column."
+msgstr "适用于登录、注册和个人资料表单。较长的字段将独立占满一行，且电话字段始终显示为一列。"
+
+#: src/Admin/Settings.php:368
+msgid "Form width"
+msgstr "表单宽度"
+
+#: src/Admin/Settings.php:370
+msgid "Zero keeps the default width of the sign-in card."
+msgstr "0 表示保持登录卡片的默认宽度。"
+
+#: src/Admin/Settings.php:373
+msgid "Form width unit"
+msgstr "表单宽度单位"
+
+#: src/Admin/Settings.php:381
+msgid "Largest profile upload (KB)"
+msgstr "个人资料最大上传限制（KB）"
+
+#: src/Admin/Settings.php:383
+msgid ""
+"Applies to every image and file field of the profile form. The photo and the"
+" cover have their own limits below. The server’s own upload limit still "
+"applies when it is lower."
+msgstr "适用于个人资料表单的每个图像和文件字段。头像和封面在下方有独立的限制。若服务器自身的上传限制更低，则仍以服务器限制为准。"
+
+#: src/Admin/Settings.php:386
+msgid "Largest profile photo (KB)"
+msgstr "个人资料照片最大限制（KB）"
+
+#: src/Admin/Settings.php:388
+msgid ""
+"Zero follows the profile upload limit above. A bigger photo is refused "
+"before it is stored, and members read the limit under the picker."
+msgstr "零表示沿用上方的资料上传上限。更大的照片会在保存前被拒绝，会员可在选择器下方看到该上限。"
+
+#: src/Admin/Settings.php:391
+msgid "Largest cover photo (KB)"
+msgstr "封面照片最大限制（KB）"
+
+#: src/Admin/Settings.php:393
+msgid ""
+"Zero follows the profile upload limit above. A bigger cover is refused "
+"before it is stored, and members read the limit under the picker."
+msgstr "零表示沿用上方的上传上限。更大的封面照片会在保存前被拒绝，会员可在选择器下方看到该上限。"
+
+#: src/Admin/Settings.php:396
+msgid "Profile photo stored at (pixels)"
+msgstr "个人资料照片保存尺寸（像素）"
+
+#: src/Admin/Settings.php:398
+msgid ""
+"Every photo is cropped to this square and the stored copy is never bigger. "
+"400 is sharp on a high-density phone. Photos uploaded before a change keep "
+"the old crop until they are uploaded again."
+msgstr ""
+"每张照片都会被裁剪为此正方形且保存的副本绝不会大于此尺寸。400 在高像素密度手机上依然清晰。在更改前上传的照片将保持旧裁剪方式，直至重新上传。"
+
+#: src/Admin/Settings.php:401
+msgid "Cover photo stored at (pixels)"
+msgstr "封面照片保存尺寸（像素）"
+
+#: src/Admin/Settings.php:403
+msgid ""
+"The stored cover is scaled down to this longest edge; the photo is never "
+"stretched or cropped into the box. 1600 stays sharp on a wide screen."
+msgstr "保存的封面将按最长边缩放；照片绝不会被拉伸或强制裁剪入框内。1600 可在大屏上保持清晰。"
+
+#: src/Admin/Settings.php:406
+msgid "Shrink photos above this size (KB)"
+msgstr "压缩超过此大小的照片（KB）"
+
+#: src/Admin/Settings.php:408
+msgid ""
+"The stored profile photo and cover are re-compressed, one quality step at a "
+"time, until each file fits under this. Zero turns it off. The image quality "
+"below is where the first attempt starts."
+msgstr "保存的个人资料照片和封面将按质量阶梯逐级重新压缩，直至文件大小符合要求。0 表示关闭此功能。首次尝试将从下方的图像质量设置开始。"
+
+#: src/Admin/Settings.php:411
+msgid "Largest submission file (KB)"
+msgstr "投稿文件最大限制（KB）"
+
+#: src/Admin/Settings.php:413
+msgid "Used by the submission and recipe forms for every file they accept."
+msgstr "由投稿和食谱表单用于其接受的每个文件。"
+
+#: src/Admin/Settings.php:416
+msgid "Image quality"
+msgstr "图像质量"
+
+#: src/Admin/Settings.php:418
+msgid ""
+"From 40 to 100. Lower values make uploads smaller; 82 is visually lossless "
+"for most photos."
+msgstr "范围为 40 到 100。较低的值会使上传的文件更小；对于大多数照片，82 即可达到无损视觉效果。"
+
+#: src/Admin/Settings.php:423
+msgid "Appearance"
+msgstr "外观"
+
+#: src/Admin/Settings.php:427
+msgid "Access"
+msgstr "访问权限"
+
+#: src/Admin/Settings.php:431
+msgid "Security"
+msgstr "安全"
+
+#: src/Admin/Settings.php:434
+msgid "Words not allowed in usernames"
+msgstr "用户名中禁用的词汇"
+
+#: src/Admin/Settings.php:436
+msgid ""
+"One word per line. A username that contains one of them is refused at "
+"registration, and the live availability check says why before the form is "
+"sent. Case does not matter."
+msgstr "每行一个词汇。包含其中任何词汇的用户名在注册时将被拒绝，且实时可用性检查会在提交表单前说明原因。不区分大小写。"
+
+#: src/Admin/Settings.php:439
+msgid "Blocked email addresses"
+msgstr "已封禁的电子邮件地址"
+
+#: src/Admin/Settings.php:441
+msgid ""
+"One per line. A whole domain is blocked with *@domain.com. A blocked address"
+" cannot register, sign in or ask for a new password."
+msgstr "每行一个。使用 *@domain.com 可封禁整个域名。已封禁的地址无法注册、登录或请求新密码。"
+
+#: src/Admin/Settings.php:444
+msgid "Password reset requests allowed"
+msgstr "允许的密码重置请求次数"
+
+#: src/Admin/Settings.php:446
+msgid ""
+"Requests one address may make in the window below. Zero removes the limit. "
+"Further requests are ignored silently."
+msgstr "单个地址在下方时间窗口内可发起的请求次数。设置为 0 则无限制。超出限制的请求将被默默忽略。"
+
+#: src/Admin/Settings.php:449
+msgid "Reset request window (minutes)"
+msgstr "重置请求时间窗口（分钟）"
+
+#: src/Admin/Settings.php:453
+msgid "Failed login attempts before lockout"
+msgstr "锁定前的失败登录尝试次数"
+
+#: src/Admin/Settings.php:455
+msgid "Zero turns the lockout off."
+msgstr "设置为 0 可禁用锁定。"
+
+#: src/Admin/Settings.php:458
+msgid "Lockout duration (seconds)"
+msgstr "锁定时长（秒）"
+
+#: src/Admin/Settings.php:464
+msgid "Emails"
+msgstr "电子邮件"
+
+#: src/Admin/Settings.php:467
+msgid "Notification address"
+msgstr "通知接收地址"
+
+#: src/Admin/Settings.php:469
+msgid ""
+"New registrations, verification requests and other messages meant for the "
+"site owner are sent here. Leave empty to use the administrator address of "
+"the site."
+msgstr "新注册、验证请求以及发送给网站所有者的其他消息将发送至此处。留空则使用网站的管理员电子邮件地址。"
+
+#: src/Admin/Settings.php:472
+msgid "Sent from address"
+msgstr "发件人地址"
+
+#: src/Admin/Settings.php:474
+msgid ""
+"For example no-reply@your-domain.com. Leave empty to let WordPress decide. A"
+" host’s own address is often refused by mail providers."
+msgstr "例如 no-reply@your-domain.com。留空则由 WordPress 决定。主机自带的地址常会被邮件服务商拒绝。"
+
+#: src/Admin/Settings.php:477
+msgid "Sent from name"
+msgstr "发件人姓名"
+
+#: src/Admin/Settings.php:479
+msgid "The name a member sees in their inbox. Leave empty for the site name."
+msgstr "会员在收件箱中看到的名称。留空则使用网站名称。"
+
+#: src/Admin/Settings.php:482
+msgid "HTML emails"
+msgstr "HTML 电子邮件"
+
+#: src/Admin/Settings.php:484
+msgid "Send styled HTML emails; turn this off to send plain text"
+msgstr "发送带有样式的 HTML 电子邮件；关闭此项则发送纯文本"
+
+#: src/Admin/Settings.php:485
+msgid ""
+"Templates may still contain links and paragraphs: in HTML they are clickable"
+" buttons, in plain text they stay readable links."
+msgstr "模板仍可包含链接和段落：在 HTML 中它们是可点击的按钮，在纯文本中它们仍为易读的链接。"
+
+#: src/Admin/Settings.php:528
+msgid "Membership and accounts"
+msgstr "会员与账户"
+
+#: src/Admin/Settings.php:529
+msgid "Who may join, what a new account becomes and what it can do."
+msgstr "谁可以加入、新账户的角色以及账户可进行的操作。"
+
+#: src/Admin/Settings.php:532
+msgid "Terms and privacy"
+msgstr "条款与隐私"
+
+#: src/Admin/Settings.php:533
+msgid ""
+"The registration form can link to your terms and conditions and to your "
+"privacy policy. Pick the pages below; whatever is chosen is linked from the "
+"“I agree” checkbox."
+msgstr "注册表单可以链接到您的条款和条件以及隐私政策。请在下方选择页面；所选页面将链接至“我同意”复选框。"
+
+#: src/Admin/Settings.php:536
+msgid "Passwords"
+msgstr "密码"
+
+#: src/Admin/Settings.php:539
+msgid "Built-in spam checks"
+msgstr "内置垃圾内容检查"
+
+#: src/Admin/Settings.php:540
+msgid ""
+"These need no outside service. Captcha, when you want it, has its own tab."
+msgstr "这些无需外部服务。如果您需要验证码，它有专门的选项卡。"
+
+#: src/Admin/Settings.php:549
+msgid ""
+"An account page is what every site needs. A public profile is a second "
+"screen, and it is published from the first request — this is where it is "
+"turned off, together with the button that links to it."
+msgstr "每个网站都需要账户页。公开个人资料是第二个界面，从第一次请求起就对外发布——在这里可以关闭它，以及链接到它的按钮。"
+
+#: src/Admin/Settings.php:552
+msgid "Profile addresses and who may see them"
+msgstr "个人资料地址及可见范围"
+
+#: src/Admin/Settings.php:555
+msgid "The name, and what a member card shows"
+msgstr "姓名及会员卡显示的内容"
+
+#: src/Admin/Settings.php:558
+msgid "Photo and cover"
+msgstr "照片与封面"
+
+#: src/Admin/Settings.php:561
+msgid "Layout width"
+msgstr "布局宽度"
+
+#: src/Admin/Settings.php:562
+msgid ""
+"The widest each part may get. Choose pixels for a fixed width or a "
+"percentage to follow the theme. Zero means no limit."
+msgstr "各部分允许的最大宽度。选择像素表示固定宽度，选择百分比表示跟随主题。设置为 0 表示无限制。"
+
+#: src/Admin/Settings.php:566
+msgid "How many members a page of a directory lists."
+msgstr "目录每页列出的会员数量。"
+
+#: src/Admin/Settings.php:569
+msgid "Search engines"
+msgstr "搜索引擎"
+
+#: src/Admin/Settings.php:572
+msgid "Account and profile tabs"
+msgstr "账户与个人资料选项卡"
+
+#: src/Admin/Settings.php:573
+msgid ""
+"Tick a tab to show it and use the arrows to choose where it sits. Under each"
+" tab, tick the options it should offer."
+msgstr "勾选某个选项卡以将其显示，并使用箭头调整其位置。在每个选项卡下，勾选它应提供的选项。"
+
+#: src/Admin/Settings.php:576
+msgid "What a profile shows"
+msgstr "个人资料显示的内容"
+
+#: src/Admin/Settings.php:577
+msgid ""
+"The name, the photo and the social networks always show. These three are "
+"extra, and every one of them is off until you switch it on. A member can "
+"still hide their own copy under Account → Privacy."
+msgstr "姓名、照片和社交网络始终显示。这三项是额外的，且默认全部关闭，直到您将其开启。会员仍可在“账户 → 隐私”下隐藏自己的信息。"
+
+#: src/Admin/Settings.php:585
+msgid "Uploads and stored copies"
+msgstr "上传文件与存储副本"
+
+#: src/Admin/Settings.php:586
+msgid ""
+"How large a file may be, at what size the stored copy is made and how far it"
+" is compressed. Zero in a photo or cover limit follows the profile limit "
+"above it."
+msgstr "文件大小限制、生成的存储副本尺寸以及压缩程度。照片或封面限制中的 0 表示遵循其上方的个人资料限制。"
+
+#: src/Admin/Settings.php:591
+msgid "Names and addresses"
+msgstr "名称与地址"
+
+#: src/Admin/Settings.php:592
+msgid ""
+"A username holding one of these words is refused, and so is a registration "
+"from a blocked address."
+msgstr "包含这些词汇的用户名将被拒绝，来自已封禁地址的注册也同样会被拒绝。"
+
+#: src/Admin/Settings.php:595
+msgid "Password resets"
+msgstr "密码重置"
+
+#: src/Admin/Settings.php:596
+msgid ""
+"How many resets one client may ask for, and how long the count is kept."
+msgstr "单个客户端可以请求重置密码的次数，以及计数的保留时长。"
+
+#: src/Admin/Settings.php:599
+msgid "Failed sign-ins"
+msgstr "失败的登录尝试"
+
+#: src/Admin/Settings.php:600
+msgid ""
+"How many failed attempts lock a client out, and how long the lock lasts."
+msgstr "导致客户端被锁定的失败尝试次数，以及锁定时长。"
+
+#: src/Admin/Settings.php:675
+msgid "UserCraft settings"
+msgstr "UserCraft 设置"
+
+#: src/Admin/Settings.php:679
+msgid "Settings saved."
+msgstr "设置已保存。"
+
+#: src/Admin/Settings.php:688
+msgid "The settings are back to their defaults."
+msgstr "设置已恢复为默认值。"
+
+#: src/Admin/Settings.php:689
+msgid "The settings on this tab are back to their defaults."
+msgstr "此选项卡上的设置已恢复为默认值。"
+
+#: src/Admin/Settings.php:759 src/Admin/Settings.php:774
+msgid "Restore this section"
+msgstr "恢复此部分"
+
+#: src/Admin/Settings.php:764
+#, php-format
+msgid ""
+"Puts the settings on this tab (%s) back to the way the plugin ships. The "
+"other tabs keep the values you chose, and forms, directories, members and "
+"their data are never touched."
+msgstr "将此选项卡（%s）上的设置恢复为插件的初始状态。其他选项卡保留您选择的值，表单、目录、会员及其数据绝不会受到影响。"
+
+#: src/Admin/Settings.php:769
+msgid ""
+"Put the settings on this tab back to their default values? Your own choices "
+"on this tab are lost; the other tabs and the member data stay."
+msgstr "确定要将此选项卡上的设置恢复为默认值吗？您在此选项卡上的自定义选择将丢失；其他选项卡和会员数据将保留。"
+
+#: src/Admin/Settings.php:778 src/Admin/Settings.php:785
+msgid "Restore all settings"
+msgstr "恢复所有设置"
+
+#: src/Admin/Settings.php:779
+msgid ""
+"Puts every UserCraft setting back to the way the plugin ships: colours, "
+"tabs, limits, wording and the rest. The pages you chose stay as they are, "
+"and forms, directories, members and their data are never touched."
+msgstr ""
+"将 UserCraft 的每一项设置恢复为插件的初始状态：颜色、选项卡、限制、文案等。您选择的页面将保持原样，表单、目录、会员及其数据绝不会受到影响。"
+
+#: src/Admin/Settings.php:780
+msgid ""
+"Put every UserCraft setting back to its default value? Your own choices are "
+"lost; the pages and the member data stay."
+msgstr "确定要将所有 UserCraft 设置恢复为默认值吗？您的自定义选择将丢失；页面和会员数据将保留。"
+
+#: src/Admin/Settings.php:972 src/Admin/Settings.php:2001
+msgid "Enabled"
+msgstr "已启用"
+
+#: src/Admin/Settings.php:1016
+#, php-format
+msgid "Position %d"
+msgstr "位置 %d"
+
+#: src/Admin/Settings.php:1115
+msgid "Decrease"
+msgstr "减少"
+
+#: src/Admin/Settings.php:1120
+msgid "Increase"
+msgstr "增加"
+
+#: src/Admin/Settings.php:1184
+#, php-format
+msgid "Nothing was changed: “%s” kept its content and was not assigned."
+msgstr "未进行更改：“%s”保留了其原有内容且未被分配。"
+
+#: src/Admin/Settings.php:1197 src/Admin/Settings.php:2488
+msgid ""
+"The other plugin’s shortcode could not be found in the page content, so "
+"nothing was replaced."
+msgstr "在页面内容中找不到其他插件的短代码，因此未替换任何内容。"
+
+#: src/Admin/Settings.php:1247 src/Admin/Settings.php:2497
+#, php-format
+msgid ""
+"The form on “%1$s” (%2$s) was replaced with %3$s. The previous content was "
+"saved, so it can be restored from this screen."
+msgstr "“%1$s”（%2$s）上的表单已被替换为 %3$s。之前的内容已保存，因此可以从该界面进行恢复。"
+
+#: src/Admin/Settings.php:1261 src/Admin/Settings.php:1299
+#, php-format
+msgid ""
+"“%1$s” was chosen, but the form could not be added to it. Add %2$s to the "
+"page by hand."
+msgstr "已选择“%1$s”，但无法向其添加表单。请手动将 %2$s 添加到页面中。"
+
+#: src/Admin/Settings.php:1274
+#, php-format
+msgid ""
+"The %1$s form was added to “%2$s”, next to the existing form (%3$s). Both "
+"now show on that page."
+msgstr "%1$s 表单已添加到“%2$s”，位于现有表单（%3$s）旁边。两者现在均在该页面上显示。"
+
+#: src/Admin/Settings.php:1289
+#, php-format
+msgid ""
+"The %1$s form was added to “%2$s” automatically. %3$s is now on that page."
+msgstr "%1$s 表单已自动添加到“%2$s”。%3$s 现在已在该页面上。"
+
+#: src/Admin/Settings.php:1326 src/Admin/Settings.php:2478
+msgid "That page does not exist any more."
+msgstr "该页面已不存在。"
+
+#: src/Admin/Settings.php:1331
+msgid "There is no saved content to restore for that page."
+msgstr "该页面没有可供恢复的已保存内容。"
+
+#: src/Admin/Settings.php:1338
+#, php-format
+msgid ""
+"The content of “%s” was restored to the copy saved before the replacement."
+msgstr "“%s”的内容已恢复为替换前保存的副本。"
+
+#: src/Admin/Settings.php:1366
+#, php-format
+msgid ""
+"%s UserCraft page was created automatically, with its form already on it."
+msgid_plural ""
+"%s UserCraft pages were created automatically, with their forms already on "
+"them."
+msgstr[0] "已自动创建 %s 个 UserCraft 页面，且已包含对应的表单。"
+
+#: src/Admin/Settings.php:1373
+msgid ""
+"Some screens already had a page at their address. Those pages were left "
+"exactly as they were: choose each one below and UserCraft adds its form to "
+"it."
+msgstr "某些界面的地址处已存在页面。这些页面保持原样：请在下方选择每个页面，UserCraft 将把其表单添加到对应页面中。"
+
+#: src/Admin/Settings.php:1387
+msgid ""
+"Each UserCraft screen renders on one WordPress page. Activation creates the "
+"pages that are missing, with an English address; an existing page is never "
+"claimed or changed on its own."
+msgstr ""
+"每个 UserCraft 界面均在单个 WordPress 页面上渲染。激活时将创建缺失的页面（使用英文地址）；现有的页面绝不会被自动接管或更改。"
+
+#: src/Admin/Settings.php:1390
+msgid ""
+"Choose an existing page and its form is added automatically; a page made "
+"with your theme builder works too, as long as it ends up containing the "
+"shortcode. Each option names the plugin that made the page. If the page "
+"already contains a form from another plugin, UserCraft warns under that row "
+"as soon as the page is chosen — saving waits until the page has been "
+"checked."
+msgstr ""
+"选择现有页面即可自动添加其表单；使用主题生成器制作的页面也可以使用，只要最终包含短代码即可。每个选项均指明创建该页面的插件名称。如果页面已包含来自另一个插件的表单，一旦选择该页面，UserCraft"
+" 就会在该行下方发出警告——保存会等待页面检查完成。"
+
+#: src/Admin/Settings.php:1393
+msgid ""
+"The Pages list labels each page with its UserCraft screen name, for example "
+"“UserCraft: Login”."
+msgstr "页面列表会使用 UserCraft 界面名称标注每个页面，例如“UserCraft：登录”。"
+
+#: src/Admin/Settings.php:1401
+#, php-format
+msgid ""
+"These required screens still have no page: %s. Choose a page below or create"
+" one."
+msgstr "以下必需的界面仍没有页面：%s。请在下方选择一个页面或创建一个新页面。"
+
+#: src/Admin/Settings.php:1451
+msgid "View"
+msgstr "查看"
+
+#: src/Admin/Settings.php:1458
+msgid "Create a page automatically"
+msgstr "自动创建页面"
+
+#: src/Admin/Settings.php:1469
+#, php-format
+msgid ""
+"A page already exists at “/%1$s/”: “%2$s”. It was not changed. Choose it in "
+"the list above and UserCraft adds this screen’s form to it automatically."
+msgstr "“/%1$s/”处已存在页面：“%2$s”。该页面未被更改。请在上方列表中选择它，UserCraft 将自动将此界面的表单添加到该页面中。"
+
+#: src/Admin/Settings.php:1476
+#, php-format
+msgid ""
+"“%s” already looks like this screen. It was not changed — choose it in the "
+"list above and the form is added to it automatically."
+msgstr "“%s”已包含此界面的内容。该页面未被更改——请在上方列表中选择它，表单将自动添加到该页面。"
+
+#: src/Admin/Settings.php:1489
+#, php-format
+msgid ""
+"“%1$s” does not contain %2$s yet. Save this screen to add it automatically, "
+"or add the shortcode to the page by hand."
+msgstr "“%1$s”尚未包含 %2$s。保存此界面以自动添加，或手动将短代码添加到页面中。"
+
+#: src/Admin/Settings.php:1504 src/Ajax.php:328
+msgid ""
+"The page that was chosen here no longer exists. Pick another page or create "
+"one."
+msgstr "此处选择的页面已不存在。请选择其他页面或创建一个新页面。"
+
+#: src/Admin/Settings.php:1509
+msgid "Undo: restore the content saved before the form was replaced"
+msgstr "撤销：恢复替换表单之前保存的内容"
+
+#: src/Admin/Settings.php:1552
+msgid "Replace the existing form?"
+msgstr "要替换现有表单吗？"
+
+#: src/Admin/Settings.php:1557
+#, php-format
+msgid ""
+"You chose “%2$s” for %1$s. That page already contains a form from another "
+"plugin: %3$s."
+msgstr "您为 %1$s 选择了“%2$s”。该页面已包含来自另一个插件的表单：%3$s。"
+
+#: src/Admin/Settings.php:1568
+#, php-format
+msgid ""
+"Are you sure you want UserCraft to replace the existing form on “%1$s” with "
+"%2$s? The other plugin’s form (%3$s) will no longer be shown there. The "
+"current content is saved first, so this can be undone."
+msgstr ""
+"确定要让 UserCraft 将“%1$s”上的现有表单替换为 %2$s "
+"吗？另一个插件的表单（%3$s）将不再在该页面上显示。当前内容会先被保存，因此可以撤销此操作。"
+
+#: src/Admin/Settings.php:1583
+msgid "Yes, replace the existing form"
+msgstr "是的，替换现有表单"
+
+#: src/Admin/Settings.php:1586
+msgid "Cancel — leave the page unchanged"
+msgstr "取消 — 保持页面不变"
+
+#: src/Admin/Settings.php:1610
+msgid ""
+"Pick a preset to match UserCraft pages to your site design, then fine-tune "
+"single colors below. Leave an override empty to keep the preset value."
+msgstr "选择预设以使 UserCraft 页面符合您的网站设计，然后可以在下方微调单个颜色。将覆盖选项留空以保留预设值。"
+
+#: src/Admin/Settings.php:1624
+#, php-format
+msgid ""
+"UserCraft is inheriting colors from the active theme (background %1$s, text "
+"%2$s). The preset is not used while this is on, but any single color set "
+"below still overrides the theme."
+msgstr ""
+"UserCraft 正从当前主题继承颜色（背景 %1$s，文本 %2$s）。开启此项时不会使用预设，但下方设置的任何单个颜色仍会覆盖主题颜色。"
+
+#: src/Admin/Settings.php:1630
+msgid ""
+"The active theme publishes no color palette UserCraft can read, so its own "
+"palette still supplies the colors. Any single color set below still "
+"overrides the palette."
+msgstr "当前主题未提供 UserCraft 可读取的调色板，因此仍由其自身的调色板提供颜色。下方设置的任何单个颜色仍会覆盖该调色板。"
+
+#: src/Admin/Settings.php:1638
+msgid "Theme preset"
+msgstr "主题预设"
+
+#: src/Admin/Settings.php:1651 src/Themes.php:216
+msgid "Dark mode"
+msgstr "暗黑模式"
+
+#: src/Admin/Settings.php:1692
+#, php-format
+msgid "Used for: %s."
+msgstr "用于：%s。"
+
+#: src/Admin/Settings.php:1701
+msgid "Preview"
+msgstr "预览"
+
+#: src/Admin/Settings.php:1708
+msgid "A member card looks like this."
+msgstr "会员卡的外观如下。"
+
+#: src/Admin/Settings.php:1718
+msgid "Dark mode is in force for every visitor."
+msgstr "所有访客均强制启用暗黑模式。"
+
+#: src/Admin/Settings.php:1720
+msgid "Dark mode is off. These dark colors are kept, but nothing shows them."
+msgstr "暗黑模式已关闭。这些暗色将被保留，但不会在任何地方显示。"
+
+#: src/Admin/Settings.php:1722
+msgid "Dark mode, when the device prefers it."
+msgstr "当设备偏好暗黑模式时启用。"
+
+#: src/Admin/Settings.php:1750
+msgid "Members directory"
+msgstr "会员目录"
+
+#: src/Admin/Settings.php:1751
+msgid "Choose who may open the member directory page."
+msgstr "选择谁可以打开会员目录页面。"
+
+#: src/Admin/Settings.php:1754
+msgid "Who can view the directory"
+msgstr "谁可以查看目录"
+
+#: src/Admin/Settings.php:1775
+msgid "What each member may see"
+msgstr "每个会员可以看到的内容"
+
+#: src/Admin/Settings.php:1777
+msgid ""
+"For every profile field choose the audience that is allowed to see it. Leave"
+" everything unchecked to keep the field’s own public setting."
+msgstr "为每个个人资料字段选择允许查看的受众。保持取消勾选所有选项则保留字段自身的公开设置。"
+
+#: src/Admin/Settings.php:1801
+msgid "Navigation menus"
+msgstr "导航菜单"
+
+#: src/Admin/Settings.php:1806
+#, php-format
+msgid ""
+"Every menu item can carry a rule of its own: signed-in members, signed-out "
+"visitors, or the members of chosen roles. Set it on the menu item itself, on"
+" %s."
+msgstr "每个菜单项都可以带有各自的规则：已登录会员、未登录访客或已选角色的会员。请在菜单项本身进行设置，位于 %s。"
+
+#: src/Admin/Settings.php:1807
+msgid "Appearance → Menus"
+msgstr "外观 → 菜单"
+
+#: src/Admin/Settings.php:1877
+msgid "Joining and signing in"
+msgstr "注册与登录"
+
+#: src/Admin/Settings.php:1878
+msgid ""
+"Words a username may not contain, addresses that may not be used, and how "
+"often a password may be reset."
+msgstr "用户名不可包含的词汇、不可使用的地址以及密码重置频次限制。"
+
+#: src/Admin/Settings.php:1886
+msgid "Locked out right now"
+msgstr "当前被锁定"
+
+#: src/Admin/Settings.php:1887
+msgid ""
+"A client is listed here once it has failed to sign in too often. The lock "
+"lifts on its own when its time runs out; “Unlock” lets it try again now."
+msgstr "当客户端多次登录失败时，将列在此处。锁定时间结束后会自动解除锁定；“解锁”允许其立即重试。"
+
+#: src/Admin/Settings.php:1890
+msgid "No client is locked out."
+msgstr "没有被锁定的客户端。"
+
+#: src/Admin/Settings.php:1899
+msgid "Username tried"
+msgstr "尝试的用户名"
+
+#: src/Admin/Settings.php:1900
+msgid "Address"
+msgstr "地址"
+
+#: src/Admin/Settings.php:1901
+msgid "Failed attempts"
+msgstr "失败的尝试次数"
+
+#: src/Admin/Settings.php:1902
+msgid "Locked for"
+msgstr "锁定剩余时间"
+
+#: src/Admin/Settings.php:1903
+msgid "Action"
+msgstr "操作"
+
+#: src/Admin/Settings.php:1916
+#, php-format
+msgid "%s left"
+msgstr "剩余 %s"
+
+#: src/Admin/Settings.php:1916
+msgid "not locked"
+msgstr "未锁定"
+
+#: src/Admin/Settings.php:1919
+msgid "Unlock"
+msgstr "解锁"
+
+#: src/Admin/Settings.php:1928
+msgid "Unlock every client"
+msgstr "解锁所有客户端"
+
+#: src/Admin/Settings.php:1948
+msgid "Every lockout was lifted."
+msgstr "已解除所有锁定。"
+
+#: src/Admin/Settings.php:1950
+msgid "That client may try again now."
+msgstr "该客户端现在可以再次尝试。"
+
+#: src/Admin/Settings.php:1952
+msgid "That lockout had already ended."
+msgstr "该锁定之前已结束。"
+
+#: src/Admin/Settings.php:1969
+msgid "Delivery"
+msgstr "递送"
+
+#: src/Admin/Settings.php:1970
+msgid ""
+"Where the site’s own messages go, what they are sent from, and whether they "
+"are styled."
+msgstr "网站自身消息的接收位置、发件人地址以及是否应用样式。"
+
+#: src/Admin/Settings.php:1974
+msgid "Templates"
+msgstr "模板"
+
+#: src/Admin/Settings.php:1975
+msgid ""
+"Each template is switched on or off on its own, so a message the site does "
+"not need is never sent."
+msgstr "每个模板都可以单独开启或关闭，因此网站不需要的消息绝不会被发送。"
+
+#: src/Admin/Settings.php:1977
+msgid "Available tags:"
+msgstr "可用标签："
+
+#: src/Admin/Settings.php:2005
+msgid "Subject"
+msgstr "主题"
+
+#: src/Admin/Settings.php:2009
+msgid "Body"
+msgstr "正文"
+
+#: src/Admin/Settings.php:2465
+msgid "That choice expired before it was confirmed. Choose the page again."
+msgstr "该选择在确认前已过期。请重新选择页面。"
+
+#: src/Admin/Settings.php:2470
+msgid "Nothing was changed: the page kept its original content."
+msgstr "未进行更改：页面保留了其原始内容。"
+
+#: src/Admin/Tools.php:61
+msgid "UserCraft tools"
+msgstr "UserCraft 工具"
+
+#: src/Admin/Tools.php:62
+msgid ""
+"Take your settings to another site, or keep a copy of them before a big "
+"change."
+msgstr "将您的设置导入到另一个网站，或在进行重大更改前保留副本。"
+
+#: src/Admin/Tools.php:83
+msgid "Export settings"
+msgstr "导出设置"
+
+#: src/Admin/Tools.php:85
+msgid ""
+"Write one JSON file holding the appearance, the access rules, the emails, "
+"the bookmarks, the social sign-in, the per-role behaviour and the page "
+"choices by address. Members and their data are never part of it, and neither"
+" are the provider keys it needs to talk to Google, GitHub, Facebook, "
+"Telegram or a captcha service: enter those on the site that will use them."
+msgstr ""
+"写出一个 JSON 文件，包含外观、访问规则、邮件、书签、社交登录、各角色的行为以及按地址选择的页面。会员及其数据从不包含在内，与 "
+"Google、GitHub、Facebook、Telegram 或验证码服务通信所需的供应商密钥也不包含：请在将要使用它们的站点上填写。"
+
+#: src/Admin/Tools.php:89
+msgid "Download the settings file"
+msgstr "下载设置文件"
+
+#: src/Admin/Tools.php:91
+msgid "A JSON file named"
+msgstr "名为以下名称的 JSON 文件："
+
+#: src/Admin/Tools.php:94
+msgid "Import settings"
+msgstr "导入设置"
+
+#: src/Admin/Tools.php:96
+msgid ""
+"Choose a settings file from this or another UserCraft site. It is read first"
+" and nothing is written until you confirm the summary below, so you always "
+"see what would change."
+msgstr ""
+"选择来自此 UserCraft 网站或另一个 UserCraft "
+"网站的设置文件。系统会先读取该文件，在您确认下方的摘要前不会写入任何内容，因此您随时可以看到将要进行的更改。"
+
+#: src/Admin/Tools.php:103
+msgid "Read the file"
+msgstr "读取文件"
+
+#: src/Admin/Tools.php:106
+msgid ""
+"Page choices are matched by address: a choice whose page does not exist on "
+"this site is skipped, never guessed."
+msgstr "页面选择按地址进行匹配：在此网站上不存在其页面的选择将被跳过，绝不会进行猜测。"
+
+#: src/Admin/Tools.php:112
+msgid "Ready to import"
+msgstr "准备导入"
+
+#: src/Admin/Tools.php:117
+#, php-format
+msgid ""
+"The file was written on %1$s. It would change %2$s settings and leave %3$s "
+"as they are."
+msgstr "该文件创建于 %1$s。它将更改 %2$s 项设置，并保留 %3$s 项设置不变。"
+
+#: src/Admin/Tools.php:118
+msgid "an unknown site"
+msgstr "未知网站"
+
+#: src/Admin/Tools.php:126
+msgid "Settings that would change:"
+msgstr "将要更改的设置："
+
+#: src/Admin/Tools.php:129
+msgid "This site already holds these values."
+msgstr "此网站已包含这些值。"
+
+#: src/Admin/Tools.php:137
+#, php-format
+msgid "Role rules for: %s."
+msgstr "角色规则：%s。"
+
+#: src/Admin/Tools.php:148
+msgid "Screen"
+msgstr "界面"
+
+#: src/Admin/Tools.php:149
+msgid "Address in the file"
+msgstr "文件中的地址"
+
+#: src/Admin/Tools.php:150
+msgid "Page on this site"
+msgstr "本站页面"
+
+#: src/Admin/Tools.php:162
+msgid "No page here has that address — this choice is skipped."
+msgstr "此地址没有对应的页面 — 已跳过此选项。"
+
+#: src/Admin/Tools.php:174
+msgid "Import these settings"
+msgstr "导入这些设置"
+
+#: src/Admin/Users_Admin.php:92
+msgid "Member updated."
+msgstr "会员已更新。"
+
+#: src/Admin/Users_Admin.php:97
+msgid "Name, username or email"
+msgstr "姓名、用户名或电子邮箱"
+
+#: src/Admin/Users_Admin.php:99
+msgid "Any status"
+msgstr "任何状态"
+
+#: src/Admin/Users_Admin.php:104
+msgid "Filter"
+msgstr "筛选"
+
+#: src/Admin/Users_Admin.php:112 templates/directory/search-form.php:28
+msgid "Role"
+msgstr "角色"
+
+#: src/Admin/Users_Admin.php:113
+msgid "Status"
+msgstr "状态"
+
+#: src/Admin/Users_Admin.php:114
+msgid "Registered"
+msgstr "注册时间"
+
+#: src/Admin/Users_Admin.php:115
+msgid "Actions"
+msgstr "操作"
+
+#: src/Admin/Users_Admin.php:120 src/Assets.php:114
+#: templates/directory/results.php:18
+msgid "No members found."
+msgstr "未找到会员。"
+
+#: src/Admin/Users_Admin.php:158 src/Admin/Verifications_Admin.php:109
+msgid "Reject"
+msgstr "拒绝"
+
+#: src/Admin/Users_Admin.php:161
+msgid "Deactivate"
+msgstr "停用"
+
+#: src/Admin/Users_Admin.php:166
+msgid "Resend activation"
+msgstr "重新发送激活邮件"
+
+#: src/Admin/Users_Admin.php:231
+msgid "You are not allowed to change the status of an administrator."
+msgstr "您无权更改管理员的状态。"
+
+#: src/Admin/Verifications_Admin.php:63
+msgid "Verification updated."
+msgstr "验证状态已更新。"
+
+#: src/Admin/Verifications_Admin.php:67
+msgid ""
+"Members may request the blue check from their account area. Approving a "
+"request adds the check to their profile and directory card."
+msgstr "会员可在其账户页面申请蓝勾认证。批准申请后，其个人资料和目录卡片上将显示蓝勾标记。"
+
+#: src/Admin/Verifications_Admin.php:70
+msgid "Awaiting review"
+msgstr "待审核"
+
+#: src/Admin/Verifications_Admin.php:72
+msgid "No pending requests right now."
+msgstr "目前没有待处理的申请。"
+
+#: src/Admin/Verifications_Admin.php:79
+msgid "Documents"
+msgstr "文档"
+
+#: src/Admin/Verifications_Admin.php:117
+msgid "Verified members"
+msgstr "已认证会员"
+
+#: src/Admin/Verifications_Admin.php:119
+msgid "Nobody is verified yet."
+msgstr "尚无获得认证的用户。"
+
+#: src/Admin/Verifications_Admin.php:130
+msgid "Remove check"
+msgstr "移除认证"
+
+#: src/Ajax.php:52 src/Ajax.php:97 src/Ajax.php:309 src/Ajax.php:370
+msgid "Your session expired. Please reload the page."
+msgstr "您的会话已过期，请重新加载页面。"
+
+#: src/Ajax.php:115
+msgid "Too many username checks. Please try again in a few minutes."
+msgstr "用户名检查次数过多。请在几分钟后重试。"
+
+#: src/Ajax.php:189 src/Ajax.php:275 src/Ajax.php:402
+msgid "You must be signed in."
+msgstr "您必须登录。"
+
+#: src/Ajax.php:195 src/Fields.php:938 src/Uploader.php:559
+msgid "You are not allowed to upload files."
+msgstr "您没有权限上传文件。"
+
+#: src/Ajax.php:204
+msgid "Covers are closed on this site."
+msgstr "本站已关闭封面功能。"
+
+#: src/Ajax.php:208
+msgid "Profile photos are closed on this site."
+msgstr "本站已关闭个人头像功能。"
+
+#: src/Ajax.php:240
+msgid ""
+"Your new photo is waiting for the site owner. Your profile keeps the current"
+" one until it is approved."
+msgstr "您的新照片正在等待网站所有者审核。在批准之前，您的个人资料将保持使用当前照片。"
+
+#: src/Ajax.php:281
+msgid "You are not allowed to change this photo."
+msgstr "您没有权限修改此照片。"
+
+#: src/Ajax.php:380 src/Profile.php:602
+msgid "This profile is private. Please sign in to view it."
+msgstr "此个人资料为私密内容。请登录后查看。"
+
+#: src/Ajax.php:389 src/Ajax.php:409
+msgid "That section does not exist."
+msgstr "该区块不存在。"
+
+#: src/Assets.php:113
+msgid "Loading…"
+msgstr "加载中…"
+
+#: src/Assets.php:115
+msgid "Upload"
+msgstr "上传"
+
+#: src/Assets.php:116
+msgid "Show password"
+msgstr "显示密码"
+
+#: src/Assets.php:117
+msgid "Hide password"
+msgstr "隐藏密码"
+
+#: src/Assets.php:118
+msgid "Are you sure?"
+msgstr "您确定吗？"
+
+#: src/Assets.php:119
+msgid "This field is required."
+msgstr "此字段为必填项。"
+
+#: src/Assets.php:120 src/Auth.php:1804 src/Auth.php:2045
+msgid "Please enter a valid email address."
+msgstr "请输入有效的电子邮箱地址。"
+
+#: src/Assets.php:121 src/Email.php:659
+msgid "This email address is too long."
+msgstr "此电子邮件地址过长。"
+
+#: src/Assets.php:122
+msgid "The part before @ in this email address is not valid."
+msgstr "此电子邮件地址中 @ 前的部分无效。"
+
+#: src/Assets.php:123 src/Email.php:687
+msgid "The domain in this email address is not valid."
+msgstr "此电子邮件地址的域名无效。"
+
+#: src/Assets.php:124
+msgid "The uploaded file is too large."
+msgstr "上传的文件过大。"
+
+#: src/Assets.php:125
+msgid "The upload failed. Please try again."
+msgstr "上传失败。请重试。"
+
+#: src/Assets.php:126 templates/account/account.php:33
+#: templates/profile/profile.php:136
+msgid "Change cover"
+msgstr "更换封面"
+
+#: src/Assets.php:127
+msgid "Checking…"
+msgstr "正在检查…"
+
+#: src/Assets.php:128
+msgid "This username is available."
+msgstr "此用户名可用。"
+
+#: src/Assets.php:129 src/Auth.php:1795
+msgid "This username is already taken."
+msgstr "此用户名已被使用。"
+
+#: src/Assets.php:130
+msgid ""
+"We could not check this username right now. It will be checked when you "
+"submit the form."
+msgstr "目前无法检查此用户名，提交表单时将再次检查。"
+
+#: src/Assets.php:132
+msgid "Password strength"
+msgstr "密码强度"
+
+#: src/Auth.php:510
+msgid "Your session expired. Please try again."
+msgstr "您的会话已过期。请重试。"
+
+#: src/Auth.php:518 src/Auth.php:527 src/Auth.php:531
+msgid "Your submission was flagged as spam."
+msgstr "您提交的内容被标记为垃圾信息。"
+
+#: src/Auth.php:617 src/Builtin.php:110
+msgid "At least 8 characters."
+msgstr "至少 8 个字符。"
+
+#: src/Auth.php:619 src/Auth.php:802
+#, php-format
+msgid "The password must be at least %d characters long."
+msgstr "密码长度必须至少为 %d 个字符。"
+
+#: src/Auth.php:623
+msgid "Include at least one English letter."
+msgstr "包含至少一个英文字母。"
+
+#: src/Auth.php:626
+msgid "Include at least one number."
+msgstr "包含至少一个数字。"
+
+#: src/Auth.php:629
+msgid "Include at least one capital letter."
+msgstr "包含至少一个大写字母。"
+
+#: src/Auth.php:632
+msgid "Include at least one symbol such as ! ? @ #."
+msgstr "包含至少一个符号（如 ! ? @ #）。"
+
+#: src/Auth.php:635
+msgid "Use English characters only."
+msgstr "仅使用英文字符。"
+
+#: src/Auth.php:720
+#, php-format
+msgid "At least %d character"
+msgid_plural "At least %d characters"
+msgstr[0] "至少 %d 个字符"
+
+#: src/Auth.php:731
+msgid "At least one English letter (a-z)"
+msgstr "至少一个英文字母 (a-z)"
+
+#: src/Auth.php:740
+msgid "At least one capital letter (A-Z)"
+msgstr "至少一个大写字母 (A-Z)"
+
+#: src/Auth.php:749
+msgid "At least one number (0-9)"
+msgstr "至少一个数字 (0-9)"
+
+#: src/Auth.php:758
+msgid "At least one symbol such as ! ? @ #"
+msgstr "至少一个符号（如 ! ? @ #）"
+
+#: src/Auth.php:805
+msgid "The password must contain at least one English letter."
+msgstr "密码必须包含至少一个英文字母。"
+
+#: src/Auth.php:806
+msgid "The password must contain at least one capital letter."
+msgstr "密码必须包含至少一个大写字母。"
+
+#: src/Auth.php:807
+msgid "The password must contain at least one number."
+msgstr "密码必须包含至少一个数字。"
+
+#: src/Auth.php:808
+msgid "The password must contain at least one symbol such as ! ? @ #."
+msgstr "密码必须包含至少一个符号（如 ! ? @ #）。"
+
+#: src/Auth.php:809
+msgid "The password may only contain English letters, numbers and symbols."
+msgstr "密码只能包含英文字母、数字和符号。"
+
+#: src/Auth.php:823
+msgid "Please choose a stronger password."
+msgstr "请选择强度更高的密码。"
+
+#: src/Auth.php:1011 src/Auth.php:2117
+msgid "This account is not allowed to sign in on this site."
+msgstr "此账号不允许登录本站。"
+
+#: src/Auth.php:1084
+msgid "Choose a username."
+msgstr "请选择一个用户名。"
+
+#: src/Auth.php:1101
+msgid "The username must be at least 3 characters long."
+msgstr "用户名长度必须至少为 3 个字符。"
+
+#: src/Auth.php:1105
+msgid "The username must be no more than 30 characters long."
+msgstr "用户名长度不能超过 30 个字符。"
+
+#: src/Auth.php:1112 src/Auth.php:1801
+msgid ""
+"The username may only contain English letters, numbers, underscores and "
+"dashes."
+msgstr "用户名只能包含英文字母、数字、下划线和短横线。"
+
+#: src/Auth.php:1116
+msgid "The username cannot be only numbers."
+msgstr "用户名不能只由数字组成。"
+
+#: src/Auth.php:1120
+msgid "This username is reserved. Choose another one."
+msgstr "此用户名已被保留。请选择其他用户名。"
+
+#: src/Auth.php:1128
+#, php-format
+msgid ""
+"This username contains a word the site does not allow (%s). Choose another "
+"one."
+msgstr "此用户名包含本站不允许的词汇（%s）。请选择其他用户名。"
+
+#: src/Auth.php:1135
+msgid "This username is already taken. Please choose another one."
+msgstr "此用户名已被使用。请选择其他用户名。"
+
+#: src/Auth.php:1205
+#, php-format
+msgid "I agree to the %1$s and the %2$s"
+msgstr "我同意%1$s和%2$s"
+
+#: src/Auth.php:1208 src/Auth.php:1211
+#, php-format
+msgid "I agree to the %s"
+msgstr "我同意%s"
+
+#: src/Auth.php:1213 src/Builtin.php:128
+msgid "I agree to the terms and conditions"
+msgstr "我同意条款和条件"
+
+#: src/Auth.php:1532
+msgid "Too many failed attempts. Please try again later."
+msgstr "尝试失败次数过多。请稍后再试。"
+
+#: src/Auth.php:1537
+msgid "Please enter your username and password."
+msgstr "请输入您的用户名和密码。"
+
+#: src/Auth.php:1552
+msgid "The username or password you entered is incorrect."
+msgstr "您输入的用户名或密码不正确。"
+
+#: src/Auth.php:1636 templates/parts/form.php:26
+msgid "Registrations are currently closed."
+msgstr "注册功能目前已关闭。"
+
+#: src/Auth.php:1660 src/Fields.php:1162
+msgid "You must accept the terms and conditions."
+msgstr "您必须接受条款和条件。"
+
+#: src/Auth.php:1712 src/Email.php:655
+msgid "Please enter an email address."
+msgstr "请输入电子邮件地址。"
+
+#: src/Auth.php:1730
+msgid "This email address cannot be used on this site."
+msgstr "此电子邮箱地址无法在本站使用。"
+
+#: src/Auth.php:1798
+msgid ""
+"This email address is already registered. Sign in instead, or choose another"
+" address."
+msgstr "此电子邮箱地址已被注册。请直接登录，或选择其他地址。"
+
+#: src/Auth.php:1815 src/Form.php:274
+msgid "Something went wrong. Please try again."
+msgstr "发生错误。请重试。"
+
+#: src/Auth.php:2005
+msgid "This password reset link is invalid or has expired."
+msgstr "此密码重置链接无效或已过期。"
+
+#: src/Auth.php:2113 src/Auth.php:2139
+msgid "You are not allowed to sign in."
+msgstr "您没有登录权限。"
+
+#: src/Auth.php:2123
+msgid "Please confirm your email address before signing in."
+msgstr "请在登录前确认您的电子邮箱地址。"
+
+#: src/Auth.php:2126
+msgid ""
+"Your account is awaiting review. We will email you as soon as it has been "
+"approved."
+msgstr "您的账号正在等待审核。批准后，我们将立即发送电子邮件通知您。"
+
+#: src/Auth.php:2129 src/Form.php:268
+msgid "This account is not active. Please contact the site administrator."
+msgstr "此账号未激活。请联系网站管理员。"
+
+#: src/Blocks.php:134
+msgid "UserCraft: Form"
+msgstr "UserCraft：表单"
+
+#: src/Blocks.php:137
+msgid ""
+"Show any UserCraft form — login, registration, profile, password reset, post"
+" or recipe submission."
+msgstr "显示任意 UserCraft 表单 — 登录、注册、个人资料、重置密码、文章或食谱提交。"
+
+#: src/Blocks.php:139
+#, php-format
+msgid "Show a %s form."
+msgstr "显示 %s 表单。"
+
+#: src/Blocks.php:140
+msgid "— Select a form —"
+msgstr "— 选择表单 —"
+
+#: src/Blocks.php:141
+msgid "Pick the form to show here, then preview it below."
+msgstr "选择在此处显示的表单，然后在下方预览。"
+
+#: src/Blocks.php:142
+msgid "No form of this type exists yet. Create one under UserCraft → Forms."
+msgstr "尚不存在此类表单。请在“UserCraft → 表单”下创建一个。"
+
+#: src/Blocks.php:143
+msgid "Heading (optional)"
+msgstr "标题（可选）"
+
+#: src/Blocks.php:144
+msgid "The selected form is rendered on the published page."
+msgstr "选定的表单将渲染在已发布的页面上。"
+
+#: src/Blocks.php:170
+msgid "Choose which UserCraft form this block should show."
+msgstr "选择此区块应显示的 UserCraft 表单。"
+
+#: src/Blocks.php:181
+msgid ""
+"This UserCraft form cannot be rendered here (members may need to sign in "
+"first)."
+msgstr "无法在此处渲染此 UserCraft 表单（会员可能需要先登录）。"
+
+#: src/Bookmarks.php:230
+msgid "Bookmarks are not available on this site."
+msgstr "本站未启用书签功能。"
+
+#: src/Builtin.php:44
+msgid "Text"
+msgstr "文本"
+
+#: src/Builtin.php:45
+msgid "Textarea"
+msgstr "文本域"
+
+#: src/Builtin.php:46
+msgid "Rich text"
+msgstr "富文本"
+
+#: src/Builtin.php:48
+msgid "URL"
+msgstr "URL"
+
+#: src/Builtin.php:49
+msgid "Phone"
+msgstr "电话"
+
+#: src/Builtin.php:50
+msgid "Number"
+msgstr "数字"
+
+#: src/Builtin.php:51
+msgid "Range"
+msgstr "范围"
+
+#: src/Builtin.php:52
+msgid "Date"
+msgstr "日期"
+
+#: src/Builtin.php:54
+msgid "Dropdown"
+msgstr "下拉菜单"
+
+#: src/Builtin.php:55
+msgid "Multi select"
+msgstr "多选"
+
+#: src/Builtin.php:56
+msgid "Radio buttons"
+msgstr "单选按钮"
+
+#: src/Builtin.php:57
+msgid "Checkbox"
+msgstr "复选框"
+
+#: src/Builtin.php:58
+msgid "Ingredient list (amount / unit / ingredient)"
+msgstr "配料列表（用量 / 单位 / 配料）"
+
+#: src/Builtin.php:59
+msgid "Step list (with per-step photo)"
+msgstr "步骤列表（带单步照片）"
+
+#: src/Builtin.php:60
+msgid "Image upload"
+msgstr "图片上传"
+
+#: src/Builtin.php:61
+msgid "File upload"
+msgstr "文件上传"
+
+#: src/Builtin.php:62
+msgid "Hidden"
+msgstr "隐藏"
+
+#: src/Builtin.php:63
+msgid "Heading"
+msgstr "标题"
+
+#: src/Builtin.php:64 src/Builtin.php:264
+msgid "Divider"
+msgstr "分隔线"
+
+#: src/Builtin.php:65 src/Builtin.php:268
+msgid "Custom HTML"
+msgstr "自定义 HTML"
+
+#: src/Builtin.php:91 src/Config.php:377 src/Fields.php:798
+msgid "Username"
+msgstr "用户名"
+
+#: src/Builtin.php:97
+msgid "3 to 30 characters: English letters, numbers, underscores and dashes."
+msgstr "3 到 30 个字符：英文字母、数字、下划线和短横线。"
+
+#: src/Builtin.php:100 src/Config.php:378
+msgid "Email address"
+msgstr "电子邮箱地址"
+
+#: src/Builtin.php:113
+msgid "Confirm password"
+msgstr "确认密码"
+
+#: src/Builtin.php:118 src/Builtin.php:121
+msgid "Email or Username"
+msgstr "电子邮箱或用户名"
+
+#: src/Builtin.php:124
+msgid "Remember me"
+msgstr "记住我"
+
+#: src/Builtin.php:134
+msgid "Account type"
+msgstr "账号类型"
+
+#: src/Builtin.php:140 src/Privacy.php:223
+msgid "Profile photo"
+msgstr "个人资料照片"
+
+#: src/Builtin.php:148 src/Privacy.php:224
+msgid "Cover photo"
+msgstr "封面照片"
+
+#: src/Builtin.php:156 src/Directory.php:115
+msgid "First name"
+msgstr "名字"
+
+#: src/Builtin.php:161 src/Directory.php:116
+msgid "Last name"
+msgstr "姓氏"
+
+#: src/Builtin.php:166
+msgid "Nickname"
+msgstr "昵称"
+
+#: src/Builtin.php:171 src/Config.php:379
+msgid "Display name"
+msgstr "显示名称"
+
+#: src/Builtin.php:176 templates/profile/about-add.php:44
+msgid "Biography"
+msgstr "个人简介"
+
+#: src/Builtin.php:194
+msgid "Country"
+msgstr "国家/地区"
+
+#: src/Builtin.php:200
+msgid "Select a country"
+msgstr "选择国家/地区"
+
+#: src/Builtin.php:203
+msgid "City"
+msgstr "城市"
+
+#: src/Builtin.php:208
+msgid "Gender"
+msgstr "性别"
+
+#: src/Builtin.php:212
+msgid "Male"
+msgstr "男"
+
+#: src/Builtin.php:213
+msgid "Female"
+msgstr "女"
+
+#: src/Builtin.php:214
+msgid "Prefer not to say"
+msgstr "不愿透露"
+
+#: src/Builtin.php:218
+msgid "Date of birth"
+msgstr "出生日期"
+
+#: src/Builtin.php:223
+msgid "Facebook"
+msgstr "Facebook"
+
+#: src/Builtin.php:228
+msgid "X (Twitter)"
+msgstr "X (Twitter)"
+
+#: src/Builtin.php:233
+msgid "Instagram"
+msgstr "Instagram"
+
+#: src/Builtin.php:238
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#: src/Builtin.php:243
+msgid "Social networks"
+msgstr "社交网络"
+
+#: src/Builtin.php:249
+msgid ""
+"Pick a network and paste the link to your profile. These links are shown on "
+"your profile page."
+msgstr "选择社交网络并粘贴您的个人主页链接。这些链接将显示在您的个人资料页面上。"
+
+#: src/Builtin.php:252
+msgid "Hide my profile from lower levels"
+msgstr "对较低层级用户隐藏我的个人资料"
+
+#: src/Builtin.php:256
+msgid ""
+"Members of a lower role level cannot open the profile. Members at the same "
+"level or above always can, and the site owner and editors always see every "
+"profile."
+msgstr "较低角色层级的会员无法打开该个人资料。同级或更高层级的会员始终可以查看，网站所有者和编辑始终可以查看所有个人资料。"
+
+#: src/Builtin.php:260
+msgid "Section heading"
+msgstr "小节标题"
+
+#: src/Builtin.php:272
+msgid "Anti-spam honeypot"
+msgstr "防垃圾信息蜜罐"
+
+#: src/Builtin.php:277
+msgid "Title"
+msgstr "标题"
+
+#: src/Builtin.php:281
+msgid "Content"
+msgstr "内容"
+
+#: src/Builtin.php:285
+msgid "Excerpt"
+msgstr "摘要"
+
+#: src/Builtin.php:289
+msgid "Categories"
+msgstr "分类"
+
+#: src/Builtin.php:293
+msgid "Tags"
+msgstr "标签"
+
+#: src/Builtin.php:294
+msgid "Separate tags with commas."
+msgstr "请以逗号分隔标签。"
+
+#: src/Builtin.php:297
+msgid "Featured image"
+msgstr "特色图像"
+
+#: src/Builtin.php:301
+msgid "Post ID"
+msgstr "文章 ID"
+
+#: src/Builtin.php:306
+msgid "Recipe name"
+msgstr "食谱名称"
+
+#: src/Builtin.php:313
+msgid "Recipe summary"
+msgstr "食谱摘要"
+
+#: src/Builtin.php:317
+msgid "A short introduction shown above the recipe card."
+msgstr "显示在食谱卡片下方的简短介绍。"
+
+#: src/Builtin.php:320
+msgid "Recipe photo"
+msgstr "食谱照片"
+
+#: src/Builtin.php:324
+msgid "Recipe author"
+msgstr "食谱作者"
+
+#: src/Builtin.php:328
+msgid "Servings"
+msgstr "份量"
+
+#: src/Builtin.php:332
+msgid "Servings unit"
+msgstr "份量单位"
+
+#: src/Builtin.php:334
+msgid "servings"
+msgstr "份"
+
+#: src/Builtin.php:337
+msgid "Preparation time"
+msgstr "准备时间"
+
+#: src/Builtin.php:339
+msgid "In minutes, for example 15."
+msgstr "以分钟为单位，例如 15。"
+
+#: src/Builtin.php:342
+msgid "Resting time"
+msgstr "静置时间"
+
+#: src/Builtin.php:344
+msgid "In minutes, for example 15. Leave empty when the recipe does not rest."
+msgstr "以分钟为单位，例如 15。如果食谱无需静置，请留空。"
+
+#: src/Builtin.php:347
+msgid "Cooking time"
+msgstr "烹饪时间"
+
+#: src/Builtin.php:349
+msgid "In minutes, for example 30."
+msgstr "以分钟为单位，例如 30。"
+
+#: src/Builtin.php:352
+msgid "Total time"
+msgstr "总时间"
+
+#: src/Builtin.php:355
+msgid ""
+"Calculated automatically from the preparation, resting and cooking time."
+msgstr "根据准备、静置和烹饪时间自动计算。"
+
+#: src/Builtin.php:358
+msgid "Ingredients"
+msgstr "配料"
+
+#: src/Builtin.php:361
+msgid "Add one row per ingredient: amount, unit and the ingredient itself."
+msgstr "每行添加一种配料：数量、单位和配料本身。"
+
+#: src/Builtin.php:364
+msgid "Instructions"
+msgstr "步骤"
+
+#: src/Builtin.php:367
+msgid ""
+"Describe the dish one step at a time. Each step can have its own photo."
+msgstr "逐步描述菜肴的做法。每个步骤都可以有自己的照片。"
+
+#: src/Builtin.php:370
+msgid "Recipe notes"
+msgstr "食谱备注"
+
+#: src/Builtin.php:374
+msgid "Nutrition"
+msgstr "营养成分"
+
+#: src/Builtin.php:376
+msgid "One value per line, for example “calories: 320”."
+msgstr "每行一个值，例如“calories: 320”。"
+
+#: src/Builtin.php:381
+msgid "Meal type (course)"
+msgstr "餐点类型（课程）"
+
+#: src/Builtin.php:385
+msgid "— Choose a meal type —"
+msgstr "— 选择餐点类型 —"
+
+#: src/Builtin.php:386
+msgid "Filled from the WP Recipe Maker “Course” taxonomy."
+msgstr "从 WP Recipe Maker 的“分类 (Course)”分类法中填充。"
+
+#: src/Builtin.php:389
+msgid "Cooking style (cuisine)"
+msgstr "烹饪风格（菜系）"
+
+#: src/Builtin.php:393
+msgid "Pick one or more cuisines. Hold Ctrl (⌘ on a Mac) to select several."
+msgstr "选择一个或多个菜系。按住 Ctrl（Mac 上为 ⌘）可多选。"
+
+#: src/Builtin.php:396
+msgid "Keywords"
+msgstr "关键词"
+
+#: src/Builtin.php:400
+msgid "Pick the keywords that describe the recipe."
+msgstr "选择描述该食谱的关键词。"
+
+#: src/Builtin.php:403
+msgid "Video URL"
+msgstr "视频 URL"
+
+#: src/CPT.php:43
+msgid "UserCraft Forms"
+msgstr "UserCraft 表单"
+
+#: src/CPT.php:44
+msgid "UserCraft Form"
+msgstr "UserCraft 表单"
+
+#: src/CPT.php:63
+msgid "Member Directories"
+msgstr "会员目录"
+
+#: src/CPT.php:64
+msgid "Member Directory"
+msgstr "会员目录"
+
+#: src/Config.php:39 src/Config.php:40 src/Forms.php:34
+msgid "Login"
+msgstr "登录"
+
+#: src/Config.php:47
+msgid "Register"
+msgstr "注册"
+
+#: src/Config.php:48 src/Forms.php:33
+msgid "Registration"
+msgstr "注册"
+
+#: src/Config.php:55
+msgid "User"
+msgstr "用户"
+
+#: src/Config.php:56 src/Forms.php:35
+msgid "Profile"
+msgstr "资料"
+
+#: src/Config.php:63 src/Config.php:64
+msgid "Account"
+msgstr "账户"
+
+#: src/Config.php:71
+msgid "Password Reset"
+msgstr "密码重置"
+
+#: src/Config.php:72
+msgid "Lost password"
+msgstr "找回密码"
+
+#: src/Config.php:87 src/Config.php:88
+msgid "Submit Post"
+msgstr "投稿"
+
+#: src/Config.php:95 src/Config.php:96
+msgid "My Posts"
+msgstr "我的文章"
+
+#: src/Config.php:247
+#, php-format
+msgid "Welcome to %s"
+msgstr "欢迎来到 %s"
+
+#: src/Config.php:248
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your account on {site_name} is ready.\n"
+"\n"
+"Username: {user_login}\n"
+"Set your password: {password_set_url}\n"
+"\n"
+"Your account: {account_url}"
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"你在 {site_name} 上的账户已准备就绪。\n"
+"\n"
+"用户名：{user_login}\n"
+"设置密码：{password_set_url}\n"
+"\n"
+"你的账户：{account_url}"
+
+#: src/Config.php:253
+#, php-format
+msgid "Activate your account on %s"
+msgstr "在 %s 上激活你的账户"
+
+#: src/Config.php:254
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Please confirm your email address to activate your account:\n"
+"{activate_url}\n"
+"\n"
+"This link expires in 24 hours."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"请确认你的电子邮件地址以激活账户：\n"
+"{activate_url}\n"
+"\n"
+"此链接将在 24 小时后失效。"
+
+#: src/Config.php:259
+#, php-format
+msgid "Your account on %s is pending review"
+msgstr "你在 %s 上的账户正在等待审核"
+
+#: src/Config.php:260
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Thanks for registering. An administrator will review your account shortly."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"感谢注册。管理员将很快审核你的账户。"
+
+#: src/Config.php:265
+#, php-format
+msgid "[%s] New member registration"
+msgstr "[%s] 新会员注册"
+
+#: src/Config.php:266
+msgid ""
+"A new member registered.\n"
+"\n"
+"Name: {user_name}\n"
+"Email: {user_email}\n"
+"Profile: {profile_url}"
+msgstr ""
+"有新会员注册。\n"
+"\n"
+"姓名：{user_name}\n"
+"电子邮件：{user_email}\n"
+"个人资料：{profile_url}"
+
+#: src/Config.php:271
+#, php-format
+msgid "Your %s account has been approved"
+msgstr "你的 %s 账户已获批"
+
+#: src/Config.php:272
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Good news - your account has been approved.\n"
+"\n"
+"Login here: {login_url}"
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"好消息 - 你的账户已获批。\n"
+"\n"
+"在此登录：{login_url}"
+
+#: src/Config.php:277
+#, php-format
+msgid "Your %s account request was rejected"
+msgstr "你的 %s 账户申请已被拒绝"
+
+#: src/Config.php:278
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Unfortunately your account request was not approved."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"很遗憾，你的账户申请未获批准。"
+
+#: src/Config.php:283
+#, php-format
+msgid "[%s] Password reset"
+msgstr "[%s] 密码重置"
+
+#: src/Config.php:284
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Someone requested a password reset for your account.\n"
+"\n"
+"{password_reset_url}\n"
+"\n"
+"If this was not you, you can ignore this email."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"有人请求重置你账户的密码。\n"
+"\n"
+"{password_reset_url}\n"
+"\n"
+"如果这不是你本人操作，请忽略此邮件。"
+
+#: src/Config.php:289
+#, php-format
+msgid "[%s] Your password was changed"
+msgstr "[%s] 你的密码已更改"
+
+#: src/Config.php:290
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your password was changed successfully."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"你的密码已成功更改。"
+
+#: src/Config.php:295
+#, php-format
+msgid "[%s] Your profile was updated"
+msgstr "[%s] 你的个人资料已更新"
+
+#: src/Config.php:296
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your profile was updated."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"你的个人资料已更新。"
+
+#: src/Config.php:301
+#, php-format
+msgid "[%s] Your account was deleted"
+msgstr "[%s] 你的账户已被删除"
+
+#: src/Config.php:302
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your account on {site_name} has been deleted."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"你在 {site_name} 上的账户已被删除。"
+
+#: src/Config.php:307
+#, php-format
+msgid "[%s] Your submission is awaiting review"
+msgstr "[%s] 你的投稿正在等待审核"
+
+#: src/Config.php:308
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Thanks for your submission \"{post_title}\". It is awaiting review."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"感谢你的投稿“{post_title}”。该内容正在等待审核。"
+
+#: src/Config.php:313
+#, php-format
+msgid "[%s] Your submission is live"
+msgstr "[%s] 你的投稿已上线"
+
+#: src/Config.php:314
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your submission \"{post_title}\" is now published:\n"
+"{post_url}"
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"你的投稿“{post_title}”现已发布：\n"
+"{post_url}"
+
+#: src/Config.php:319
+#, php-format
+msgid "[%s] A member asked to change a post"
+msgstr "[%s] 有会员请求修改文章"
+
+#: src/Config.php:320
+msgid ""
+"A member asked for a change to one of their posts.\n"
+"\n"
+"Member: {user_name}\n"
+"Request: {request_type}\n"
+"Post: {post_title}\n"
+"\n"
+"Review it: {review_url}"
+msgstr ""
+"有会员请求修改其文章。\n"
+"\n"
+"会员：{user_name}\n"
+"请求：{request_type}\n"
+"文章：{post_title}\n"
+"\n"
+"审核：{review_url}"
+
+#: src/Config.php:325
+#, php-format
+msgid "[%s] Your post was deleted"
+msgstr "[%s] 你的文章已被删除"
+
+#: src/Config.php:326
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner approved your request and \"{post_title}\" was deleted."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"网站所有者已批准你的请求，“{post_title}”已被删除。"
+
+#: src/Config.php:331
+#, php-format
+msgid "[%s] Your post was kept"
+msgstr "[%s] 你的文章已被保留"
+
+#: src/Config.php:332
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner declined your request, so \"{post_title}\" is still published."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"网站所有者拒绝了你的请求，因此“{post_title}”仍然处于发布状态。"
+
+#: src/Config.php:337
+#, php-format
+msgid "[%s] Your edit was approved"
+msgstr "[%s] 你的编辑已获批"
+
+#: src/Config.php:338
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner approved your edit and \"{post_title}\" now shows the new text:\n"
+"{post_url}"
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"网站所有者已批准你的编辑，“{post_title}”现在显示新文本：\n"
+"{post_url}"
+
+#: src/Config.php:343
+#, php-format
+msgid "[%s] Your edit was not approved"
+msgstr "[%s] 你的编辑未获批"
+
+#: src/Config.php:344
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner declined your edit, so \"{post_title}\" keeps its published text."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"网站所有者拒绝了你的编辑，因此“{post_title}”保留原发布的文本。"
+
+#: src/Config.php:349
+#, php-format
+msgid "[%s] A verified member asked to change their profile"
+msgstr "[%s] 有已验证会员请求修改个人资料"
+
+#: src/Config.php:350
+msgid ""
+"A verified member asked to change their profile details.\n"
+"\n"
+"Member: {user_name}\n"
+"Profile: {profile_url}\n"
+"\n"
+"Review it: {review_url}"
+msgstr ""
+"有已验证会员请求修改个人资料详情。\n"
+"\n"
+"会员：{user_name}\n"
+"个人资料：{profile_url}\n"
+"\n"
+"审核：{review_url}"
+
+#: src/Config.php:355
+#, php-format
+msgid "[%s] Your profile change was approved"
+msgstr "[%s] 你的个人资料修改已获批"
+
+#: src/Config.php:356
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner approved your profile change. Your new details are live:\n"
+"{profile_url}"
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"网站所有者已批准你修改个人资料。你的新详情已上线：\n"
+"{profile_url}"
+
+#: src/Config.php:361
+#, php-format
+msgid "[%s] Your profile change was not approved"
+msgstr "[%s] 你的个人资料修改未获批"
+
+#: src/Config.php:362
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner declined your profile change, so your profile keeps its current details."
+msgstr ""
+"你好 {user_name}：\n"
+"\n"
+"网站所有者拒绝了你的个人资料修改请求，因此你的个人资料将保留当前详情。"
+
+#: src/Config.php:374
+msgid "Site name"
+msgstr "站点名称"
+
+#: src/Config.php:375
+msgid "Site URL"
+msgstr "站点 URL"
+
+#: src/Config.php:376
+msgid "Member display name"
+msgstr "会员显示名称"
+
+#: src/Config.php:380
+msgid "Email activation link"
+msgstr "电邮激活链接"
+
+#: src/Config.php:381
+msgid "Set password link"
+msgstr "设置密码链接"
+
+#: src/Config.php:382
+msgid "Password reset link"
+msgstr "密码重置链接"
+
+#: src/Config.php:383
+msgid "Login page URL"
+msgstr "登录页面 URL"
+
+#: src/Config.php:384
+msgid "Account page URL"
+msgstr "账户页面 URL"
+
+#: src/Config.php:385
+msgid "Profile URL"
+msgstr "个人资料 URL"
+
+#: src/Config.php:386
+msgid "Submitted post title"
+msgstr "投稿文章标题"
+
+#: src/Config.php:387
+msgid "Submitted post URL"
+msgstr "投稿文章 URL"
+
+#: src/Config.php:388
+msgid "What the request is for"
+msgstr "请求内容"
+
+#: src/Config.php:389
+msgid "Link to the review screen"
+msgstr "审核屏幕链接"
+
+#: src/Config.php:390
+msgid "Administrator email"
+msgstr "管理员电子邮件"
+
+#: src/Config.php:402
+msgid "Default Registration Form"
+msgstr "默认注册表单"
+
+#: src/Config.php:425
+msgid "Default Login Form"
+msgstr "默认登录表单"
+
+#: src/Config.php:434
+msgid "Default Profile Form"
+msgstr "默认个人资料表单"
+
+#: src/Config.php:450
+msgid "Default Password Reset Form"
+msgstr "默认密码重置表单"
+
+#: src/Config.php:457
+msgid "Default Post Submission Form"
+msgstr "默认文章投稿表单"
+
+#: src/Config.php:472
+msgid "Default Recipe Submission Form (WP Recipe Maker)"
+msgstr "默认食谱投稿表单 (WP Recipe Maker)"
+
+#: src/Directory.php:113
+msgid "Name"
+msgstr "名称"
+
+#: src/Directory.php:114
+msgid "Recently joined"
+msgstr "最近加入"
+
+#: src/Email.php:663
+msgid ""
+"This email address is incomplete: it needs a name, an @ and a full domain "
+"such as example.com."
+msgstr "此电子邮件地址不完整：需要名称、@ 以及完整的域名（如 example.com）。"
+
+#: src/Email.php:667
+msgid "The part before @ contains characters that are not allowed."
+msgstr "@ 前的部分包含不允许的字符。"
+
+#: src/Email.php:670
+msgid "The part before @ in this email address is too long."
+msgstr "此电子邮件地址中 @ 前的部分过长。"
+
+#: src/Email.php:673
+msgid ""
+"The part before @ may not start or end with a dot, or contain two dots in a "
+"row."
+msgstr "@ 前的部分不能以点开头或结尾，也不能包含连续两个点。"
+
+#: src/Email.php:676
+msgid "A part of the domain in this email address is too long."
+msgstr "此电子邮件地址中域名的一部分过长。"
+
+#: src/Email.php:679
+msgid "The domain ending (such as .com) in this email address is not valid."
+msgstr "此电子邮件地址的域名后缀（如 .com）无效。"
+
+#: src/Email.php:682
+msgid "This email address uses a domain that does not accept email."
+msgstr "此电子邮件地址使用的域名不接收邮件。"
+
+#: src/Fields.php:664
+msgid "Amount"
+msgstr "数量"
+
+#: src/Fields.php:665
+msgid "Unit"
+msgstr "单位"
+
+#: src/Fields.php:666
+msgid "Ingredient"
+msgstr "配料"
+
+#: src/Fields.php:667
+msgid "Notes (optional)"
+msgstr "备注（可选）"
+
+#: src/Fields.php:685 src/Fields.php:700
+msgid "Remove this ingredient"
+msgstr "移除此配料"
+
+#: src/Fields.php:690
+msgid "+ Add ingredient"
+msgstr "+ 添加配料"
+
+#: src/Fields.php:720
+msgid "No social network is enabled on this site."
+msgstr "本站未启用任何社交网络。"
+
+#: src/Fields.php:732
+msgid ""
+"Pick the network and type your username - the profile address is filled in "
+"for you. Only “Website” asks for the full address."
+msgstr "选择网络并输入你的用户名 - 系统将为你自动填入个人资料地址。只有“网站”需要输入完整地址。"
+
+#: src/Fields.php:736
+msgid "+ Add a network"
+msgstr "+ 添加网络"
+
+#: src/Fields.php:775
+msgid "Network"
+msgstr "网络"
+
+#: src/Fields.php:776
+msgid "— Choose a network —"
+msgstr "— 选择网络 —"
+
+#: src/Fields.php:800
+msgid "Remove this network"
+msgstr "移除此网络"
+
+#: src/Fields.php:832
+msgid "+ Add step"
+msgstr "+ 添加步骤"
+
+#: src/Fields.php:862
+msgid "Describe this step…"
+msgstr "描述此步骤…"
+
+#: src/Fields.php:871
+msgid "Add a photo to this step"
+msgstr "为该步骤添加照片"
+
+#: src/Fields.php:880
+msgid "Remove this step"
+msgstr "移除此步骤"
+
+#: src/Fields.php:921 src/Uploader.php:576
+msgid "Uploading a cover photo is turned off on this site."
+msgstr "本站已关闭封面照片上传。"
+
+#: src/Fields.php:922 src/Uploader.php:570
+msgid "Uploading a profile photo is turned off on this site."
+msgstr "本站已关闭个人头像上传。"
+
+#: src/Fields.php:952
+msgid "Click to choose a photo"
+msgstr "点击选择照片"
+
+#: src/Fields.php:952
+msgid "Click to choose a file"
+msgstr "点击选择文件"
+
+#: src/Fields.php:962
+msgid "Replace"
+msgstr "替换"
+
+#: src/Fields.php:1002 src/Fields.php:1009
+#, php-format
+msgid "%s is required."
+msgstr "%s 为必填项。"
+
+#: src/Fields.php:1101
+msgid ""
+"Please enter a username or a valid URL (starting with https://) for every "
+"network."
+msgstr "请为每个社交网络输入用户名或有效的 URL（以 https:// 开头）。"
+
+#: src/Fields.php:1120
+msgid "This email address is already registered."
+msgstr "该电子邮件地址已被注册。"
+
+#: src/Fields.php:1127
+msgid "Please enter a valid URL."
+msgstr "请输入有效的 URL。"
+
+#: src/Fields.php:1133
+msgid "Please enter a number."
+msgstr "请输入数字。"
+
+#: src/Fields.php:1140
+msgid "Please enter a valid date."
+msgstr "请输入有效的日期。"
+
+#: src/Form.php:48
+msgid "This form is not configured correctly."
+msgstr "此表单配置不正确。"
+
+#: src/Form.php:221
+msgid "Create account"
+msgstr "创建账户"
+
+#: src/Form.php:223
+msgid "Send reset link"
+msgstr "发送重置链接"
+
+#: src/Form.php:225
+msgid "Submit"
+msgstr "提交"
+
+#: src/Form.php:227
+msgid "Submit recipe"
+msgstr "提交食谱"
+
+#: src/Form.php:262
+msgid "Your account has been created. Welcome!"
+msgstr "你的账户已创建。欢迎！"
+
+#: src/Form.php:263
+msgid "Thanks! Your account is awaiting approval."
+msgstr "谢谢！你的账户正在等待批准。"
+
+#: src/Form.php:264
+msgid "Your email address is confirmed. You can sign in now."
+msgstr "你的电子邮件地址已确认。你现在可以登录了。"
+
+#: src/Form.php:265
+msgid "This activation link is invalid or has expired."
+msgstr "此激活链接无效或已过期。"
+
+#: src/Form.php:266
+msgid "If that address belongs to an account, a reset link is on its way."
+msgstr "如果该地址属于某个账户，重置链接正在发送途中。"
+
+#: src/Form.php:267
+msgid "Your password has been updated. You can sign in now."
+msgstr "你的密码已更新。你现在可以登录了。"
+
+#: src/Form.php:269
+msgid "You have been signed out."
+msgstr "您已登出。"
+
+#: src/Form.php:270
+msgid "Your changes have been saved."
+msgstr "你的更改已保存。"
+
+#: src/Form.php:271
+msgid "Your submission has been received."
+msgstr "已收到你的投稿。"
+
+#: src/Form.php:272
+msgid "Your submission is waiting for review."
+msgstr "你的投稿正在等待审核。"
+
+#: src/Form.php:273
+msgid "The post has been deleted."
+msgstr "文章已被删除。"
+
+#: src/Forms.php:36
+msgid "Password reset"
+msgstr "密码重置"
+
+#: src/Forms.php:37
+msgid "Post submission"
+msgstr "文章投稿"
+
+#: src/Forms.php:38
+msgid "Recipe submission (WP Recipe Maker)"
+msgstr "食谱投稿 (WP Recipe Maker)"
+
+#: src/Forms.php:149
+msgid "Auto approve and log in"
+msgstr "自动批准并登录"
+
+#: src/Forms.php:150
+msgid "Email activation required"
+msgstr "需要电子邮件激活"
+
+#: src/Forms.php:151
+msgid "Administrator review required"
+msgstr "需要管理员审核"
+
+#: src/Forms.php:155
+msgid "Use the plugin-wide setting"
+msgstr "使用插件全局设置"
+
+#: src/Forms.php:217
+msgid "The requested form could not be found."
+msgstr "找不到请求的表单。"
+
+#: src/Migrator.php:82
+msgid "Ultimate Member"
+msgstr "Ultimate Member"
+
+#: src/Migrator.php:83
+msgid ""
+"Reads the account status, the first and last name, the biography and the "
+"profile photo of every account Ultimate Member stored."
+msgstr "读取 Ultimate Member 存储的每个账户的账户状态、名字和姓氏、个人简介以及个人资料照片。"
+
+#: src/Migrator.php:93
+msgid "Simple Membership"
+msgstr "Simple Membership"
+
+#: src/Migrator.php:94
+msgid ""
+"Reads the member table: account state, first and last name, phone, city, "
+"country, website and the membership level."
+msgstr "读取会员表：账户状态、名字和姓氏、电话、城市、国家、网站以及会员级别。"
+
+#: src/Migrator.php:103
+msgid "Paid Memberships Pro"
+msgstr "Paid Memberships Pro"
+
+#: src/Migrator.php:104
+msgid ""
+"Reads the members whose membership is active, together with the level name."
+msgstr "读取会员资格处于活动状态的会员及其级别名称。"
+
+#: src/Migrator.php:110
+msgid "A WordPress role"
+msgstr "一个 WordPress 角色"
+
+#: src/Migrator.php:111
+msgid ""
+"Turns every user who holds one WordPress role into a UserCraft member. "
+"Useful for a site that just used roles."
+msgstr "将拥有特定 WordPress 角色的每个用户转换为 UserCraft 会员。适用于刚刚使用过角色的站点。"
+
+#: src/Migrator.php:983
+msgid "That membership source is not known."
+msgstr "未知的会员来源。"
+
+#: src/Migrator.php:988
+msgid "Choose the role you want to import."
+msgstr "选择您要导入的角色。"
+
+#: src/Migrator.php:997
+#, php-format
+msgid "%1$s accounts were imported from %3$s and %2$s were left alone."
+msgstr "已从 %3$s 导入 %1$s 个账户，保留了 %2$s 个账户。"
+
+#: src/Migrator.php:1015
+#, php-format
+msgid "Left alone: %s."
+msgstr "保持不变：%s。"
+
+#: src/Migrator.php:1039
+#, php-format
+msgid "Every account from %s has been read."
+msgstr "已读取来自 %s 的所有账户。"
+
+#: src/Migrator.php:1057
+msgid "already migrated"
+msgstr "已迁移"
+
+#: src/Migrator.php:1060
+msgid "administrators are never migrated"
+msgstr "管理员永远不会被迁移"
+
+#: src/Migrator.php:1063
+msgid "the account does not exist any more"
+msgstr "账户已不存在"
+
+#: src/Pages.php:332
+msgid "An existing page is used"
+msgstr "使用现有页面"
+
+#: src/Pages.php:334
+msgid "Created by UserCraft"
+msgstr "由 UserCraft 创建"
+
+#: src/Pages.php:336
+msgid "The page was deleted"
+msgstr "页面已被删除"
+
+#: src/Pages.php:338
+msgid "A similar page exists — please confirm"
+msgstr "存在相似页面 — 请确认"
+
+#: src/Pages.php:340
+msgid "Not set yet"
+msgstr "尚未设置"
+
+#: src/Pages.php:728
+#, php-format
+msgid ""
+"“%1$s” now points at “%3$s”, which also contains a %2$s form. Both forms may"
+" appear on that page."
+msgstr "“%1$s”现在指向“%3$s”，该页面还包含一个 %2$s 表单。两个表单可能会同时显示在该页面上。"
+
+#: src/Pages.php:738
+#, php-format
+msgid ""
+"“%1$s” also contains %2$s, so two UserCraft forms would be rendered on that "
+"page."
+msgstr "“%1$s”还包含 %2$s，因此该页面上将渲染两个 UserCraft 表单。"
+
+#: src/Pages.php:1067
+#, php-format
+msgid ""
+"This page also contains a form from another plugin: %2$s. Both forms may "
+"appear on “%1$s”."
+msgstr "此页面还包含来自其他插件的表单：%2$s。两个表单可能会同时显示在“%1$s”上。"
+
+#: src/Pages.php:1076
+#, php-format
+msgid ""
+"“%1$s” also contains %2$s, so more than one UserCraft form would be shown on"
+" that page."
+msgstr "“%1$s”还包含 %2$s，因此该页面上将显示多个 UserCraft 表单。"
+
+#: src/Pages.php:1098 src/Pages.php:1441 src/Pages.php:1655
+msgid "Unknown UserCraft screen."
+msgstr "未知的 UserCraft 屏幕。"
+
+#: src/Pages.php:1113
+msgid ""
+"That page does not exist any more. Pick another page or create a new one."
+msgstr "该页面已不存在。请选择其他页面或创建新页面。"
+
+#: src/Pages.php:1124
+#, php-format
+msgid ""
+"This page is already used for “%1$s”. Each UserCraft screen needs its own "
+"page, otherwise “%2$s” would disappear from the site."
+msgstr "此页面已被“%1$s”使用。每个 UserCraft 屏幕都需要自己的页面，否则“%2$s”将从站点中消失。"
+
+#: src/Pages.php:1481
+#, php-format
+msgid "The %1$s page could not be created: %2$s"
+msgstr "无法创建 %1$s 页面：%2$s"
+
+#: src/Pages.php:1494
+#, php-format
+msgid "The %s page could not be created."
+msgstr "无法创建 %s 页面。"
+
+#: src/Pages.php:1566
+msgid "This site has no pages yet — use “Create a new page” to make one."
+msgstr "此站点尚无页面 — 使用“创建新页面”来制作一个。"
+
+#: src/Pages.php:1667
+#, php-format
+msgid ""
+"The %1$s page was created, but the slug “%2$s” is already used by “%4$s”, so"
+" the address “%3$s” was used instead. The existing page was not changed."
+msgstr "已创建 %1$s 页面，但别名“%2$s”已被“%4$s”使用，因此改用了地址“%3$s”。现有页面未更改。"
+
+#: src/Pages.php:1671
+msgid "another page"
+msgstr "其他页面"
+
+#: src/Pages.php:1680
+#, php-format
+msgid "The %1$s page was created at “/%2$s”."
+msgstr "已在“/%2$s”创建 %1$s 页面。"
+
+#: src/Privacy.php:56
+msgid ""
+"UserCraft keeps a member’s profile in this site’s own database: the name and"
+" the details the member filled in, the profile photo, the cover photo, the "
+"social links, the biography, the saved bookmarks, and the time they were "
+"last seen when the online status is in use."
+msgstr ""
+"UserCraft "
+"把每位会员的资料保存在本站自己的数据库中：会员填写的姓名和详细信息、资料照片、封面照片、社交链接、个人简介、已保存的书签，以及在使用在线状态时最后出现的时间。"
+
+#: src/Privacy.php:57
+msgid ""
+"A member who asks for the blue check also sends a message and, optionally, "
+"documents. Those documents are stored outside the media library and are read"
+" only by the member who sent them and by the site’s administrators."
+msgstr "请求蓝色勾选图标的会员还会发送一条消息以及可选的文档。这些文档存储在媒体库之外，仅由发送它们的会员和站点管理员读取。"
+
+#: src/Privacy.php:58
+msgid ""
+"Nothing is sent to another server unless the site owner has configured "
+"social sign-in or a captcha. Those features send the sign-in request, or the"
+" spam-check answer, to the provider named in the settings, and that "
+"provider’s own privacy policy applies."
+msgstr ""
+"除非网站所有者配置了社交登录或验证码，否则不会向其他服务器发送任何内容。这些功能会将登录请求或垃圾信息检查答案发送到设置中命名的提供商，并且适用该提供商自己的隐私政策。"
+
+#: src/Privacy.php:59
+msgid ""
+"A member may change or hide these details from their account area at any "
+"time, and may ask the site to erase them with the WordPress personal-data "
+"tools, which delete the profile details, the bookmarks and the verification "
+"request while keeping the account itself."
+msgstr ""
+"会员可以随时在其账户区域更改或隐藏这些详细信息，并可以使用 WordPress "
+"个人数据工具要求站点擦除这些信息，这会删除个人资料详细信息、书签和验证请求，同时保留账户本身。"
+
+#: src/Privacy.php:220
+msgid "Account status"
+msgstr "账户状态"
+
+#: src/Privacy.php:221
+msgid "Member role"
+msgstr "会员角色"
+
+#: src/Privacy.php:222
+msgid "Registration date"
+msgstr "注册日期"
+
+#: src/Privacy.php:225
+msgid "Cover photo position"
+msgstr "封面照片位置"
+
+#: src/Privacy.php:226
+msgid "Social links"
+msgstr "社交链接"
+
+#: src/Privacy.php:227
+msgid "Photo from a social provider"
+msgstr "来自社交提供商的照片"
+
+#: src/Privacy.php:228
+msgid "Privacy choices"
+msgstr "隐私选择"
+
+#: src/Privacy.php:229
+msgid "Profile hidden from lower levels"
+msgstr "对较低等级隐藏个人资料"
+
+#: src/Privacy.php:230
+msgid "Chosen display name"
+msgstr "所选显示名称"
+
+#: src/Privacy.php:231
+msgid "Saved bookmarks"
+msgstr "保存的书签"
+
+#: src/Privacy.php:232
+msgid "Points"
+msgstr "积分"
+
+#: src/Privacy.php:233
+msgid "Trophies"
+msgstr "奖杯"
+
+#: src/Privacy.php:234
+msgid "Verification request"
+msgstr "验证请求"
+
+#: src/Privacy.php:235
+msgid "Verification state"
+msgstr "验证状态"
+
+#: src/Privacy.php:236
+msgid "Verification documents"
+msgstr "验证文档"
+
+#: src/Privacy.php:237 src/Verification.php:69
+#: templates/account/account.php:74
+msgid "Verified"
+msgstr "已认证"
+
+#: src/Privacy.php:238
+msgid "Verification date"
+msgstr "验证日期"
+
+#: src/Privacy.php:239
+msgid "Last seen"
+msgstr "最后在线"
+
+#: src/Privacy.php:247
+msgid "Email notifications"
+msgstr "电子邮件通知"
+
+#: src/Profile.php:151
+msgid "This profile is private."
+msgstr "此个人资料是私密的。"
+
+#: src/Profile.php:152
+msgid ""
+"Your profile change is with the site owner. Your details stay as they are "
+"until it is approved."
+msgstr "您的个人资料更改已提交给站点所有者。在获得批准之前，您的详细信息将保持不变。"
+
+#: src/Profile.php:401
+msgid "The profile change is live and the member has been told."
+msgstr "个人资料更改已生效，且已通知该会员。"
+
+#: src/Profile.php:432
+msgid "The profile change was declined and the profile was kept."
+msgstr "个人资料更改已被拒绝，并保留了原个人资料。"
+
+#: src/Profile.php:581
+msgid ""
+"Public profiles are turned off on this site. Every member is reached through"
+" their account page."
+msgstr "此站点已关闭公开个人资料。每位成员都通过其账户页访问。"
+
+#: src/Profile.php:595
+msgid "This member could not be found."
+msgstr "找不到该会员。"
+
+#: src/Rating.php:300
+msgid "Ratings are not available on this site."
+msgstr "此站点不提供评分功能。"
+
+#: src/Requests.php:48
+msgid "Post deletion requests"
+msgstr "文章删除请求"
+
+#: src/Requests.php:54
+msgid "Post edit requests"
+msgstr "文章编辑请求"
+
+#: src/Requests.php:60
+msgid "Submissions awaiting review"
+msgstr "等待审核的投稿"
+
+#: src/Roles.php:67
+msgid "Pending Member"
+msgstr "待审核会员"
+
+#: src/Shortcodes.php:143
+msgid "You are not allowed to edit this post."
+msgstr "您没有权限编辑此文章。"
+
+#: src/Shortcodes.php:153
+msgid "Edit submission"
+msgstr "编辑投稿"
+
+#: src/Shortcodes.php:311
+msgid "No recipe form is available yet. Create one under UserCraft → Forms."
+msgstr "尚无可用的食谱表单。请在“UserCraft → 表单”下创建一个。"
+
+#: src/Shortcodes.php:325
+msgid "You are not allowed to edit this recipe."
+msgstr "您无权编辑此食谱。"
+
+#: src/Shortcodes.php:335
+msgid "Edit recipe"
+msgstr "编辑食谱"
+
+#: src/Shortcodes.php:355 templates/account/account.php:89
+msgid "Sign out"
+msgstr "登出"
+
+#: src/Submission.php:253
+msgid ""
+"Front-end submissions are not installed on this site. The site owner can add"
+" them from the Add-ons screen."
+msgstr "此站点未安装前端投稿功能。站点所有者可以从“扩展”屏幕添加它们。"
+
+#: src/Themes.php:42
+msgid "Default (the plugin’s own colors)"
+msgstr "默认（插件自带的颜色）"
+
+#: src/Themes.php:46
+msgid "Light — clean white and blue"
+msgstr "浅色 — 简约白与蓝"
+
+#: src/Themes.php:60
+msgid "Ocean — teal and deep blue"
+msgstr "海洋 — 青色与深蓝"
+
+#: src/Themes.php:74
+msgid "Sunset — warm orange and red"
+msgstr "日落 — 暖橙与红"
+
+#: src/Themes.php:88
+msgid "Forest — natural green"
+msgstr "森林 — 自然绿"
+
+#: src/Themes.php:102
+msgid "Rose — soft pink"
+msgstr "玫瑰 —柔和粉"
+
+#: src/Themes.php:116
+msgid "Nord — calm slate blue"
+msgstr "北欧 — 沉稳蓝灰"
+
+#: src/Themes.php:130
+msgid "Mono — minimal black and white"
+msgstr "单色 — 极简黑白"
+
+#: src/Themes.php:144
+msgid "Midnight — dark surfaces"
+msgstr "午夜 — 深色表面"
+
+#: src/Themes.php:177
+msgid "Color source"
+msgstr "颜色来源"
+
+#: src/Themes.php:180
+msgid "UserCraft palette (pick a preset or single colors below)"
+msgstr "UserCraft 调色板（在下方选择预设或单一颜色）"
+
+#: src/Themes.php:181
+msgid "Inherit from the active theme"
+msgstr "继承活动主题"
+
+#: src/Themes.php:183
+msgid ""
+"Inheriting takes the main, box and text colors from your theme palette "
+"instead of the preset. A single color set below still overrides the theme. "
+"Dark mode is UserCraft’s own either way."
+msgstr ""
+"继承将从您的主题调色板中获取主要、框体和文本颜色，而不是使用预设。在下方设置的单一颜色仍会覆盖主题。无论如何，深色模式始终是 UserCraft "
+"自己的模式。"
+
+#: src/Themes.php:186
+msgid "Primary color"
+msgstr "主色"
+
+#: src/Themes.php:188
+msgid "buttons, links, active tabs, badges and the cover gradient"
+msgstr "按钮、链接、活动标签页、徽章和封面渐变"
+
+#: src/Themes.php:191
+msgid "Accent color"
+msgstr "强调色"
+
+#: src/Themes.php:193
+msgid "the second color of the cover gradient and highlighted details"
+msgstr "封面渐变的第二种颜色以及高亮细节"
+
+#: src/Themes.php:196
+msgid "Text color"
+msgstr "文本颜色"
+
+#: src/Themes.php:198
+msgid "headings, body text, form labels and member cards"
+msgstr "标题、正文、表单标签和会员卡片"
+
+#: src/Themes.php:201
+msgid "Surface / box background"
+msgstr "表面 / 框体背景"
+
+#: src/Themes.php:203
+msgid "cards, panels, forms and input boxes"
+msgstr "卡片、面板、表单和输入框"
+
+#: src/Themes.php:206
+msgid "Soft background (panels, notices)"
+msgstr "柔和背景（面板、通知）"
+
+#: src/Themes.php:208
+msgid ""
+"the panel behind the tabs, notices, repeater rows and the account sidebar"
+msgstr "标签页、通知、重复器行和账户侧边栏背后的面板"
+
+#: src/Themes.php:211
+msgid "Border color"
+msgstr "边框颜色"
+
+#: src/Themes.php:213
+msgid "card edges, separators, input outlines and the tab strip"
+msgstr "卡片边缘、分隔线、输入框轮廓和标签栏"
+
+#: src/Themes.php:219
+msgid "Always dark"
+msgstr "始终深色"
+
+#: src/Themes.php:220
+msgid "Always light"
+msgstr "始终浅色"
+
+#: src/Themes.php:221
+msgid "Follow the visitor’s device setting"
+msgstr "跟随访问者的设备设置"
+
+#: src/Themes.php:222
+msgid "Follow the site theme (default)"
+msgstr "跟随站点主题（默认）"
+
+#: src/Themes.php:224
+msgid ""
+"“Follow the site theme” takes the answer from your theme’s own light/dark "
+"switch and falls back to light when it has none. “Follow the visitor’s "
+"device setting” asks the browser. The two “always” choices override both, "
+"for every visitor."
+msgstr ""
+"“跟随站点主题”取自主题自身的浅色/深色开关，主题没有该开关时使用浅色。“跟随访问者的设备设置”则询问浏览器。两个“始终”选项会覆盖这两者，对所有访问者生效。"
+
+#: src/Themes.php:225
+msgid "every UserCraft screen and profile card, on any theme"
+msgstr "任何主题下的每个 UserCraft 屏幕和个人资料卡片"
+
+#: src/Themes.php:228
+msgid "Dark mode: primary color"
+msgstr "深色模式：主色"
+
+#: src/Themes.php:230
+msgid "buttons, links and active tabs while dark mode shows"
+msgstr "深色模式显示时的按钮、链接和活动标签页"
+
+#: src/Themes.php:233
+msgid "Dark mode: accent color"
+msgstr "深色模式：强调色"
+
+#: src/Themes.php:235
+msgid "the cover gradient while dark mode shows"
+msgstr "深色模式显示时的封面渐变"
+
+#: src/Themes.php:238
+msgid "Dark mode: text color"
+msgstr "深色模式：文本颜色"
+
+#: src/Themes.php:240
+msgid "headings and body text while dark mode shows"
+msgstr "深色模式显示时的标题和正文"
+
+#: src/Themes.php:243
+msgid "Dark mode: background"
+msgstr "深色模式：背景"
+
+#: src/Themes.php:245
+msgid "Leave a color empty to keep the derived dark value."
+msgstr "将颜色留空以保持衍生的深色值。"
+
+#: src/Themes.php:246
+msgid "cards, panels, forms and input boxes while dark mode shows"
+msgstr "深色模式显示时的卡片、面板、表单和输入框"
+
+#: src/Themes.php:249
+msgid "Dark mode: soft background"
+msgstr "深色模式：柔和背景"
+
+#: src/Themes.php:251
+msgid "panels, notices and repeater rows while dark mode shows"
+msgstr "深色模式显示时的面板、通知和重复器行"
+
+#: src/Themes.php:254
+msgid "Dark mode: border color"
+msgstr "深色模式：边框颜色"
+
+#: src/Themes.php:256
+msgid "card edges, separators and input outlines while dark mode shows"
+msgstr "深色模式显示时的卡片边缘、分隔线和输入框轮廓"
+
+#: src/Themes.php:259
+msgid "Corner radius"
+msgstr "圆角半径"
+
+#: src/Themes.php:261
+msgid "Any CSS length, for example 12px or 1rem."
+msgstr "任何 CSS 长度，例如 12px 或 1rem。"
+
+#: src/Themes.php:262
+msgid "cards, buttons, inputs and panels"
+msgstr "卡片、按钮、输入框和面板"
+
+#: src/Themes.php:265
+msgid "Font family"
+msgstr "字体族"
+
+#: src/Themes.php:267
+msgid ""
+"Used inside UserCraft pages only. Leave empty to inherit your theme font."
+msgstr "仅在 UserCraft 页面内部使用。留空以继承您的主题字体。"
+
+#: src/Themes.php:270
+msgid "Profile card style"
+msgstr "个人资料卡片样式"
+
+#: src/Themes.php:273
+msgid "Default (rounded cards)"
+msgstr "默认（圆角卡片）"
+
+#: src/Themes.php:274
+msgid "Flat (no shadows)"
+msgstr "扁平（无阴影）"
+
+#: src/Themes.php:275
+msgid "Bordered (strong outlines)"
+msgstr "带边框（强轮廓）"
+
+#: src/Themes.php:276
+msgid "Compact (tighter spacing)"
+msgstr "紧凑（更紧凑的间距）"
+
+#: src/Themes.php:280
+msgid "Custom CSS"
+msgstr "自定义 CSS"
+
+#: src/Themes.php:282
+msgid ""
+"Loaded after UserCraft’s own stylesheet, on UserCraft pages only. Anything "
+"that could run code or load a remote stylesheet (@import, expression(), "
+"javascript:) is removed before the CSS is saved."
+msgstr ""
+"在 UserCraft 的样式表之后加载，仅限 UserCraft 页面。在保存 CSS "
+"之前，任何可能运行代码或加载远程样式表的内容（@import、expression()、javascript:）都将被移除。"
+
+#: src/Transfer.php:242
+#, php-format
+msgid ""
+"The file was read. Nothing has been changed yet: check the summary below and"
+" press “Import these settings”. It comes from %s."
+msgstr "文件已读取。尚未更改任何内容：请查看下方的摘要并点击“导入这些设置”。它来自 %s。"
+
+#: src/Transfer.php:243
+msgid "another site"
+msgstr "其他站点"
+
+#: src/Transfer.php:258
+msgid ""
+"No file was uploaded, or the upload did not finish. Please choose the file "
+"again."
+msgstr "未上传文件，或者上传未完成。请重新选择文件。"
+
+#: src/Transfer.php:265
+msgid "That upload could not be read. Please choose the file again."
+msgstr "无法读取该上传文件。请重新选择文件。"
+
+#: src/Transfer.php:269 src/Transfer.php:275
+msgid "That file is far too large to be a settings file."
+msgstr "该文件太大，不可能是设置文件。"
+
+#: src/Transfer.php:281
+msgid "That file is not JSON, so it is not a UserCraft settings file."
+msgstr "该文件不是 JSON，因此不是 UserCraft 设置文件。"
+
+#: src/Transfer.php:295
+msgid "That file was not written by UserCraft."
+msgstr "该文件不是由 UserCraft 编写的。"
+
+#: src/Transfer.php:303
+#, php-format
+msgid ""
+"That file was written in a different format (%d is the one this version "
+"reads)."
+msgstr "该文件采用不同的格式编写（当前版本读取的格式版本为 %d）。"
+
+#: src/Transfer.php:314
+msgid "That file holds no settings to import."
+msgstr "该文件中没有要导入的设置。"
+
+#: src/Transfer.php:362
+msgid "That import expired before it was confirmed. Upload the file again."
+msgstr "该导入在确认之前已过期。请重新上传文件。"
+
+#: src/Transfer.php:384
+#, php-format
+msgid "%1$s settings, %2$s role rules and %3$s page choices were imported."
+msgstr "已导入 %1$s 项设置、%2$s 条角色规则和 %3$s 项页面选择。"
+
+#: src/Uploader.php:398
+msgid "MB"
+msgstr "MB"
+
+#: src/Uploader.php:399
+msgid "KB"
+msgstr "KB"
+
+#: src/Uploader.php:406
+#, php-format
+msgid "Up to %1$s in %2$s."
+msgstr "最大 %1$s，格式为 %2$s。"
+
+#: src/Uploader.php:423
+msgid "No file was uploaded."
+msgstr "未上传文件。"
+
+#: src/Uploader.php:446
+msgid "The file could not be uploaded. Please try again."
+msgstr "无法上传文件。请重试。"
+
+#: src/Uploader.php:453
+#, php-format
+msgid "The uploaded file is too large. The limit is %s KB."
+msgstr "上传的文件太大。限制为 %s KB。"
+
+#: src/User.php:26
+msgid "Approved"
+msgstr "已批准"
+
+#: src/User.php:27 templates/submission/my-posts.php:18
+msgid "Pending review"
+msgstr "等待审核"
+
+#: src/User.php:28
+msgid "Awaiting email confirmation"
+msgstr "等待电子邮件确认"
+
+#: src/User.php:29 src/Verification.php:70
+msgid "Rejected"
+msgstr "已拒绝"
+
+#: src/User.php:30
+msgid "Deactivated"
+msgstr "已停用"
+
+#: src/User.php:389
+msgid "Member profile"
+msgstr "会员资料"
+
+#: src/Verification.php:67
+msgid "Not requested"
+msgstr "未请求"
+
+#: src/Verification.php:68
+msgid "Under review"
+msgstr "审核中"
+
+#: src/Verification.php:152 src/Verification.php:161
+msgid "Verification is not available on this site."
+msgstr "此站点不提供验证功能。"
+
+#: templates/account/account.php:33 templates/profile/profile.php:136
+msgid "Add a cover"
+msgstr "添加封面"
+
+#: templates/account/account.php:39 templates/profile/profile.php:144
+msgid "Drag the photo to choose the part that shows."
+msgstr "拖动照片以选择显示的部分。"
+
+#: templates/account/account.php:40 templates/profile/profile.php:145
+msgid "Move the photo inside the cover"
+msgstr "在封面内移动照片"
+
+#: templates/account/account.php:42 templates/profile/profile.php:147
+msgid "Reposition"
+msgstr "重新定位"
+
+#: templates/account/account.php:51 templates/account/account.php:52
+#: templates/profile/profile.php:156 templates/profile/profile.php:157
+msgid "Change photo"
+msgstr "更改照片"
+
+#: templates/account/account.php:76
+msgid "Verification under review"
+msgstr "验证审核中"
+
+#: templates/account/account.php:78
+msgid "Get verified"
+msgstr "获取验证"
+
+#: templates/account/account.php:97
+msgid "Account sections"
+msgstr "账户区块"
+
+#: templates/account/login-required.php:19
+msgid "Please sign in to access your account."
+msgstr "请登录以访问您的账户。"
+
+#: templates/account/login-required.php:25 templates/parts/form.php:46
+#: templates/parts/form.php:103
+msgid "Create an account"
+msgstr "创建账户"
+
+#: templates/account/tab-bookmarks.php:17
+#: templates/profile/tab-bookmarks.php:29
+msgid "Posts and recipes you saved for later."
+msgstr "您稍后保存的文章和食谱。"
+
+#: templates/account/tab-bookmarks.php:20
+#: templates/profile/tab-bookmarks.php:40
+msgid "You have not bookmarked anything yet."
+msgstr "您还没有添加任何书签。"
+
+#: templates/account/tab-delete.php:21
+msgid ""
+"This permanently removes your account and personal data. This action cannot "
+"be undone."
+msgstr "这将会永久删除您的账户和个人数据。此操作无法撤销。"
+
+#: templates/account/tab-delete.php:36
+msgid "Delete your account permanently?"
+msgstr "要永久删除您的账户吗？"
+
+#: templates/account/tab-delete.php:43 templates/account/tab-password.php:41
+msgid "Current password"
+msgstr "当前密码"
+
+#: templates/account/tab-delete.php:54
+#, php-format
+msgid "Type %s to confirm"
+msgstr "请输入 %s 以确认"
+
+#: templates/account/tab-delete.php:65
+msgid "Delete my account"
+msgstr "删除我的账户"
+
+#: templates/account/tab-notifications.php:23
+msgid "Choose which emails you would like to receive."
+msgstr "选择您希望接收的电子邮件。"
+
+#: templates/account/tab-notifications.php:44
+msgid "Save preferences"
+msgstr "保存首选项"
+
+#: templates/account/tab-password.php:19
+msgid "Change password"
+msgstr "修改密码"
+
+#: templates/account/tab-password.php:48 templates/auth/password.php:50
+msgid "New password"
+msgstr "新密码"
+
+#: templates/account/tab-password.php:56 templates/auth/password.php:61
+msgid "Confirm new password"
+msgstr "确认新密码"
+
+#: templates/account/tab-password.php:63
+msgid "Update password"
+msgstr "更新密码"
+
+#: templates/account/tab-privacy.php:36
+msgid "Show my website on my profile"
+msgstr "在我的个人资料上显示我的网站"
+
+#: templates/account/tab-privacy.php:37
+msgid "Show my location (city and country) on my profile"
+msgstr "在我的个人资料上显示我的位置（城市和国家）"
+
+#: templates/account/tab-privacy.php:38
+msgid "Show my phone number on my profile"
+msgstr "在我的个人资料上显示我的电话号码"
+
+#: templates/account/tab-privacy.php:46
+#, php-format
+msgid "Show my %s on my profile"
+msgstr "在我的个人资料上显示我的 %s"
+
+#: templates/account/tab-privacy.php:69
+msgid ""
+"Members of a lower level cannot open your profile. Members at your level or "
+"above always can, and the site owner and editors always see every profile."
+msgstr "较低等级的会员无法打开您的个人资料。您所在等级或更高等级的会员始终可以打开，网站所有者和编辑始终可以查看所有个人资料。"
+
+#: templates/account/tab-privacy.php:90
+msgid ""
+"Other members can then open a “Bookmarks” tab on your profile. Your saved "
+"posts are never shown while this is off; you still find them under Account →"
+" Bookmarks."
+msgstr "其他会员随后可以在您的个人资料上打开“书签”选项卡。当此功能关闭时，您保存的文章绝不会显示；您仍然可以在“账户” → “书签”下找到它们。"
+
+#: templates/account/tab-privacy.php:102
+msgid ""
+"Only signed-in members can see online status. If you switch this off, nobody"
+" — including you — sees your status anywhere."
+msgstr "只有登录会员才能看到在线状态。如果您关闭此功能，任何人（包括您自己）都无法在任何地方看到您的状态。"
+
+#: templates/account/tab-privacy.php:109
+msgid "Details on my profile"
+msgstr "我个人资料上的详细信息"
+
+#: templates/account/tab-privacy.php:117
+msgid ""
+"The site owner decides which of these a profile may show. Switch one off and"
+" it disappears from your profile for everyone."
+msgstr "网站所有者决定个人资料可以显示其中哪些内容。关闭其中一项，它就会对所有人从您的个人资料中消失。"
+
+#: templates/account/tab-privacy.php:123
+msgid "Save privacy settings"
+msgstr "保存隐私设置"
+
+#: templates/account/tab-verification.php:45
+msgid "Thanks! Your verification request is under review."
+msgstr "谢谢！您的验证请求正在审核中。"
+
+#: templates/account/tab-verification.php:52
+msgid ""
+"The blue check shows other members that your profile belongs to a real, "
+"confirmed person or organisation."
+msgstr "蓝色勾选图标向其他会员表明您的个人资料属于真实、已确认的个人或组织。"
+
+#: templates/account/tab-verification.php:58
+msgid "Your account is verified."
+msgstr "您的账户已通过验证。"
+
+#: templates/account/tab-verification.php:67
+msgid "Documents you submitted:"
+msgstr "您提交的文档："
+
+#: templates/account/tab-verification.php:81
+msgid ""
+"An administrator will review your request shortly. You will not need to do "
+"anything else."
+msgstr "管理员将很快审核您的请求。您无需进行其他操作。"
+
+#: templates/account/tab-verification.php:94
+msgid "How can we verify you?"
+msgstr "我们如何验证您的身份？"
+
+#: templates/account/tab-verification.php:96
+msgid "A short sentence, or a link to a page that proves your identity."
+msgstr "一小句话，或指向可证明您身份的页面的链接。"
+
+#: templates/account/tab-verification.php:97
+msgid "This is only shown to the site administrators."
+msgstr "这仅向网站管理员显示。"
+
+#: templates/account/tab-verification.php:102
+msgid "Supporting documents"
+msgstr "支持文档"
+
+#: templates/account/tab-verification.php:105
+msgid ""
+"Optional. An ID, a business licence or any document that proves who you are."
+msgstr "可选。身份证件、营业执照或任何可证明您身份的文档。"
+
+#: templates/account/tab-verification.php:112
+msgid ""
+"I confirm that I meet the criteria above and that the information I sent is "
+"accurate."
+msgstr "我确认我符合上述标准，并且我发送的信息准确无误。"
+
+#: templates/account/tab-verification.php:117
+msgid "Send verification request"
+msgstr "发送验证请求"
+
+#: templates/auth/password.php:26
+msgid "Choose a new password"
+msgstr "选择新密码"
+
+#: templates/auth/password.php:71
+msgid "Save new password"
+msgstr "保存新密码"
+
+#: templates/directory/card-grid.php:31 templates/directory/card-list.php:34
+msgid "Rating"
+msgstr "评分"
+
+#: templates/directory/directory.php:34
+#, php-format
+msgid "%s member found"
+msgid_plural "%s members found"
+msgstr[0] "已找到 %s 位会员"
+
+#: templates/directory/search-form.php:22
+msgid "Search members"
+msgstr "搜索会员"
+
+#: templates/directory/search-form.php:23
+msgid "Search by name, username or email…"
+msgstr "按姓名、用户名或电子邮件搜索…"
+
+#: templates/directory/search-form.php:30
+msgid "All roles"
+msgstr "所有角色"
+
+#: templates/directory/search-form.php:50
+msgid "Search"
+msgstr "搜索"
+
+#: templates/directory/search-form.php:52
+msgid "Reset"
+msgstr "重置"
+
+#: templates/directory/sort.php:37
+msgid "Sort by"
+msgstr "排序方式"
+
+#: templates/directory/sort.php:43
+msgid "Apply"
+msgstr "应用"
+
+#: templates/parts/bookmark-button.php:24
+msgid "Bookmarked"
+msgstr "已书签"
+
+#: templates/parts/bookmark-button.php:25
+#: templates/parts/bookmark-button.php:39
+msgid "Bookmark"
+msgstr "书签"
+
+#: templates/parts/form.php:24
+msgid "You are already signed in."
+msgstr "您已登录。"
+
+#: templates/parts/form.php:25
+msgid "Please sign in to continue."
+msgstr "请登录以继续。"
+
+#: templates/parts/form.php:33
+msgid "Go to your account"
+msgstr "转到您的账户"
+
+#: templates/parts/form.php:107 templates/parts/form.php:116
+msgid "Forgot your password?"
+msgstr "忘记密码？"
+
+#: templates/parts/form.php:112
+msgid "Already a member? Sign in"
+msgstr "已经是会员？登录"
+
+#: templates/parts/form.php:121
+msgid "Back to sign in"
+msgstr "返回登录"
+
+#: templates/parts/pagination.php:34 templates/parts/pagination.php:48
+msgid "Previous"
+msgstr "上一页"
+
+#: templates/parts/pagination.php:35 templates/parts/pagination.php:49
+msgid "Next"
+msgstr "下一页"
+
+#: templates/parts/pagination.php:58
+msgid "Pagination"
+msgstr "分页"
+
+#: templates/parts/social-buttons.php:42
+msgid "Or continue with"
+msgstr "或通过以下方式继续"
+
+#: templates/profile/about-add.php:33
+msgid "Add an introduction"
+msgstr "添加简介"
+
+#: templates/profile/about-add.php:46
+msgid "Tell other members a little about yourself…"
+msgstr "向其他会员简单介绍一下自己…"
+
+#: templates/profile/about-add.php:51
+msgid "Save"
+msgstr "保存"
+
+#: templates/profile/about-add.php:54
+msgid "Edit the full profile"
+msgstr "编辑完整的个人资料"
+
+#: templates/profile/profile.php:225 templates/profile/tab-about.php:60
+msgid "Edit profile"
+msgstr "编辑个人资料"
+
+#: templates/profile/profile.php:247
+msgid "Profile sections"
+msgstr "个人资料部分"
+
+#: templates/profile/tab-about.php:65 templates/profile/tab-about.php:68
+msgid "Nothing has been shared yet."
+msgstr "尚未分享任何内容。"
+
+#: templates/profile/tab-bookmarks.php:30
+msgid "Posts and recipes this member saved for later."
+msgstr "该会员稍后保存的文章和食谱。"
+
+#: templates/profile/tab-bookmarks.php:41
+msgid "No bookmarks to show yet."
+msgstr "暂无可显示的书签。"
+
+#: templates/profile/tab-bookmarks.php:72
+msgid "Manage your bookmarks"
+msgstr "管理您的书签"
+
+#: templates/profile/tab-comments.php:17
+msgid "No comments yet."
+msgstr "暂无评论。"
+
+#: templates/profile/tab-comments.php:28
+#, php-format
+msgid "on %s"
+msgstr "于 %s"
+
+#: templates/profile/tab-posts.php:19
+msgid "No posts yet."
+msgstr "暂无文章。"
+
+#: templates/submission/form.php:21
+#, php-format
+msgid "You are editing “%s”."
+msgstr "您正在编辑“%s”。"
+
+#: templates/submission/form.php:25
+msgid "Back to my posts"
+msgstr "返回我的文章"
+
+#: templates/submission/my-posts.php:17
+msgid "Published"
+msgstr "已发布"
+
+#: templates/submission/my-posts.php:19
+msgid "Draft"
+msgstr "草稿"
+
+#: templates/submission/my-posts.php:20
+msgid "Scheduled"
+msgstr "已定时"
+
+#: templates/submission/my-posts.php:21
+msgid "Private"
+msgstr "私密"
+
+#: templates/submission/my-posts.php:28
+msgid "New submission"
+msgstr "新投稿"
+
+#: templates/submission/my-posts.php:35
+msgid "You have not submitted anything yet."
+msgstr "您尚未提交任何内容。"
+
+#: templates/submission/my-posts.php:62
+msgid "Edit waiting for the site owner."
+msgstr "编辑内容正等待网站所有者处理。"
+
+#: templates/submission/my-posts.php:68
+msgid "Edit"
+msgstr "编辑"
+
+#: templates/submission/my-posts.php:74
+msgid "Deletion requested — waiting for the site owner."
+msgstr "已请求删除 — 正等待网站所有者处理。"
+
+#: templates/submission/my-posts.php:77
+msgid "Ask the site owner to delete this post?"
+msgstr "请求网站所有者删除此文章？"
+
+#: templates/submission/my-posts.php:77
+msgid "Delete this post?"
+msgstr "删除此文章？"
+
+#: templates/submission/my-posts.php:78
+msgid "Request deletion"
+msgstr "请求删除"
+
+#: templates/submission/my-posts.php:78
+msgid "Delete"
+msgstr "删除"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:327
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1669
+msgid ""
+"There is no licence key for this add-on, so it will not receive updates."
+msgstr "此附加组件没有许可证密钥，因此不会收到更新。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:335
+msgid "The store could not be reached, so there are no updates for now."
+msgstr "无法连接商店，因此暂时没有更新。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:352
+#: usercraft-addons/licence/lib/uc-premium-licence.php:395
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1583
+msgid "Licence confirmed."
+msgstr "许可证已确认。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:352
+#: usercraft-addons/licence/lib/uc-premium-licence.php:395
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1583
+msgid "This licence is not valid for this site."
+msgstr "此许可证对本站无效。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:367
+#: usercraft-addons/licence/lib/uc-premium-licence.php:384
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1545
+msgid "The store could not be reached."
+msgstr "无法连接商店。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1135
+msgid "Licence keys"
+msgstr "许可证密钥"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1137
+msgid "The key was saved."
+msgstr "密钥已保存。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1140
+msgid "Your key"
+msgstr "你的密钥"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1142
+msgid "This key is set in wp-config.php, so it is changed there."
+msgstr "该密钥在 wp-config.php 中设置，因此请在那里修改。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1149
+msgid "Paste a key from your receipt"
+msgstr "粘贴收据中的密钥"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1153
+msgid "Save key"
+msgstr "保存密钥"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1156
+msgid ""
+"A pack key licenses every add-on the pack contains — the ones installed now "
+"and the ones you install later. A key for a single add-on licenses only that"
+" add-on, and the box keeps one key per add-on you bought separately."
+msgstr ""
+"套餐密钥为套餐内的每个附加组件授予许可 — "
+"包括当前已安装的和以后安装的。单个附加组件的密钥只授权该组件，此输入框会为每个单独购买的附加组件各保留一个密钥。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1161
+msgid "Keys saved on this site"
+msgstr "本网站已保存的密钥"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1171
+#, php-format
+msgid "covers %s"
+msgstr "覆盖 %s"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1175
+msgid "the store has not said what it covers yet"
+msgstr "商店尚未说明覆盖范围"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1196
+#, php-format
+msgid ""
+"Covered by this key, not installed on this site: %s. Install them from your "
+"pack — each one picks the key up by itself, there is no second key to paste."
+msgstr "此密钥覆盖但本网站未安装: %s。请从套餐中安装 — 每个组件会自动取得密钥，无需再次粘贴密钥。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1207
+#, php-format
+msgid ""
+"Covered by this key, installed but not active: %s. Switching them on is all "
+"that is left — the key is already here."
+msgstr "此密钥覆盖但未启用: %s。只差启用 — 密钥已在此处。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1241
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1323
+msgid "That add-on is not sold here."
+msgstr "此扩展不在此处销售。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1445
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1663
+msgid "This add-on did not register for licence checks."
+msgstr "此附加组件未注册许可证检查。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1457
+msgid "No licence server address is configured on this site."
+msgstr "本站未配置许可证服务器地址。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1461
+msgid ""
+"This copy was built without a store key, so it cannot check a licence. "
+"Install a build from your receipt."
+msgstr "此副本在构建时未包含商店密钥，因此无法检查许可证。请安装收据中提供的版本。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1522
+msgid "The licence server is busy."
+msgstr "许可证服务器繁忙。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1531
+msgid "The licence server sent no answer that could be read."
+msgstr "许可证服务器没有返回可读取的回应。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1552
+msgid "The answer from the licence server could not be verified."
+msgstr "无法验证许可证服务器的回应。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1558
+msgid "The answer from the licence server could not be read."
+msgstr "无法读取许可证服务器的回应。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1569
+msgid "The answer is about a different product."
+msgstr "该回应涉及其他产品。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1574
+msgid "The answer from the licence server is stale."
+msgstr "许可证服务器的回应已过期。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1688
+msgid ""
+"The store could not be reached; this site keeps the licence it last "
+"confirmed."
+msgstr "无法连接商店；本站继续使用上次确认的许可证。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1691
+msgid ""
+"The store could not be reached, so there are no updates for now. The add-on "
+"keeps working."
+msgstr "无法连接商店，因此暂时没有更新。附加组件仍可正常使用。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2119
+msgid "No release notes were given for this version."
+msgstr "此版本没有提供发布说明。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2306
+#, php-format
+msgid "in %d days"
+msgstr "%d 天后"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2307
+msgid "today"
+msgstr "今天"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2322
+msgid "The add-on keeps working. To receive updates, purchase a new licence."
+msgstr "附加组件仍可正常使用。如需接收更新，请购买新的许可证。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2327
+msgid "Renew or buy a licence"
+msgstr "续订或购买许可证"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2337
+#, php-format
+msgid "%1$s — the licence expires %2$s, on %3$s."
+msgstr "%1$s — 许可证将于 %2$s（%3$s）到期。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2344
+msgid "Renew now"
+msgstr "立即续订"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2352
+msgid "A licence on this site is about to expire."
+msgstr "此网站上的许可证即将到期。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2354
+msgid ""
+"After that date these add-ons stop receiving new versions. They keep "
+"working, and every version released while the licence was valid stays "
+"downloadable. To keep receiving updates, purchase a new licence."
+msgstr "在该日期之后，这些扩展将停止接收新版本。它们将继续工作，并且在许可证有效期间发布的每个版本均保持可下载状态。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2361
+msgid "These add-ons will not receive updates:"
+msgstr "以下附加组件不会收到更新："
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2364
+msgid "Open the add-ons screen"
+msgstr "打开附加组件页面"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2375
+msgid ""
+"No licence key is saved on this site, so the add-ons you bought receive no "
+"updates."
+msgstr "本网站未保存许可证密钥，因此你购买的附加组件不会收到更新。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2377
+msgid "Enter your key above"
+msgstr "在上方输入你的密钥"
+
+#: addons/usercraft-verification/class-verification-service.php:726
+msgid ""
+"A member asked to be verified.\n"
+"\n"
+"Name: %1$s\n"
+"Profile: %2$s\n"
+"Review: %3$s"
+msgstr ""
+"有会员申请身份认证。\n"
+"\n"
+"姓名：%1$s\n"
+"个人资料：%2$s\n"
+"审核：%3$s"
+
+#: addons/usercraft-presence/class-presence-addon.php:120
+msgid ""
+"A member counts as online while their last activity is newer than the window"
+" below. The status is only ever shown to signed-in members."
+msgstr "只要会员的最后活动时间早于下方的时间窗口，就被视为在线。此状态仅向已登录的会员显示。"
+
+#: addons/usercraft-submission/class-submission-addon.php:169
+msgid "A member’s delete request waits for me to approve it"
+msgstr "会员的删除请求需要等待我的批准"
+
+#: addons/usercraft-submission/class-submission-addon.php:159
+msgid "A member’s edit of a published post waits for me to review it"
+msgstr "会员对已发布文章的修改需要等待我的审核"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:125
+msgid ""
+"A provider with no credentials is not offered: fill its two boxes under "
+"“Application credentials” and it appears on the forms by itself."
+msgstr "未提供凭据的服务提供商不会被展示：请在“应用程序凭据”下填写其两个参数框，它便会自动出现在表单上。"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:158
+msgid "A provider with no credentials stays hidden on the front end."
+msgstr "未配置凭据的提供商将在前端隐藏。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:139
+msgid ""
+"A trophy is a badge a member earns, in three tiers the way the long-running "
+"badge systems do it: bronze for the first step, silver for steady work, gold"
+" for the long run. Each condition is its own switch, and every threshold is "
+"yours to set."
+msgstr ""
+"奖杯是成员赢得的徽章，分三级，与长期使用的徽章体系一致：铜级奖励第一步，银级奖励持续投入，金级奖励长久坚持。每个条件都有独立开关，每个门槛都由你设定。"
+
+#: addons/usercraft-verification/class-verification-addon.php:152
+msgid "A verified member’s profile change waits for me to approve it"
+msgstr "已认证会员对个人资料的修改需要等待我的批准"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:135
+msgid "Above the content"
+msgstr "内容上方"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:161
+msgid "Account creation"
+msgstr "账号创建"
+
+#: addons/usercraft-presence/class-presence-addon.php:137
+msgid ""
+"After this many minutes without activity the member is shown as “last seen "
+"…”. Values from 1 to 120."
+msgstr "无活动达到此分钟数后，会员将显示为“上次在线于…”。取值范围为 1 到 120。"
+
+#: addons/usercraft-submission/class-submission-addon.php:173
+msgid "Allow file uploads in submission forms"
+msgstr "允许在提交表单中上传文件"
+
+#: addons/usercraft-ratings/class-trophies-service.php:163
+msgid ""
+"Answered somebody else’s post within ten minutes of it being published."
+msgstr "在他人文章发布后的十分钟内进行了回复。"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:128
+msgid "Application credentials"
+msgstr "应用凭据"
+
+#: addons/usercraft-submission/class-submission-service.php:980
+msgid "Approve deletion"
+msgstr "批准删除"
+
+#: addons/usercraft-submission/class-submission-service.php:962
+msgid "Approve edit"
+msgstr "批准修改"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:239
+msgid "Approved comments a member has to leave for each comment trophy."
+msgstr "成员获得每级评论奖杯所需的已通过评论数。"
+
+#: addons/usercraft-verification/class-verification-addon.php:137
+msgid ""
+"Approved members show a blue check next to their name; the account header "
+"links to the request form instead of showing a generic status."
+msgstr "审核通过的会员姓名旁会显示蓝色勾号标记；账号页首会链接到请求表单，而不是显示通用状态。"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:225
+msgid "Ask for the captcha on the post and recipe forms"
+msgstr "在文章和食谱表单上要求进行验证码验证"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:214
+msgid "Ask for the captcha on the sign-in form"
+msgstr "在登录表单上要求进行验证码验证"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:219
+msgid "Ask for the captcha when a reset link is requested"
+msgstr "在请求重置链接时要求进行验证码验证"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:209
+msgid "Ask for the captcha when somebody creates an account"
+msgstr "在有人创建账户时要求进行验证码验证"
+
+#: addons/usercraft-ratings/class-rating-service.php:642
+msgid "Average of their posts"
+msgstr "其文章的平均分"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:185
+msgid "Average on member cards"
+msgstr "成员卡片上的平均分"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:216
+msgid "Award the bronze, silver and gold trophies for approved comments"
+msgstr "为已通过的评论颁发铜、银、金奖杯"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:211
+msgid "Award the bronze, silver and gold trophies for published posts"
+msgstr "为已发布的文章颁发铜、银、金奖杯"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:221
+msgid "Award the quick reply trophy"
+msgstr "颁发快速回复奖杯"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:199
+msgid "Award trophies for posts, comments and quick replies"
+msgstr "为文章、评论和快速回复颁发奖杯"
+
+#: addons/usercraft-ratings/class-trophies-service.php:597
+msgid "Back to plugin settings"
+msgstr "返回插件设置"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:136
+msgid "Below the content"
+msgstr "内容下方"
+
+#: addons/usercraft-verification/class-verification-addon.php:134
+msgid "Blue-check verification"
+msgstr "蓝勾认证"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:159
+msgid "Bookmark ribbon (🏷 / 🔖)"
+msgstr "书签丝带 (🏷 / 🔖)"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:152
+msgid "Button icon"
+msgstr "按钮图标"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:157
+msgid "Button text"
+msgstr "按钮文本"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:124
+msgid "Captcha"
+msgstr "验证码"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:158
+msgid "Captcha service"
+msgstr "验证码服务"
+
+#: addons/usercraft-ratings/class-rating-service.php:714
+msgid "Choose a score from one to five stars."
+msgstr "选择一到五星的分数。"
+
+#: addons/usercraft-captcha/class-captcha-service.php:84
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:214
+msgid "Comment trophies"
+msgstr "评论奖杯"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:237
+msgid "Comments — bronze"
+msgstr "评论 — 铜级"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:246
+msgid "Comments — gold"
+msgstr "评论 — 金级"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:242
+msgid "Comments — silver"
+msgstr "评论 — 银级"
+
+#: addons/usercraft-verification/class-verification-addon.php:140
+msgid "Confirmation"
+msgstr "确认"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:163
+msgid "Create a member account when a provider address is not registered yet"
+msgstr "当提供商地址尚未注册时创建会员账号"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:129
+msgid ""
+"Create an application with the provider and paste its keys here. The "
+"redirect URI it asks for is listed at the bottom of this tab."
+msgstr "在提供商处创建应用并将密钥粘贴在此处。其要求的重定向 URI 列于此选项卡底部。"
+
+#: addons/usercraft-verification/class-verification-addon.php:145
+msgid "Criteria"
+msgstr "标准"
+
+#: addons/usercraft-submission/class-submission-service.php:968
+msgid "Decline edit"
+msgstr "拒绝修改"
+
+#: addons/usercraft-submission/class-submission-addon.php:144
+msgid "Default status of new submissions"
+msgstr "新提交内容的默认状态"
+
+#: addons/usercraft-submission/class-submission-service.php:582
+msgid "Deletion"
+msgstr "删除"
+
+#: addons/usercraft-submission/class-submission-addon.php:167
+msgid "Deletion needs approval"
+msgstr "删除需要审核"
+
+#: addons/usercraft-submission/class-submission-service.php:1008
+msgid "Deletion requested"
+msgstr "已请求删除"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:118
+msgid "Design"
+msgstr "设计"
+
+#: addons/usercraft-ratings/class-trophies-service.php:532
+msgid "Earned on %s."
+msgstr "获得于 %s。"
+
+#: addons/usercraft-submission/class-submission-service.php:1012
+msgid "Edit awaiting review"
+msgstr "修改待审核"
+
+#: addons/usercraft-submission/class-submission-addon.php:157
+msgid "Edited posts need approval"
+msgstr "修改后的文章需要审核"
+
+#: addons/usercraft-submission/class-submission-addon.php:120
+msgid "Editing and deleting"
+msgstr "编辑与删除"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:137
+msgid ""
+"Every kind of form is switched on its own. A form that is not ticked keeps "
+"the built-in honeypot and submit delay under General, and nothing else."
+msgstr "每种类型的表单均可单独开启。未勾选的表单将仅保留“常规”下的内置蜜罐和提交延迟，无其他限制。"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:144
+msgid "Every post and page can override this on its own edit screen."
+msgstr "每篇文章和页面都可以在其自身的编辑页面上覆盖此设置。"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:174
+msgid "Facebook app ID"
+msgstr "Facebook App ID"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:178
+msgid "Facebook app secret"
+msgstr "Facebook App Secret"
+
+#: addons/usercraft-ratings/class-trophies-service.php:153
+msgid "Fifty comments"
+msgstr "五十条评论"
+
+#: addons/usercraft-ratings/class-trophies-service.php:135
+msgid "First comment"
+msgstr "首条评论"
+
+#: addons/usercraft-ratings/class-trophies-service.php:108
+msgid "First post"
+msgstr "首篇文章"
+
+#: addons/usercraft-social-login/class-social-login-service.php:91
+msgid "GitHub"
+msgstr "GitHub"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:182
+msgid "GitHub client ID"
+msgstr "GitHub 客户端 ID"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:186
+msgid "GitHub client secret"
+msgstr "GitHub 客户端密钥"
+
+#: addons/usercraft-social-login/class-social-login-service.php:65
+msgid "Google"
+msgstr "Google"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:166
+msgid "Google client ID"
+msgstr "Google 客户端 ID"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:170
+msgid "Google client secret"
+msgstr "Google 客户端密钥"
+
+#: addons/usercraft-ratings/class-trophies-service.php:586
+msgid "Granted trophies"
+msgstr "已授予的奖杯"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:154
+msgid "Heart (♡ / ♥)"
+msgstr "爱心 (♡ / ♥)"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:124
+msgid "Icon only"
+msgstr "仅图标"
+
+#: addons/usercraft-submission/class-submission-service.php:988
+msgid "Keep the post"
+msgstr "保留文章"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:132
+msgid "Keys"
+msgstr "密钥"
+
+#: addons/usercraft-presence/class-presence-service.php:219
+msgid "Last seen %s ago"
+msgstr "上次在线于 %s 前"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:122
+msgid "Leave a box empty to use the wording the plugin ships with."
+msgstr "留空此框以使用插件默认措辞。"
+
+#: addons/usercraft-ratings/class-trophies-service.php:154
+msgid "Left fifty approved comments."
+msgstr "留下了五十条已通过的评论。"
+
+#: addons/usercraft-ratings/class-trophies-service.php:145
+msgid "Left ten approved comments."
+msgstr "留下了十条已通过的评论。"
+
+#: addons/usercraft-ratings/class-trophies-service.php:136
+msgid "Left their first approved comment."
+msgstr "留下了第一条已通过的评论。"
+
+#: addons/usercraft-social-links/class-social-links-addon.php:128
+msgid "Let members add their social network links to the profile form"
+msgstr "允许会员将他们的社交网络链接添加到个人资料表单中"
+
+#: addons/usercraft-verification/class-verification-addon.php:136
+msgid "Let members ask for a verification check from their account"
+msgstr "允许会员在其账号中申请认证审核"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:169
+msgid "Let members rate a post or a recipe with one to five stars"
+msgstr "允许会员以一到五星评价文章或食谱"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:175
+msgid "Let members rate another member with one to five stars"
+msgstr "允许会员以一到五星评价其他会员"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:137
+msgid "Let members save posts and recipes for later"
+msgstr "允许会员保存文章和食谱以备后用"
+
+#: addons/usercraft-submission/class-submission-addon.php:177
+msgid "Maximum uploads per submission"
+msgstr "每次提交的最大上传数"
+
+#: addons/usercraft-ratings/class-rating-service.php:625
+msgid "Member rating"
+msgstr "会员评分"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:173
+msgid "Member rating on profiles"
+msgstr "个人资料上的会员评分"
+
+#: addons/usercraft-submission/class-submission-addon.php:163
+msgid "Members can delete their submissions"
+msgstr "会员可以删除其提交的内容"
+
+#: addons/usercraft-submission/class-submission-addon.php:153
+msgid "Members can edit their submissions"
+msgstr "会员可以编辑其提交的内容"
+
+#: addons/usercraft-verification/class-verification-addon.php:142
+msgid "Members must confirm they meet the criteria before sending a request"
+msgstr "会员在发送请求前必须确认符合标准"
+
+#: addons/usercraft-presence/class-presence-addon.php:135
+msgid "Minutes a member stays “online”"
+msgstr "会员保持“在线”的分钟数"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:252
+msgid ""
+"Minutes after a post goes live in which the first answer earns the trophy. "
+"Zero switches the trophy off without touching the other two."
+msgstr "文章发布后多少分钟内首个回复可获得奖杯。设为 0 只关闭这个奖杯，不影响另外两个。"
+
+#: addons/usercraft-social-links/class-social-links-addon.php:116
+msgid "Networks on profiles"
+msgstr "个人资料上的网络"
+
+#: addons/usercraft-social-login/class-social-login-service.php:803
+msgid ""
+"No account on this site is linked to this profile yet. Please sign in with "
+"your email address and password."
+msgstr "此站点上尚无账户与此个人资料链接。请使用您的电子邮件地址和密码登录。"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:164
+msgid "No icon"
+msgstr "无图标"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:179
+msgid "Number of votes"
+msgstr "投票数"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:138
+msgid ""
+"Off by default. The profile tab is a separate switch under Appearance → "
+"Profile tabs, and members can keep their saved list off their own profile "
+"from the privacy tab."
+msgstr "默认关闭。个人资料标签页是“外观 → 个人资料标签页”下的独立开关，会员可以从隐私标签页中隐藏自己个人资料页上的已保存列表。"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:117
+msgid "Off — no captcha"
+msgstr "关闭 — 无验证码"
+
+#: addons/usercraft-social-links/class-social-links-addon.php:132
+msgid "Offered networks"
+msgstr "可用的网络"
+
+#: addons/usercraft-presence/class-presence-service.php:202
+msgid "Offline"
+msgstr "离线"
+
+#: addons/usercraft-verification/class-verification-addon.php:147
+msgid "One criterion per line. Shown above the request form."
+msgstr "每行一条标准。显示在请求表单上方。"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:129
+msgid ""
+"One service at a time. The keys of the others are kept, so switching back "
+"never means typing them again."
+msgstr "一次只能选择一种服务。其他服务的密钥会被保留，因此切回时无需重新输入。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:188
+msgid ""
+"One short line under the name on a directory card. Turning it off keeps the "
+"rating on the profile only."
+msgstr "成员目录卡片上名字下方的一行短句。关闭后评分只显示在个人资料里。"
+
+#: addons/usercraft-presence/class-presence-service.php:199
+msgid "Online"
+msgstr "在线"
+
+#: addons/usercraft-presence/class-presence-addon.php:115
+msgid "Online status"
+msgstr "在线状态"
+
+#: addons/usercraft-presence/class-presence-addon.php:132
+msgid ""
+"Only signed-in members ever see the status, and every member can switch it "
+"off for their own profile under Account → Privacy."
+msgstr "只有已登录的会员才能看到该状态，且每位会员都可以在“账户 → 隐私”下为其自身的个人资料关闭此状态。"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:137
+msgid "Only where I place the [usercraft_bookmark] shortcode"
+msgstr "仅在我放置 [usercraft_bookmark] 短代码的位置"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:122
+msgid "Outlined button"
+msgstr "轮廓按钮"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:123
+msgid "Plain text link"
+msgstr "纯文本链接"
+
+#: addons/usercraft-captcha/class-captcha-service.php:276
+msgid "Please complete the spam check and try again."
+msgstr "请完成垃圾信息检查并重试。"
+
+#: addons/usercraft-verification/class-verification-service.php:521
+msgid "Please confirm that you meet the criteria."
+msgstr "请确认您符合这些标准。"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:390
+msgid "Please sign in to bookmark this."
+msgstr "请登录以书签此内容。"
+
+#: addons/usercraft-ratings/class-rating-service.php:701
+msgid "Please sign in to rate this."
+msgstr "请登录以进行评价。"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:548
+msgid "Please sign in to see your bookmarks."
+msgstr "请登录以查看您的书签。"
+
+#: addons/usercraft-submission/class-submission-addon.php:139
+msgid "Post types members may submit"
+msgstr "会员可提交的文章类型"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:226
+msgid "Posts a member has to publish to earn the first writing trophy."
+msgstr "成员获得首个写作奖杯需要发布的文章数。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:224
+msgid "Posts — bronze"
+msgstr "文章 — 铜级"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:233
+msgid "Posts — gold"
+msgstr "文章 — 金级"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:229
+msgid "Posts — silver"
+msgstr "文章 — 银级"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:181
+msgid "Print the number of members who voted beside the average"
+msgstr "在平均分旁显示投票人数"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:155
+msgid "Providers"
+msgstr "提供商"
+
+#: addons/usercraft-submission/class-submission-service.php:954
+msgid "Publish now"
+msgstr "立即发布"
+
+#: addons/usercraft-ratings/class-trophies-service.php:118
+msgid "Published ten posts."
+msgstr "发布了十篇文章。"
+
+#: addons/usercraft-ratings/class-trophies-service.php:109
+msgid "Published their first post."
+msgstr "发布了第一篇文章。"
+
+#: addons/usercraft-ratings/class-trophies-service.php:127
+msgid "Published twenty-five posts."
+msgstr "发布了二十五篇文章。"
+
+#: addons/usercraft-submission/class-submission-addon.php:111
+msgid "Publishing"
+msgstr "发布"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:219
+msgid "Quick reply"
+msgstr "快速回复"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:250
+msgid "Quick reply within"
+msgstr "快速回复时限"
+
+#: addons/usercraft-ratings/class-rating-service.php:541
+#, php-format
+msgid "Rate %d star"
+msgid_plural "Rate %d stars"
+msgstr[0] "评价 %d 星"
+
+#: addons/usercraft-ratings/class-rating-service.php:505
+msgid "Rate this member"
+msgstr "评价该会员"
+
+#: addons/usercraft-ratings/class-rating-service.php:505
+msgid "Rate this post"
+msgstr "评价这篇文章"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:130
+msgid "Ratings"
+msgstr "评分"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:126
+msgid "Ratings and trophies"
+msgstr "评分与奖杯"
+
+#: addons/usercraft-recipes/class-recipes-addon.php:123
+msgid "Recipes"
+msgstr "食谱"
+
+#: addons/usercraft-recipes/class-recipes-addon.php:127
+msgid "Recipes on this site"
+msgstr "此站点上的食谱"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:199
+msgid "Redirect URIs"
+msgstr "重定向 URI"
+
+#: addons/usercraft-social-login/class-social-login-service.php:811
+msgid "Registration is closed on this site."
+msgstr "此站点已关闭注册。"
+
+#: addons/usercraft-verification/class-verification-addon.php:119
+msgid "Requests and criteria"
+msgstr "请求与标准"
+
+#: addons/usercraft-submission/class-submission-addon.php:149
+msgid "Require sign-in to submit"
+msgstr "必须登录才能提交"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:120
+msgid "Rounded pill (icon + text)"
+msgstr "圆角胶囊（图标 + 文本）"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:187
+msgid "Show a member’s average as a line on their card in the directory"
+msgstr "在成员目录卡片上以一行显示其平均分"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:152
+msgid "Show social sign-in buttons on the login and registration forms"
+msgstr "在登录和注册表单上显示社交登录按钮"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:193
+msgid "Show the average of every rated post a member wrote on their profile"
+msgstr "在个人资料中显示成员所写全部被评分文章的平均分"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:205
+msgid "Show the name of each trophy beside its icon"
+msgstr "在每个奖杯图标旁显示名称"
+
+#: addons/usercraft-presence/class-presence-addon.php:131
+msgid "Show whether a member is online on profiles and in directories"
+msgstr "在个人资料和目录中显示会员是否在线"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:159
+msgid "Shown before the member saves the item. Leave empty for “Bookmark”."
+msgstr "在会员保存项目前显示。留空则默认为《书签》。"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:164
+msgid "Shown when the item is already saved. Leave empty for “Bookmarked”."
+msgstr "在项目已保存时显示。留空则默认为《已书签》。"
+
+#: addons/usercraft-ratings/class-rating-service.php:614
+msgid "Sign in to rate this member."
+msgstr "请登录以评价该会员。"
+
+#: addons/usercraft-ratings/class-rating-service.php:576
+msgid "Sign in to rate this post."
+msgstr "请登录以评价这篇文章。"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:212
+msgid "Sign-in"
+msgstr "登录"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:124
+msgid "Signing in"
+msgstr "登录"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:164
+msgid "Smallest reCAPTCHA v3 score accepted"
+msgstr "可接受的最小 reCAPTCHA v3 分数"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:118
+msgid "Social login"
+msgstr "社交登录"
+
+#: addons/usercraft-social-links/class-social-links-addon.php:126
+msgid "Social networks on profiles"
+msgstr "个人资料上的社交网络"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:150
+msgid "Social sign-in"
+msgstr "社交登录"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:121
+msgid "Solid button"
+msgstr "实心按钮"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:149
+msgid "Star (☆ / ★)"
+msgstr "星星 (☆ / ★)"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:167
+msgid "Star rating on posts"
+msgstr "文章星级评分"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:223
+msgid "Submissions"
+msgstr "提交内容"
+
+#: addons/usercraft-social-login/class-social-login-service.php:105
+msgid "Telegram"
+msgstr "Telegram"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:190
+msgid "Telegram bot token"
+msgstr "Telegram Bot Token"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:194
+msgid "Telegram bot username"
+msgstr "Telegram Bot 用户名"
+
+#: addons/usercraft-social-login/class-social-login-service.php:707
+msgid "Telegram did not send a valid login."
+msgstr "Telegram 未发送有效的登录信息。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:685
+msgid "Telegram is not configured."
+msgstr "Telegram 未配置。"
+
+#: addons/usercraft-verification/class-verification-service.php:528
+msgid "Tell us how we can verify you, or attach a document."
+msgstr "请说明我们可以如何验证您的身份，或附上相关文档。"
+
+#: addons/usercraft-ratings/class-trophies-service.php:144
+msgid "Ten comments"
+msgstr "十条评论"
+
+#: addons/usercraft-ratings/class-trophies-service.php:117
+msgid "Ten posts"
+msgstr "十篇文章"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:162
+msgid "Text once saved"
+msgstr "保存后的文本"
+
+#: addons/usercraft-verification/class-verification-service.php:287
+msgid "That document is no longer available."
+msgstr "该文档已不可用。"
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:401
+msgid "That item could not be found."
+msgstr "未找到该项目。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:821
+msgid ""
+"That provider has not confirmed this email address, so an account cannot be "
+"created from it. Please register with your email address and password "
+"instead."
+msgstr "该提供商尚未确认此电子邮件地址，因此无法用其创建账户。请改用您的电子邮件地址和密码注册。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:790
+msgid ""
+"That provider has not confirmed this email address, so we cannot tell that "
+"this account is yours. Please sign in with your email address and password "
+"instead."
+msgstr "该提供商尚未确认此电子邮件地址，因此我们无法确定该账户属于您。请改用您的电子邮件地址和密码登录。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:727
+msgid "The Telegram login could not be verified."
+msgstr "无法验证 Telegram 登录。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:176
+msgid ""
+"The average sits under the member’s name, next to the average of the posts "
+"they wrote. A member never rates their own profile."
+msgstr "平均分位于会员姓名下方，紧邻其所撰写文章的平均分。会员绝不能评价自己的个人资料。"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:114
+msgid "The button"
+msgstr "按钮"
+
+#: addons/usercraft-captcha/class-captcha-service.php:392
+msgid "The captcha service answered with HTTP %d."
+msgstr "验证码服务响应 HTTP %d。"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:133
+msgid ""
+"The chosen service needs both of its keys. The site key is public and is "
+"printed on the page; the secret key stays on the server and is never shown "
+"to a visitor."
+msgstr "所选的服务需要两个密钥。站点密钥是公开的并会显示在页面上；密钥（私钥）保存在服务器上，绝不会展示给访客。"
+
+#: addons/usercraft-submission/class-submission-service.php:823
+msgid "The deletion request was declined and the post was kept."
+msgstr "删除请求已被拒绝，文章已保留。"
+
+#: addons/usercraft-submission/class-submission-service.php:857
+msgid "The edit is live and the member has been told."
+msgstr "修改已生效，并已通知会员。"
+
+#: addons/usercraft-submission/class-submission-service.php:888
+msgid "The edit was declined and the post was kept as it was."
+msgstr "修改已被拒绝，文章保持原样。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:182
+msgid ""
+"The figure in brackets after the average. Turn it off to show the score "
+"alone."
+msgstr "平均分后括号内的数字。关闭后只显示分数。"
+
+#: addons/usercraft-social-links/class-social-links-addon.php:129
+msgid "The links appear under the member’s name on the public profile."
+msgstr "链接将显示在公开个人资料中的会员姓名下方。"
+
+#: addons/usercraft-social-links/class-social-links-addon.php:117
+msgid ""
+"The networks you tick here are the ones a member may fill in, and the only "
+"ones drawn under a name."
+msgstr "您在此处勾选的网络是会员可以填写的网络，也是唯一会显示在姓名下方的网络。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:143
+msgid ""
+"The number a member reaches before that trophy is handed over. A trophy "
+"already earned stays earned when a number is raised later, so changing a "
+"threshold never takes a badge away from somebody who did the work."
+msgstr "成员达到该数值后获得奖杯。已经获得的奖杯不会因为之后提高数值而被收回，所以调整门槛永远不会剥夺真正付出努力者的徽章。"
+
+#: addons/usercraft-submission/class-submission-addon.php:170
+msgid ""
+"The post stays visible until you decide. Requests appear in the posts list "
+"with an “Approve deletion” action and a “Deletion requested” state."
+msgstr "在您做出决定前，文章保持可见。请求将显示在文章列表中，带有“批准删除”操作和“已请求删除”状态。"
+
+#: addons/usercraft-verification/class-verification-addon.php:153
+msgid ""
+"The profile keeps its current details while the request waits under "
+"Usercraft → Profile changes. The member and the site owner are both told by "
+"email."
+msgstr "在请求于 UserCraft → 资料修改 中等待处理期间，个人资料将保留当前详细信息。会员和站点所有者都会收到电子邮件通知。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:464
+msgid "The provider did not return an authorization code."
+msgstr "提供商未返回授权码。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:582
+msgid "The provider did not send a profile."
+msgstr "提供商未发送个人资料。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:761
+msgid "The provider did not send an account id."
+msgstr "提供商未发送账号 ID。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:815
+msgid ""
+"The provider did not share an email address, so an account cannot be "
+"created."
+msgstr "提供商未共享电子邮箱地址，因此无法创建账号。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:546
+msgid "The provider refused the sign-in request."
+msgstr "提供商拒绝了登录请求。"
+
+#: addons/usercraft-submission/class-submission-addon.php:160
+msgid ""
+"The published post keeps its text while the edit waits. The posts list marks"
+" it “Edit awaiting review” with “Approve edit” and “Decline edit” actions, "
+"and you hear about it by email."
+msgstr ""
+"在等待审核期间，已发布的文章将保留其文本。文章列表会将其标记为“修改待审核”，并提供“批准修改”和“拒绝修改”操作，您也会通过电子邮件收到通知。"
+
+#: addons/usercraft-recipes/class-recipes-addon.php:128
+msgid ""
+"The recipe form is arranged like any other form, field by field, under "
+"Usercraft → Forms."
+msgstr "食谱表单的排列方式与其他表单相同，逐字段排列，位于“UserCraft → 表单”下。"
+
+#: addons/usercraft-verification/class-verification-addon.php:120
+msgid ""
+"The request form lives in the member’s account area, and every request waits"
+" under Usercraft → Verifications until it is decided."
+msgstr "请求表单位于会员的账号区域，每个请求都会在 UserCraft → 认证 下等待处理，直到做出决定。"
+
+#: addons/usercraft-submission/class-submission-service.php:792
+msgid "The requested post has been moved to the trash."
+msgstr "请求的文章已被移至回收站。"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:220
+msgid ""
+"The screen where the new password is typed is not covered: the link that "
+"opens it is already proof enough."
+msgstr "输入新密码的页面不受影响：打开该页面的链接本身就足以证明身份。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:194
+msgid ""
+"The second figure under the name. It is read-only, because it is an answer "
+"about their writing rather than a score the site gives them."
+msgstr "名字下方的第二个数字。它是只读的，因为它反映的是写作得到的反馈，而不是站点给出的评分。"
+
+#: addons/usercraft-captcha/class-captcha-service.php:317
+msgid "The spam check could not be reached. Please try again in a moment."
+msgstr "无法连接到垃圾信息检查服务。请稍后再试。"
+
+#: addons/usercraft-captcha/class-captcha-service.php:324
+msgid "The spam check failed. Please try again."
+msgstr "垃圾信息检查失败，请重试。"
+
+#: addons/usercraft-captcha/class-captcha-service.php:350
+msgid "The spam check was not convinced. Please try again."
+msgstr "垃圾信息检查未通过验证，请重试。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:170
+msgid ""
+"The stars are drawn at the end of the post together with the average and the"
+" number of members who rated it. Nobody may rate their own post."
+msgstr "星星会与平均分和进行评分的会员人数一同显示在文章末尾。任何人均不得评价自己撰写的文章。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:135
+msgid ""
+"The stars are the rating itself and always show. Every figure around them is"
+" its own switch here, so a site may show the number of votes under a post "
+"and keep it off a member card."
+msgstr "星星就是评分本身，始终显示。它周围的每个数字在这里都有独立开关，所以站点可以在文章下显示投票数，而在成员卡片上隐藏。"
+
+#: addons/usercraft-submission/class-submission-service.php:920
+msgid "The submission is live and its author has been told."
+msgstr "提交的内容已上线，并已通知作者。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:716
+msgid "This Telegram login expired. Please try again."
+msgstr "此 Telegram 登录已过期。请重试。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:735
+msgid "This Telegram login was already used. Please try again."
+msgstr "此 Telegram 登录已被使用，请重试。"
+
+#: addons/usercraft-verification/class-verification-service.php:276
+msgid "This document link has expired. Please open the request again."
+msgstr "此文档链接已过期。请重新打开请求。"
+
+#: addons/usercraft-ratings/class-rating-service.php:719
+msgid "This post cannot be rated."
+msgstr "这篇文章无法被评价。"
+
+#: addons/usercraft-ratings/class-rating-service.php:725
+msgid "This profile cannot be rated."
+msgstr "该个人资料无法被评价。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:455
+msgid "This sign-in did not start in this browser. Please try again."
+msgstr "此登录并非从当前浏览器发起，请重试。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:432
+msgid "This sign-in link expired. Please try again."
+msgstr "此登录链接已过期。请重试。"
+
+#: addons/usercraft-ratings/class-trophies-service.php:576
+msgid ""
+"Ticked trophies are handed to this member from here; unticking one takes it "
+"back. What the member earned by writing is listed above and is not changed "
+"here."
+msgstr "勾选的奖杯将从此处授予该会员；取消勾选将收回该奖杯。会员通过写作获得的奖杯已列于上方，无法在此处修改。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:138
+msgid "Trophies and badges"
+msgstr "奖杯与徽章"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:200
+msgid ""
+"Trophies are shown on the member’s profile. Each of them also appears on "
+"that member’s edit screen in the dashboard, where the site owner may hand "
+"one over — or take one back — by ticking it."
+msgstr "奖杯会显示在会员的个人资料中。它们也会显示在仪表盘中该会员的编辑页面上，站点所有者可以通过勾选或取消勾选来授予或收回奖杯。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:203
+msgid "Trophy names"
+msgstr "奖杯名称"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:142
+msgid "Trophy thresholds"
+msgstr "奖杯门槛"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:195
+msgid "Turnstile secret key"
+msgstr "Turnstile 密钥"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:191
+msgid "Turnstile site key"
+msgstr "Turnstile 站点密钥"
+
+#: addons/usercraft-ratings/class-trophies-service.php:126
+msgid "Twenty-five posts"
+msgstr "二十五篇文章"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:131
+msgid ""
+"Two things can be rated: a post, and the member who wrote it. A rating is "
+"one to five stars, and each box keeps its own average and its own number of "
+"votes."
+msgstr "可以对两样内容进行评分：文章，以及撰写该文章的会员。评分范围为一到五星，每个框都保留其自身的平均分和投票次数。"
+
+#: addons/usercraft-submission/class-submission-addon.php:123
+msgid "Uploads"
+msgstr "上传"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:172
+msgid ""
+"Used by reCAPTCHA v3 only: a decimal between 0 and 1, to one decimal place. "
+"Google scores a visitor from 0 (a bot) to 1 (certainly a person); an answer "
+"below this number is refused. 0.5 is the usual starting point: raise it if "
+"spam still gets through, lower it if real members are turned away."
+msgstr ""
+"仅供 reCAPTCHA v3 使用：0 到 1 之间的小数，保留一位小数。Google 对访客的评分范围为 0（机器人）到 "
+"1（确定是人类）；低于此数字的响应将被拒绝。通常以 0.5 作为起点：如果仍有垃圾信息通过，请提高该值；如果真实会员被拒绝，请降低该值。"
+
+#: addons/usercraft-verification/class-verification-service.php:166
+msgid "Verified member"
+msgstr "已认证会员"
+
+#: addons/usercraft-verification/class-verification-addon.php:150
+msgid "Verified profile changes"
+msgstr "已认证的资料修改"
+
+#: addons/usercraft-recipes/class-recipes-addon.php:119
+msgid ""
+"WP Recipe Maker is active on this site, so a recipe submitted from the front"
+" end is stored as a real recipe and opens in its editor like one made there."
+msgstr "WP Recipe Maker 在此站点上已启用，因此从前端提交的食谱将作为真正的食谱保存，并像在其编辑器中创建的一样打开。"
+
+#: addons/usercraft-recipes/class-recipes-addon.php:120
+msgid ""
+"WP Recipe Maker is not active on this site. Recipes can still be submitted: "
+"their values are stored as ordinary post meta, and every other feature works"
+" unchanged. Install WP Recipe Maker and the same submissions become real "
+"recipes."
+msgstr ""
+"WP Recipe Maker 在此站点上未启用。食谱仍可被提交：它们的值将作为普通的文章 meta 保存，且所有其他功能保持不变。安装 WP "
+"Recipe Maker 后，相同的提交将变为真正的食谱。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:52
+msgid "We could not sign you in with that provider. Please try again."
+msgstr "无法使用该提供商为您登录。请重试。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:134
+msgid "What is shown"
+msgstr "显示内容"
+
+#: addons/usercraft-submission/class-submission-addon.php:117
+msgid "What members may submit"
+msgstr "会员可提交的内容"
+
+#: addons/usercraft-recipes/class-recipes-addon.php:133
+msgid "What the add-on found"
+msgstr "扩展找到的内容"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:132
+msgid "What the provider asks for"
+msgstr "提供商要求的项目"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:141
+msgid "Where the button sits"
+msgstr "按钮位置"
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:115
+msgid "Whether the button is offered at all, and where it sits on a post."
+msgstr "是否提供该按钮，以及它在文章中的位置。"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:136
+msgid "Which forms"
+msgstr "选择表单"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:128
+msgid "Which service"
+msgstr "选择服务"
+
+#: addons/usercraft-presence/class-presence-addon.php:119
+msgid "Who is online"
+msgstr "在线成员"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:161
+msgid ""
+"With no service chosen — or with a key of the chosen one left empty — no "
+"widget is drawn and no form is checked."
+msgstr "如果未选择任何服务，或者所选服务的密钥留空，则不会显示任何小工具，也不会对表单进行检查。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:206
+msgid ""
+"With this off a profile carries the icons alone, and the name still appears "
+"when a visitor points at one."
+msgstr "关闭后个人资料只显示图标，访客指向图标时仍会出现名称。"
+
+#: addons/usercraft-social-login/class-social-login-addon.php:196
+msgid "Without the @. Also set /setdomain for the bot with @BotFather."
+msgstr "不含 @。另外请通过 @BotFather 为 Bot 设置 /setdomain。"
+
+#: addons/usercraft-ratings/class-ratings-addon.php:209
+msgid "Writing trophies"
+msgstr "写作奖杯"
+
+#: addons/usercraft-verification/class-verification-service.php:112
+msgid "You are a real person or represent a genuine organisation."
+msgstr "您是真实个人或代表真实组织。"
+
+#: addons/usercraft-submission/class-submission-service.php:661
+msgid "You are not allowed to delete this post."
+msgstr "您没有权限删除此文章。"
+
+#: addons/usercraft-verification/class-verification-service.php:280
+msgid "You are not allowed to open this document."
+msgstr "您无权打开此文档。"
+
+#: addons/usercraft-submission/class-submission-service.php:162
+msgid "You are not allowed to publish this post."
+msgstr "您没有权限发布此文章。"
+
+#: addons/usercraft-social-login/class-social-login-service.php:53
+msgid "You are now signed in."
+msgstr "您现在已登录。"
+
+#: addons/usercraft-verification/class-verification-service.php:113
+msgid "You can provide a document or a link that proves your identity."
+msgstr "您可以提供证明您身份的文档或链接。"
+
+#: addons/usercraft-submission/class-submission-service.php:88
+msgid ""
+"Your edit is with the site owner. The published post keeps its current text "
+"until the change is approved."
+msgstr "您的修改已提交给站点所有者。在更改获得批准之前，已发布的文章将保留其当前文本。"
+
+#: addons/usercraft-verification/class-verification-service.php:111
+msgid "Your profile is complete, with a photo and a short biography."
+msgstr "您的个人资料完整，包含照片和简短个人简介。"
+
+#: addons/usercraft-submission/class-submission-service.php:87
+msgid ""
+"Your request to delete this post is with the site owner. The post stays as "
+"it is until it is approved."
+msgstr "您删除此文章的请求已提交给站点所有者。在获得批准之前，文章将保持原样。"
+
+#: addons/usercraft-verification/class-verification-service.php:720
+msgid "[%s] New verification request"
+msgstr "[%s] 新的认证请求"
+
+#: addons/usercraft-captcha/class-captcha-service.php:91
+msgid "hCaptcha"
+msgstr "hCaptcha"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:203
+msgid "hCaptcha secret key"
+msgstr "hCaptcha 密钥"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:199
+msgid "hCaptcha site key"
+msgstr "hCaptcha 站点密钥"
+
+#: addons/usercraft-captcha/class-captcha-service.php:69
+msgid "reCAPTCHA v2 (checkbox)"
+msgstr "reCAPTCHA v2（复选框）"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:179
+msgid "reCAPTCHA v2 secret key"
+msgstr "reCAPTCHA v2 密钥"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:175
+msgid "reCAPTCHA v2 site key"
+msgstr "reCAPTCHA v2 站点密钥"
+
+#: addons/usercraft-captcha/class-captcha-service.php:76
+msgid "reCAPTCHA v3 (score, no checkbox)"
+msgstr "reCAPTCHA v3（评分，无复选框）"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:187
+msgid "reCAPTCHA v3 secret key"
+msgstr "reCAPTCHA v3 密钥"
+
+#: addons/usercraft-captcha/class-captcha-addon.php:183
+msgid "reCAPTCHA v3 site key"
+msgstr "reCAPTCHA v3 站点密钥"
+
+#: src/Admin/Addons_Admin.php:462
+msgid "Update now"
+msgstr "立即更新"
+
+#: src/Admin/Addons_Admin.php:464
+msgid ""
+"The new version is installed in place, with the add-on’s settings kept."
+msgstr "新版本就地安装，扩展的设置保持不变。"
+
+#: src/Admin/Addons_Admin.php:327
+msgid "The add-on was updated. Reload the page to see its new version."
+msgstr "扩展已更新。刷新页面即可看到新版本。"
+
+#: src/Admin/Addons_Admin.php:329
+msgid "No release was offered for that add-on, so nothing was changed."
+msgstr "该扩展没有提供可用版本，因此没有任何更改。"
+
+#: src/Admin/Addons_Admin.php:331
+msgid ""
+"The update could not be installed. The add-on is still on the version it "
+"had."
+msgstr "无法安装更新。扩展仍保持原来的版本。"
+
+#~ msgid "There is no update to install for this add-on."
+#~ msgstr "此附加组件没有可安装的更新。"
+
+#~ msgid "The update address is not https, so it was not downloaded."
+#~ msgstr "更新地址不是 https，因此未下载。"
+
+#~ msgid "This site could not reach its files, so the update was not installed."
+#~ msgstr "本站无法访问其自身文件，因此未安装更新。"
+
+#~ msgid "The download is not this add-on: it has no addon.php for it."
+#~ msgstr "下载的文件不是此附加组件：其中没有对应的 addon.php。"
+
+#~ msgid "The download is not a UserCraft add-on."
+#~ msgstr "下载的文件不是 UserCraft 附加组件。"
+
+#~ msgid "The add-on folder could not be created."
+#~ msgstr "无法创建附加组件文件夹。"
+
+#~ msgid "You are not allowed to update add-ons."
+#~ msgstr "您无权更新附加组件。"
+
+#~ msgid "You are not allowed to change this."
+#~ msgstr "您无权更改此项。"
+
+#~ msgid "The update could not be installed."
+#~ msgstr "无法安装更新。"
+
+#~ msgid "The username contains invalid characters."
+#~ msgstr "用户名包含无效字符。"
+
+#~ msgid ""
+#~ "This username contains characters that are not allowed. Use letters, "
+#~ "numbers, dots, dashes or underscores."
+#~ msgstr "此用户名包含不允许的字符。请使用字母、数字、句点、短横线或下划线。"
+
+#~ msgid "Profile photo position"
+#~ msgstr "个人资料照片位置"
+
+#~ msgid "Default (half on the cover on a computer, below it on a phone)"
+#~ msgstr "默认（在电脑上有一半位于封面内，手机上位于封面下方）"
+
+#~ msgid "Half on the cover (every screen size)"
+#~ msgstr "一半在封面内（所有屏幕尺寸）"
+
+#~ msgid "Outside the cover, below it (every screen size)"
+#~ msgstr "在封面外，位于下方（所有屏幕尺寸）"
+
+#~ msgid ""
+#~ "The photo keeps its size; only where it sits changes. “Half on the cover” "
+#~ "lifts it by half its height, so the cover shows through the top half."
+#~ msgstr "照片保持其大小；仅改变其放置位置。“一半在封面内”将其提升半个高度，因此封面会透过上半部分显现出来。"
+
+#~ msgid "the photo at the top of every public profile"
+#~ msgstr "位于每个公开个人资料顶部的照片"
+
+#~ msgid "Language"
+#~ msgstr "语言"
+
+#~ msgid "Coming soon"
+#~ msgstr "即将推出"
+
+#~ msgid "Languages"
+#~ msgstr "语言"
+
+#~ msgid ""
+#~ "Twelve languages ship with the plugin; the ones ticked under Settings → "
+#~ "General are offered to members."
+#~ msgstr "插件内置 12 种语言；在 设置 → 常规 中勾选的语言将提供给会员。"
+
+#~ msgid "Language switcher"
+#~ msgstr "语言切换器"
+
+#~ msgid "Language handling"
+#~ msgstr "语言处理"
+
+#~ msgid "Use the site language for everybody"
+#~ msgstr "为所有人使用站点语言"
+
+#~ msgid "Let each member choose their language"
+#~ msgstr "允许每位成员选择自己的语言"
+
+#~ msgid ""
+#~ "Twelve languages ship with the plugin: English, Persian, Arabic, German, "
+#~ "Spanish, French, Italian, Japanese, Portuguese (Brazil), Russian, Turkish "
+#~ "and Chinese (Simplified). Tick the ones this site offers."
+#~ msgstr ""
+#~ "插件内置十二种语言：英语、波斯语、阿拉伯语、德语、西班牙语、法语、意大利语、日语、葡萄牙语（巴西）、俄语、土耳其语和中文（简体）。请勾选此站点提供的语言。"
+
+#~ msgid "Which language is used where"
+#~ msgstr "各处的语言来源"
+
+#~ msgid "Available languages"
+#~ msgstr "可用语言"
+
+#~ msgid "Arabic"
+#~ msgstr "阿拉伯语"
+
+#~ msgid "German"
+#~ msgstr "德语"
+
+#~ msgid "English"
+#~ msgstr "英语"
+
+#~ msgid "Spanish"
+#~ msgstr "西班牙语"
+
+#~ msgid "Persian"
+#~ msgstr "波斯语"
+
+#~ msgid "French"
+#~ msgstr "法语"
+
+#~ msgid "Italian"
+#~ msgstr "意大利语"
+
+#~ msgid "Japanese"
+#~ msgstr "日语"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "葡萄牙语（巴西）"
+
+#~ msgid "Russian"
+#~ msgstr "俄语"
+
+#~ msgid "Turkish"
+#~ msgstr "土耳其语"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "简体中文"
+
+#~ msgid ""
+#~ "Zero follows the profile upload limit above. A bigger photo is refused "
+#~ "before it is stored."
+#~ msgstr "0 表示遵循上述个人资料上传限制。超出限制的照片将在保存前被拒绝。"
+
+#~ msgid ""
+#~ "Zero follows the profile upload limit above. A bigger cover is refused "
+#~ "before it is stored."
+#~ msgstr "0 表示遵循上述个人资料上传限制。超出限制的封面将在保存前被拒绝。"
+
+#~ msgid "Front end"
+#~ msgstr "前台"
+
+#, php-format
+#~ msgid ""
+#~ "%1$s (%2$s) — the language of the page being shown, set by the multilingual "
+#~ "plugin on this site."
+#~ msgstr "%1$s（%2$s）——当前显示页面的语言，由本站的多语言插件决定。"
+
+#, php-format
+#~ msgid "%1$s (%2$s) — the language the front end is shown in."
+#~ msgstr "%1$s（%2$s）——前台显示所用的语言。"
+
+#~ msgid "Change the site language"
+#~ msgstr "更改站点语言"
+
+#~ msgid "These screens"
+#~ msgstr "这些页面"
+
+#, php-format
+#~ msgid "%1$s (%2$s) — the WordPress admin language of your own account."
+#~ msgstr "%1$s（%2$s）——您自己账户的 WordPress 后台语言。"
+
+#~ msgid "Change your admin language"
+#~ msgstr "更改后台语言"
+
+#~ msgid ""
+#~ "Write one JSON file holding the appearance, the access rules, the emails, "
+#~ "the bookmarks, the social sign-in, the language rules, the per-role "
+#~ "behaviour and the page choices by address. Members and their data are never "
+#~ "part of it, and neither are the provider keys it needs to talk to Google, "
+#~ "GitHub, Facebook, Telegram or a captcha service: enter those on the site "
+#~ "that will use them."
+#~ msgstr ""
+#~ "编写一个 JSON 文件，其中包含外观、访问规则、电子邮件、书签、社交登录、语言规则、按角色行为以及按地址选择的页面。会员及其数据绝不包含在其中，它与 "
+#~ "Google、GitHub、Facebook、Telegram 或验证码服务通信所需的提供商密钥也不包含在其中：请在将使用它们的站点上输入这些密钥。"
+
+#~ msgid ""
+#~ "UserCraft keeps a member’s profile in this site’s own database: the name and"
+#~ " the details the member filled in, the profile photo, the cover photo, the "
+#~ "social links, the biography, the saved bookmarks, the language they chose "
+#~ "for the front end, and the time they were last seen when the online status "
+#~ "is in use."
+#~ msgstr ""
+#~ "UserCraft "
+#~ "将会员的个人资料保存在此站点自己的数据库中：姓名、会员填写的详细信息、头像、封面照片、社交链接、个人简介、保存的书签、为前端选择的语言，以及在使用在线状态时最后一次看到他们的时间。"
+
+#~ msgid "Chosen language"
+#~ msgstr "所选语言"
+
+#~ msgid "Pick the language used across your account and profile."
+#~ msgstr "选择您的账户和个人资料使用的语言。"
+
+#~ msgid "Interface language"
+#~ msgstr "界面语言"
+
+#~ msgid "Save language"
+#~ msgstr "保存语言"
+
+#~ msgid "Switch"
+#~ msgstr "切换"
+
+#~ msgid ""
+#~ "No UserCraft account is linked to this profile yet. Please sign in with your"
+#~ " password and link it from your account."
+#~ msgstr "尚无 UserCraft 账号关联到此资料。请使用您的密码登录，并在您的账号中进行绑定。"
+
+#, php-format
+#~ msgid "%1$s needs a valid %2$s licence before it can run on this site."
+#~ msgstr "%1$s 需要有效的 %2$s 许可证才能在此站点上运行。"
+
+#, php-format
+#~ msgid "Settings: %s"
+#~ msgstr "设置：%s"
+
+#~ msgid "This add-on has no settings."
+#~ msgstr "此扩展无设置项。"
+
+#~ msgid "Buy this add-on"
+#~ msgstr "购买此扩展"
+
+#~ msgid "Role assigned when a registration form does not specify one."
+#~ msgstr "当注册表单未指定角色时分配的角色。"
+
+#~ msgid ""
+#~ "Write one JSON file holding the appearance, the access rules, the emails, "
+#~ "the bookmarks, the social sign-in, the language rules, the per-role "
+#~ "behaviour and the page choices by address. Members and their data are never "
+#~ "part of it."
+#~ msgstr ""
+#~ "生成一个包含外观、访问规则、电子邮件、书签、社交登录、语言规则、按角色行为和按地址划分页面选择的 JSON 文件。会员及其数据绝不会包含在内。"
+
+#~ msgid "Automatic — read the visitor’s device setting"
+#~ msgstr "自动 — 读取访客的设备设置"
+
+#~ msgid ""
+#~ "A member asked to be verified.\n"
+#~ "\n"
+#~ "Name: %1\\$s\n"
+#~ "Profile: %2\\$s\n"
+#~ "Review: %3\\$s"
+#~ msgstr "有成员申请认证。\\n\\n姓名：%1$s\\n个人资料：%2$s\\n审核：%3$s"
+
+#~ msgid "Install add-on updates automatically"
+#~ msgstr "自动安装附加组件更新"
+
+#~ msgid ""
+#~ "The key from your receipt. Saving it asks the store about this site and "
+#~ "keeps the answer; the add-on keeps running either way."
+#~ msgstr "收据中的密钥。保存后，本站会就此安装向商店查询并保留答复；无论结果如何，扩展都会继续运行。"

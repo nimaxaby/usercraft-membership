@@ -1,0 +1,6517 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Usercraft
+# This file is distributed under the same license as the Usercraft package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Usercraft 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/usercraft-membership/\n"
+"POT-Creation-Date: 2026-11-21 20:22+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/Access.php:42 src/Access.php:315 src/Admin/Menus_Admin.php:54
+msgid "Everyone (including visitors)"
+msgstr ""
+
+#: src/Access.php:43 src/Access.php:592 src/Admin/Settings.php:187
+msgid "Signed-in members only"
+msgstr ""
+
+#: src/Access.php:44
+msgid "Signed-out visitors only"
+msgstr ""
+
+#: src/Access.php:45
+msgid "Selected roles only"
+msgstr ""
+
+#: src/Access.php:66
+msgid "No restriction"
+msgstr ""
+
+#: src/Access.php:162
+msgid "UserCraft access"
+msgstr ""
+
+#: src/Access.php:193
+msgid "Allowed roles"
+msgstr ""
+
+#: src/Access.php:297
+msgid "This content is available to visitors who are not signed in."
+msgstr ""
+
+#: src/Access.php:301
+msgid "This content is available to members only."
+msgstr ""
+
+#: src/Access.php:302 src/Access.php:578 src/Form.php:219 src/Profile.php:607
+#: templates/account/login-required.php:24 templates/parts/form.php:44
+msgid "Sign in"
+msgstr ""
+
+#: src/Access.php:305
+msgid "You do not have permission to view this content."
+msgstr ""
+
+#: src/Access.php:316
+msgid "Signed-in members"
+msgstr ""
+
+#: src/Access.php:317
+msgid "Signed-out visitors"
+msgstr ""
+
+#: src/Access.php:323 src/Admin/Settings.php:1748
+msgid "Administrators"
+msgstr ""
+
+#: src/Access.php:406 src/Admin/Feedback_Admin.php:56
+#: src/Admin/Settings.php:336 src/Builtin.php:184
+msgid "Website"
+msgstr ""
+
+#: src/Access.php:407 src/Admin/Settings.php:342
+msgid "Location"
+msgstr ""
+
+#: src/Access.php:408 src/Admin/Settings.php:347 src/Builtin.php:189
+msgid "Phone number"
+msgstr ""
+
+#: src/Access.php:573
+msgid "The member directory is available to visitors who are not signed in."
+msgstr ""
+
+#: src/Access.php:577
+msgid "The member directory is available to signed-in members only."
+msgstr ""
+
+#: src/Access.php:581
+msgid "You do not have permission to view the member directory."
+msgstr ""
+
+#: src/Access.php:591 src/Admin/Settings.php:186
+msgid "Everyone"
+msgstr ""
+
+#: src/Access.php:593 src/Admin/Settings.php:188
+msgid "Only selected roles"
+msgstr ""
+
+#: src/Access.php:594
+msgid "Only me and the site owner"
+msgstr ""
+
+#: src/Account.php:40 src/Account.php:242 src/Admin/Settings.php:301
+msgid "Account details"
+msgstr ""
+
+#: src/Account.php:44 src/Admin/Settings.php:302 src/Builtin.php:53
+#: src/Builtin.php:107
+msgid "Password"
+msgstr ""
+
+#: src/Account.php:48 src/Admin/Settings.php:303
+#: templates/account/tab-privacy.php:53
+msgid "Privacy"
+msgstr ""
+
+#: src/Account.php:52 src/Admin/Settings.php:304
+#: templates/submission/my-posts.php:26
+msgid "My posts"
+msgstr ""
+
+#: src/Account.php:56 src/Admin/Settings.php:305 src/Admin/Settings.php:328
+#: src/Profile.php:498 templates/account/tab-bookmarks.php:16
+#: templates/profile/tab-bookmarks.php:24
+msgid "Bookmarks"
+msgstr ""
+
+#: src/Account.php:60 src/Admin/Settings.php:306
+#: templates/account/tab-verification.php:25
+msgid "Verification"
+msgstr ""
+
+#: src/Account.php:64 src/Admin/Settings.php:307
+#: templates/account/tab-notifications.php:22
+msgid "Notifications"
+msgstr ""
+
+#: src/Account.php:68 src/Admin/Settings.php:308
+#: templates/account/tab-delete.php:19
+msgid "Delete account"
+msgstr ""
+
+#: src/Account.php:114 templates/account/tab-privacy.php:66
+msgid "Hide my profile from members of lower levels"
+msgstr ""
+
+#: src/Account.php:115 templates/account/tab-privacy.php:78
+msgid "Show my profile in member directories"
+msgstr ""
+
+#: src/Account.php:116 templates/account/tab-privacy.php:87
+msgid "Show my bookmarks on my profile"
+msgstr ""
+
+#: src/Account.php:117 templates/account/tab-privacy.php:99
+msgid "Show other members whether I am online"
+msgstr ""
+
+#: src/Account.php:120
+msgid "Account and security emails"
+msgstr ""
+
+#: src/Account.php:121
+msgid "Direct messages"
+msgstr ""
+
+#: src/Account.php:122
+msgid "Replies to my content"
+msgstr ""
+
+#: src/Account.php:232
+msgid ""
+"Your last change is waiting for the site owner. Your current details are "
+"shown below."
+msgstr ""
+
+#: src/Account.php:245 src/Admin/Settings.php:723 src/Form.php:229
+msgid "Save changes"
+msgstr ""
+
+#: src/Account.php:371 src/Account.php:515
+msgid "Your current password is incorrect."
+msgstr ""
+
+#: src/Account.php:374 src/Auth.php:1656 src/Auth.php:2011
+msgid "The passwords do not match."
+msgstr ""
+
+#: src/Account.php:498
+msgid "Account deletion is disabled on this site."
+msgstr ""
+
+#: src/Account.php:503
+msgid "You are not allowed to delete your account."
+msgstr ""
+
+#: src/Account.php:508
+msgid "Administrators cannot delete their own account here."
+msgstr ""
+
+#: src/Account.php:520
+msgid "Please type DELETE to confirm."
+msgstr ""
+
+#: src/Addon/Addon.php:854 src/Admin/Addons_Admin.php:530
+#: src/Admin/Admin.php:380 src/Admin/Admin.php:1117 src/Admin/Settings.php:805
+#: src/Admin/Settings.php:1941 src/Admin/Settings.php:2258
+#: src/Admin/Settings.php:2448 src/Admin/Users_Admin.php:222 src/Ajax.php:313
+#: src/Migrator.php:972 src/Profile.php:389 src/Profile.php:416
+#: src/Transfer.php:185 src/Transfer.php:211 src/Transfer.php:355
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1235
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Addon/Addon.php:933
+#, php-format
+msgid "%1$s requires UserCraft %2$s or newer (you have %3$s)."
+msgstr ""
+
+#: src/Addon/Addon_Settings.php:105
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:316
+msgid "UserCraft add-ons"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:319
+msgid "Add-on settings saved."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:332
+msgid "No add-ons are installed yet."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:337
+#, php-format
+msgid ""
+"Drop an add-on folder into %s (create it if needed) or ship a plugin that "
+"calls usercraft_register_addon()."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:342
+msgid "Read the add-on guide"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:393
+msgid "Active"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:395
+msgid "Inactive"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:398
+msgid "Licensed"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:400
+msgid "No licence"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:407
+#, php-format
+msgid "By %s"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:410
+#, php-format
+msgid "Needs UserCraft %s or newer"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:413
+#, php-format
+msgid "Tested up to %s"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:434
+#, php-format
+msgid "Version %s is available."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:440
+msgid "Download update"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:441
+msgid "Download it, then install it from Plugins → Add New → Upload Plugin."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:445
+msgid "This site cannot download it yet."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:469
+msgid "Settings and details"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:485
+#, php-format
+msgid "Configure in Settings: %s"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:489
+msgid ""
+"This add-on is active and running. It has no extra configuration fields."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:505
+msgid "Get add-on"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:513
+msgid "Building an add-on"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:515
+msgid "Extend Usercraft\\Addon\\Addon and set the slug, name and version."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:516
+msgid ""
+"Register it with usercraft_register_addon( new My_Addon() ) from your plugin"
+" file."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:517
+msgid ""
+"Use add_profile_tab(), add_account_tab(), add_field(), add_shortcode() or "
+"plain WordPress hooks inside init()."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:537
+msgid "Invalid add-on settings request."
+msgstr ""
+
+#: src/Admin/Admin.php:304
+msgid "Some UserCraft add-ons are not licensed and will not receive updates:"
+msgstr ""
+
+#: src/Admin/Admin.php:306
+msgid "Enter a licence key"
+msgstr ""
+
+#: src/Admin/Admin.php:327
+msgid "Some pages on this site already look like UserCraft screens."
+msgstr ""
+
+#: src/Admin/Admin.php:328
+msgid ""
+"UserCraft did not create a second page for these screens. You can use the "
+"pages below — the forms another plugin put on them are replaced with "
+"UserCraft’s own forms, and the previous content is saved so it can be "
+"restored — or keep the pages as they are and let UserCraft create new ones."
+msgstr ""
+
+#: src/Admin/Admin.php:336
+#, php-format
+msgid "%1$s — “%2$s”%3$s"
+msgstr ""
+
+#: src/Admin/Admin.php:342 src/Admin/Settings.php:1453
+msgid "Edit page"
+msgstr ""
+
+#: src/Admin/Admin.php:352
+msgid "Use these pages and replace their forms (migrate to UserCraft)"
+msgstr ""
+
+#: src/Admin/Admin.php:355
+msgid "Keep them and create new UserCraft pages"
+msgstr ""
+
+#: src/Admin/Admin.php:359
+msgid "Decide later"
+msgstr ""
+
+#: src/Admin/Admin.php:362
+msgid "Choose pages myself"
+msgstr ""
+
+#: src/Admin/Admin.php:389
+msgid "That question was already answered."
+msgstr ""
+
+#: src/Admin/Admin.php:404
+msgid ""
+"The choice has been postponed. Whenever you are ready, open UserCraft → "
+"Settings → Pages to use these pages or to create new ones."
+msgstr ""
+
+#: src/Admin/Admin.php:424
+#, php-format
+msgid ""
+"%1$s existing pages are now UserCraft screens: %2$s. The forms that were on "
+"them are replaced, and the previous content is saved so it can be restored "
+"from UserCraft → Settings → Pages."
+msgstr ""
+
+#: src/Admin/Admin.php:434
+#, php-format
+msgid ""
+"These screens could not take the existing page and still wait for one: %s. "
+"Pick a page for them on Settings → Pages."
+msgstr ""
+
+#: src/Admin/Admin.php:465
+#, php-format
+msgid ""
+"New UserCraft pages were created for %1$s screens: %2$s. The pages that "
+"already existed were left exactly as they were."
+msgstr ""
+
+#: src/Admin/Admin.php:522 src/Admin/Admin.php:535 src/Admin/Admin.php:995
+#: src/Blocks.php:75 src/Privacy.php:72 src/Privacy.php:87 src/Privacy.php:131
+msgid "UserCraft"
+msgstr ""
+
+#: src/Admin/Admin.php:548
+msgid "Dashboard"
+msgstr ""
+
+#: src/Admin/Admin.php:549 src/Admin/Admin.php:1030 src/Admin/Settings.php:355
+msgid "Forms"
+msgstr ""
+
+#: src/Admin/Admin.php:550
+msgid "Member directories"
+msgstr ""
+
+#: src/Admin/Admin.php:550 src/Admin/Settings.php:565
+msgid "Directories"
+msgstr ""
+
+#: src/Admin/Admin.php:551 src/Admin/Settings.php:165
+#: src/Admin/Users_Admin.php:89 src/Config.php:79 src/Config.php:80
+#: src/Setup.php:190
+msgid "Members"
+msgstr ""
+
+#: src/Admin/Admin.php:555 src/Admin/Verifications_Admin.php:60
+#: src/Requests.php:80
+msgid "Verification requests"
+msgstr ""
+
+#: src/Admin/Admin.php:555
+msgid "Verifications"
+msgstr ""
+
+#: src/Admin/Admin.php:557 src/Admin/Profile_Changes_Admin.php:63
+#: src/Requests.php:74
+msgid "Profile changes"
+msgstr ""
+
+#: src/Admin/Admin.php:558 src/Admin/Admin.php:687
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Admin.php:559
+msgid "Tools"
+msgstr ""
+
+#: src/Admin/Admin.php:560 src/Admin/Migration.php:63
+msgid "Migrate to UserCraft"
+msgstr ""
+
+#: src/Admin/Admin.php:560
+msgid "Migrate"
+msgstr ""
+
+#: src/Admin/Admin.php:561 src/Admin/Admin.php:941 src/Admin/Admin.php:1034
+msgid "Add-ons"
+msgstr ""
+
+#: src/Admin/Admin.php:562 src/Admin/Feedback_Admin.php:40
+msgid "Contact and feedback"
+msgstr ""
+
+#: src/Admin/Admin.php:640
+msgid "Checking this page…"
+msgstr ""
+
+#: src/Admin/Admin.php:641
+msgid ""
+"The status of this page could not be determined, so saving is off. Choose "
+"the page again to retry."
+msgstr ""
+
+#: src/Admin/Admin.php:643
+#, php-format
+msgid ""
+"This page also contains a form from another plugin: %s. Choose what happens "
+"to it, then save. Nothing is changed until you choose."
+msgstr ""
+
+#: src/Admin/Admin.php:644
+msgid "Replace the existing form"
+msgstr ""
+
+#: src/Admin/Admin.php:645
+msgid "Add UserCraft’s form as well"
+msgstr ""
+
+#: src/Admin/Admin.php:646 templates/profile/about-add.php:52
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/Admin.php:663
+msgid "Field key"
+msgstr ""
+
+#: src/Admin/Admin.php:664 src/Admin/Forms_Admin.php:275
+msgid "Label"
+msgstr ""
+
+#: src/Admin/Admin.php:665 src/Admin/Forms_Admin.php:266
+#: src/Admin/Forms_Admin.php:528
+msgid "Type"
+msgstr ""
+
+#: src/Admin/Admin.php:666 src/Admin/Forms_Admin.php:327
+msgid "Required"
+msgstr ""
+
+#: src/Admin/Admin.php:667 src/Admin/Forms_Admin.php:245 src/Fields.php:963
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1188
+msgid "Remove"
+msgstr ""
+
+#: src/Admin/Admin.php:668
+msgid "Remove this field?"
+msgstr ""
+
+#: src/Admin/Admin.php:724 src/Blocks.php:136
+#, php-format
+msgid "UserCraft: %s"
+msgstr ""
+
+#: src/Admin/Admin.php:741
+msgid "UserCraft requests"
+msgstr ""
+
+#: src/Admin/Admin.php:753
+msgid "Nothing is waiting for a decision."
+msgstr ""
+
+#: src/Admin/Admin.php:942
+msgid ""
+"Every feature beyond the core ships as its own package: each adds its own "
+"settings tab, and a site switches them on one at a time."
+msgstr ""
+
+#: src/Admin/Admin.php:997
+msgid ""
+"Membership, profiles, directories and front-end publishing for WordPress."
+msgstr ""
+
+#: src/Admin/Admin.php:1007
+#, php-format
+msgid ""
+"One or more UserCraft screens still need a page, so their forms cannot be "
+"used yet. %s"
+msgstr ""
+
+#: src/Admin/Admin.php:1008
+msgid "Choose the pages"
+msgstr ""
+
+#: src/Admin/Admin.php:1018
+msgid "Users on this site"
+msgstr ""
+
+#: src/Admin/Admin.php:1022
+msgid "Members awaiting review"
+msgstr ""
+
+#: src/Admin/Admin.php:1026
+msgid "Decisions waiting"
+msgstr ""
+
+#: src/Admin/Admin.php:1041
+msgid "Awaiting your decision"
+msgstr ""
+
+#: src/Admin/Admin.php:1045
+msgid "Shortcodes"
+msgstr ""
+
+#: src/Admin/Admin.php:1049 src/Admin/Directories_Admin.php:207
+#: src/Admin/Directories_Admin.php:280 src/Admin/Forms_Admin.php:150
+#: src/Admin/Forms_Admin.php:529
+msgid "Shortcode"
+msgstr ""
+
+#: src/Admin/Admin.php:1050
+msgid "What it does"
+msgstr ""
+
+#: src/Admin/Admin.php:1051
+msgid "Page"
+msgstr ""
+
+#: src/Admin/Admin.php:1057
+msgid "Login form"
+msgstr ""
+
+#: src/Admin/Admin.php:1058
+msgid "Registration form"
+msgstr ""
+
+#: src/Admin/Admin.php:1059
+msgid "Password reset flow"
+msgstr ""
+
+#: src/Admin/Admin.php:1060
+msgid "Member profile (add mode=\"edit\" to edit)"
+msgstr ""
+
+#: src/Admin/Admin.php:1061
+msgid "Account area with tabs"
+msgstr ""
+
+#: src/Admin/Admin.php:1062
+msgid "Member directory with search"
+msgstr ""
+
+#: src/Admin/Admin.php:1063
+msgid "Front-end post submission"
+msgstr ""
+
+#: src/Admin/Admin.php:1064
+msgid "The current member’s posts"
+msgstr ""
+
+#: src/Admin/Admin.php:1065
+msgid "WP Recipe Maker recipe submission"
+msgstr ""
+
+#: src/Admin/Admin.php:1097
+msgid "Maintenance"
+msgstr ""
+
+#: src/Admin/Admin.php:1102
+msgid "Re-create missing default forms and directories"
+msgstr ""
+
+#: src/Admin/Admin.php:1103
+msgid "Existing forms, directories and member data are kept."
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:76
+msgid "UserCraft bookmark button"
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:102
+msgid ""
+"Bookmarks are switched off on the settings screen, so no button is printed."
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:107
+msgid "Show the button"
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:109 src/Admin/Forms_Admin.php:91
+#: src/Admin/Forms_Admin.php:101
+msgid "Site default"
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:110
+msgid "Always show"
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:111
+msgid "Hide on this one"
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:116
+msgid "Where it sits"
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:121 src/Admin/Bookmarks_Admin.php:136
+#, php-format
+msgid "Site default (%s)"
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:131
+msgid "Button design"
+msgstr ""
+
+#: src/Admin/Bookmarks_Admin.php:149
+#, php-format
+msgid ""
+"The button text, icon and colours live in Settings → Bookmarks. Use %s to "
+"place the button exactly where you want it."
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:56
+msgid "Directory settings"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:72
+msgid "Follow the site-wide setting"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:95 src/Admin/Settings.php:1834
+msgid "Average rating"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:99
+msgid "Members per page"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:103
+msgid "Who can see this directory"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:112 src/Admin/Menus_Admin.php:100
+#: src/Admin/Settings.php:1764
+msgid "Roles allowed"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:121
+msgid "A directory can narrow the site-wide rule, never widen it."
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:125 src/Admin/Directories_Admin.php:281
+#: src/Admin/Settings.php:582
+msgid "Layout"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:128
+msgid "Grid of cards"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:129
+msgid "List rows"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:134
+msgid "Roles shown"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:143
+msgid ""
+"Leave everything unchecked to use the roles allowed in each role’s UserCraft"
+" settings."
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:148
+msgid "Search filters"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:161
+msgid "Card fields"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:172
+msgid ""
+"Leave every box empty to follow the site-wide list on Settings → Members. "
+"Ticking any box gives this directory its own list."
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:177
+msgid "Sorting"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:181
+msgid "Show sorting controls"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:184
+msgid "Default order"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:194
+msgid "Behaviour"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:198
+msgid "Show the search form"
+msgstr ""
+
+#: src/Admin/Directories_Admin.php:202
+msgid "Link member cards to their profiles"
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:32
+msgid "Site"
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:33
+msgid "Topic"
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:34 src/Admin/Verifications_Admin.php:78
+msgid "Message"
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:37
+msgid "Feedback about UserCraft"
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:41
+msgid ""
+"Choose a direct contact method. Email opens your own email app with the site"
+" address and blank topic and message fields; nothing is sent by UserCraft."
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:45 src/Admin/Feedback_Admin.php:55
+#: src/Admin/Users_Admin.php:111 src/Builtin.php:47
+msgid "Email"
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:46
+msgid ""
+"This opens your configured email application. Review the draft and send it "
+"yourself; UserCraft never sends feedback in the background."
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:47
+msgid "Write an email"
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:48
+msgid ""
+"The draft includes only this site’s address and blank fields for a topic and"
+" message. Do not include passwords, API keys or other secrets."
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:52
+msgid "Contact UserCraft directly"
+msgstr ""
+
+#: src/Admin/Feedback_Admin.php:53
+msgid "These external links do not use this site’s mail setup."
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:56
+msgid "Form settings"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:57 src/Admin/Forms_Admin.php:530
+msgid "Fields"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:80
+msgid "Form type"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:89
+msgid "Role after registration"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:99 src/Admin/Settings.php:78
+msgid "Registration approval"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:109
+msgid "Template"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:111
+msgid "Default"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:126
+msgid "Redirect after submit"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:127
+msgid "Leave empty for the default redirect"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:132
+msgid "Post type"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:140
+msgid "Status of new posts"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:158
+msgid ""
+"This is a shipped form. Changing its type may break the shortcodes that rely"
+" on it (for example [usercraft_login])."
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:178
+msgid ""
+"Every field is its own card. Inside a card the settings are grouped: what "
+"the visitor sees, the choices of a dropdown, then the rules and visibility. "
+"Pick a predefined field, or choose “Custom field” and type a key to create "
+"your own."
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:192
+msgid "Add field"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:193
+msgid "Add custom field"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:241 src/Admin/Settings.php:1782
+msgid "Field"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:243 src/Admin/Settings.php:1017
+msgid "Move up"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:244 src/Admin/Settings.php:1018
+msgid "Move down"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:250
+msgid "What the visitor sees"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:253
+msgid "Predefined field"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:258
+msgid "— Custom field —"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:280
+msgid "Placeholder"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:281
+msgid "Shown inside the box"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:285
+msgid "Help text"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:286
+msgid "Shown under the field"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:292
+msgid "Choices"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:295
+msgid "Where the options come from"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:304
+msgid "Taxonomy"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:309
+msgid "Option list"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:314
+msgid ""
+"Dropdown, multi-select and radio fields need options. Pick a taxonomy (for "
+"example wprm_course) to list the terms of WP Recipe Maker, or type the "
+"options yourself as key=Label pairs separated by commas."
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:319
+msgid "Rules and visibility"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:322
+msgid "Validation callback (optional)"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:328
+msgid "Public"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:329
+msgid "Directory"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:343
+msgid "Typed by hand"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:344
+msgid "Taxonomy terms"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:345
+msgid "Country list"
+msgstr ""
+
+#: src/Admin/Forms_Admin.php:346
+msgid "Member roles"
+msgstr ""
+
+#: src/Admin/Menus_Admin.php:91
+msgid "Visible to"
+msgstr ""
+
+#: src/Admin/Migration.php:65
+msgid ""
+"Give the accounts that are already in this database a UserCraft membership, "
+"and bring along what their old membership plugin kept about them."
+msgstr ""
+
+#: src/Admin/Migration.php:70
+msgid ""
+"Nothing is deleted and nothing is overwritten: a value this site already has"
+" wins, the role an account already has is kept, and running the same "
+"migration twice changes nothing the second time. Administrators are never "
+"turned into members."
+msgstr ""
+
+#: src/Admin/Migration.php:76
+msgid "Where the members come from"
+msgstr ""
+
+#: src/Admin/Migration.php:77
+msgid "Accounts"
+msgstr ""
+
+#: src/Admin/Migration.php:78
+msgid "Already migrated"
+msgstr ""
+
+#: src/Admin/Migration.php:79
+msgid "Waiting"
+msgstr ""
+
+#: src/Admin/Migration.php:80
+msgid "Start"
+msgstr ""
+
+#: src/Admin/Migration.php:95
+msgid "No data from this plugin was found here."
+msgstr ""
+
+#: src/Admin/Migration.php:112
+msgid "Role to import"
+msgstr ""
+
+#: src/Admin/Migration.php:114
+msgid "— Choose a role —"
+msgstr ""
+
+#: src/Admin/Migration.php:127
+#, php-format
+msgid "Continue (%1$s of %2$s)"
+msgstr ""
+
+#: src/Admin/Migration.php:135
+msgid "Import members"
+msgstr ""
+
+#: src/Admin/Migration.php:149
+#, php-format
+msgid ""
+"One press imports up to %s accounts, so a large site is never cut off by a "
+"timeout; press Continue until every account has been read."
+msgstr ""
+
+#: src/Admin/Migration.php:156
+msgid "What comes along"
+msgstr ""
+
+#: src/Admin/Migration.php:158
+msgid ""
+"WordPress alone only holds a name, an email and a biography. Everything else"
+" a membership plugin kept about a member is read here too — when the source "
+"still has it."
+msgstr ""
+
+#: src/Admin/Migration.php:163 src/Admin/Settings.php:543
+msgid "Data"
+msgstr ""
+
+#: src/Admin/Migration.php:164
+msgid "Where it comes from"
+msgstr ""
+
+#: src/Admin/Migration.php:177
+msgid ""
+"An add-on that stores something of its own about a member can join in "
+"through the usercraft_migration_extras filter, so a shared feature added "
+"later is carried over without changing this screen."
+msgstr ""
+
+#: src/Admin/Migration.php:191
+msgid "Account state and role"
+msgstr ""
+
+#: src/Admin/Migration.php:192
+msgid ""
+"The membership plugin’s own status, mapped to approved, pending, unconfirmed"
+" or deactivated."
+msgstr ""
+
+#: src/Admin/Migration.php:195
+msgid "Profile details"
+msgstr ""
+
+#: src/Admin/Migration.php:196
+msgid ""
+"First and last name, biography, phone, city, country and website, read from "
+"the user record and the plugin’s own tables."
+msgstr ""
+
+#: src/Admin/Migration.php:199
+msgid "Profile photo and cover"
+msgstr ""
+
+#: src/Admin/Migration.php:200
+msgid ""
+"The photo and cover attachment ids, plus the point of the cover that was "
+"chosen to stay visible."
+msgstr ""
+
+#: src/Admin/Migration.php:203
+msgid "Social network links"
+msgstr ""
+
+#: src/Admin/Migration.php:204
+msgid ""
+"The networks the source plugin stored on the account; a link that already "
+"exists here is left alone."
+msgstr ""
+
+#: src/Admin/Migration.php:207
+msgid "Bookmarks and saved pages"
+msgstr ""
+
+#: src/Admin/Migration.php:208
+msgid ""
+"Saved posts and pages from the Favorites plugin’s table, added to the "
+"member’s UserCraft bookmarks."
+msgstr ""
+
+#: src/Admin/Migration.php:211
+msgid "Points and trophies"
+msgstr ""
+
+#: src/Admin/Migration.php:212
+msgid ""
+"myCred and GamiPress point totals, and the achievements BadgeOS or GamiPress"
+" awarded, kept for the member’s profile and for any add-on that shows them."
+msgstr ""
+
+#: src/Admin/Migration.php:215
+msgid "Profile settings"
+msgstr ""
+
+#: src/Admin/Migration.php:216
+msgid ""
+"Privacy and notification choices the source stored, kept as UserCraft member"
+" settings when the member has not chosen one here yet."
+msgstr ""
+
+#: src/Admin/Migration.php:219
+msgid "Submitted posts"
+msgstr ""
+
+#: src/Admin/Migration.php:220
+msgid ""
+"Posts and pages the member already wrote stay theirs: authorship is not "
+"touched, and the count is recorded so the account tab is right from the "
+"first visit."
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:68
+msgid ""
+"A verified member’s profile only changes after you approve it. The profile "
+"keeps its current details while a request waits, and the member is told by "
+"email when you decide."
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:72
+msgid "No profile changes are waiting right now."
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:77 src/Admin/Users_Admin.php:110
+#: src/Admin/Verifications_Admin.php:77 src/Roles.php:64
+msgid "Member"
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:78
+msgid "Requested changes"
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:79
+msgid "Requested"
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:80 src/Admin/Verifications_Admin.php:80
+msgid "Decision"
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:97 src/Admin/Verifications_Admin.php:93
+msgid "Edit member"
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:99 src/Admin/Verifications_Admin.php:95
+#: templates/account/account.php:85 templates/directory/card-grid.php:106
+#: templates/directory/card-list.php:107
+msgid "View profile"
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:115 src/Admin/Users_Admin.php:155
+#: src/Admin/Users_Admin.php:164 src/Admin/Verifications_Admin.php:108
+msgid "Approve"
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:116
+msgid "Decline"
+msgstr ""
+
+#: src/Admin/Profile_Changes_Admin.php:177
+msgid "Removed"
+msgstr ""
+
+#: src/Admin/Settings.php:56 src/Pages.php:1533 src/Pages.php:1565
+msgid "— Select a page —"
+msgstr ""
+
+#: src/Admin/Settings.php:63
+msgid "General"
+msgstr ""
+
+#: src/Admin/Settings.php:66
+msgid "Default member role"
+msgstr ""
+
+#: src/Admin/Settings.php:69
+msgid ""
+"Role assigned when a registration form does not specify one. Roles that can "
+"manage the site — administrator and editor — are not offered, because this "
+"role is what anybody who registers receives."
+msgstr ""
+
+#: src/Admin/Settings.php:72
+msgid "Site registration"
+msgstr ""
+
+#: src/Admin/Settings.php:74
+msgid "Allow new members to register"
+msgstr ""
+
+#: src/Admin/Settings.php:75
+msgid ""
+"This is the site’s registration switch. The first time the plugin runs it "
+"reads the setting WordPress already had; from then on you change it here, "
+"and UserCraft keeps WordPress’s own setting in step with it."
+msgstr ""
+
+#: src/Admin/Settings.php:83
+msgid "Show the WordPress admin bar to members"
+msgstr ""
+
+#: src/Admin/Settings.php:87
+msgid "Let members delete their own account"
+msgstr ""
+
+#: src/Admin/Settings.php:91
+msgid "Terms and conditions"
+msgstr ""
+
+#: src/Admin/Settings.php:93
+msgid "Members must tick “I agree” before they can register"
+msgstr ""
+
+#: src/Admin/Settings.php:94
+msgid ""
+"Turn this off to keep the checkbox on the form without blocking "
+"registration. The checkbox itself is only shown when the registration form "
+"contains a “terms” field."
+msgstr ""
+
+#: src/Admin/Settings.php:97
+msgid "Terms and conditions page"
+msgstr ""
+
+#: src/Admin/Settings.php:100
+msgid "Linked from the checkbox label on the registration form."
+msgstr ""
+
+#: src/Admin/Settings.php:103
+msgid "Privacy policy page"
+msgstr ""
+
+#: src/Admin/Settings.php:106
+msgid "Linked next to the terms page on the registration form."
+msgstr ""
+
+#: src/Admin/Settings.php:109
+msgid "Minimum password length"
+msgstr ""
+
+#: src/Admin/Settings.php:111
+msgid ""
+"Passwords shorter than this are rejected on registration, password reset and"
+" when changing the password. Any value from 4 to 64."
+msgstr ""
+
+#: src/Admin/Settings.php:114
+msgid "Passwords must contain a capital letter"
+msgstr ""
+
+#: src/Admin/Settings.php:116
+msgid "Require at least one A-Z letter"
+msgstr ""
+
+#: src/Admin/Settings.php:119
+msgid "Passwords must contain a number"
+msgstr ""
+
+#: src/Admin/Settings.php:121
+msgid "Require at least one digit"
+msgstr ""
+
+#: src/Admin/Settings.php:124
+msgid "Passwords must contain a special character"
+msgstr ""
+
+#: src/Admin/Settings.php:126
+msgid "Require at least one symbol such as ! ? @ #"
+msgstr ""
+
+#: src/Admin/Settings.php:129 src/Auth.php:767
+msgid "English letters, numbers and symbols only"
+msgstr ""
+
+#: src/Admin/Settings.php:131
+msgid "Reject passwords typed in another alphabet"
+msgstr ""
+
+#: src/Admin/Settings.php:132
+msgid ""
+"On by default, and it also asks for at least one English letter. Turn it off"
+" to let a member choose a password in their own alphabet; the number and "
+"capital-letter rules above then no longer require Latin letters."
+msgstr ""
+
+#: src/Admin/Settings.php:135
+msgid "Password rules"
+msgstr ""
+
+#: src/Admin/Settings.php:137
+msgid ""
+"The rules you tick are checked one by one under the password box as the "
+"member types, on registration, password reset and the Change password "
+"screen. Sign-in asks for an existing password and shows no rules."
+msgstr ""
+
+#: src/Admin/Settings.php:140
+msgid "Password help text"
+msgstr ""
+
+#: src/Admin/Settings.php:142
+msgid ""
+"Replaces the rules text under a password field when you want your own "
+"wording. Leave empty to list the rules."
+msgstr ""
+
+#: src/Admin/Settings.php:145
+msgid "Anti-spam honeypot + submit delay"
+msgstr ""
+
+#: src/Admin/Settings.php:149
+msgid "Minimum seconds before a form can be submitted"
+msgstr ""
+
+#: src/Admin/Settings.php:153
+msgid "Data removal on uninstall"
+msgstr ""
+
+#: src/Admin/Settings.php:155
+msgid ""
+"Delete every UserCraft option, role, page and member meta when the plugin is"
+" deleted"
+msgstr ""
+
+#: src/Admin/Settings.php:156
+msgid ""
+"Off by default, so uninstalling never touches your members, pages or "
+"settings."
+msgstr ""
+
+#: src/Admin/Settings.php:161
+msgid "Pages"
+msgstr ""
+
+#: src/Admin/Settings.php:168 src/Admin/Settings.php:548
+msgid "Public profiles"
+msgstr ""
+
+#: src/Admin/Settings.php:170
+msgid "Give members a public profile page"
+msgstr ""
+
+#: src/Admin/Settings.php:171
+msgid ""
+"On by default, so a member who joins has a profile to link to. Turn it off "
+"and a member has an account page and nothing else: “View profile” is hidden "
+"from the account, profile addresses open the account page, and the plugin "
+"never creates a profile page of its own."
+msgstr ""
+
+#: src/Admin/Settings.php:174
+msgid "Profile URL base"
+msgstr ""
+
+#: src/Admin/Settings.php:176
+msgid "Example: \"member\" produces /member/username/."
+msgstr ""
+
+#: src/Admin/Settings.php:179
+msgid "Use pretty profile URLs"
+msgstr ""
+
+#: src/Admin/Settings.php:183
+msgid "Profile visibility for everybody"
+msgstr ""
+
+#: src/Admin/Settings.php:190
+msgid ""
+"The floor every profile stands on. A member may still hide from the role "
+"levels below their own, but never from a level at or above it, and never "
+"from the site owner or an editor."
+msgstr ""
+
+#: src/Admin/Settings.php:193
+msgid "Roles that see profiles by default"
+msgstr ""
+
+#: src/Admin/Settings.php:196
+msgid ""
+"Used when the visibility above is “Only selected roles”. Leave every box "
+"empty to let all signed-in members view profiles."
+msgstr ""
+
+#: src/Admin/Settings.php:199
+msgid "Members per directory page"
+msgstr ""
+
+#: src/Admin/Settings.php:203
+msgid "Name shown for members"
+msgstr ""
+
+#: src/Admin/Settings.php:206
+msgid "Their display name"
+msgstr ""
+
+#: src/Admin/Settings.php:207
+msgid "First name and last name"
+msgstr ""
+
+#: src/Admin/Settings.php:208
+msgid "First name only"
+msgstr ""
+
+#: src/Admin/Settings.php:209
+msgid "Last name only"
+msgstr ""
+
+#: src/Admin/Settings.php:210
+msgid "Their nickname"
+msgstr ""
+
+#: src/Admin/Settings.php:211
+msgid "Their username"
+msgstr ""
+
+#: src/Admin/Settings.php:213
+msgid ""
+"Used on profiles, member cards and the account header. The member’s own "
+"display name stays untouched in WordPress."
+msgstr ""
+
+#: src/Admin/Settings.php:216
+msgid "Member card details"
+msgstr ""
+
+#: src/Admin/Settings.php:219
+msgid ""
+"The photo and the name always show. These are the extra lines under them — "
+"one per member who filled the field in, and none for a field a visitor may "
+"not see. The average rating line carries a star, the average and the number "
+"of votes, and draws nothing while member rating is switched off or until "
+"somebody has voted. A directory that picks its own list on its own screen "
+"uses that list instead."
+msgstr ""
+
+#: src/Admin/Settings.php:222
+msgid "Profile photo size (pixels)"
+msgstr ""
+
+#: src/Admin/Settings.php:224
+msgid ""
+"For example 40 draws a 40×40 photo. Values from 24 to 320; smaller screens "
+"scale it down on their own."
+msgstr ""
+
+#: src/Admin/Settings.php:227
+msgid "Profile photo upload"
+msgstr ""
+
+#: src/Admin/Settings.php:229
+msgid "Let members upload and change their profile photo"
+msgstr ""
+
+#: src/Admin/Settings.php:230
+msgid ""
+"Turn this off to keep the photos members already have and stop new ones: the"
+" picker is replaced by a line saying uploads are closed, and a file sent by "
+"hand is refused. The cover has its own switch below."
+msgstr ""
+
+#: src/Admin/Settings.php:233
+msgid "Cover upload"
+msgstr ""
+
+#: src/Admin/Settings.php:235
+msgid "Let members upload and change a cover photo"
+msgstr ""
+
+#: src/Admin/Settings.php:236
+msgid ""
+"Turn this off to keep the covers members already have and stop new ones. The"
+" profile photo has its own switch above."
+msgstr ""
+
+#: src/Admin/Settings.php:239
+msgid "Show covers"
+msgstr ""
+
+#: src/Admin/Settings.php:241
+msgid "Show the covers members already uploaded"
+msgstr ""
+
+#: src/Admin/Settings.php:242
+msgid ""
+"Turn this off to hide every existing cover without deleting anything. "
+"Members can find one again on their own profile."
+msgstr ""
+
+#: src/Admin/Settings.php:245
+msgid "Default cover"
+msgstr ""
+
+#: src/Admin/Settings.php:247
+msgid ""
+"Shown for a member without a cover. Paste the address of an image, or the "
+"attachment id from the Media library."
+msgstr ""
+
+#: src/Admin/Settings.php:250
+msgid "Cover shape on desktop"
+msgstr ""
+
+#: src/Admin/Settings.php:255
+msgid "Cover shape on a tablet (up to 1024px)"
+msgstr ""
+
+#: src/Admin/Settings.php:260
+msgid "Cover shape on a phone (up to 600px)"
+msgstr ""
+
+#: src/Admin/Settings.php:265
+msgid "Profile page width"
+msgstr ""
+
+#: src/Admin/Settings.php:269
+msgid "Profile width unit"
+msgstr ""
+
+#: src/Admin/Settings.php:272 src/Admin/Settings.php:284
+#: src/Admin/Settings.php:376
+msgid "Pixels"
+msgstr ""
+
+#: src/Admin/Settings.php:273 src/Admin/Settings.php:285
+#: src/Admin/Settings.php:377
+msgid "Percent"
+msgstr ""
+
+#: src/Admin/Settings.php:277
+msgid "Account page width"
+msgstr ""
+
+#: src/Admin/Settings.php:281
+msgid "Account width unit"
+msgstr ""
+
+#: src/Admin/Settings.php:289
+msgid "Search engine indexing"
+msgstr ""
+
+#: src/Admin/Settings.php:291
+msgid "Ask search engines not to index member profiles"
+msgstr ""
+
+#: src/Admin/Settings.php:292
+msgid ""
+"Adds a noindex rule to every public profile while the directory page itself "
+"stays indexable."
+msgstr ""
+
+#: src/Admin/Settings.php:295
+msgid "Account tabs"
+msgstr ""
+
+#: src/Admin/Settings.php:310
+msgid ""
+"Tick a tab to show it, and use the arrows to choose where it sits in the "
+"list above the tabs. A tab that is not ticked never appears. Under each tab,"
+" tick the options it should offer: an option that is not ticked is hidden "
+"from members and the value they saved before is kept."
+msgstr ""
+
+#: src/Admin/Settings.php:321
+msgid "Profile tabs"
+msgstr ""
+
+#: src/Admin/Settings.php:325 src/Profile.php:486
+msgid "About"
+msgstr ""
+
+#: src/Admin/Settings.php:326 src/Profile.php:490
+msgid "Posts"
+msgstr ""
+
+#: src/Admin/Settings.php:327 src/Profile.php:494
+msgid "Comments"
+msgstr ""
+
+#: src/Admin/Settings.php:338
+msgid "Show the member’s website on their profile"
+msgstr ""
+
+#: src/Admin/Settings.php:339
+msgid ""
+"The website a member adds under “Social networks” on their profile form. An "
+"address saved by the old website box stays where it is and shows under the "
+"same switch."
+msgstr ""
+
+#: src/Admin/Settings.php:344
+msgid "Show the member’s city and country on their profile"
+msgstr ""
+
+#: src/Admin/Settings.php:349
+msgid "Show the member’s phone number on their profile"
+msgstr ""
+
+#: src/Admin/Settings.php:350
+msgid ""
+"Only the member can fill the number in, and only members who choose to share"
+" it with the site have one. Turn this off to keep every number out of the "
+"public profile."
+msgstr ""
+
+#: src/Admin/Settings.php:358
+msgid "Form layout"
+msgstr ""
+
+#: src/Admin/Settings.php:361
+msgid "One field per row"
+msgstr ""
+
+#: src/Admin/Settings.php:362
+msgid "Two columns"
+msgstr ""
+
+#: src/Admin/Settings.php:363
+msgid "Three columns"
+msgstr ""
+
+#: src/Admin/Settings.php:365
+msgid ""
+"Applies to the sign-in, registration and profile forms. Long fields keep a "
+"row of their own, and a phone always shows one column."
+msgstr ""
+
+#: src/Admin/Settings.php:368
+msgid "Form width"
+msgstr ""
+
+#: src/Admin/Settings.php:370
+msgid "Zero keeps the default width of the sign-in card."
+msgstr ""
+
+#: src/Admin/Settings.php:373
+msgid "Form width unit"
+msgstr ""
+
+#: src/Admin/Settings.php:381
+msgid "Largest profile upload (KB)"
+msgstr ""
+
+#: src/Admin/Settings.php:383
+msgid ""
+"Applies to every image and file field of the profile form. The photo and the"
+" cover have their own limits below. The server’s own upload limit still "
+"applies when it is lower."
+msgstr ""
+
+#: src/Admin/Settings.php:386
+msgid "Largest profile photo (KB)"
+msgstr ""
+
+#: src/Admin/Settings.php:388
+msgid ""
+"Zero follows the profile upload limit above. A bigger photo is refused "
+"before it is stored, and members read the limit under the picker."
+msgstr ""
+
+#: src/Admin/Settings.php:391
+msgid "Largest cover photo (KB)"
+msgstr ""
+
+#: src/Admin/Settings.php:393
+msgid ""
+"Zero follows the profile upload limit above. A bigger cover is refused "
+"before it is stored, and members read the limit under the picker."
+msgstr ""
+
+#: src/Admin/Settings.php:396
+msgid "Profile photo stored at (pixels)"
+msgstr ""
+
+#: src/Admin/Settings.php:398
+msgid ""
+"Every photo is cropped to this square and the stored copy is never bigger. "
+"400 is sharp on a high-density phone. Photos uploaded before a change keep "
+"the old crop until they are uploaded again."
+msgstr ""
+
+#: src/Admin/Settings.php:401
+msgid "Cover photo stored at (pixels)"
+msgstr ""
+
+#: src/Admin/Settings.php:403
+msgid ""
+"The stored cover is scaled down to this longest edge; the photo is never "
+"stretched or cropped into the box. 1600 stays sharp on a wide screen."
+msgstr ""
+
+#: src/Admin/Settings.php:406
+msgid "Shrink photos above this size (KB)"
+msgstr ""
+
+#: src/Admin/Settings.php:408
+msgid ""
+"The stored profile photo and cover are re-compressed, one quality step at a "
+"time, until each file fits under this. Zero turns it off. The image quality "
+"below is where the first attempt starts."
+msgstr ""
+
+#: src/Admin/Settings.php:411
+msgid "Largest submission file (KB)"
+msgstr ""
+
+#: src/Admin/Settings.php:413
+msgid "Used by the submission and recipe forms for every file they accept."
+msgstr ""
+
+#: src/Admin/Settings.php:416
+msgid "Image quality"
+msgstr ""
+
+#: src/Admin/Settings.php:418
+msgid ""
+"From 40 to 100. Lower values make uploads smaller; 82 is visually lossless "
+"for most photos."
+msgstr ""
+
+#: src/Admin/Settings.php:423
+msgid "Appearance"
+msgstr ""
+
+#: src/Admin/Settings.php:427
+msgid "Access"
+msgstr ""
+
+#: src/Admin/Settings.php:431
+msgid "Security"
+msgstr ""
+
+#: src/Admin/Settings.php:434
+msgid "Words not allowed in usernames"
+msgstr ""
+
+#: src/Admin/Settings.php:436
+msgid ""
+"One word per line. A username that contains one of them is refused at "
+"registration, and the live availability check says why before the form is "
+"sent. Case does not matter."
+msgstr ""
+
+#: src/Admin/Settings.php:439
+msgid "Blocked email addresses"
+msgstr ""
+
+#: src/Admin/Settings.php:441
+msgid ""
+"One per line. A whole domain is blocked with *@domain.com. A blocked address"
+" cannot register, sign in or ask for a new password."
+msgstr ""
+
+#: src/Admin/Settings.php:444
+msgid "Password reset requests allowed"
+msgstr ""
+
+#: src/Admin/Settings.php:446
+msgid ""
+"Requests one address may make in the window below. Zero removes the limit. "
+"Further requests are ignored silently."
+msgstr ""
+
+#: src/Admin/Settings.php:449
+msgid "Reset request window (minutes)"
+msgstr ""
+
+#: src/Admin/Settings.php:453
+msgid "Failed login attempts before lockout"
+msgstr ""
+
+#: src/Admin/Settings.php:455
+msgid "Zero turns the lockout off."
+msgstr ""
+
+#: src/Admin/Settings.php:458
+msgid "Lockout duration (seconds)"
+msgstr ""
+
+#: src/Admin/Settings.php:464
+msgid "Emails"
+msgstr ""
+
+#: src/Admin/Settings.php:467
+msgid "Notification address"
+msgstr ""
+
+#: src/Admin/Settings.php:469
+msgid ""
+"New registrations, verification requests and other messages meant for the "
+"site owner are sent here. Leave empty to use the administrator address of "
+"the site."
+msgstr ""
+
+#: src/Admin/Settings.php:472
+msgid "Sent from address"
+msgstr ""
+
+#: src/Admin/Settings.php:474
+msgid ""
+"For example no-reply@your-domain.com. Leave empty to let WordPress decide. A"
+" host’s own address is often refused by mail providers."
+msgstr ""
+
+#: src/Admin/Settings.php:477
+msgid "Sent from name"
+msgstr ""
+
+#: src/Admin/Settings.php:479
+msgid "The name a member sees in their inbox. Leave empty for the site name."
+msgstr ""
+
+#: src/Admin/Settings.php:482
+msgid "HTML emails"
+msgstr ""
+
+#: src/Admin/Settings.php:484
+msgid "Send styled HTML emails; turn this off to send plain text"
+msgstr ""
+
+#: src/Admin/Settings.php:485
+msgid ""
+"Templates may still contain links and paragraphs: in HTML they are clickable"
+" buttons, in plain text they stay readable links."
+msgstr ""
+
+#: src/Admin/Settings.php:528
+msgid "Membership and accounts"
+msgstr ""
+
+#: src/Admin/Settings.php:529
+msgid "Who may join, what a new account becomes and what it can do."
+msgstr ""
+
+#: src/Admin/Settings.php:532
+msgid "Terms and privacy"
+msgstr ""
+
+#: src/Admin/Settings.php:533
+msgid ""
+"The registration form can link to your terms and conditions and to your "
+"privacy policy. Pick the pages below; whatever is chosen is linked from the "
+"“I agree” checkbox."
+msgstr ""
+
+#: src/Admin/Settings.php:536
+msgid "Passwords"
+msgstr ""
+
+#: src/Admin/Settings.php:539
+msgid "Built-in spam checks"
+msgstr ""
+
+#: src/Admin/Settings.php:540
+msgid ""
+"These need no outside service. Captcha, when you want it, has its own tab."
+msgstr ""
+
+#: src/Admin/Settings.php:549
+msgid ""
+"An account page is what every site needs. A public profile is a second "
+"screen, and it is published from the first request — this is where it is "
+"turned off, together with the button that links to it."
+msgstr ""
+
+#: src/Admin/Settings.php:552
+msgid "Profile addresses and who may see them"
+msgstr ""
+
+#: src/Admin/Settings.php:555
+msgid "The name, and what a member card shows"
+msgstr ""
+
+#: src/Admin/Settings.php:558
+msgid "Photo and cover"
+msgstr ""
+
+#: src/Admin/Settings.php:561
+msgid "Layout width"
+msgstr ""
+
+#: src/Admin/Settings.php:562
+msgid ""
+"The widest each part may get. Choose pixels for a fixed width or a "
+"percentage to follow the theme. Zero means no limit."
+msgstr ""
+
+#: src/Admin/Settings.php:566
+msgid "How many members a page of a directory lists."
+msgstr ""
+
+#: src/Admin/Settings.php:569
+msgid "Search engines"
+msgstr ""
+
+#: src/Admin/Settings.php:572
+msgid "Account and profile tabs"
+msgstr ""
+
+#: src/Admin/Settings.php:573
+msgid ""
+"Tick a tab to show it and use the arrows to choose where it sits. Under each"
+" tab, tick the options it should offer."
+msgstr ""
+
+#: src/Admin/Settings.php:576
+msgid "What a profile shows"
+msgstr ""
+
+#: src/Admin/Settings.php:577
+msgid ""
+"The name, the photo and the social networks always show. These three are "
+"extra, and every one of them is off until you switch it on. A member can "
+"still hide their own copy under Account → Privacy."
+msgstr ""
+
+#: src/Admin/Settings.php:585
+msgid "Uploads and stored copies"
+msgstr ""
+
+#: src/Admin/Settings.php:586
+msgid ""
+"How large a file may be, at what size the stored copy is made and how far it"
+" is compressed. Zero in a photo or cover limit follows the profile limit "
+"above it."
+msgstr ""
+
+#: src/Admin/Settings.php:591
+msgid "Names and addresses"
+msgstr ""
+
+#: src/Admin/Settings.php:592
+msgid ""
+"A username holding one of these words is refused, and so is a registration "
+"from a blocked address."
+msgstr ""
+
+#: src/Admin/Settings.php:595
+msgid "Password resets"
+msgstr ""
+
+#: src/Admin/Settings.php:596
+msgid ""
+"How many resets one client may ask for, and how long the count is kept."
+msgstr ""
+
+#: src/Admin/Settings.php:599
+msgid "Failed sign-ins"
+msgstr ""
+
+#: src/Admin/Settings.php:600
+msgid ""
+"How many failed attempts lock a client out, and how long the lock lasts."
+msgstr ""
+
+#: src/Admin/Settings.php:675
+msgid "UserCraft settings"
+msgstr ""
+
+#: src/Admin/Settings.php:679
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/Settings.php:688
+msgid "The settings are back to their defaults."
+msgstr ""
+
+#: src/Admin/Settings.php:689
+msgid "The settings on this tab are back to their defaults."
+msgstr ""
+
+#: src/Admin/Settings.php:759 src/Admin/Settings.php:774
+msgid "Restore this section"
+msgstr ""
+
+#: src/Admin/Settings.php:764
+#, php-format
+msgid ""
+"Puts the settings on this tab (%s) back to the way the plugin ships. The "
+"other tabs keep the values you chose, and forms, directories, members and "
+"their data are never touched."
+msgstr ""
+
+#: src/Admin/Settings.php:769
+msgid ""
+"Put the settings on this tab back to their default values? Your own choices "
+"on this tab are lost; the other tabs and the member data stay."
+msgstr ""
+
+#: src/Admin/Settings.php:778 src/Admin/Settings.php:785
+msgid "Restore all settings"
+msgstr ""
+
+#: src/Admin/Settings.php:779
+msgid ""
+"Puts every UserCraft setting back to the way the plugin ships: colours, "
+"tabs, limits, wording and the rest. The pages you chose stay as they are, "
+"and forms, directories, members and their data are never touched."
+msgstr ""
+
+#: src/Admin/Settings.php:780
+msgid ""
+"Put every UserCraft setting back to its default value? Your own choices are "
+"lost; the pages and the member data stay."
+msgstr ""
+
+#: src/Admin/Settings.php:972 src/Admin/Settings.php:2001
+msgid "Enabled"
+msgstr ""
+
+#: src/Admin/Settings.php:1016
+#, php-format
+msgid "Position %d"
+msgstr ""
+
+#: src/Admin/Settings.php:1115
+msgid "Decrease"
+msgstr ""
+
+#: src/Admin/Settings.php:1120
+msgid "Increase"
+msgstr ""
+
+#: src/Admin/Settings.php:1184
+#, php-format
+msgid "Nothing was changed: “%s” kept its content and was not assigned."
+msgstr ""
+
+#: src/Admin/Settings.php:1197 src/Admin/Settings.php:2488
+msgid ""
+"The other plugin’s shortcode could not be found in the page content, so "
+"nothing was replaced."
+msgstr ""
+
+#: src/Admin/Settings.php:1247 src/Admin/Settings.php:2497
+#, php-format
+msgid ""
+"The form on “%1$s” (%2$s) was replaced with %3$s. The previous content was "
+"saved, so it can be restored from this screen."
+msgstr ""
+
+#: src/Admin/Settings.php:1261 src/Admin/Settings.php:1299
+#, php-format
+msgid ""
+"“%1$s” was chosen, but the form could not be added to it. Add %2$s to the "
+"page by hand."
+msgstr ""
+
+#: src/Admin/Settings.php:1274
+#, php-format
+msgid ""
+"The %1$s form was added to “%2$s”, next to the existing form (%3$s). Both "
+"now show on that page."
+msgstr ""
+
+#: src/Admin/Settings.php:1289
+#, php-format
+msgid ""
+"The %1$s form was added to “%2$s” automatically. %3$s is now on that page."
+msgstr ""
+
+#: src/Admin/Settings.php:1326 src/Admin/Settings.php:2478
+msgid "That page does not exist any more."
+msgstr ""
+
+#: src/Admin/Settings.php:1331
+msgid "There is no saved content to restore for that page."
+msgstr ""
+
+#: src/Admin/Settings.php:1338
+#, php-format
+msgid ""
+"The content of “%s” was restored to the copy saved before the replacement."
+msgstr ""
+
+#: src/Admin/Settings.php:1366
+#, php-format
+msgid ""
+"%s UserCraft page was created automatically, with its form already on it."
+msgid_plural ""
+"%s UserCraft pages were created automatically, with their forms already on "
+"them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Settings.php:1373
+msgid ""
+"Some screens already had a page at their address. Those pages were left "
+"exactly as they were: choose each one below and UserCraft adds its form to "
+"it."
+msgstr ""
+
+#: src/Admin/Settings.php:1387
+msgid ""
+"Each UserCraft screen renders on one WordPress page. Activation creates the "
+"pages that are missing, with an English address; an existing page is never "
+"claimed or changed on its own."
+msgstr ""
+
+#: src/Admin/Settings.php:1390
+msgid ""
+"Choose an existing page and its form is added automatically; a page made "
+"with your theme builder works too, as long as it ends up containing the "
+"shortcode. Each option names the plugin that made the page. If the page "
+"already contains a form from another plugin, UserCraft warns under that row "
+"as soon as the page is chosen — saving waits until the page has been "
+"checked."
+msgstr ""
+
+#: src/Admin/Settings.php:1393
+msgid ""
+"The Pages list labels each page with its UserCraft screen name, for example "
+"“UserCraft: Login”."
+msgstr ""
+
+#: src/Admin/Settings.php:1401
+#, php-format
+msgid ""
+"These required screens still have no page: %s. Choose a page below or create"
+" one."
+msgstr ""
+
+#: src/Admin/Settings.php:1451
+msgid "View"
+msgstr ""
+
+#: src/Admin/Settings.php:1458
+msgid "Create a page automatically"
+msgstr ""
+
+#: src/Admin/Settings.php:1469
+#, php-format
+msgid ""
+"A page already exists at “/%1$s/”: “%2$s”. It was not changed. Choose it in "
+"the list above and UserCraft adds this screen’s form to it automatically."
+msgstr ""
+
+#: src/Admin/Settings.php:1476
+#, php-format
+msgid ""
+"“%s” already looks like this screen. It was not changed — choose it in the "
+"list above and the form is added to it automatically."
+msgstr ""
+
+#: src/Admin/Settings.php:1489
+#, php-format
+msgid ""
+"“%1$s” does not contain %2$s yet. Save this screen to add it automatically, "
+"or add the shortcode to the page by hand."
+msgstr ""
+
+#: src/Admin/Settings.php:1504 src/Ajax.php:328
+msgid ""
+"The page that was chosen here no longer exists. Pick another page or create "
+"one."
+msgstr ""
+
+#: src/Admin/Settings.php:1509
+msgid "Undo: restore the content saved before the form was replaced"
+msgstr ""
+
+#: src/Admin/Settings.php:1552
+msgid "Replace the existing form?"
+msgstr ""
+
+#: src/Admin/Settings.php:1557
+#, php-format
+msgid ""
+"You chose “%2$s” for %1$s. That page already contains a form from another "
+"plugin: %3$s."
+msgstr ""
+
+#: src/Admin/Settings.php:1568
+#, php-format
+msgid ""
+"Are you sure you want UserCraft to replace the existing form on “%1$s” with "
+"%2$s? The other plugin’s form (%3$s) will no longer be shown there. The "
+"current content is saved first, so this can be undone."
+msgstr ""
+
+#: src/Admin/Settings.php:1583
+msgid "Yes, replace the existing form"
+msgstr ""
+
+#: src/Admin/Settings.php:1586
+msgid "Cancel — leave the page unchanged"
+msgstr ""
+
+#: src/Admin/Settings.php:1610
+msgid ""
+"Pick a preset to match UserCraft pages to your site design, then fine-tune "
+"single colors below. Leave an override empty to keep the preset value."
+msgstr ""
+
+#: src/Admin/Settings.php:1624
+#, php-format
+msgid ""
+"UserCraft is inheriting colors from the active theme (background %1$s, text "
+"%2$s). The preset is not used while this is on, but any single color set "
+"below still overrides the theme."
+msgstr ""
+
+#: src/Admin/Settings.php:1630
+msgid ""
+"The active theme publishes no color palette UserCraft can read, so its own "
+"palette still supplies the colors. Any single color set below still "
+"overrides the palette."
+msgstr ""
+
+#: src/Admin/Settings.php:1638
+msgid "Theme preset"
+msgstr ""
+
+#: src/Admin/Settings.php:1651 src/Themes.php:216
+msgid "Dark mode"
+msgstr ""
+
+#: src/Admin/Settings.php:1692
+#, php-format
+msgid "Used for: %s."
+msgstr ""
+
+#: src/Admin/Settings.php:1701
+msgid "Preview"
+msgstr ""
+
+#: src/Admin/Settings.php:1708
+msgid "A member card looks like this."
+msgstr ""
+
+#: src/Admin/Settings.php:1718
+msgid "Dark mode is in force for every visitor."
+msgstr ""
+
+#: src/Admin/Settings.php:1720
+msgid "Dark mode is off. These dark colors are kept, but nothing shows them."
+msgstr ""
+
+#: src/Admin/Settings.php:1722
+msgid "Dark mode, when the device prefers it."
+msgstr ""
+
+#: src/Admin/Settings.php:1750
+msgid "Members directory"
+msgstr ""
+
+#: src/Admin/Settings.php:1751
+msgid "Choose who may open the member directory page."
+msgstr ""
+
+#: src/Admin/Settings.php:1754
+msgid "Who can view the directory"
+msgstr ""
+
+#: src/Admin/Settings.php:1775
+msgid "What each member may see"
+msgstr ""
+
+#: src/Admin/Settings.php:1777
+msgid ""
+"For every profile field choose the audience that is allowed to see it. Leave"
+" everything unchecked to keep the field’s own public setting."
+msgstr ""
+
+#: src/Admin/Settings.php:1801
+msgid "Navigation menus"
+msgstr ""
+
+#: src/Admin/Settings.php:1806
+#, php-format
+msgid ""
+"Every menu item can carry a rule of its own: signed-in members, signed-out "
+"visitors, or the members of chosen roles. Set it on the menu item itself, on"
+" %s."
+msgstr ""
+
+#: src/Admin/Settings.php:1807
+msgid "Appearance → Menus"
+msgstr ""
+
+#: src/Admin/Settings.php:1877
+msgid "Joining and signing in"
+msgstr ""
+
+#: src/Admin/Settings.php:1878
+msgid ""
+"Words a username may not contain, addresses that may not be used, and how "
+"often a password may be reset."
+msgstr ""
+
+#: src/Admin/Settings.php:1886
+msgid "Locked out right now"
+msgstr ""
+
+#: src/Admin/Settings.php:1887
+msgid ""
+"A client is listed here once it has failed to sign in too often. The lock "
+"lifts on its own when its time runs out; “Unlock” lets it try again now."
+msgstr ""
+
+#: src/Admin/Settings.php:1890
+msgid "No client is locked out."
+msgstr ""
+
+#: src/Admin/Settings.php:1899
+msgid "Username tried"
+msgstr ""
+
+#: src/Admin/Settings.php:1900
+msgid "Address"
+msgstr ""
+
+#: src/Admin/Settings.php:1901
+msgid "Failed attempts"
+msgstr ""
+
+#: src/Admin/Settings.php:1902
+msgid "Locked for"
+msgstr ""
+
+#: src/Admin/Settings.php:1903
+msgid "Action"
+msgstr ""
+
+#: src/Admin/Settings.php:1916
+#, php-format
+msgid "%s left"
+msgstr ""
+
+#: src/Admin/Settings.php:1916
+msgid "not locked"
+msgstr ""
+
+#: src/Admin/Settings.php:1919
+msgid "Unlock"
+msgstr ""
+
+#: src/Admin/Settings.php:1928
+msgid "Unlock every client"
+msgstr ""
+
+#: src/Admin/Settings.php:1948
+msgid "Every lockout was lifted."
+msgstr ""
+
+#: src/Admin/Settings.php:1950
+msgid "That client may try again now."
+msgstr ""
+
+#: src/Admin/Settings.php:1952
+msgid "That lockout had already ended."
+msgstr ""
+
+#: src/Admin/Settings.php:1969
+msgid "Delivery"
+msgstr ""
+
+#: src/Admin/Settings.php:1970
+msgid ""
+"Where the site’s own messages go, what they are sent from, and whether they "
+"are styled."
+msgstr ""
+
+#: src/Admin/Settings.php:1974
+msgid "Templates"
+msgstr ""
+
+#: src/Admin/Settings.php:1975
+msgid ""
+"Each template is switched on or off on its own, so a message the site does "
+"not need is never sent."
+msgstr ""
+
+#: src/Admin/Settings.php:1977
+msgid "Available tags:"
+msgstr ""
+
+#: src/Admin/Settings.php:2005
+msgid "Subject"
+msgstr ""
+
+#: src/Admin/Settings.php:2009
+msgid "Body"
+msgstr ""
+
+#: src/Admin/Settings.php:2465
+msgid "That choice expired before it was confirmed. Choose the page again."
+msgstr ""
+
+#: src/Admin/Settings.php:2470
+msgid "Nothing was changed: the page kept its original content."
+msgstr ""
+
+#: src/Admin/Tools.php:61
+msgid "UserCraft tools"
+msgstr ""
+
+#: src/Admin/Tools.php:62
+msgid ""
+"Take your settings to another site, or keep a copy of them before a big "
+"change."
+msgstr ""
+
+#: src/Admin/Tools.php:83
+msgid "Export settings"
+msgstr ""
+
+#: src/Admin/Tools.php:85
+msgid ""
+"Write one JSON file holding the appearance, the access rules, the emails, "
+"the bookmarks, the social sign-in, the per-role behaviour and the page "
+"choices by address. Members and their data are never part of it, and neither"
+" are the provider keys it needs to talk to Google, GitHub, Facebook, "
+"Telegram or a captcha service: enter those on the site that will use them."
+msgstr ""
+
+#: src/Admin/Tools.php:89
+msgid "Download the settings file"
+msgstr ""
+
+#: src/Admin/Tools.php:91
+msgid "A JSON file named"
+msgstr ""
+
+#: src/Admin/Tools.php:94
+msgid "Import settings"
+msgstr ""
+
+#: src/Admin/Tools.php:96
+msgid ""
+"Choose a settings file from this or another UserCraft site. It is read first"
+" and nothing is written until you confirm the summary below, so you always "
+"see what would change."
+msgstr ""
+
+#: src/Admin/Tools.php:103
+msgid "Read the file"
+msgstr ""
+
+#: src/Admin/Tools.php:106
+msgid ""
+"Page choices are matched by address: a choice whose page does not exist on "
+"this site is skipped, never guessed."
+msgstr ""
+
+#: src/Admin/Tools.php:112
+msgid "Ready to import"
+msgstr ""
+
+#: src/Admin/Tools.php:117
+#, php-format
+msgid ""
+"The file was written on %1$s. It would change %2$s settings and leave %3$s "
+"as they are."
+msgstr ""
+
+#: src/Admin/Tools.php:118
+msgid "an unknown site"
+msgstr ""
+
+#: src/Admin/Tools.php:126
+msgid "Settings that would change:"
+msgstr ""
+
+#: src/Admin/Tools.php:129
+msgid "This site already holds these values."
+msgstr ""
+
+#: src/Admin/Tools.php:137
+#, php-format
+msgid "Role rules for: %s."
+msgstr ""
+
+#: src/Admin/Tools.php:148
+msgid "Screen"
+msgstr ""
+
+#: src/Admin/Tools.php:149
+msgid "Address in the file"
+msgstr ""
+
+#: src/Admin/Tools.php:150
+msgid "Page on this site"
+msgstr ""
+
+#: src/Admin/Tools.php:162
+msgid "No page here has that address — this choice is skipped."
+msgstr ""
+
+#: src/Admin/Tools.php:174
+msgid "Import these settings"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:92
+msgid "Member updated."
+msgstr ""
+
+#: src/Admin/Users_Admin.php:97
+msgid "Name, username or email"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:99
+msgid "Any status"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:104
+msgid "Filter"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:112 templates/directory/search-form.php:28
+msgid "Role"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:113
+msgid "Status"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:114
+msgid "Registered"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:115
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:120 src/Assets.php:114
+#: templates/directory/results.php:18
+msgid "No members found."
+msgstr ""
+
+#: src/Admin/Users_Admin.php:158 src/Admin/Verifications_Admin.php:109
+msgid "Reject"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:161
+msgid "Deactivate"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:166
+msgid "Resend activation"
+msgstr ""
+
+#: src/Admin/Users_Admin.php:231
+msgid "You are not allowed to change the status of an administrator."
+msgstr ""
+
+#: src/Admin/Verifications_Admin.php:63
+msgid "Verification updated."
+msgstr ""
+
+#: src/Admin/Verifications_Admin.php:67
+msgid ""
+"Members may request the blue check from their account area. Approving a "
+"request adds the check to their profile and directory card."
+msgstr ""
+
+#: src/Admin/Verifications_Admin.php:70
+msgid "Awaiting review"
+msgstr ""
+
+#: src/Admin/Verifications_Admin.php:72
+msgid "No pending requests right now."
+msgstr ""
+
+#: src/Admin/Verifications_Admin.php:79
+msgid "Documents"
+msgstr ""
+
+#: src/Admin/Verifications_Admin.php:117
+msgid "Verified members"
+msgstr ""
+
+#: src/Admin/Verifications_Admin.php:119
+msgid "Nobody is verified yet."
+msgstr ""
+
+#: src/Admin/Verifications_Admin.php:130
+msgid "Remove check"
+msgstr ""
+
+#: src/Ajax.php:52 src/Ajax.php:97 src/Ajax.php:309 src/Ajax.php:370
+msgid "Your session expired. Please reload the page."
+msgstr ""
+
+#: src/Ajax.php:115
+msgid "Too many username checks. Please try again in a few minutes."
+msgstr ""
+
+#: src/Ajax.php:189 src/Ajax.php:275 src/Ajax.php:402
+msgid "You must be signed in."
+msgstr ""
+
+#: src/Ajax.php:195 src/Fields.php:938 src/Uploader.php:559
+msgid "You are not allowed to upload files."
+msgstr ""
+
+#: src/Ajax.php:204
+msgid "Covers are closed on this site."
+msgstr ""
+
+#: src/Ajax.php:208
+msgid "Profile photos are closed on this site."
+msgstr ""
+
+#: src/Ajax.php:240
+msgid ""
+"Your new photo is waiting for the site owner. Your profile keeps the current"
+" one until it is approved."
+msgstr ""
+
+#: src/Ajax.php:281
+msgid "You are not allowed to change this photo."
+msgstr ""
+
+#: src/Ajax.php:380 src/Profile.php:602
+msgid "This profile is private. Please sign in to view it."
+msgstr ""
+
+#: src/Ajax.php:389 src/Ajax.php:409
+msgid "That section does not exist."
+msgstr ""
+
+#: src/Assets.php:113
+msgid "Loading…"
+msgstr ""
+
+#: src/Assets.php:115
+msgid "Upload"
+msgstr ""
+
+#: src/Assets.php:116
+msgid "Show password"
+msgstr ""
+
+#: src/Assets.php:117
+msgid "Hide password"
+msgstr ""
+
+#: src/Assets.php:118
+msgid "Are you sure?"
+msgstr ""
+
+#: src/Assets.php:119
+msgid "This field is required."
+msgstr ""
+
+#: src/Assets.php:120 src/Auth.php:1804 src/Auth.php:2045
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: src/Assets.php:121 src/Email.php:659
+msgid "This email address is too long."
+msgstr ""
+
+#: src/Assets.php:122
+msgid "The part before @ in this email address is not valid."
+msgstr ""
+
+#: src/Assets.php:123 src/Email.php:687
+msgid "The domain in this email address is not valid."
+msgstr ""
+
+#: src/Assets.php:124
+msgid "The uploaded file is too large."
+msgstr ""
+
+#: src/Assets.php:125
+msgid "The upload failed. Please try again."
+msgstr ""
+
+#: src/Assets.php:126 templates/account/account.php:33
+#: templates/profile/profile.php:136
+msgid "Change cover"
+msgstr ""
+
+#: src/Assets.php:127
+msgid "Checking…"
+msgstr ""
+
+#: src/Assets.php:128
+msgid "This username is available."
+msgstr ""
+
+#: src/Assets.php:129 src/Auth.php:1795
+msgid "This username is already taken."
+msgstr ""
+
+#: src/Assets.php:130
+msgid ""
+"We could not check this username right now. It will be checked when you "
+"submit the form."
+msgstr ""
+
+#: src/Assets.php:132
+msgid "Password strength"
+msgstr ""
+
+#: src/Auth.php:510
+msgid "Your session expired. Please try again."
+msgstr ""
+
+#: src/Auth.php:518 src/Auth.php:527 src/Auth.php:531
+msgid "Your submission was flagged as spam."
+msgstr ""
+
+#: src/Auth.php:617 src/Builtin.php:110
+msgid "At least 8 characters."
+msgstr ""
+
+#: src/Auth.php:619 src/Auth.php:802
+#, php-format
+msgid "The password must be at least %d characters long."
+msgstr ""
+
+#: src/Auth.php:623
+msgid "Include at least one English letter."
+msgstr ""
+
+#: src/Auth.php:626
+msgid "Include at least one number."
+msgstr ""
+
+#: src/Auth.php:629
+msgid "Include at least one capital letter."
+msgstr ""
+
+#: src/Auth.php:632
+msgid "Include at least one symbol such as ! ? @ #."
+msgstr ""
+
+#: src/Auth.php:635
+msgid "Use English characters only."
+msgstr ""
+
+#: src/Auth.php:720
+#, php-format
+msgid "At least %d character"
+msgid_plural "At least %d characters"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Auth.php:731
+msgid "At least one English letter (a-z)"
+msgstr ""
+
+#: src/Auth.php:740
+msgid "At least one capital letter (A-Z)"
+msgstr ""
+
+#: src/Auth.php:749
+msgid "At least one number (0-9)"
+msgstr ""
+
+#: src/Auth.php:758
+msgid "At least one symbol such as ! ? @ #"
+msgstr ""
+
+#: src/Auth.php:805
+msgid "The password must contain at least one English letter."
+msgstr ""
+
+#: src/Auth.php:806
+msgid "The password must contain at least one capital letter."
+msgstr ""
+
+#: src/Auth.php:807
+msgid "The password must contain at least one number."
+msgstr ""
+
+#: src/Auth.php:808
+msgid "The password must contain at least one symbol such as ! ? @ #."
+msgstr ""
+
+#: src/Auth.php:809
+msgid "The password may only contain English letters, numbers and symbols."
+msgstr ""
+
+#: src/Auth.php:823
+msgid "Please choose a stronger password."
+msgstr ""
+
+#: src/Auth.php:1011 src/Auth.php:2117
+msgid "This account is not allowed to sign in on this site."
+msgstr ""
+
+#: src/Auth.php:1084
+msgid "Choose a username."
+msgstr ""
+
+#: src/Auth.php:1101
+msgid "The username must be at least 3 characters long."
+msgstr ""
+
+#: src/Auth.php:1105
+msgid "The username must be no more than 30 characters long."
+msgstr ""
+
+#: src/Auth.php:1112 src/Auth.php:1801
+msgid ""
+"The username may only contain English letters, numbers, underscores and "
+"dashes."
+msgstr ""
+
+#: src/Auth.php:1116
+msgid "The username cannot be only numbers."
+msgstr ""
+
+#: src/Auth.php:1120
+msgid "This username is reserved. Choose another one."
+msgstr ""
+
+#: src/Auth.php:1128
+#, php-format
+msgid ""
+"This username contains a word the site does not allow (%s). Choose another "
+"one."
+msgstr ""
+
+#: src/Auth.php:1135
+msgid "This username is already taken. Please choose another one."
+msgstr ""
+
+#: src/Auth.php:1205
+#, php-format
+msgid "I agree to the %1$s and the %2$s"
+msgstr ""
+
+#: src/Auth.php:1208 src/Auth.php:1211
+#, php-format
+msgid "I agree to the %s"
+msgstr ""
+
+#: src/Auth.php:1213 src/Builtin.php:128
+msgid "I agree to the terms and conditions"
+msgstr ""
+
+#: src/Auth.php:1532
+msgid "Too many failed attempts. Please try again later."
+msgstr ""
+
+#: src/Auth.php:1537
+msgid "Please enter your username and password."
+msgstr ""
+
+#: src/Auth.php:1552
+msgid "The username or password you entered is incorrect."
+msgstr ""
+
+#: src/Auth.php:1636 templates/parts/form.php:26
+msgid "Registrations are currently closed."
+msgstr ""
+
+#: src/Auth.php:1660 src/Fields.php:1162
+msgid "You must accept the terms and conditions."
+msgstr ""
+
+#: src/Auth.php:1712 src/Email.php:655
+msgid "Please enter an email address."
+msgstr ""
+
+#: src/Auth.php:1730
+msgid "This email address cannot be used on this site."
+msgstr ""
+
+#: src/Auth.php:1798
+msgid ""
+"This email address is already registered. Sign in instead, or choose another"
+" address."
+msgstr ""
+
+#: src/Auth.php:1815 src/Form.php:274
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Auth.php:2005
+msgid "This password reset link is invalid or has expired."
+msgstr ""
+
+#: src/Auth.php:2113 src/Auth.php:2139
+msgid "You are not allowed to sign in."
+msgstr ""
+
+#: src/Auth.php:2123
+msgid "Please confirm your email address before signing in."
+msgstr ""
+
+#: src/Auth.php:2126
+msgid ""
+"Your account is awaiting review. We will email you as soon as it has been "
+"approved."
+msgstr ""
+
+#: src/Auth.php:2129 src/Form.php:268
+msgid "This account is not active. Please contact the site administrator."
+msgstr ""
+
+#: src/Blocks.php:134
+msgid "UserCraft: Form"
+msgstr ""
+
+#: src/Blocks.php:137
+msgid ""
+"Show any UserCraft form — login, registration, profile, password reset, post"
+" or recipe submission."
+msgstr ""
+
+#: src/Blocks.php:139
+#, php-format
+msgid "Show a %s form."
+msgstr ""
+
+#: src/Blocks.php:140
+msgid "— Select a form —"
+msgstr ""
+
+#: src/Blocks.php:141
+msgid "Pick the form to show here, then preview it below."
+msgstr ""
+
+#: src/Blocks.php:142
+msgid "No form of this type exists yet. Create one under UserCraft → Forms."
+msgstr ""
+
+#: src/Blocks.php:143
+msgid "Heading (optional)"
+msgstr ""
+
+#: src/Blocks.php:144
+msgid "The selected form is rendered on the published page."
+msgstr ""
+
+#: src/Blocks.php:170
+msgid "Choose which UserCraft form this block should show."
+msgstr ""
+
+#: src/Blocks.php:181
+msgid ""
+"This UserCraft form cannot be rendered here (members may need to sign in "
+"first)."
+msgstr ""
+
+#: src/Bookmarks.php:230
+msgid "Bookmarks are not available on this site."
+msgstr ""
+
+#: src/Builtin.php:44
+msgid "Text"
+msgstr ""
+
+#: src/Builtin.php:45
+msgid "Textarea"
+msgstr ""
+
+#: src/Builtin.php:46
+msgid "Rich text"
+msgstr ""
+
+#: src/Builtin.php:48
+msgid "URL"
+msgstr ""
+
+#: src/Builtin.php:49
+msgid "Phone"
+msgstr ""
+
+#: src/Builtin.php:50
+msgid "Number"
+msgstr ""
+
+#: src/Builtin.php:51
+msgid "Range"
+msgstr ""
+
+#: src/Builtin.php:52
+msgid "Date"
+msgstr ""
+
+#: src/Builtin.php:54
+msgid "Dropdown"
+msgstr ""
+
+#: src/Builtin.php:55
+msgid "Multi select"
+msgstr ""
+
+#: src/Builtin.php:56
+msgid "Radio buttons"
+msgstr ""
+
+#: src/Builtin.php:57
+msgid "Checkbox"
+msgstr ""
+
+#: src/Builtin.php:58
+msgid "Ingredient list (amount / unit / ingredient)"
+msgstr ""
+
+#: src/Builtin.php:59
+msgid "Step list (with per-step photo)"
+msgstr ""
+
+#: src/Builtin.php:60
+msgid "Image upload"
+msgstr ""
+
+#: src/Builtin.php:61
+msgid "File upload"
+msgstr ""
+
+#: src/Builtin.php:62
+msgid "Hidden"
+msgstr ""
+
+#: src/Builtin.php:63
+msgid "Heading"
+msgstr ""
+
+#: src/Builtin.php:64 src/Builtin.php:264
+msgid "Divider"
+msgstr ""
+
+#: src/Builtin.php:65 src/Builtin.php:268
+msgid "Custom HTML"
+msgstr ""
+
+#: src/Builtin.php:91 src/Config.php:377 src/Fields.php:798
+msgid "Username"
+msgstr ""
+
+#: src/Builtin.php:97
+msgid "3 to 30 characters: English letters, numbers, underscores and dashes."
+msgstr ""
+
+#: src/Builtin.php:100 src/Config.php:378
+msgid "Email address"
+msgstr ""
+
+#: src/Builtin.php:113
+msgid "Confirm password"
+msgstr ""
+
+#: src/Builtin.php:118 src/Builtin.php:121
+msgid "Email or Username"
+msgstr ""
+
+#: src/Builtin.php:124
+msgid "Remember me"
+msgstr ""
+
+#: src/Builtin.php:134
+msgid "Account type"
+msgstr ""
+
+#: src/Builtin.php:140 src/Privacy.php:223
+msgid "Profile photo"
+msgstr ""
+
+#: src/Builtin.php:148 src/Privacy.php:224
+msgid "Cover photo"
+msgstr ""
+
+#: src/Builtin.php:156 src/Directory.php:115
+msgid "First name"
+msgstr ""
+
+#: src/Builtin.php:161 src/Directory.php:116
+msgid "Last name"
+msgstr ""
+
+#: src/Builtin.php:166
+msgid "Nickname"
+msgstr ""
+
+#: src/Builtin.php:171 src/Config.php:379
+msgid "Display name"
+msgstr ""
+
+#: src/Builtin.php:176 templates/profile/about-add.php:44
+msgid "Biography"
+msgstr ""
+
+#: src/Builtin.php:194
+msgid "Country"
+msgstr ""
+
+#: src/Builtin.php:200
+msgid "Select a country"
+msgstr ""
+
+#: src/Builtin.php:203
+msgid "City"
+msgstr ""
+
+#: src/Builtin.php:208
+msgid "Gender"
+msgstr ""
+
+#: src/Builtin.php:212
+msgid "Male"
+msgstr ""
+
+#: src/Builtin.php:213
+msgid "Female"
+msgstr ""
+
+#: src/Builtin.php:214
+msgid "Prefer not to say"
+msgstr ""
+
+#: src/Builtin.php:218
+msgid "Date of birth"
+msgstr ""
+
+#: src/Builtin.php:223
+msgid "Facebook"
+msgstr ""
+
+#: src/Builtin.php:228
+msgid "X (Twitter)"
+msgstr ""
+
+#: src/Builtin.php:233
+msgid "Instagram"
+msgstr ""
+
+#: src/Builtin.php:238
+msgid "LinkedIn"
+msgstr ""
+
+#: src/Builtin.php:243
+msgid "Social networks"
+msgstr ""
+
+#: src/Builtin.php:249
+msgid ""
+"Pick a network and paste the link to your profile. These links are shown on "
+"your profile page."
+msgstr ""
+
+#: src/Builtin.php:252
+msgid "Hide my profile from lower levels"
+msgstr ""
+
+#: src/Builtin.php:256
+msgid ""
+"Members of a lower role level cannot open the profile. Members at the same "
+"level or above always can, and the site owner and editors always see every "
+"profile."
+msgstr ""
+
+#: src/Builtin.php:260
+msgid "Section heading"
+msgstr ""
+
+#: src/Builtin.php:272
+msgid "Anti-spam honeypot"
+msgstr ""
+
+#: src/Builtin.php:277
+msgid "Title"
+msgstr ""
+
+#: src/Builtin.php:281
+msgid "Content"
+msgstr ""
+
+#: src/Builtin.php:285
+msgid "Excerpt"
+msgstr ""
+
+#: src/Builtin.php:289
+msgid "Categories"
+msgstr ""
+
+#: src/Builtin.php:293
+msgid "Tags"
+msgstr ""
+
+#: src/Builtin.php:294
+msgid "Separate tags with commas."
+msgstr ""
+
+#: src/Builtin.php:297
+msgid "Featured image"
+msgstr ""
+
+#: src/Builtin.php:301
+msgid "Post ID"
+msgstr ""
+
+#: src/Builtin.php:306
+msgid "Recipe name"
+msgstr ""
+
+#: src/Builtin.php:313
+msgid "Recipe summary"
+msgstr ""
+
+#: src/Builtin.php:317
+msgid "A short introduction shown above the recipe card."
+msgstr ""
+
+#: src/Builtin.php:320
+msgid "Recipe photo"
+msgstr ""
+
+#: src/Builtin.php:324
+msgid "Recipe author"
+msgstr ""
+
+#: src/Builtin.php:328
+msgid "Servings"
+msgstr ""
+
+#: src/Builtin.php:332
+msgid "Servings unit"
+msgstr ""
+
+#: src/Builtin.php:334
+msgid "servings"
+msgstr ""
+
+#: src/Builtin.php:337
+msgid "Preparation time"
+msgstr ""
+
+#: src/Builtin.php:339
+msgid "In minutes, for example 15."
+msgstr ""
+
+#: src/Builtin.php:342
+msgid "Resting time"
+msgstr ""
+
+#: src/Builtin.php:344
+msgid "In minutes, for example 15. Leave empty when the recipe does not rest."
+msgstr ""
+
+#: src/Builtin.php:347
+msgid "Cooking time"
+msgstr ""
+
+#: src/Builtin.php:349
+msgid "In minutes, for example 30."
+msgstr ""
+
+#: src/Builtin.php:352
+msgid "Total time"
+msgstr ""
+
+#: src/Builtin.php:355
+msgid ""
+"Calculated automatically from the preparation, resting and cooking time."
+msgstr ""
+
+#: src/Builtin.php:358
+msgid "Ingredients"
+msgstr ""
+
+#: src/Builtin.php:361
+msgid "Add one row per ingredient: amount, unit and the ingredient itself."
+msgstr ""
+
+#: src/Builtin.php:364
+msgid "Instructions"
+msgstr ""
+
+#: src/Builtin.php:367
+msgid ""
+"Describe the dish one step at a time. Each step can have its own photo."
+msgstr ""
+
+#: src/Builtin.php:370
+msgid "Recipe notes"
+msgstr ""
+
+#: src/Builtin.php:374
+msgid "Nutrition"
+msgstr ""
+
+#: src/Builtin.php:376
+msgid "One value per line, for example “calories: 320”."
+msgstr ""
+
+#: src/Builtin.php:381
+msgid "Meal type (course)"
+msgstr ""
+
+#: src/Builtin.php:385
+msgid "— Choose a meal type —"
+msgstr ""
+
+#: src/Builtin.php:386
+msgid "Filled from the WP Recipe Maker “Course” taxonomy."
+msgstr ""
+
+#: src/Builtin.php:389
+msgid "Cooking style (cuisine)"
+msgstr ""
+
+#: src/Builtin.php:393
+msgid "Pick one or more cuisines. Hold Ctrl (⌘ on a Mac) to select several."
+msgstr ""
+
+#: src/Builtin.php:396
+msgid "Keywords"
+msgstr ""
+
+#: src/Builtin.php:400
+msgid "Pick the keywords that describe the recipe."
+msgstr ""
+
+#: src/Builtin.php:403
+msgid "Video URL"
+msgstr ""
+
+#: src/CPT.php:43
+msgid "UserCraft Forms"
+msgstr ""
+
+#: src/CPT.php:44
+msgid "UserCraft Form"
+msgstr ""
+
+#: src/CPT.php:63
+msgid "Member Directories"
+msgstr ""
+
+#: src/CPT.php:64
+msgid "Member Directory"
+msgstr ""
+
+#: src/Config.php:39 src/Config.php:40 src/Forms.php:34
+msgid "Login"
+msgstr ""
+
+#: src/Config.php:47
+msgid "Register"
+msgstr ""
+
+#: src/Config.php:48 src/Forms.php:33
+msgid "Registration"
+msgstr ""
+
+#: src/Config.php:55
+msgid "User"
+msgstr ""
+
+#: src/Config.php:56 src/Forms.php:35
+msgid "Profile"
+msgstr ""
+
+#: src/Config.php:63 src/Config.php:64
+msgid "Account"
+msgstr ""
+
+#: src/Config.php:71
+msgid "Password Reset"
+msgstr ""
+
+#: src/Config.php:72
+msgid "Lost password"
+msgstr ""
+
+#: src/Config.php:87 src/Config.php:88
+msgid "Submit Post"
+msgstr ""
+
+#: src/Config.php:95 src/Config.php:96
+msgid "My Posts"
+msgstr ""
+
+#: src/Config.php:247
+#, php-format
+msgid "Welcome to %s"
+msgstr ""
+
+#: src/Config.php:248
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your account on {site_name} is ready.\n"
+"\n"
+"Username: {user_login}\n"
+"Set your password: {password_set_url}\n"
+"\n"
+"Your account: {account_url}"
+msgstr ""
+
+#: src/Config.php:253
+#, php-format
+msgid "Activate your account on %s"
+msgstr ""
+
+#: src/Config.php:254
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Please confirm your email address to activate your account:\n"
+"{activate_url}\n"
+"\n"
+"This link expires in 24 hours."
+msgstr ""
+
+#: src/Config.php:259
+#, php-format
+msgid "Your account on %s is pending review"
+msgstr ""
+
+#: src/Config.php:260
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Thanks for registering. An administrator will review your account shortly."
+msgstr ""
+
+#: src/Config.php:265
+#, php-format
+msgid "[%s] New member registration"
+msgstr ""
+
+#: src/Config.php:266
+msgid ""
+"A new member registered.\n"
+"\n"
+"Name: {user_name}\n"
+"Email: {user_email}\n"
+"Profile: {profile_url}"
+msgstr ""
+
+#: src/Config.php:271
+#, php-format
+msgid "Your %s account has been approved"
+msgstr ""
+
+#: src/Config.php:272
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Good news - your account has been approved.\n"
+"\n"
+"Login here: {login_url}"
+msgstr ""
+
+#: src/Config.php:277
+#, php-format
+msgid "Your %s account request was rejected"
+msgstr ""
+
+#: src/Config.php:278
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Unfortunately your account request was not approved."
+msgstr ""
+
+#: src/Config.php:283
+#, php-format
+msgid "[%s] Password reset"
+msgstr ""
+
+#: src/Config.php:284
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Someone requested a password reset for your account.\n"
+"\n"
+"{password_reset_url}\n"
+"\n"
+"If this was not you, you can ignore this email."
+msgstr ""
+
+#: src/Config.php:289
+#, php-format
+msgid "[%s] Your password was changed"
+msgstr ""
+
+#: src/Config.php:290
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your password was changed successfully."
+msgstr ""
+
+#: src/Config.php:295
+#, php-format
+msgid "[%s] Your profile was updated"
+msgstr ""
+
+#: src/Config.php:296
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your profile was updated."
+msgstr ""
+
+#: src/Config.php:301
+#, php-format
+msgid "[%s] Your account was deleted"
+msgstr ""
+
+#: src/Config.php:302
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your account on {site_name} has been deleted."
+msgstr ""
+
+#: src/Config.php:307
+#, php-format
+msgid "[%s] Your submission is awaiting review"
+msgstr ""
+
+#: src/Config.php:308
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Thanks for your submission \"{post_title}\". It is awaiting review."
+msgstr ""
+
+#: src/Config.php:313
+#, php-format
+msgid "[%s] Your submission is live"
+msgstr ""
+
+#: src/Config.php:314
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"Your submission \"{post_title}\" is now published:\n"
+"{post_url}"
+msgstr ""
+
+#: src/Config.php:319
+#, php-format
+msgid "[%s] A member asked to change a post"
+msgstr ""
+
+#: src/Config.php:320
+msgid ""
+"A member asked for a change to one of their posts.\n"
+"\n"
+"Member: {user_name}\n"
+"Request: {request_type}\n"
+"Post: {post_title}\n"
+"\n"
+"Review it: {review_url}"
+msgstr ""
+
+#: src/Config.php:325
+#, php-format
+msgid "[%s] Your post was deleted"
+msgstr ""
+
+#: src/Config.php:326
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner approved your request and \"{post_title}\" was deleted."
+msgstr ""
+
+#: src/Config.php:331
+#, php-format
+msgid "[%s] Your post was kept"
+msgstr ""
+
+#: src/Config.php:332
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner declined your request, so \"{post_title}\" is still published."
+msgstr ""
+
+#: src/Config.php:337
+#, php-format
+msgid "[%s] Your edit was approved"
+msgstr ""
+
+#: src/Config.php:338
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner approved your edit and \"{post_title}\" now shows the new text:\n"
+"{post_url}"
+msgstr ""
+
+#: src/Config.php:343
+#, php-format
+msgid "[%s] Your edit was not approved"
+msgstr ""
+
+#: src/Config.php:344
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner declined your edit, so \"{post_title}\" keeps its published text."
+msgstr ""
+
+#: src/Config.php:349
+#, php-format
+msgid "[%s] A verified member asked to change their profile"
+msgstr ""
+
+#: src/Config.php:350
+msgid ""
+"A verified member asked to change their profile details.\n"
+"\n"
+"Member: {user_name}\n"
+"Profile: {profile_url}\n"
+"\n"
+"Review it: {review_url}"
+msgstr ""
+
+#: src/Config.php:355
+#, php-format
+msgid "[%s] Your profile change was approved"
+msgstr ""
+
+#: src/Config.php:356
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner approved your profile change. Your new details are live:\n"
+"{profile_url}"
+msgstr ""
+
+#: src/Config.php:361
+#, php-format
+msgid "[%s] Your profile change was not approved"
+msgstr ""
+
+#: src/Config.php:362
+msgid ""
+"Hi {user_name},\n"
+"\n"
+"The site owner declined your profile change, so your profile keeps its current details."
+msgstr ""
+
+#: src/Config.php:374
+msgid "Site name"
+msgstr ""
+
+#: src/Config.php:375
+msgid "Site URL"
+msgstr ""
+
+#: src/Config.php:376
+msgid "Member display name"
+msgstr ""
+
+#: src/Config.php:380
+msgid "Email activation link"
+msgstr ""
+
+#: src/Config.php:381
+msgid "Set password link"
+msgstr ""
+
+#: src/Config.php:382
+msgid "Password reset link"
+msgstr ""
+
+#: src/Config.php:383
+msgid "Login page URL"
+msgstr ""
+
+#: src/Config.php:384
+msgid "Account page URL"
+msgstr ""
+
+#: src/Config.php:385
+msgid "Profile URL"
+msgstr ""
+
+#: src/Config.php:386
+msgid "Submitted post title"
+msgstr ""
+
+#: src/Config.php:387
+msgid "Submitted post URL"
+msgstr ""
+
+#: src/Config.php:388
+msgid "What the request is for"
+msgstr ""
+
+#: src/Config.php:389
+msgid "Link to the review screen"
+msgstr ""
+
+#: src/Config.php:390
+msgid "Administrator email"
+msgstr ""
+
+#: src/Config.php:402
+msgid "Default Registration Form"
+msgstr ""
+
+#: src/Config.php:425
+msgid "Default Login Form"
+msgstr ""
+
+#: src/Config.php:434
+msgid "Default Profile Form"
+msgstr ""
+
+#: src/Config.php:450
+msgid "Default Password Reset Form"
+msgstr ""
+
+#: src/Config.php:457
+msgid "Default Post Submission Form"
+msgstr ""
+
+#: src/Config.php:472
+msgid "Default Recipe Submission Form (WP Recipe Maker)"
+msgstr ""
+
+#: src/Directory.php:113
+msgid "Name"
+msgstr ""
+
+#: src/Directory.php:114
+msgid "Recently joined"
+msgstr ""
+
+#: src/Email.php:663
+msgid ""
+"This email address is incomplete: it needs a name, an @ and a full domain "
+"such as example.com."
+msgstr ""
+
+#: src/Email.php:667
+msgid "The part before @ contains characters that are not allowed."
+msgstr ""
+
+#: src/Email.php:670
+msgid "The part before @ in this email address is too long."
+msgstr ""
+
+#: src/Email.php:673
+msgid ""
+"The part before @ may not start or end with a dot, or contain two dots in a "
+"row."
+msgstr ""
+
+#: src/Email.php:676
+msgid "A part of the domain in this email address is too long."
+msgstr ""
+
+#: src/Email.php:679
+msgid "The domain ending (such as .com) in this email address is not valid."
+msgstr ""
+
+#: src/Email.php:682
+msgid "This email address uses a domain that does not accept email."
+msgstr ""
+
+#: src/Fields.php:664
+msgid "Amount"
+msgstr ""
+
+#: src/Fields.php:665
+msgid "Unit"
+msgstr ""
+
+#: src/Fields.php:666
+msgid "Ingredient"
+msgstr ""
+
+#: src/Fields.php:667
+msgid "Notes (optional)"
+msgstr ""
+
+#: src/Fields.php:685 src/Fields.php:700
+msgid "Remove this ingredient"
+msgstr ""
+
+#: src/Fields.php:690
+msgid "+ Add ingredient"
+msgstr ""
+
+#: src/Fields.php:720
+msgid "No social network is enabled on this site."
+msgstr ""
+
+#: src/Fields.php:732
+msgid ""
+"Pick the network and type your username - the profile address is filled in "
+"for you. Only “Website” asks for the full address."
+msgstr ""
+
+#: src/Fields.php:736
+msgid "+ Add a network"
+msgstr ""
+
+#: src/Fields.php:775
+msgid "Network"
+msgstr ""
+
+#: src/Fields.php:776
+msgid "— Choose a network —"
+msgstr ""
+
+#: src/Fields.php:800
+msgid "Remove this network"
+msgstr ""
+
+#: src/Fields.php:832
+msgid "+ Add step"
+msgstr ""
+
+#: src/Fields.php:862
+msgid "Describe this step…"
+msgstr ""
+
+#: src/Fields.php:871
+msgid "Add a photo to this step"
+msgstr ""
+
+#: src/Fields.php:880
+msgid "Remove this step"
+msgstr ""
+
+#: src/Fields.php:921 src/Uploader.php:576
+msgid "Uploading a cover photo is turned off on this site."
+msgstr ""
+
+#: src/Fields.php:922 src/Uploader.php:570
+msgid "Uploading a profile photo is turned off on this site."
+msgstr ""
+
+#: src/Fields.php:952
+msgid "Click to choose a photo"
+msgstr ""
+
+#: src/Fields.php:952
+msgid "Click to choose a file"
+msgstr ""
+
+#: src/Fields.php:962
+msgid "Replace"
+msgstr ""
+
+#: src/Fields.php:1002 src/Fields.php:1009
+#, php-format
+msgid "%s is required."
+msgstr ""
+
+#: src/Fields.php:1101
+msgid ""
+"Please enter a username or a valid URL (starting with https://) for every "
+"network."
+msgstr ""
+
+#: src/Fields.php:1120
+msgid "This email address is already registered."
+msgstr ""
+
+#: src/Fields.php:1127
+msgid "Please enter a valid URL."
+msgstr ""
+
+#: src/Fields.php:1133
+msgid "Please enter a number."
+msgstr ""
+
+#: src/Fields.php:1140
+msgid "Please enter a valid date."
+msgstr ""
+
+#: src/Form.php:48
+msgid "This form is not configured correctly."
+msgstr ""
+
+#: src/Form.php:221
+msgid "Create account"
+msgstr ""
+
+#: src/Form.php:223
+msgid "Send reset link"
+msgstr ""
+
+#: src/Form.php:225
+msgid "Submit"
+msgstr ""
+
+#: src/Form.php:227
+msgid "Submit recipe"
+msgstr ""
+
+#: src/Form.php:262
+msgid "Your account has been created. Welcome!"
+msgstr ""
+
+#: src/Form.php:263
+msgid "Thanks! Your account is awaiting approval."
+msgstr ""
+
+#: src/Form.php:264
+msgid "Your email address is confirmed. You can sign in now."
+msgstr ""
+
+#: src/Form.php:265
+msgid "This activation link is invalid or has expired."
+msgstr ""
+
+#: src/Form.php:266
+msgid "If that address belongs to an account, a reset link is on its way."
+msgstr ""
+
+#: src/Form.php:267
+msgid "Your password has been updated. You can sign in now."
+msgstr ""
+
+#: src/Form.php:269
+msgid "You have been signed out."
+msgstr ""
+
+#: src/Form.php:270
+msgid "Your changes have been saved."
+msgstr ""
+
+#: src/Form.php:271
+msgid "Your submission has been received."
+msgstr ""
+
+#: src/Form.php:272
+msgid "Your submission is waiting for review."
+msgstr ""
+
+#: src/Form.php:273
+msgid "The post has been deleted."
+msgstr ""
+
+#: src/Forms.php:36
+msgid "Password reset"
+msgstr ""
+
+#: src/Forms.php:37
+msgid "Post submission"
+msgstr ""
+
+#: src/Forms.php:38
+msgid "Recipe submission (WP Recipe Maker)"
+msgstr ""
+
+#: src/Forms.php:149
+msgid "Auto approve and log in"
+msgstr ""
+
+#: src/Forms.php:150
+msgid "Email activation required"
+msgstr ""
+
+#: src/Forms.php:151
+msgid "Administrator review required"
+msgstr ""
+
+#: src/Forms.php:155
+msgid "Use the plugin-wide setting"
+msgstr ""
+
+#: src/Forms.php:217
+msgid "The requested form could not be found."
+msgstr ""
+
+#: src/Migrator.php:82
+msgid "Ultimate Member"
+msgstr ""
+
+#: src/Migrator.php:83
+msgid ""
+"Reads the account status, the first and last name, the biography and the "
+"profile photo of every account Ultimate Member stored."
+msgstr ""
+
+#: src/Migrator.php:93
+msgid "Simple Membership"
+msgstr ""
+
+#: src/Migrator.php:94
+msgid ""
+"Reads the member table: account state, first and last name, phone, city, "
+"country, website and the membership level."
+msgstr ""
+
+#: src/Migrator.php:103
+msgid "Paid Memberships Pro"
+msgstr ""
+
+#: src/Migrator.php:104
+msgid ""
+"Reads the members whose membership is active, together with the level name."
+msgstr ""
+
+#: src/Migrator.php:110
+msgid "A WordPress role"
+msgstr ""
+
+#: src/Migrator.php:111
+msgid ""
+"Turns every user who holds one WordPress role into a UserCraft member. "
+"Useful for a site that just used roles."
+msgstr ""
+
+#: src/Migrator.php:983
+msgid "That membership source is not known."
+msgstr ""
+
+#: src/Migrator.php:988
+msgid "Choose the role you want to import."
+msgstr ""
+
+#: src/Migrator.php:997
+#, php-format
+msgid "%1$s accounts were imported from %3$s and %2$s were left alone."
+msgstr ""
+
+#: src/Migrator.php:1015
+#, php-format
+msgid "Left alone: %s."
+msgstr ""
+
+#: src/Migrator.php:1039
+#, php-format
+msgid "Every account from %s has been read."
+msgstr ""
+
+#: src/Migrator.php:1057
+msgid "already migrated"
+msgstr ""
+
+#: src/Migrator.php:1060
+msgid "administrators are never migrated"
+msgstr ""
+
+#: src/Migrator.php:1063
+msgid "the account does not exist any more"
+msgstr ""
+
+#: src/Pages.php:332
+msgid "An existing page is used"
+msgstr ""
+
+#: src/Pages.php:334
+msgid "Created by UserCraft"
+msgstr ""
+
+#: src/Pages.php:336
+msgid "The page was deleted"
+msgstr ""
+
+#: src/Pages.php:338
+msgid "A similar page exists — please confirm"
+msgstr ""
+
+#: src/Pages.php:340
+msgid "Not set yet"
+msgstr ""
+
+#: src/Pages.php:728
+#, php-format
+msgid ""
+"“%1$s” now points at “%3$s”, which also contains a %2$s form. Both forms may"
+" appear on that page."
+msgstr ""
+
+#: src/Pages.php:738
+#, php-format
+msgid ""
+"“%1$s” also contains %2$s, so two UserCraft forms would be rendered on that "
+"page."
+msgstr ""
+
+#: src/Pages.php:1067
+#, php-format
+msgid ""
+"This page also contains a form from another plugin: %2$s. Both forms may "
+"appear on “%1$s”."
+msgstr ""
+
+#: src/Pages.php:1076
+#, php-format
+msgid ""
+"“%1$s” also contains %2$s, so more than one UserCraft form would be shown on"
+" that page."
+msgstr ""
+
+#: src/Pages.php:1098 src/Pages.php:1441 src/Pages.php:1655
+msgid "Unknown UserCraft screen."
+msgstr ""
+
+#: src/Pages.php:1113
+msgid ""
+"That page does not exist any more. Pick another page or create a new one."
+msgstr ""
+
+#: src/Pages.php:1124
+#, php-format
+msgid ""
+"This page is already used for “%1$s”. Each UserCraft screen needs its own "
+"page, otherwise “%2$s” would disappear from the site."
+msgstr ""
+
+#: src/Pages.php:1481
+#, php-format
+msgid "The %1$s page could not be created: %2$s"
+msgstr ""
+
+#: src/Pages.php:1494
+#, php-format
+msgid "The %s page could not be created."
+msgstr ""
+
+#: src/Pages.php:1566
+msgid "This site has no pages yet — use “Create a new page” to make one."
+msgstr ""
+
+#: src/Pages.php:1667
+#, php-format
+msgid ""
+"The %1$s page was created, but the slug “%2$s” is already used by “%4$s”, so"
+" the address “%3$s” was used instead. The existing page was not changed."
+msgstr ""
+
+#: src/Pages.php:1671
+msgid "another page"
+msgstr ""
+
+#: src/Pages.php:1680
+#, php-format
+msgid "The %1$s page was created at “/%2$s”."
+msgstr ""
+
+#: src/Privacy.php:56
+msgid ""
+"UserCraft keeps a member’s profile in this site’s own database: the name and"
+" the details the member filled in, the profile photo, the cover photo, the "
+"social links, the biography, the saved bookmarks, and the time they were "
+"last seen when the online status is in use."
+msgstr ""
+
+#: src/Privacy.php:57
+msgid ""
+"A member who asks for the blue check also sends a message and, optionally, "
+"documents. Those documents are stored outside the media library and are read"
+" only by the member who sent them and by the site’s administrators."
+msgstr ""
+
+#: src/Privacy.php:58
+msgid ""
+"Nothing is sent to another server unless the site owner has configured "
+"social sign-in or a captcha. Those features send the sign-in request, or the"
+" spam-check answer, to the provider named in the settings, and that "
+"provider’s own privacy policy applies."
+msgstr ""
+
+#: src/Privacy.php:59
+msgid ""
+"A member may change or hide these details from their account area at any "
+"time, and may ask the site to erase them with the WordPress personal-data "
+"tools, which delete the profile details, the bookmarks and the verification "
+"request while keeping the account itself."
+msgstr ""
+
+#: src/Privacy.php:220
+msgid "Account status"
+msgstr ""
+
+#: src/Privacy.php:221
+msgid "Member role"
+msgstr ""
+
+#: src/Privacy.php:222
+msgid "Registration date"
+msgstr ""
+
+#: src/Privacy.php:225
+msgid "Cover photo position"
+msgstr ""
+
+#: src/Privacy.php:226
+msgid "Social links"
+msgstr ""
+
+#: src/Privacy.php:227
+msgid "Photo from a social provider"
+msgstr ""
+
+#: src/Privacy.php:228
+msgid "Privacy choices"
+msgstr ""
+
+#: src/Privacy.php:229
+msgid "Profile hidden from lower levels"
+msgstr ""
+
+#: src/Privacy.php:230
+msgid "Chosen display name"
+msgstr ""
+
+#: src/Privacy.php:231
+msgid "Saved bookmarks"
+msgstr ""
+
+#: src/Privacy.php:232
+msgid "Points"
+msgstr ""
+
+#: src/Privacy.php:233
+msgid "Trophies"
+msgstr ""
+
+#: src/Privacy.php:234
+msgid "Verification request"
+msgstr ""
+
+#: src/Privacy.php:235
+msgid "Verification state"
+msgstr ""
+
+#: src/Privacy.php:236
+msgid "Verification documents"
+msgstr ""
+
+#: src/Privacy.php:237 src/Verification.php:69
+#: templates/account/account.php:74
+msgid "Verified"
+msgstr ""
+
+#: src/Privacy.php:238
+msgid "Verification date"
+msgstr ""
+
+#: src/Privacy.php:239
+msgid "Last seen"
+msgstr ""
+
+#: src/Privacy.php:247
+msgid "Email notifications"
+msgstr ""
+
+#: src/Profile.php:151
+msgid "This profile is private."
+msgstr ""
+
+#: src/Profile.php:152
+msgid ""
+"Your profile change is with the site owner. Your details stay as they are "
+"until it is approved."
+msgstr ""
+
+#: src/Profile.php:401
+msgid "The profile change is live and the member has been told."
+msgstr ""
+
+#: src/Profile.php:432
+msgid "The profile change was declined and the profile was kept."
+msgstr ""
+
+#: src/Profile.php:581
+msgid ""
+"Public profiles are turned off on this site. Every member is reached through"
+" their account page."
+msgstr ""
+
+#: src/Profile.php:595
+msgid "This member could not be found."
+msgstr ""
+
+#: src/Rating.php:300
+msgid "Ratings are not available on this site."
+msgstr ""
+
+#: src/Requests.php:48
+msgid "Post deletion requests"
+msgstr ""
+
+#: src/Requests.php:54
+msgid "Post edit requests"
+msgstr ""
+
+#: src/Requests.php:60
+msgid "Submissions awaiting review"
+msgstr ""
+
+#: src/Roles.php:67
+msgid "Pending Member"
+msgstr ""
+
+#: src/Shortcodes.php:143
+msgid "You are not allowed to edit this post."
+msgstr ""
+
+#: src/Shortcodes.php:153
+msgid "Edit submission"
+msgstr ""
+
+#: src/Shortcodes.php:311
+msgid "No recipe form is available yet. Create one under UserCraft → Forms."
+msgstr ""
+
+#: src/Shortcodes.php:325
+msgid "You are not allowed to edit this recipe."
+msgstr ""
+
+#: src/Shortcodes.php:335
+msgid "Edit recipe"
+msgstr ""
+
+#: src/Shortcodes.php:355 templates/account/account.php:89
+msgid "Sign out"
+msgstr ""
+
+#: src/Submission.php:253
+msgid ""
+"Front-end submissions are not installed on this site. The site owner can add"
+" them from the Add-ons screen."
+msgstr ""
+
+#: src/Themes.php:42
+msgid "Default (the plugin’s own colors)"
+msgstr ""
+
+#: src/Themes.php:46
+msgid "Light — clean white and blue"
+msgstr ""
+
+#: src/Themes.php:60
+msgid "Ocean — teal and deep blue"
+msgstr ""
+
+#: src/Themes.php:74
+msgid "Sunset — warm orange and red"
+msgstr ""
+
+#: src/Themes.php:88
+msgid "Forest — natural green"
+msgstr ""
+
+#: src/Themes.php:102
+msgid "Rose — soft pink"
+msgstr ""
+
+#: src/Themes.php:116
+msgid "Nord — calm slate blue"
+msgstr ""
+
+#: src/Themes.php:130
+msgid "Mono — minimal black and white"
+msgstr ""
+
+#: src/Themes.php:144
+msgid "Midnight — dark surfaces"
+msgstr ""
+
+#: src/Themes.php:177
+msgid "Color source"
+msgstr ""
+
+#: src/Themes.php:180
+msgid "UserCraft palette (pick a preset or single colors below)"
+msgstr ""
+
+#: src/Themes.php:181
+msgid "Inherit from the active theme"
+msgstr ""
+
+#: src/Themes.php:183
+msgid ""
+"Inheriting takes the main, box and text colors from your theme palette "
+"instead of the preset. A single color set below still overrides the theme. "
+"Dark mode is UserCraft’s own either way."
+msgstr ""
+
+#: src/Themes.php:186
+msgid "Primary color"
+msgstr ""
+
+#: src/Themes.php:188
+msgid "buttons, links, active tabs, badges and the cover gradient"
+msgstr ""
+
+#: src/Themes.php:191
+msgid "Accent color"
+msgstr ""
+
+#: src/Themes.php:193
+msgid "the second color of the cover gradient and highlighted details"
+msgstr ""
+
+#: src/Themes.php:196
+msgid "Text color"
+msgstr ""
+
+#: src/Themes.php:198
+msgid "headings, body text, form labels and member cards"
+msgstr ""
+
+#: src/Themes.php:201
+msgid "Surface / box background"
+msgstr ""
+
+#: src/Themes.php:203
+msgid "cards, panels, forms and input boxes"
+msgstr ""
+
+#: src/Themes.php:206
+msgid "Soft background (panels, notices)"
+msgstr ""
+
+#: src/Themes.php:208
+msgid ""
+"the panel behind the tabs, notices, repeater rows and the account sidebar"
+msgstr ""
+
+#: src/Themes.php:211
+msgid "Border color"
+msgstr ""
+
+#: src/Themes.php:213
+msgid "card edges, separators, input outlines and the tab strip"
+msgstr ""
+
+#: src/Themes.php:219
+msgid "Always dark"
+msgstr ""
+
+#: src/Themes.php:220
+msgid "Always light"
+msgstr ""
+
+#: src/Themes.php:221
+msgid "Follow the visitor’s device setting"
+msgstr ""
+
+#: src/Themes.php:222
+msgid "Follow the site theme (default)"
+msgstr ""
+
+#: src/Themes.php:224
+msgid ""
+"“Follow the site theme” takes the answer from your theme’s own light/dark "
+"switch and falls back to light when it has none. “Follow the visitor’s "
+"device setting” asks the browser. The two “always” choices override both, "
+"for every visitor."
+msgstr ""
+
+#: src/Themes.php:225
+msgid "every UserCraft screen and profile card, on any theme"
+msgstr ""
+
+#: src/Themes.php:228
+msgid "Dark mode: primary color"
+msgstr ""
+
+#: src/Themes.php:230
+msgid "buttons, links and active tabs while dark mode shows"
+msgstr ""
+
+#: src/Themes.php:233
+msgid "Dark mode: accent color"
+msgstr ""
+
+#: src/Themes.php:235
+msgid "the cover gradient while dark mode shows"
+msgstr ""
+
+#: src/Themes.php:238
+msgid "Dark mode: text color"
+msgstr ""
+
+#: src/Themes.php:240
+msgid "headings and body text while dark mode shows"
+msgstr ""
+
+#: src/Themes.php:243
+msgid "Dark mode: background"
+msgstr ""
+
+#: src/Themes.php:245
+msgid "Leave a color empty to keep the derived dark value."
+msgstr ""
+
+#: src/Themes.php:246
+msgid "cards, panels, forms and input boxes while dark mode shows"
+msgstr ""
+
+#: src/Themes.php:249
+msgid "Dark mode: soft background"
+msgstr ""
+
+#: src/Themes.php:251
+msgid "panels, notices and repeater rows while dark mode shows"
+msgstr ""
+
+#: src/Themes.php:254
+msgid "Dark mode: border color"
+msgstr ""
+
+#: src/Themes.php:256
+msgid "card edges, separators and input outlines while dark mode shows"
+msgstr ""
+
+#: src/Themes.php:259
+msgid "Corner radius"
+msgstr ""
+
+#: src/Themes.php:261
+msgid "Any CSS length, for example 12px or 1rem."
+msgstr ""
+
+#: src/Themes.php:262
+msgid "cards, buttons, inputs and panels"
+msgstr ""
+
+#: src/Themes.php:265
+msgid "Font family"
+msgstr ""
+
+#: src/Themes.php:267
+msgid ""
+"Used inside UserCraft pages only. Leave empty to inherit your theme font."
+msgstr ""
+
+#: src/Themes.php:270
+msgid "Profile card style"
+msgstr ""
+
+#: src/Themes.php:273
+msgid "Default (rounded cards)"
+msgstr ""
+
+#: src/Themes.php:274
+msgid "Flat (no shadows)"
+msgstr ""
+
+#: src/Themes.php:275
+msgid "Bordered (strong outlines)"
+msgstr ""
+
+#: src/Themes.php:276
+msgid "Compact (tighter spacing)"
+msgstr ""
+
+#: src/Themes.php:280
+msgid "Custom CSS"
+msgstr ""
+
+#: src/Themes.php:282
+msgid ""
+"Loaded after UserCraft’s own stylesheet, on UserCraft pages only. Anything "
+"that could run code or load a remote stylesheet (@import, expression(), "
+"javascript:) is removed before the CSS is saved."
+msgstr ""
+
+#: src/Transfer.php:242
+#, php-format
+msgid ""
+"The file was read. Nothing has been changed yet: check the summary below and"
+" press “Import these settings”. It comes from %s."
+msgstr ""
+
+#: src/Transfer.php:243
+msgid "another site"
+msgstr ""
+
+#: src/Transfer.php:258
+msgid ""
+"No file was uploaded, or the upload did not finish. Please choose the file "
+"again."
+msgstr ""
+
+#: src/Transfer.php:265
+msgid "That upload could not be read. Please choose the file again."
+msgstr ""
+
+#: src/Transfer.php:269 src/Transfer.php:275
+msgid "That file is far too large to be a settings file."
+msgstr ""
+
+#: src/Transfer.php:281
+msgid "That file is not JSON, so it is not a UserCraft settings file."
+msgstr ""
+
+#: src/Transfer.php:295
+msgid "That file was not written by UserCraft."
+msgstr ""
+
+#: src/Transfer.php:303
+#, php-format
+msgid ""
+"That file was written in a different format (%d is the one this version "
+"reads)."
+msgstr ""
+
+#: src/Transfer.php:314
+msgid "That file holds no settings to import."
+msgstr ""
+
+#: src/Transfer.php:362
+msgid "That import expired before it was confirmed. Upload the file again."
+msgstr ""
+
+#: src/Transfer.php:384
+#, php-format
+msgid "%1$s settings, %2$s role rules and %3$s page choices were imported."
+msgstr ""
+
+#: src/Uploader.php:398
+msgid "MB"
+msgstr ""
+
+#: src/Uploader.php:399
+msgid "KB"
+msgstr ""
+
+#: src/Uploader.php:406
+#, php-format
+msgid "Up to %1$s in %2$s."
+msgstr ""
+
+#: src/Uploader.php:423
+msgid "No file was uploaded."
+msgstr ""
+
+#: src/Uploader.php:446
+msgid "The file could not be uploaded. Please try again."
+msgstr ""
+
+#: src/Uploader.php:453
+#, php-format
+msgid "The uploaded file is too large. The limit is %s KB."
+msgstr ""
+
+#: src/User.php:26
+msgid "Approved"
+msgstr ""
+
+#: src/User.php:27 templates/submission/my-posts.php:18
+msgid "Pending review"
+msgstr ""
+
+#: src/User.php:28
+msgid "Awaiting email confirmation"
+msgstr ""
+
+#: src/User.php:29 src/Verification.php:70
+msgid "Rejected"
+msgstr ""
+
+#: src/User.php:30
+msgid "Deactivated"
+msgstr ""
+
+#: src/User.php:389
+msgid "Member profile"
+msgstr ""
+
+#: src/Verification.php:67
+msgid "Not requested"
+msgstr ""
+
+#: src/Verification.php:68
+msgid "Under review"
+msgstr ""
+
+#: src/Verification.php:152 src/Verification.php:161
+msgid "Verification is not available on this site."
+msgstr ""
+
+#: templates/account/account.php:33 templates/profile/profile.php:136
+msgid "Add a cover"
+msgstr ""
+
+#: templates/account/account.php:39 templates/profile/profile.php:144
+msgid "Drag the photo to choose the part that shows."
+msgstr ""
+
+#: templates/account/account.php:40 templates/profile/profile.php:145
+msgid "Move the photo inside the cover"
+msgstr ""
+
+#: templates/account/account.php:42 templates/profile/profile.php:147
+msgid "Reposition"
+msgstr ""
+
+#: templates/account/account.php:51 templates/account/account.php:52
+#: templates/profile/profile.php:156 templates/profile/profile.php:157
+msgid "Change photo"
+msgstr ""
+
+#: templates/account/account.php:76
+msgid "Verification under review"
+msgstr ""
+
+#: templates/account/account.php:78
+msgid "Get verified"
+msgstr ""
+
+#: templates/account/account.php:97
+msgid "Account sections"
+msgstr ""
+
+#: templates/account/login-required.php:19
+msgid "Please sign in to access your account."
+msgstr ""
+
+#: templates/account/login-required.php:25 templates/parts/form.php:46
+#: templates/parts/form.php:103
+msgid "Create an account"
+msgstr ""
+
+#: templates/account/tab-bookmarks.php:17
+#: templates/profile/tab-bookmarks.php:29
+msgid "Posts and recipes you saved for later."
+msgstr ""
+
+#: templates/account/tab-bookmarks.php:20
+#: templates/profile/tab-bookmarks.php:40
+msgid "You have not bookmarked anything yet."
+msgstr ""
+
+#: templates/account/tab-delete.php:21
+msgid ""
+"This permanently removes your account and personal data. This action cannot "
+"be undone."
+msgstr ""
+
+#: templates/account/tab-delete.php:36
+msgid "Delete your account permanently?"
+msgstr ""
+
+#: templates/account/tab-delete.php:43 templates/account/tab-password.php:41
+msgid "Current password"
+msgstr ""
+
+#: templates/account/tab-delete.php:54
+#, php-format
+msgid "Type %s to confirm"
+msgstr ""
+
+#: templates/account/tab-delete.php:65
+msgid "Delete my account"
+msgstr ""
+
+#: templates/account/tab-notifications.php:23
+msgid "Choose which emails you would like to receive."
+msgstr ""
+
+#: templates/account/tab-notifications.php:44
+msgid "Save preferences"
+msgstr ""
+
+#: templates/account/tab-password.php:19
+msgid "Change password"
+msgstr ""
+
+#: templates/account/tab-password.php:48 templates/auth/password.php:50
+msgid "New password"
+msgstr ""
+
+#: templates/account/tab-password.php:56 templates/auth/password.php:61
+msgid "Confirm new password"
+msgstr ""
+
+#: templates/account/tab-password.php:63
+msgid "Update password"
+msgstr ""
+
+#: templates/account/tab-privacy.php:36
+msgid "Show my website on my profile"
+msgstr ""
+
+#: templates/account/tab-privacy.php:37
+msgid "Show my location (city and country) on my profile"
+msgstr ""
+
+#: templates/account/tab-privacy.php:38
+msgid "Show my phone number on my profile"
+msgstr ""
+
+#: templates/account/tab-privacy.php:46
+#, php-format
+msgid "Show my %s on my profile"
+msgstr ""
+
+#: templates/account/tab-privacy.php:69
+msgid ""
+"Members of a lower level cannot open your profile. Members at your level or "
+"above always can, and the site owner and editors always see every profile."
+msgstr ""
+
+#: templates/account/tab-privacy.php:90
+msgid ""
+"Other members can then open a “Bookmarks” tab on your profile. Your saved "
+"posts are never shown while this is off; you still find them under Account →"
+" Bookmarks."
+msgstr ""
+
+#: templates/account/tab-privacy.php:102
+msgid ""
+"Only signed-in members can see online status. If you switch this off, nobody"
+" — including you — sees your status anywhere."
+msgstr ""
+
+#: templates/account/tab-privacy.php:109
+msgid "Details on my profile"
+msgstr ""
+
+#: templates/account/tab-privacy.php:117
+msgid ""
+"The site owner decides which of these a profile may show. Switch one off and"
+" it disappears from your profile for everyone."
+msgstr ""
+
+#: templates/account/tab-privacy.php:123
+msgid "Save privacy settings"
+msgstr ""
+
+#: templates/account/tab-verification.php:45
+msgid "Thanks! Your verification request is under review."
+msgstr ""
+
+#: templates/account/tab-verification.php:52
+msgid ""
+"The blue check shows other members that your profile belongs to a real, "
+"confirmed person or organisation."
+msgstr ""
+
+#: templates/account/tab-verification.php:58
+msgid "Your account is verified."
+msgstr ""
+
+#: templates/account/tab-verification.php:67
+msgid "Documents you submitted:"
+msgstr ""
+
+#: templates/account/tab-verification.php:81
+msgid ""
+"An administrator will review your request shortly. You will not need to do "
+"anything else."
+msgstr ""
+
+#: templates/account/tab-verification.php:94
+msgid "How can we verify you?"
+msgstr ""
+
+#: templates/account/tab-verification.php:96
+msgid "A short sentence, or a link to a page that proves your identity."
+msgstr ""
+
+#: templates/account/tab-verification.php:97
+msgid "This is only shown to the site administrators."
+msgstr ""
+
+#: templates/account/tab-verification.php:102
+msgid "Supporting documents"
+msgstr ""
+
+#: templates/account/tab-verification.php:105
+msgid ""
+"Optional. An ID, a business licence or any document that proves who you are."
+msgstr ""
+
+#: templates/account/tab-verification.php:112
+msgid ""
+"I confirm that I meet the criteria above and that the information I sent is "
+"accurate."
+msgstr ""
+
+#: templates/account/tab-verification.php:117
+msgid "Send verification request"
+msgstr ""
+
+#: templates/auth/password.php:26
+msgid "Choose a new password"
+msgstr ""
+
+#: templates/auth/password.php:71
+msgid "Save new password"
+msgstr ""
+
+#: templates/directory/card-grid.php:31 templates/directory/card-list.php:34
+msgid "Rating"
+msgstr ""
+
+#: templates/directory/directory.php:34
+#, php-format
+msgid "%s member found"
+msgid_plural "%s members found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/directory/search-form.php:22
+msgid "Search members"
+msgstr ""
+
+#: templates/directory/search-form.php:23
+msgid "Search by name, username or email…"
+msgstr ""
+
+#: templates/directory/search-form.php:30
+msgid "All roles"
+msgstr ""
+
+#: templates/directory/search-form.php:50
+msgid "Search"
+msgstr ""
+
+#: templates/directory/search-form.php:52
+msgid "Reset"
+msgstr ""
+
+#: templates/directory/sort.php:37
+msgid "Sort by"
+msgstr ""
+
+#: templates/directory/sort.php:43
+msgid "Apply"
+msgstr ""
+
+#: templates/parts/bookmark-button.php:24
+msgid "Bookmarked"
+msgstr ""
+
+#: templates/parts/bookmark-button.php:25
+#: templates/parts/bookmark-button.php:39
+msgid "Bookmark"
+msgstr ""
+
+#: templates/parts/form.php:24
+msgid "You are already signed in."
+msgstr ""
+
+#: templates/parts/form.php:25
+msgid "Please sign in to continue."
+msgstr ""
+
+#: templates/parts/form.php:33
+msgid "Go to your account"
+msgstr ""
+
+#: templates/parts/form.php:107 templates/parts/form.php:116
+msgid "Forgot your password?"
+msgstr ""
+
+#: templates/parts/form.php:112
+msgid "Already a member? Sign in"
+msgstr ""
+
+#: templates/parts/form.php:121
+msgid "Back to sign in"
+msgstr ""
+
+#: templates/parts/pagination.php:34 templates/parts/pagination.php:48
+msgid "Previous"
+msgstr ""
+
+#: templates/parts/pagination.php:35 templates/parts/pagination.php:49
+msgid "Next"
+msgstr ""
+
+#: templates/parts/pagination.php:58
+msgid "Pagination"
+msgstr ""
+
+#: templates/parts/social-buttons.php:42
+msgid "Or continue with"
+msgstr ""
+
+#: templates/profile/about-add.php:33
+msgid "Add an introduction"
+msgstr ""
+
+#: templates/profile/about-add.php:46
+msgid "Tell other members a little about yourself…"
+msgstr ""
+
+#: templates/profile/about-add.php:51
+msgid "Save"
+msgstr ""
+
+#: templates/profile/about-add.php:54
+msgid "Edit the full profile"
+msgstr ""
+
+#: templates/profile/profile.php:225 templates/profile/tab-about.php:60
+msgid "Edit profile"
+msgstr ""
+
+#: templates/profile/profile.php:247
+msgid "Profile sections"
+msgstr ""
+
+#: templates/profile/tab-about.php:65 templates/profile/tab-about.php:68
+msgid "Nothing has been shared yet."
+msgstr ""
+
+#: templates/profile/tab-bookmarks.php:30
+msgid "Posts and recipes this member saved for later."
+msgstr ""
+
+#: templates/profile/tab-bookmarks.php:41
+msgid "No bookmarks to show yet."
+msgstr ""
+
+#: templates/profile/tab-bookmarks.php:72
+msgid "Manage your bookmarks"
+msgstr ""
+
+#: templates/profile/tab-comments.php:17
+msgid "No comments yet."
+msgstr ""
+
+#: templates/profile/tab-comments.php:28
+#, php-format
+msgid "on %s"
+msgstr ""
+
+#: templates/profile/tab-posts.php:19
+msgid "No posts yet."
+msgstr ""
+
+#: templates/submission/form.php:21
+#, php-format
+msgid "You are editing “%s”."
+msgstr ""
+
+#: templates/submission/form.php:25
+msgid "Back to my posts"
+msgstr ""
+
+#: templates/submission/my-posts.php:17
+msgid "Published"
+msgstr ""
+
+#: templates/submission/my-posts.php:19
+msgid "Draft"
+msgstr ""
+
+#: templates/submission/my-posts.php:20
+msgid "Scheduled"
+msgstr ""
+
+#: templates/submission/my-posts.php:21
+msgid "Private"
+msgstr ""
+
+#: templates/submission/my-posts.php:28
+msgid "New submission"
+msgstr ""
+
+#: templates/submission/my-posts.php:35
+msgid "You have not submitted anything yet."
+msgstr ""
+
+#: templates/submission/my-posts.php:62
+msgid "Edit waiting for the site owner."
+msgstr ""
+
+#: templates/submission/my-posts.php:68
+msgid "Edit"
+msgstr ""
+
+#: templates/submission/my-posts.php:74
+msgid "Deletion requested — waiting for the site owner."
+msgstr ""
+
+#: templates/submission/my-posts.php:77
+msgid "Ask the site owner to delete this post?"
+msgstr ""
+
+#: templates/submission/my-posts.php:77
+msgid "Delete this post?"
+msgstr ""
+
+#: templates/submission/my-posts.php:78
+msgid "Request deletion"
+msgstr ""
+
+#: templates/submission/my-posts.php:78
+msgid "Delete"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:327
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1669
+msgid ""
+"There is no licence key for this add-on, so it will not receive updates."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:335
+msgid "The store could not be reached, so there are no updates for now."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:352
+#: usercraft-addons/licence/lib/uc-premium-licence.php:395
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1583
+msgid "Licence confirmed."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:352
+#: usercraft-addons/licence/lib/uc-premium-licence.php:395
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1583
+msgid "This licence is not valid for this site."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:367
+#: usercraft-addons/licence/lib/uc-premium-licence.php:384
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1545
+msgid "The store could not be reached."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1135
+msgid "Licence keys"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1137
+msgid "The key was saved."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1140
+msgid "Your key"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1142
+msgid "This key is set in wp-config.php, so it is changed there."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1149
+msgid "Paste a key from your receipt"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1153
+msgid "Save key"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1156
+msgid ""
+"A pack key licenses every add-on the pack contains — the ones installed now "
+"and the ones you install later. A key for a single add-on licenses only that"
+" add-on, and the box keeps one key per add-on you bought separately."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1161
+msgid "Keys saved on this site"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1171
+#, php-format
+msgid "covers %s"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1175
+msgid "the store has not said what it covers yet"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1196
+#, php-format
+msgid ""
+"Covered by this key, not installed on this site: %s. Install them from your "
+"pack — each one picks the key up by itself, there is no second key to paste."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1207
+#, php-format
+msgid ""
+"Covered by this key, installed but not active: %s. Switching them on is all "
+"that is left — the key is already here."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1241
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1323
+msgid "That add-on is not sold here."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1445
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1663
+msgid "This add-on did not register for licence checks."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1457
+msgid "No licence server address is configured on this site."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1461
+msgid ""
+"This copy was built without a store key, so it cannot check a licence. "
+"Install a build from your receipt."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1522
+msgid "The licence server is busy."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1531
+msgid "The licence server sent no answer that could be read."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1552
+msgid "The answer from the licence server could not be verified."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1558
+msgid "The answer from the licence server could not be read."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1569
+msgid "The answer is about a different product."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1574
+msgid "The answer from the licence server is stale."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1688
+msgid ""
+"The store could not be reached; this site keeps the licence it last "
+"confirmed."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1691
+msgid ""
+"The store could not be reached, so there are no updates for now. The add-on "
+"keeps working."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2119
+msgid "No release notes were given for this version."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2306
+#, php-format
+msgid "in %d days"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2307
+msgid "today"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2322
+msgid "The add-on keeps working. To receive updates, purchase a new licence."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2327
+msgid "Renew or buy a licence"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2337
+#, php-format
+msgid "%1$s — the licence expires %2$s, on %3$s."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2344
+msgid "Renew now"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2352
+msgid "A licence on this site is about to expire."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2354
+msgid ""
+"After that date these add-ons stop receiving new versions. They keep "
+"working, and every version released while the licence was valid stays "
+"downloadable. To keep receiving updates, purchase a new licence."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2361
+msgid "These add-ons will not receive updates:"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2364
+msgid "Open the add-ons screen"
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2375
+msgid ""
+"No licence key is saved on this site, so the add-ons you bought receive no "
+"updates."
+msgstr ""
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2377
+msgid "Enter your key above"
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:726
+msgid ""
+"A member asked to be verified.\n"
+"\n"
+"Name: %1$s\n"
+"Profile: %2$s\n"
+"Review: %3$s"
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-addon.php:120
+msgid ""
+"A member counts as online while their last activity is newer than the window"
+" below. The status is only ever shown to signed-in members."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:169
+msgid "A member’s delete request waits for me to approve it"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:159
+msgid "A member’s edit of a published post waits for me to review it"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:125
+msgid ""
+"A provider with no credentials is not offered: fill its two boxes under "
+"“Application credentials” and it appears on the forms by itself."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:158
+msgid "A provider with no credentials stays hidden on the front end."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:139
+msgid ""
+"A trophy is a badge a member earns, in three tiers the way the long-running "
+"badge systems do it: bronze for the first step, silver for steady work, gold"
+" for the long run. Each condition is its own switch, and every threshold is "
+"yours to set."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:152
+msgid "A verified member’s profile change waits for me to approve it"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:135
+msgid "Above the content"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:161
+msgid "Account creation"
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-addon.php:137
+msgid ""
+"After this many minutes without activity the member is shown as “last seen "
+"…”. Values from 1 to 120."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:173
+msgid "Allow file uploads in submission forms"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:163
+msgid ""
+"Answered somebody else’s post within ten minutes of it being published."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:128
+msgid "Application credentials"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:980
+msgid "Approve deletion"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:962
+msgid "Approve edit"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:239
+msgid "Approved comments a member has to leave for each comment trophy."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:137
+msgid ""
+"Approved members show a blue check next to their name; the account header "
+"links to the request form instead of showing a generic status."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:225
+msgid "Ask for the captcha on the post and recipe forms"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:214
+msgid "Ask for the captcha on the sign-in form"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:219
+msgid "Ask for the captcha when a reset link is requested"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:209
+msgid "Ask for the captcha when somebody creates an account"
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:642
+msgid "Average of their posts"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:185
+msgid "Average on member cards"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:216
+msgid "Award the bronze, silver and gold trophies for approved comments"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:211
+msgid "Award the bronze, silver and gold trophies for published posts"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:221
+msgid "Award the quick reply trophy"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:199
+msgid "Award trophies for posts, comments and quick replies"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:597
+msgid "Back to plugin settings"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:136
+msgid "Below the content"
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:134
+msgid "Blue-check verification"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:159
+msgid "Bookmark ribbon (🏷 / 🔖)"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:152
+msgid "Button icon"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:157
+msgid "Button text"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:124
+msgid "Captcha"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:158
+msgid "Captcha service"
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:714
+msgid "Choose a score from one to five stars."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-service.php:84
+msgid "Cloudflare Turnstile"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:214
+msgid "Comment trophies"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:237
+msgid "Comments — bronze"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:246
+msgid "Comments — gold"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:242
+msgid "Comments — silver"
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:140
+msgid "Confirmation"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:163
+msgid "Create a member account when a provider address is not registered yet"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:129
+msgid ""
+"Create an application with the provider and paste its keys here. The "
+"redirect URI it asks for is listed at the bottom of this tab."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:145
+msgid "Criteria"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:968
+msgid "Decline edit"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:144
+msgid "Default status of new submissions"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:582
+msgid "Deletion"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:167
+msgid "Deletion needs approval"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:1008
+msgid "Deletion requested"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:118
+msgid "Design"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:532
+msgid "Earned on %s."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:1012
+msgid "Edit awaiting review"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:157
+msgid "Edited posts need approval"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:120
+msgid "Editing and deleting"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:137
+msgid ""
+"Every kind of form is switched on its own. A form that is not ticked keeps "
+"the built-in honeypot and submit delay under General, and nothing else."
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:144
+msgid "Every post and page can override this on its own edit screen."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:174
+msgid "Facebook app ID"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:178
+msgid "Facebook app secret"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:153
+msgid "Fifty comments"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:135
+msgid "First comment"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:108
+msgid "First post"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:91
+msgid "GitHub"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:182
+msgid "GitHub client ID"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:186
+msgid "GitHub client secret"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:65
+msgid "Google"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:166
+msgid "Google client ID"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:170
+msgid "Google client secret"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:586
+msgid "Granted trophies"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:154
+msgid "Heart (♡ / ♥)"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:124
+msgid "Icon only"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:988
+msgid "Keep the post"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:132
+msgid "Keys"
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-service.php:219
+msgid "Last seen %s ago"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:122
+msgid "Leave a box empty to use the wording the plugin ships with."
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:154
+msgid "Left fifty approved comments."
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:145
+msgid "Left ten approved comments."
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:136
+msgid "Left their first approved comment."
+msgstr ""
+
+#: addons/usercraft-social-links/class-social-links-addon.php:128
+msgid "Let members add their social network links to the profile form"
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:136
+msgid "Let members ask for a verification check from their account"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:169
+msgid "Let members rate a post or a recipe with one to five stars"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:175
+msgid "Let members rate another member with one to five stars"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:137
+msgid "Let members save posts and recipes for later"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:177
+msgid "Maximum uploads per submission"
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:625
+msgid "Member rating"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:173
+msgid "Member rating on profiles"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:163
+msgid "Members can delete their submissions"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:153
+msgid "Members can edit their submissions"
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:142
+msgid "Members must confirm they meet the criteria before sending a request"
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-addon.php:135
+msgid "Minutes a member stays “online”"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:252
+msgid ""
+"Minutes after a post goes live in which the first answer earns the trophy. "
+"Zero switches the trophy off without touching the other two."
+msgstr ""
+
+#: addons/usercraft-social-links/class-social-links-addon.php:116
+msgid "Networks on profiles"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:803
+msgid ""
+"No account on this site is linked to this profile yet. Please sign in with "
+"your email address and password."
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:164
+msgid "No icon"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:179
+msgid "Number of votes"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:138
+msgid ""
+"Off by default. The profile tab is a separate switch under Appearance → "
+"Profile tabs, and members can keep their saved list off their own profile "
+"from the privacy tab."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:117
+msgid "Off — no captcha"
+msgstr ""
+
+#: addons/usercraft-social-links/class-social-links-addon.php:132
+msgid "Offered networks"
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-service.php:202
+msgid "Offline"
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:147
+msgid "One criterion per line. Shown above the request form."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:129
+msgid ""
+"One service at a time. The keys of the others are kept, so switching back "
+"never means typing them again."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:188
+msgid ""
+"One short line under the name on a directory card. Turning it off keeps the "
+"rating on the profile only."
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-service.php:199
+msgid "Online"
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-addon.php:115
+msgid "Online status"
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-addon.php:132
+msgid ""
+"Only signed-in members ever see the status, and every member can switch it "
+"off for their own profile under Account → Privacy."
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:137
+msgid "Only where I place the [usercraft_bookmark] shortcode"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:122
+msgid "Outlined button"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:123
+msgid "Plain text link"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-service.php:276
+msgid "Please complete the spam check and try again."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:521
+msgid "Please confirm that you meet the criteria."
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:390
+msgid "Please sign in to bookmark this."
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:701
+msgid "Please sign in to rate this."
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:548
+msgid "Please sign in to see your bookmarks."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:139
+msgid "Post types members may submit"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:226
+msgid "Posts a member has to publish to earn the first writing trophy."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:224
+msgid "Posts — bronze"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:233
+msgid "Posts — gold"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:229
+msgid "Posts — silver"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:181
+msgid "Print the number of members who voted beside the average"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:155
+msgid "Providers"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:954
+msgid "Publish now"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:118
+msgid "Published ten posts."
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:109
+msgid "Published their first post."
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:127
+msgid "Published twenty-five posts."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:111
+msgid "Publishing"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:219
+msgid "Quick reply"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:250
+msgid "Quick reply within"
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:541
+#, php-format
+msgid "Rate %d star"
+msgid_plural "Rate %d stars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: addons/usercraft-ratings/class-rating-service.php:505
+msgid "Rate this member"
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:505
+msgid "Rate this post"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:130
+msgid "Ratings"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:126
+msgid "Ratings and trophies"
+msgstr ""
+
+#: addons/usercraft-recipes/class-recipes-addon.php:123
+msgid "Recipes"
+msgstr ""
+
+#: addons/usercraft-recipes/class-recipes-addon.php:127
+msgid "Recipes on this site"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:199
+msgid "Redirect URIs"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:811
+msgid "Registration is closed on this site."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:119
+msgid "Requests and criteria"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:149
+msgid "Require sign-in to submit"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:120
+msgid "Rounded pill (icon + text)"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:187
+msgid "Show a member’s average as a line on their card in the directory"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:152
+msgid "Show social sign-in buttons on the login and registration forms"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:193
+msgid "Show the average of every rated post a member wrote on their profile"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:205
+msgid "Show the name of each trophy beside its icon"
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-addon.php:131
+msgid "Show whether a member is online on profiles and in directories"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:159
+msgid "Shown before the member saves the item. Leave empty for “Bookmark”."
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:164
+msgid "Shown when the item is already saved. Leave empty for “Bookmarked”."
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:614
+msgid "Sign in to rate this member."
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:576
+msgid "Sign in to rate this post."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:212
+msgid "Sign-in"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:124
+msgid "Signing in"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:164
+msgid "Smallest reCAPTCHA v3 score accepted"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:118
+msgid "Social login"
+msgstr ""
+
+#: addons/usercraft-social-links/class-social-links-addon.php:126
+msgid "Social networks on profiles"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:150
+msgid "Social sign-in"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:121
+msgid "Solid button"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:149
+msgid "Star (☆ / ★)"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:167
+msgid "Star rating on posts"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:223
+msgid "Submissions"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:105
+msgid "Telegram"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:190
+msgid "Telegram bot token"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:194
+msgid "Telegram bot username"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:707
+msgid "Telegram did not send a valid login."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:685
+msgid "Telegram is not configured."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:528
+msgid "Tell us how we can verify you, or attach a document."
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:144
+msgid "Ten comments"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:117
+msgid "Ten posts"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:162
+msgid "Text once saved"
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:287
+msgid "That document is no longer available."
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-service.php:401
+msgid "That item could not be found."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:821
+msgid ""
+"That provider has not confirmed this email address, so an account cannot be "
+"created from it. Please register with your email address and password "
+"instead."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:790
+msgid ""
+"That provider has not confirmed this email address, so we cannot tell that "
+"this account is yours. Please sign in with your email address and password "
+"instead."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:727
+msgid "The Telegram login could not be verified."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:176
+msgid ""
+"The average sits under the member’s name, next to the average of the posts "
+"they wrote. A member never rates their own profile."
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:114
+msgid "The button"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-service.php:392
+msgid "The captcha service answered with HTTP %d."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:133
+msgid ""
+"The chosen service needs both of its keys. The site key is public and is "
+"printed on the page; the secret key stays on the server and is never shown "
+"to a visitor."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:823
+msgid "The deletion request was declined and the post was kept."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:857
+msgid "The edit is live and the member has been told."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:888
+msgid "The edit was declined and the post was kept as it was."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:182
+msgid ""
+"The figure in brackets after the average. Turn it off to show the score "
+"alone."
+msgstr ""
+
+#: addons/usercraft-social-links/class-social-links-addon.php:129
+msgid "The links appear under the member’s name on the public profile."
+msgstr ""
+
+#: addons/usercraft-social-links/class-social-links-addon.php:117
+msgid ""
+"The networks you tick here are the ones a member may fill in, and the only "
+"ones drawn under a name."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:143
+msgid ""
+"The number a member reaches before that trophy is handed over. A trophy "
+"already earned stays earned when a number is raised later, so changing a "
+"threshold never takes a badge away from somebody who did the work."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:170
+msgid ""
+"The post stays visible until you decide. Requests appear in the posts list "
+"with an “Approve deletion” action and a “Deletion requested” state."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:153
+msgid ""
+"The profile keeps its current details while the request waits under "
+"Usercraft → Profile changes. The member and the site owner are both told by "
+"email."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:464
+msgid "The provider did not return an authorization code."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:582
+msgid "The provider did not send a profile."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:761
+msgid "The provider did not send an account id."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:815
+msgid ""
+"The provider did not share an email address, so an account cannot be "
+"created."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:546
+msgid "The provider refused the sign-in request."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:160
+msgid ""
+"The published post keeps its text while the edit waits. The posts list marks"
+" it “Edit awaiting review” with “Approve edit” and “Decline edit” actions, "
+"and you hear about it by email."
+msgstr ""
+
+#: addons/usercraft-recipes/class-recipes-addon.php:128
+msgid ""
+"The recipe form is arranged like any other form, field by field, under "
+"Usercraft → Forms."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:120
+msgid ""
+"The request form lives in the member’s account area, and every request waits"
+" under Usercraft → Verifications until it is decided."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:792
+msgid "The requested post has been moved to the trash."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:220
+msgid ""
+"The screen where the new password is typed is not covered: the link that "
+"opens it is already proof enough."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:194
+msgid ""
+"The second figure under the name. It is read-only, because it is an answer "
+"about their writing rather than a score the site gives them."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-service.php:317
+msgid "The spam check could not be reached. Please try again in a moment."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-service.php:324
+msgid "The spam check failed. Please try again."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-service.php:350
+msgid "The spam check was not convinced. Please try again."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:170
+msgid ""
+"The stars are drawn at the end of the post together with the average and the"
+" number of members who rated it. Nobody may rate their own post."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:135
+msgid ""
+"The stars are the rating itself and always show. Every figure around them is"
+" its own switch here, so a site may show the number of votes under a post "
+"and keep it off a member card."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:920
+msgid "The submission is live and its author has been told."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:716
+msgid "This Telegram login expired. Please try again."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:735
+msgid "This Telegram login was already used. Please try again."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:276
+msgid "This document link has expired. Please open the request again."
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:719
+msgid "This post cannot be rated."
+msgstr ""
+
+#: addons/usercraft-ratings/class-rating-service.php:725
+msgid "This profile cannot be rated."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:455
+msgid "This sign-in did not start in this browser. Please try again."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:432
+msgid "This sign-in link expired. Please try again."
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:576
+msgid ""
+"Ticked trophies are handed to this member from here; unticking one takes it "
+"back. What the member earned by writing is listed above and is not changed "
+"here."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:138
+msgid "Trophies and badges"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:200
+msgid ""
+"Trophies are shown on the member’s profile. Each of them also appears on "
+"that member’s edit screen in the dashboard, where the site owner may hand "
+"one over — or take one back — by ticking it."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:203
+msgid "Trophy names"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:142
+msgid "Trophy thresholds"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:195
+msgid "Turnstile secret key"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:191
+msgid "Turnstile site key"
+msgstr ""
+
+#: addons/usercraft-ratings/class-trophies-service.php:126
+msgid "Twenty-five posts"
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:131
+msgid ""
+"Two things can be rated: a post, and the member who wrote it. A rating is "
+"one to five stars, and each box keeps its own average and its own number of "
+"votes."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:123
+msgid "Uploads"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:172
+msgid ""
+"Used by reCAPTCHA v3 only: a decimal between 0 and 1, to one decimal place. "
+"Google scores a visitor from 0 (a bot) to 1 (certainly a person); an answer "
+"below this number is refused. 0.5 is the usual starting point: raise it if "
+"spam still gets through, lower it if real members are turned away."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:166
+msgid "Verified member"
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-addon.php:150
+msgid "Verified profile changes"
+msgstr ""
+
+#: addons/usercraft-recipes/class-recipes-addon.php:119
+msgid ""
+"WP Recipe Maker is active on this site, so a recipe submitted from the front"
+" end is stored as a real recipe and opens in its editor like one made there."
+msgstr ""
+
+#: addons/usercraft-recipes/class-recipes-addon.php:120
+msgid ""
+"WP Recipe Maker is not active on this site. Recipes can still be submitted: "
+"their values are stored as ordinary post meta, and every other feature works"
+" unchanged. Install WP Recipe Maker and the same submissions become real "
+"recipes."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:52
+msgid "We could not sign you in with that provider. Please try again."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:134
+msgid "What is shown"
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-addon.php:117
+msgid "What members may submit"
+msgstr ""
+
+#: addons/usercraft-recipes/class-recipes-addon.php:133
+msgid "What the add-on found"
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:132
+msgid "What the provider asks for"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:141
+msgid "Where the button sits"
+msgstr ""
+
+#: addons/usercraft-bookmarks/class-bookmarks-addon.php:115
+msgid "Whether the button is offered at all, and where it sits on a post."
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:136
+msgid "Which forms"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:128
+msgid "Which service"
+msgstr ""
+
+#: addons/usercraft-presence/class-presence-addon.php:119
+msgid "Who is online"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:161
+msgid ""
+"With no service chosen — or with a key of the chosen one left empty — no "
+"widget is drawn and no form is checked."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:206
+msgid ""
+"With this off a profile carries the icons alone, and the name still appears "
+"when a visitor points at one."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-addon.php:196
+msgid "Without the @. Also set /setdomain for the bot with @BotFather."
+msgstr ""
+
+#: addons/usercraft-ratings/class-ratings-addon.php:209
+msgid "Writing trophies"
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:112
+msgid "You are a real person or represent a genuine organisation."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:661
+msgid "You are not allowed to delete this post."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:280
+msgid "You are not allowed to open this document."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:162
+msgid "You are not allowed to publish this post."
+msgstr ""
+
+#: addons/usercraft-social-login/class-social-login-service.php:53
+msgid "You are now signed in."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:113
+msgid "You can provide a document or a link that proves your identity."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:88
+msgid ""
+"Your edit is with the site owner. The published post keeps its current text "
+"until the change is approved."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:111
+msgid "Your profile is complete, with a photo and a short biography."
+msgstr ""
+
+#: addons/usercraft-submission/class-submission-service.php:87
+msgid ""
+"Your request to delete this post is with the site owner. The post stays as "
+"it is until it is approved."
+msgstr ""
+
+#: addons/usercraft-verification/class-verification-service.php:720
+msgid "[%s] New verification request"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-service.php:91
+msgid "hCaptcha"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:203
+msgid "hCaptcha secret key"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:199
+msgid "hCaptcha site key"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-service.php:69
+msgid "reCAPTCHA v2 (checkbox)"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:179
+msgid "reCAPTCHA v2 secret key"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:175
+msgid "reCAPTCHA v2 site key"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-service.php:76
+msgid "reCAPTCHA v3 (score, no checkbox)"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:187
+msgid "reCAPTCHA v3 secret key"
+msgstr ""
+
+#: addons/usercraft-captcha/class-captcha-addon.php:183
+msgid "reCAPTCHA v3 site key"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:462
+msgid "Update now"
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:464
+msgid ""
+"The new version is installed in place, with the add-on’s settings kept."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:327
+msgid "The add-on was updated. Reload the page to see its new version."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:329
+msgid "No release was offered for that add-on, so nothing was changed."
+msgstr ""
+
+#: src/Admin/Addons_Admin.php:331
+msgid ""
+"The update could not be installed. The add-on is still on the version it "
+"had."
+msgstr ""

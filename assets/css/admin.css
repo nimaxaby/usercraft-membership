@@ -1,0 +1,316 @@
+/** Usercraft admin styles. */
+
+.uc-admin .uc-admin-lead { font-size: 1.05em; color: #50575e; max-width: 60ch; }
+
+.uc-admin-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 20px 0 28px; }
+.uc-admin-card { background: #fff; border: 1px solid #dcdcde; border-radius: 10px; padding: 18px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.uc-admin-card-value { display: block; font-size: 2rem; font-weight: 700; line-height: 1.1; }
+.uc-admin-card-label { color: #646970; font-size: .9em; }
+
+/* The intro screen shows each package's own mark, so a site owner sees what is
+   installed without opening a second screen. */
+.uc-admin-marks { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; margin: 12px 0 28px; }
+.uc-admin-mark { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: #fff; border: 1px solid #dcdcde; border-radius: 10px; text-decoration: none; color: #1d2327; }
+.uc-admin-mark:hover, .uc-admin-mark:focus { border-color: #2271b1; color: #2271b1; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.uc-admin-mark .uc-admin-addon-mark { width: 32px; height: 32px; border-radius: 8px; }
+.uc-admin-mark .uc-admin-addon-mark img { width: 24px; height: 24px; }
+.uc-admin-mark .uc-admin-addon-mark .dashicons { font-size: 18px; width: 18px; height: 18px; }
+.uc-admin-mark-name { font-weight: 600; font-size: .95em; line-height: 1.3; }
+.uc-request-list { margin: 8px 0 0; padding: 0; list-style: none; max-width: 640px; }
+.uc-request-list li { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid #f0f0f1; }
+.uc-request-list li:last-child { border-bottom: 0; }
+.uc-request-count { display: inline-block; min-width: 22px; padding: 1px 7px; border-radius: 999px; background: #2271b1; color: #fff; font-size: 11px; font-weight: 600; text-align: center; }
+
+.uc-admin-table { margin-top: 12px; }
+.uc-code { background: #f0f0f1; padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+.uc-admin-actions .button { margin: 0 4px 4px 0; }
+
+.uc-addon-settings { max-width: 720px; }
+.uc-addon-field label { display: block; font-weight: 600; margin-bottom: 4px; }
+.uc-addon-field input[type="text"],
+.uc-addon-field select,
+.uc-addon-field textarea { min-width: 320px; }
+.uc-addon-heading { margin-top: 24px; }
+
+.uc-admin-addons { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px; align-items: start; }
+.uc-admin-addon { display: flex; flex-direction: column; background: #fff; border: 1px solid #dcdcde; border-radius: 10px; overflow: hidden; }
+.uc-admin-addon-header { display: flex; align-items: flex-start; gap: 14px; padding: 16px 18px; border-bottom: 1px solid #f0f0f1; background: #fafafa; }
+.uc-admin-addon-mark { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 10px; background: #f0f0f1; color: #646970; flex: 0 0 auto; }
+.uc-admin-addon-mark img { display: block; width: 40px; height: 40px; }
+.uc-admin-addon-mark .dashicons { font-size: 22px; width: 22px; height: 22px; }
+/* Every package brings a gradient icon of its own, so no card draws a dark plate
+   behind it; the light chip is kept for the dashicon a package without one uses. */
+.uc-admin-addon-mark-image { background: transparent; }
+.uc-admin-addon-mark-image img { width: 28px; height: 28px; }
+.uc-admin-addon-heading { min-width: 0; }
+.uc-admin-addon-header h2 { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 1.1em; }
+.uc-admin-addon-meta { margin: 6px 0 0; color: #646970; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.uc-admin-addon-meta span + span::before { content: "·"; margin-inline-end: 10px; color: #a7aaad; }
+.uc-admin-addon-intro { padding: 14px 18px 18px; }
+.uc-admin-addon-what { margin: 0; font-size: 1.02em; color: #1d2327; max-width: 90ch; }
+.uc-admin-addon-description { margin: 6px 0 0; color: #646970; max-width: 90ch; }
+/* A package's settings open inside its own tile, so the tile stays a tile:
+   the mark, the name and what the package does come first. */
+.uc-admin-addon-settings { border-top: 1px solid #f0f0f1; margin-top: auto; }
+.uc-admin-addon-settings > summary { padding: 12px 18px; cursor: pointer; font-weight: 600; color: #2271b1; }
+.uc-admin-addon-body { padding: 0 18px 18px; }
+.uc-admin-addon-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 4px; }
+.uc-admin-addon .uc-addon-settings { max-width: none; }
+.uc-admin-addon .uc-addon-field input[type="text"],
+.uc-admin-addon .uc-addon-field select,
+.uc-admin-addon .uc-addon-field textarea { min-width: 0; width: 100%; max-width: 100%; }
+
+/* Every tile ends with the way to buy its package; until the shop opens the
+   footer says so rather than printing a link that goes nowhere. */
+.uc-admin-addon-buy { display: flex; align-items: center; gap: 8px; justify-content: flex-end; padding: 12px 18px; border-top: 1px solid #f0f0f1; background: #fafafa; }
+.uc-admin-addon-buy .button { margin: 0; }
+/* The disclosure is the only way into a tile's settings, so it opens where it
+   stands; a fragment is still honoured where a browser does not open a
+   <details> on its own. */
+.uc-admin-addon-settings:target > .uc-admin-addon-body { display: block; }
+
+
+.uc-admin-feedback-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, .8fr); gap: 18px; max-width: 1120px; margin-top: 22px; }
+.uc-admin-feedback-card { min-width: 0; padding: 20px; border: 1px solid #dcdcde; border-radius: 10px; background: #fff; }
+.uc-admin-feedback-card h2 { margin-top: 0; }
+.uc-admin-feedback-card textarea { max-width: 100%; }
+.uc-admin-feedback-links { margin: 18px 0 0; padding: 0; list-style: none; }
+.uc-admin-feedback-links li { margin: 0; padding: 12px 0; border-bottom: 1px solid #f0f0f1; }
+.uc-admin-feedback-links li:last-child { border-bottom: 0; }
+
+@media (max-width: 782px) {
+	.uc-admin-feedback-layout { grid-template-columns: minmax(0, 1fr); }
+}
+/* The mark rides the page title: gradient ink on the page itself, lined up with
+   the text and with no dark plate behind it. `text-bottom` keeps it from pushing
+   the line taller, which is what centring it on the line used to do. */
+.uc-admin-logo { display: inline-block; vertical-align: text-bottom; width: 26px; height: 26px; margin-inline-end: 8px; }
+
+.uc-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; background: #f0f0f1; color: #50575e; }
+.uc-badge-active { background: #d5f5e0; color: #157a3b; }
+.uc-badge-inactive { background: #fdeaea; color: #a12b2b; }
+.uc-badge-version { background: #e6efff; color: #1d4ed8; }
+.uc-badge-licensed { background: #d5f5e0; color: #157a3b; }
+.uc-badge-unlicensed { background: #fff3cd; color: #8a6100; }
+.uc-badge-status { text-transform: capitalize; }
+.uc-badge-approved { background: #d5f5e0; color: #157a3b; }
+.uc-badge-pending, .uc-badge-email { background: #fff3cd; color: #8a6100; }
+.uc-badge-rejected, .uc-badge-deactivated { background: #fdeaea; color: #a12b2b; }
+
+.uc-admin-empty { background: #fff; border: 1px dashed #c3c4c7; border-radius: 10px; padding: 24px; }
+.uc-admin-steps { max-width: 70ch; list-style: decimal; padding-left: 20px; }
+
+/* Form builder: one card per field. Each card stands clearly apart from the
+ * next (border + shadow + gap) and every setting inside it is its own aligned
+ * row - label on the left, control on the right - so a long help text or a
+ * dropdown can never spill into the following field. */
+.uc-fields-builder { display: flex; flex-direction: column; gap: 18px; margin: 10px 0 18px; max-width: 1080px; }
+.uc-field-row { background: #fff; border: 1px solid #c3c4c7; border-radius: 8px; box-shadow: 0 1px 1px rgba(0, 0, 0, .04); }
+.uc-field-row:focus-within { border-color: #2271b1; box-shadow: 0 0 0 1px #2271b1; }
+.uc-field-row-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px 16px; background: #f6f7f7; border-block-end: 1px solid #dcdcde; border-start-start-radius: 7px; border-start-end-radius: 7px; }
+.uc-field-row-number { display: grid; place-items: center; min-width: 24px; height: 24px; padding-inline: 6px; border-radius: 999px; background: #2271b1; color: #fff; font-size: 12px; font-weight: 700; }
+.uc-field-row-title { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: #50575e; }
+.uc-field-row-actions { margin-inline-start: auto; display: inline-flex; align-items: center; gap: 2px; }
+.uc-field-row-actions .button-link { font-size: 16px; line-height: 1.2; padding: 2px 8px; text-decoration: none; }
+.uc-field-row-actions .uc-field-remove-confirm { background: #b32d2e; border-radius: 4px; color: #fff; }
+.uc-field-remove-hint { display: block; flex: 1 0 100%; color: #b32d2e; font-size: 12px; text-align: end; }
+.uc-field-section { padding: 14px 16px; }
+.uc-field-section + .uc-field-section { border-block-start: 1px solid #f0f0f1; }
+.uc-field-section:last-child { padding-block-end: 16px; }
+.uc-field-section[hidden],
+.uc-field-cell[hidden] { display: none !important; }
+.uc-field-section-title { margin: 0 0 10px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: #646970; }
+.uc-field-section-help { margin: 10px 0 0; color: #646970; font-size: 12px; max-width: 80ch; }
+.uc-field-grid { display: flex; flex-direction: column; gap: 9px; }
+.uc-field-cell { display: grid; grid-template-columns: 190px minmax(0, 1fr); align-items: center; gap: 4px 14px; min-width: 0; }
+.uc-field-cell-full { grid-template-columns: minmax(0, 1fr); }
+.uc-field-cell-label { font-size: 13px; font-weight: 600; color: #3c434a; }
+.uc-field-cell input[type="text"],
+.uc-field-cell input[type="url"],
+.uc-field-cell input[type="number"],
+.uc-field-cell select,
+.uc-field-cell textarea { width: 100%; max-width: none; min-width: 0; box-sizing: border-box; min-height: 34px; margin: 0; }
+.uc-field-flags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-block-start: 12px; padding-block-start: 12px; border-block-start: 1px dashed #e5e5e5; }
+.uc-field-flag { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; margin: 0; }
+.uc-fields-builder { max-width: none; }
+.uc-field-cell { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.uc-field-section { padding: 12px; }
+.uc-email-template { background: #fff; border: 1px solid #dcdcde; border-radius: 10px; padding: 16px 18px; margin-bottom: 16px; }
+.uc-email-template h3 { margin-top: 0; display: flex; justify-content: space-between; align-items: center; }
+.uc-email-toggle { font-weight: 400; font-size: 13px; }
+
+.uc-admin-filters { margin: 12px 0; display: flex; gap: 8px; align-items: center; }
+
+/* Appearance preview (Settings → Appearance). */
+.uc-theme-preview { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 14px 16px; background: var(--uc-preview-bg, #fff); color: var(--uc-preview-text, #16181d); border: 1px solid var(--uc-preview-border, #dfe3ea); border-radius: 10px; max-width: 640px; }
+.uc-theme-swatch { width: 26px; height: 26px; border-radius: 6px; display: inline-block; border: 1px solid rgba(0, 0, 0, .08); }
+.uc-theme-sample { font-weight: 600; }
+.uc-color-field + .uc-code { margin-inline-start: 8px; }
+
+/* Setup screen (Usercraft → Setup) and the Pages tab. */
+.uc-setup-form { max-width: 1180px; }
+.uc-setup-table td,
+.uc-setup-table th { vertical-align: top; }
+.uc-setup-table select { max-width: 320px; }
+.uc-setup-table .button { margin-inline-start: 4px; vertical-align: middle; }
+.uc-setup-hint,
+.uc-setup-warning { margin: 6px 0 0; color: #8a6100; max-width: 52ch; }
+.uc-setup-hint { color: #646970; }
+.uc-setup-attention { max-width: 1180px; margin: 16px 0; padding: 4px 18px 14px; }
+.uc-setup-attention h3 { margin-top: 14px; }
+.uc-setup-attention form { margin-top: 10px; }
+.uc-setup-attention label { display: block; margin-bottom: 8px; }
+.uc-pages-table select { max-width: 340px; }
+.uc-pages-table .uc-setup-warning { max-width: 62ch; }
+/* The live answer under a picker: a status line while the chosen page is
+ * being checked, the warning itself afterwards. */
+.uc-page-live { margin: 6px 0 0; max-width: 62ch; }
+/* A page that already carries another plugin's form: the row asks what to do
+ * with it, and saving waits for that answer. */
+.uc-page-decision { margin: 10px 0 2px; padding: 10px 12px; max-width: 62ch; border-inline-start: 3px solid #dba617; border-radius: 4px; background: #fcf9e8; }
+.uc-page-decision-ask { margin: 0 0 8px; }
+.uc-page-decision-choices { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.uc-page-decision .button[aria-pressed="true"] { box-shadow: 0 0 0 2px #2271b1; }
+/* Saving is off until every chosen page has a determined status. */
+.uc-settings-form .submit input:disabled { opacity: .65; cursor: not-allowed; }
+
+/* Appearance: the dark mode section and its preview (Settings → Appearance). */
+.uc-appearance-section h3 { font-size: 14px; text-transform: uppercase; letter-spacing: .04em; color: #50575e; }
+.uc-appearance-section th { padding-bottom: 0; }
+.uc-appearance-section + tr th,
+.uc-appearance-section + tr td { padding-top: 10px; }
+.uc-theme-preview + .uc-theme-preview { margin-top: 8px; }
+/* The line under a color row: which parts of the interface it paints. */
+.uc-applies { margin: 6px 0 0; color: #646970; }
+
+/* Tools screen (Usercraft → Tools): the settings file, the import summary
+ * and the migration table. */
+.uc-tools-import { margin: 10px 0 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.uc-tools-import .submit { margin: 0; padding: 0; }
+.uc-tools-import input[type="file"] { max-width: 420px; }
+.uc-transfer-summary { margin: 14px 0; max-width: 900px; }
+.uc-transfer-summary h2 { margin-top: 8px; }
+.uc-transfer-summary code { word-break: break-word; }
+.uc-transfer-pages { margin: 8px 0 14px; }
+.uc-migrate-table { max-width: 1180px; }
+.uc-migrate-table th { vertical-align: top; }
+.uc-migrate-table select { max-width: 220px; margin-inline-end: 6px; }
+.uc-migrate-table form { margin: 0; }
+.uc-migrate-table .description { display: block; max-width: 52ch; }
+
+/* Field visibility matrix (Settings → Access). */
+.uc-visibility-table th,
+.uc-visibility-table td { vertical-align: middle; }
+.uc-visibility-table td { text-align: center; }
+.uc-visibility-table td:first-child { text-align: start; }
+.uc-visibility-table code { font-size: 11px; }
+
+/* Audience pickers (content, directories, menu items). */
+.uc-visibility-group .uc-visibility-roles { margin-top: 8px; }
+.uc-visibility-group .uc-visibility-roles p { margin: 0 0 4px; }
+.uc-visibility-group fieldset { margin: 0; padding: 0; border: 0; }
+
+/* The activation question about pages another plugin already published. */
+.uc-page-migration-notice .uc-page-migration-list { margin: 6px 0 12px; padding-inline-start: 22px; list-style: disc; }
+.uc-page-migration-notice .uc-page-migration-list li { margin: 2px 0; }
+.uc-page-migration-notice form p { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+/* Tab order (Settings → Members): one row per tab, a checkbox, a position. */
+.uc-tab-order { display: grid; gap: 6px; max-width: 620px; }
+.uc-tab-order-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 7px 10px; background: #fff; border: 1px solid #dcdcde; border-radius: 4px; }
+.uc-tab-order-name { flex: 1 1 220px; font-weight: 600; }
+.uc-tab-order-position { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 4px; border-radius: 999px; background: #f0f0f1; color: #50575e; font-size: 12px; font-weight: 600; }
+.uc-tab-order-move { display: inline-flex; gap: 2px; }
+.uc-tab-order-move .button-link { text-decoration: none; padding: 2px 6px; color: #2271b1; }
+
+/* The options inside a tab, listed under the tab they belong to. */
+.uc-tab-items { flex: 1 1 100%; display: grid; gap: 4px; margin: 2px 0 0 26px; padding-top: 6px; border-top: 1px dashed #dcdcde; }
+.uc-tab-item { font-size: 12px; color: #50575e; }
+.uc-tab-item + .uc-tab-item { margin-top: 1px; }
+
+/* Locked-out clients (Settings → Security). */
+.uc-lockout-table { max-width: 900px; }
+.uc-lockout-table td { vertical-align: middle; }
+
+/* ---------------------------------------------------------- form helpers
+ *
+ * These replace fixed style attributes on the settings screens. A screen
+ * names the shape it wants, the stylesheet decides what that shape is, and a
+ * theme or an RTL locale can adjust it without touching PHP.
+ */
+.uc-field-wide { width: 100%; }
+.uc-option-stack { display: block; margin-bottom: 4px; }
+.uc-option-grid > label { display: inline-block; min-width: 180px; }
+.uc-inline-form { display: inline; }
+.uc-section-title { margin: 0 0 4px; }
+
+/* ---------------------------------------------------------------- mobile-first restores
+ *
+ * The rules above are the phone layout: they used to live inside max-width
+ * queries, so a phone renders correctly with no query at all. These two
+ * blocks put the wider layouts back, and nothing else.
+ */
+
+/* Desktop: the layout the base rules used to hold. */
+@media (min-width: 783px) {
+	.uc-field-cell { grid-template-columns: 190px minmax(0, 1fr);	gap: 4px 14px; }
+	.uc-field-section { padding: 14px 16px; }
+	.uc-fields-builder { max-width: 1080px; }
+}
+
+/* ------------------------------------------------------ settings headings */
+
+/* A heading groups the rows under it, so a long tab reads as a few short
+ * lists rather than one wall of fields. */
+.uc-admin .uc-settings-heading th {
+	padding-block-start: 26px;
+	padding-block-end: 4px;
+}
+
+.uc-admin .uc-settings-heading h2 {
+	margin: 0;
+	font-size: 1.05rem;
+}
+
+.uc-admin .uc-settings-heading .description {
+	margin: 4px 0 0;
+	font-weight: 400;
+}
+
+/* A fractional number (the smallest reCAPTCHA v3 score) is counted in
+ * tenths: the two buttons around the box move it by one step at a time, so a
+ * value between 0 and 1 never has to be typed by hand. */
+.uc-stepper {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.uc-stepper .uc-number {
+	width: 92px;
+	text-align: center;
+}
+
+.uc-stepper-button {
+	width: 28px;
+	height: 28px;
+	padding: 0;
+	line-height: 26px;
+	font-size: 16px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #f6f7f7;
+	color: #2c3338;
+	cursor: pointer;
+}
+
+.uc-stepper-button:hover {
+	background: #f0f0f1;
+	border-color: #2271b1;
+	color: #2271b1;
+}
+
+.uc-stepper-button:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 1px;
+}

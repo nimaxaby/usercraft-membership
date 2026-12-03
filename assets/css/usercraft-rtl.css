@@ -1,0 +1,24 @@
+/**
+ * RTL refinements on top of the logical-property based main stylesheet.
+ * Loaded automatically when the active locale is RTL.
+ */
+
+[dir="rtl"] .uc-select {
+	background-position: .8rem center;
+	padding-inline-end: .85rem;
+	padding-inline-start: 2.4rem;
+}
+
+[dir="rtl"] .uc-search-icon,
+.rtl .uc-search-icon { inset-inline-start: auto; inset-inline-end: .75rem; }
+
+[dir="rtl"] .uc-search-input,
+.rtl .uc-search-input { padding-inline-start: .85rem; padding-inline-end: 2.25rem; }
+
+[dir="rtl"] .uc-notice-icon,
+.rtl .uc-notice-icon { order: 2; }
+
+[dir="rtl"] .uc-mask-char,
+.rtl .uc-mask-char { transform: scaleX(-1); }
+
+.uc-rtl .uc-button:hover { transform: translateY(-1px); }

@@ -1,0 +1,411 @@
+# Translation of Plugins - UserCraft Membership - Development Readme (trunk) in Persian
+# This file is distributed under the same license as the Plugins - UserCraft Membership - Development Readme (trunk) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: +0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fa\n"
+"Project-Id-Version: Plugins - UserCraft Membership - Development Readme (trunk)\n"
+
+#. Short description.
+#, gp-priority: high
+msgid "Membership plugin for WordPress with front-end user registration, profiles, member directory, account management and content restriction."
+msgstr "افزونه عضویت برای وردپرس با ثبت‌نام کاربر در ظاهر سایت، پروفایل‌ها، فهرست اعضا، مدیریت حساب و محدودسازی محتوا."
+
+#. Plugin name.
+#, gp-priority: high
+msgid "UserCraft Membership"
+msgstr "UserCraft Membership"
+
+#. Found in faq paragraph.
+msgid "No. UserCraft contains zero tracking or telemetry. It only connects to third parties if you explicitly install and configure one of the separate add-ons: Social Login (Google, Facebook, GitHub, Telegram) or the paid Captcha add-on (reCAPTCHA, Turnstile, hCaptcha)."
+msgstr "خیر. UserCraft هیچ ردیابی یا تله‌متری ندارد. فقط در صورتی که یکی از افزونه‌های جداگانه را نصب و پیکربندی کنید به اشخاص ثالث متصل می‌شود: ورود اجتماعی (گوگل، فیسبوک، گیت‌هاب، تلگرام) یا افزونهٔ پولی کپچا (reCAPTCHA، Turnstile، hCaptcha)."
+
+#. Found in faq paragraph.
+msgid "Deactivating removes nothing. When deleting the plugin, user accounts and uploads are always preserved. Plugin settings and forms are only wiped if you explicitly enable the \\\"Data removal on uninstall\\\" toggle under <em>UserCraft → Settings → General</em>."
+msgstr "غیرفعال‌سازی چیزی را حذف نمی‌کند. هنگام حذف افزونه، حساب‌های کاربری و آپلودها همیشه حفظ می‌شوند. تنظیمات و فرم‌های افزونه فقط در صورتی پاک می‌شوند که گزینهٔ \\\"Data removal on uninstall\\\" را در <em>UserCraft → Settings → General</em> فعال کرده باشید."
+
+#. Found in faq paragraph.
+msgid "Yes. It ships complete catalogues in 11 languages besides English, including Persian and Arabic, with right-to-left layouts where the language asks for one. Translations are delivered by WordPress.org as language packs, so they follow the site language automatically."
+msgstr "بله. این افزونه کاتالوگ‌های کامل را در ۱۱ زبان علاوه بر انگلیسی، از جمله فارسی و عربی، با چیدمان راست‌به‌چپ در صورت نیاز زبان، ارائه می‌دهد. ترجمه‌ها توسط WordPress.org به‌صورت بسته‌های زبانی تحویل داده می‌شوند و بنابراین به‌طور خودکار از زبان سایت پیروی می‌کنند."
+
+#. Found in faq paragraph.
+msgid "You can restrict any post or page from the WordPress block editor sidebar, use shortcodes (<code>[usercraft_loggedin]</code>), or set visibility rules on nav menu items under <em>Appearance → Menus</em>."
+msgstr "می‌توانید هر نوشته یا برگه را از نوار کناری ویرایشگر بلوک وردپرس محدود کنید، از شورت‌کدها (<code>[usercraft_loggedin]</code>) استفاده کنید، یا قوانین نمایش را روی آیتم‌های فهرست ناوبری در <em>Appearance → Menus</em> تنظیم کنید."
+
+#. Found in faq paragraph.
+msgid "Yes. Under <strong>UserCraft → Forms</strong>, you can edit any form, reorder fields, add custom fields, set required rules and define conditional visibility."
+msgstr "بله. در <strong>UserCraft → Forms</strong> می‌توانید هر فرم را ویرایش، فیلدها را مرتب‌سازی، فیلد سفارشی اضافه، قوانین الزامی تعیین و نمایش شرطی تعریف کنید."
+
+#. Found in faq paragraph.
+msgid "No. UserCraft uses native WordPress <code>wp_users</code> and <code>wp_usermeta</code> tables. No redundant database tables are created for users, ensuring maximum compatibility and fast queries."
+msgstr "خیر. UserCraft از جداول بومی وردپرس <code>wp_users</code> و <code>wp_usermeta</code> استفاده می‌کند. هیچ جدول اضافی برای کاربران ایجاد نمی‌شود که سازگاری حداکثری و کوئری‌های سریع را تضمین می‌کند."
+
+#. Found in faq paragraph.
+msgid "No specific theme is required. UserCraft is built for most modern WordPress block and classic themes. All front-end templates can also be overridden inside your child theme (<code>your-theme/usercraft/</code>)."
+msgstr "هیچ پوستهٔ خاصی لازم نیست. UserCraft برای اکثر پوسته‌های مدرن بلوک و کلاسیک وردپرس ساخته شده است. همهٔ قالب‌های ظاهر سایت را نیز می‌توان در پوستهٔ فرزند (<code>your-theme/usercraft/</code>) بازنویسی کرد."
+
+#. Found in faq paragraph.
+msgid "Yes. The core plugin is free and complete on its own, with no feature locked or limited and no licence check. The optional add-ons are separate plugins downloaded from usercraft.org. Captcha is sold as a paid add-on; the other add-ons are available from the same site."
+msgstr "بله. افزونهٔ هسته به‌خودی‌خود رایگان و کامل است، بدون هیچ قفل یا محدودیت و بدون بررسی لایسنس. افزونه‌های اختیاری، افزونه‌های جداگانه‌ای هستند که از usercraft.org دانلود می‌شوند. کپچا به‌عنوان افزونهٔ پولی فروخته می‌شود؛ سایر افزونه‌ها از همان سایت در دسترس هستند."
+
+#. Found in faq header.
+msgid "Does the plugin send data to external servers?"
+msgstr "آیا افزونه داده‌ها را به سرورهای خارجی ارسال می‌کند؟"
+
+#. Found in faq header.
+msgid "What happens to data if I deactivate or delete the plugin?"
+msgstr "اگر افزونه را غیرفعال یا حذف کنم، بر سر داده‌ها چه می‌آید؟"
+
+#. Found in faq header.
+msgid "Does UserCraft support multiple languages and RTL?"
+msgstr "آیا UserCraft از چند زبان و RTL پشتیبانی می‌کند؟"
+
+#. Found in faq header.
+msgid "How does content restriction work?"
+msgstr "محدودسازی محتوا چگونه کار می‌کند؟"
+
+#. Found in faq header.
+msgid "Can I customize the fields on registration and profile forms?"
+msgstr "آیا می‌توانم فیلدهای فرم‌های ثبت‌نام و پروفایل را سفارشی کنم؟"
+
+#. Found in faq header.
+msgid "Are member accounts stored in a separate table?"
+msgstr "آیا حساب‌های اعضا در جدول جداگانه‌ای ذخیره می‌شوند؟"
+
+#. Found in faq header.
+msgid "Does UserCraft require a specific WordPress theme?"
+msgstr "آیا UserCraft به پوستهٔ خاصی از وردپرس نیاز دارد؟"
+
+#. Found in faq header.
+msgid "Is UserCraft free?"
+msgstr "آیا UserCraft رایگان است؟"
+
+#. Found in installation list item.
+msgid "(Optional) Install any modular add-on zips from <strong>UserCraft → Add-ons</strong> or upload them as standard WordPress plugins."
+msgstr "(اختیاری) هر فایل زیپ افزونهٔ ماژولار را از <strong>UserCraft → Add-ons</strong> نصب کنید یا آن‌ها را به‌عنوان افزونه‌های استاندارد وردپرس آپلود کنید."
+
+#. Found in installation list item.
+msgid "Go to <strong>UserCraft → Settings</strong> to choose your registration approval flow, password complexity rules, and color palette."
+msgstr "به <strong>UserCraft → Settings</strong> بروید تا جریان تأیید ثبت‌نام، قوانین پیچیدگی رمز عبور و پالت رنگ را انتخاب کنید."
+
+#. Found in installation list item.
+msgid "UserCraft automatically generates essential pages (Login, Register, Profile, Account, Directory, Password Reset) with shortcodes configured."
+msgstr "UserCraft به‌طور خودکار صفحات ضروری (ورود، ثبت‌نام، پروفایل، حساب، فهرست، بازیابی رمز عبور) را با شورت‌کدهای پیکربندی‌شده تولید می‌کند."
+
+#. Found in installation list item.
+msgid "Activate the plugin through the <em>Plugins</em> menu in WordPress."
+msgstr "افزونه را از طریق منوی <em>Plugins</em> در وردپرس فعال کنید."
+
+#. Found in installation list item.
+msgid "In the WordPress Admin go to <em>Plugins → Add New → Upload Plugin</em> and upload the plugin's zip file. Installing by hand works too: upload the plugin's folder to your <code>/wp-content/plugins/</code> directory."
+msgstr "در مدیریت وردپرس به <em>Plugins → Add New → Upload Plugin</em> بروید و فایل زیپ افزونه را آپلود کنید. نصب دستی هم کار می‌کند: پوشهٔ افزونه را در دایرکتوری <code>/wp-content/plugins/</code> آپلود کنید."
+
+#. Found in description paragraph.
+msgid "Neither add-on is required, and nothing is sent while it is switched off or left unconfigured."
+msgstr "هیچ‌کدام از این افزونه‌ها لازم نیستند و تا زمانی که خاموش یا پیکربندی‌نشده باشند، چیزی ارسال نمی‌شود."
+
+#. Found in description paragraph.
+msgid "UserCraft itself contacts no outside service. Two optional add-ons do, and only after the site owner configures them:"
+msgstr "خود UserCraft به هیچ سرویس خارجی متصل نمی‌شود. دو افزونهٔ اختیاری این کار را انجام می‌دهند و فقط پس از پیکربندی توسط مالک سایت:"
+
+#. Found in description paragraph.
+msgid "Official add-on information and downloads: https://usercraft.org"
+msgstr "اطلاعات و دانلود افزونه‌های رسمی: https://usercraft.org"
+
+#. Found in description paragraph.
+msgid "The add-ons are separate plugins, downloaded from usercraft.org and installed like any other WordPress plugin. A paid add-on carries its shop's public key, verifies the shop's answer offline, and the key is pasted on the <em>Add-ons</em> screen by a site administrator."
+msgstr "افزونه‌ها، افزونه‌های جداگانه‌ای هستند که از usercraft.org دانلود و مثل هر افزونهٔ وردپرس دیگری نصب می‌شوند. یک افزونهٔ پولی کلید عمومی فروشگاه خود را حمل می‌کند، پاسخ فروشگاه را آفلاین تأیید می‌کند و کلید توسط مدیر سایت در صفحهٔ <em>Add-ons</em> جای‌گذاری می‌شود."
+
+#. Found in description paragraph.
+msgid "Everything below is a separate plugin you install only if you want it. None of it is required: the features above are the plugin on its own. The core is complete and free, with no feature locked, limited or disabled, and it never checks a licence."
+msgstr "همهٔ موارد زیر افزونه‌های جداگانه‌ای هستند که فقط در صورت تمایل نصب می‌کنید. هیچ‌کدام لازم نیستند: قابلیت‌های بالا خود افزونه هستند. هسته کامل و رایگان است، بدون هیچ قفل، محدودیت یا غیرفعال‌سازی، و هرگز لایسنس بررسی نمی‌کند."
+
+#. Found in description paragraph.
+msgid "Designed for site owners who want real membership features without bloat, UserCraft gives you front-end registration, customizable profiles, searchable member directories, a unified account portal and granular content restriction. It is lightweight, secure and developer-friendly, with built-in moderation, privacy controls and a modular add-on ecosystem for when you need more."
+msgstr "طراحی‌شده برای مالکان سایت که قابلیت‌های واقعی عضویت بدون بloat می‌خواهند، UserCraft به شما ثبت‌نام در ظاهر سایت، پروفایل‌های قابل سفارشی‌سازی، فهرست‌های اعضای قابل جستجو، پرتال حساب یکپارچه و محدودسازی م granular محتوا می‌دهد. سبک، امن و توسعه‌پذیر است، با moderation داخلی، کنترل‌های حریم خصوصی و اکوسیستم افزونهٔ ماژولار برای زمانی که به بیشتر نیاز دارید."
+
+#. Found in description paragraph.
+msgid "UserCraft turns your WordPress site into a complete membership and community platform without heavy page builders or separate user tables. Everything integrates natively with standard WordPress users, roles and metadata, so it stays lightweight, fast and compatible with the rest of your stack."
+msgstr "UserCraft سایت وردپرس شما را به یک پلتفرم کامل عضویت و انجمن تبدیل می‌کند بدون page builderهای سنگین یا جداول کاربر جداگانه. همه چیز به‌طور بومی با کاربران، نقش‌ها و متادیتای استاندارد وردپرس یکپارچه می‌شود، بنابراین سبک، سریع و سازگار با بقیهٔ stack شما می‌ماند."
+
+#. Found in description list item.
+msgid "Documentation and add-ons: https://usercraft.org"
+msgstr "مستندات و افزونه‌ها: https://usercraft.org"
+
+#. Found in description list item.
+msgid "Email: support@usercraft.org"
+msgstr "ایمیل: support@usercraft.org"
+
+#. Found in description list item.
+msgid "Website: https://usercraft.org"
+msgstr "وب‌سایت: https://usercraft.org"
+
+#. Found in description list item.
+msgid "<strong>Captcha</strong> (the <em>UserCraft — Captcha</em> add-on, a paid add-on sold separately). Once the owner picks a service and adds its keys, the registration, sign-in, lost-password and submission forms send the visitor's CAPTCHA response token and IP address to that service to be checked. Google reCAPTCHA: https://policies.google.com/privacy and https://policies.google.com/terms. Cloudflare Turnstile: https://www.cloudflare.com/privacypolicy/ and https://www.cloudflare.com/website-terms/. hCaptcha: https://www.hcaptcha.com/privacy and https://www.hcaptcha.com/terms."
+msgstr "<strong>کپچا</strong> (افزونهٔ <em>UserCraft — Captcha</em>، یک افزونهٔ پولی که به‌صورت جداگانه فروخته می‌شود). پس از آنکه مالک سرویسی را انتخاب و کلیدهایش را اضافه کرد، فرم‌های ثبت‌نام، ورود، فراموشی رمز عبور و ارسال، توکن پاسخ CAPTCHA و آدرس IP بازدیدکننده را برای بررسی به آن سرویس ارسال می‌کنند. گوگل reCAPTCHA: https://policies.google.com/privacy و https://policies.google.com/terms. Cloudflare Turnstile: https://www.cloudflare.com/privacypolicy/ و https://www.cloudflare.com/website-terms/. hCaptcha: https://www.hcaptcha.com/privacy و https://www.hcaptcha.com/terms."
+
+#. Found in description list item.
+msgid "<strong>Social sign-in</strong> (the <em>UserCraft — Social sign-in</em> add-on). Once the owner adds application credentials for Google, Facebook, GitHub or Telegram, a member may sign in with that provider. The provider receives the sign-in request and the callback address, and returns the account id, name, avatar and email address the member allowed it to share. Google: https://policies.google.com/privacy and https://policies.google.com/terms. Facebook: https://www.facebook.com/privacy/policy and https://www.facebook.com/legal/terms. GitHub: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement and https://docs.github.com/site-policy/github-terms/github-terms-of-service. Telegram: https://telegram.org/privacy and https://telegram.org/tos."
+msgstr "<strong>ورود اجتماعی</strong> (افزونهٔ <em>UserCraft — Social sign-in</em>). پس از آنکه مالک اعتبارنامهٔ اپلیکیشن را برای گوگل، فیسبوک، گیت‌هاب یا تلگرام اضافه کرد، یک عضو می‌تواند با آن ارائه‌دهنده وارد شود. ارائه‌دهنده درخواست ورود و آدرس callback را دریافت می‌کند و شناسهٔ حساب، نام، آواتار و آدرس ایمیلی را که عضو اجازهٔ اشتراکش را داده برمی‌گرداند. گوگل: https://policies.google.com/privacy و https://policies.google.com/terms. فیسبوک: https://www.facebook.com/privacy/policy و https://www.facebook.com/legal/terms. گیت‌هاب: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement و https://docs.github.com/site-policy/github-terms/github-terms-of-service. تلگرام: https://telegram.org/privacy و https://telegram.org/tos."
+
+#. Found in description list item.
+msgid "<code>[usercraft_logout]</code> – Direct logout link."
+msgstr "<code>[usercraft_logout]</code> – پیوند خروج مستقیم."
+
+#. Found in description list item.
+msgid "<code>[usercraft_search_form]</code> – Member search input."
+msgstr "<code>[usercraft_search_form]</code> – ورودی جستجوی اعضا."
+
+#. Found in description list item.
+msgid "<code>[usercraft_show_content roles=\\\"usercraft_member,editor\\\"]</code>...<code>[/usercraft_show_content]</code> – Restrict by specific roles."
+msgstr "<code>[usercraft_show_content roles=\\\"usercraft_member,editor\\\"]</code>...<code>[/usercraft_show_content]</code> – محدودسازی بر اساس نقش‌های خاص."
+
+#. Found in description list item.
+msgid "<code>[usercraft_loggedout]</code>...<code>[/usercraft_loggedout]</code> – Content visible only to logged-out visitors."
+msgstr "<code>[usercraft_loggedout]</code>...<code>[/usercraft_loggedout]</code> – محتوای قابل مشاهده فقط برای بازدیدکنندگان خارج‌شده."
+
+#. Found in description list item.
+msgid "<code>[usercraft_loggedin]</code>...<code>[/usercraft_loggedin]</code> – Content visible only to logged-in members."
+msgstr "<code>[usercraft_loggedin]</code>...<code>[/usercraft_loggedin]</code> – محتوای قابل مشاهده فقط برای اعضای واردشده."
+
+#. Found in description list item.
+msgid "<code>[usercraft_password_reset]</code> – Password reset request and recovery form."
+msgstr "<code>[usercraft_password_reset]</code> – فرم درخواست و بازیابی رمز عبور."
+
+#. Found in description list item.
+msgid "<code>[usercraft_directory]</code> – Searchable member directory."
+msgstr "<code>[usercraft_directory]</code> – فهرست اعضای قابل جستجو."
+
+#. Found in description list item.
+msgid "<code>[usercraft_account]</code> – Member account settings dashboard."
+msgstr "<code>[usercraft_account]</code> – داشبورد تنظیمات حساب عضو."
+
+#. Found in description list item.
+msgid "<code>[usercraft_profile]</code> – Front-end user profile."
+msgstr "<code>[usercraft_profile]</code> – پروفایل کاربر در ظاهر سایت."
+
+#. Found in description list item.
+msgid "<code>[usercraft_register]</code> – Front-end registration form."
+msgstr "<code>[usercraft_register]</code> – فرم ثبت‌نام در ظاهر سایت."
+
+#. Found in description list item.
+msgid "<code>[usercraft_login]</code> – Front-end login form."
+msgstr "<code>[usercraft_login]</code> – فرم ورود در ظاهر سایت."
+
+#. Found in description list item.
+msgid "<strong>Support &amp; Tickets</strong>: Member support tickets, staff replies and secure attachments inside the account area."
+msgstr "<strong>پشتیبانی و تیکت‌ها</strong>: تیکت‌های پشتیبانی اعضا، پاسخ کارکنان و پیوست‌های امن در داخل بخش حساب."
+
+#. Found in description list item.
+msgid "<strong>Easy Digital Downloads</strong>: Sales, orders and customer downloads inside the member area."
+msgstr "<strong>Easy Digital Downloads</strong>: فروش، سفارشات و دانلودهای مشتری در داخل بخش عضو."
+
+#. Found in description list item.
+msgid "<strong>Recipe Submissions</strong>: Front-end recipe publishing fully compatible with WP Recipe Maker."
+msgstr "<strong>ارسال رسپی</strong>: انتشار رسپی در ظاهر سایت کاملاً سازگار با WP Recipe Maker."
+
+#. Found in description list item.
+msgid "<strong>Front-End Submissions</strong>: Allow members to submit and edit blog posts directly from the front end, with a moderation queue."
+msgstr "<strong>ارسال‌های ظاهر سایت</strong>: اجازه به اعضا برای ارسال و ویرایش نوشته‌های وبلاگ مستقیماً از ظاهر سایت، با صف moderation."
+
+#. Found in description list item.
+msgid "<strong>Social Links</strong>: Social profile icons and link badges for all major networks."
+msgstr "<strong>پیوندهای اجتماعی</strong>: آیکون‌های پروفایل اجتماعی و badgeهای پیوند برای همهٔ شبکه‌های اصلی."
+
+#. Found in description list item.
+msgid "<strong>Social Sign-In</strong>: Fast login via Google, Facebook, GitHub and Telegram using your own OAuth credentials."
+msgstr "<strong>ورود اجتماعی</strong>: ورود سریع از طریق گوگل، فیسبوک، گیت‌هاب و تلگرام با استفاده از اعتبارنامهٔ OAuth خودتان."
+
+#. Found in description list item.
+msgid "<strong>Verification</strong>: Blue-check verification request queue, document reviews and held edits."
+msgstr "<strong>تأیید هویت</strong>: صف درخواست تأیید blue-check، بررسی مدارک و ویرایش‌های نگه‌داشته‌شده."
+
+#. Found in description list item.
+msgid "<strong>Ratings &amp; Trophies</strong>: 5-star ratings for posts and members with gamified achievement badges."
+msgstr "<strong>امتیازدهی و جام‌ها</strong>: امتیازدهی ۵ ستاره برای نوشته‌ها و اعضا با badgeهای دستاورد gamified."
+
+#. Found in description list item.
+msgid "<strong>Bookmarks</strong>: Let members save posts and recipes to a private bookmarks tab."
+msgstr "<strong>بوکمارک‌ها</strong>: اجازه به اعضا برای ذخیرهٔ نوشته‌ها و رسپی‌ها در تب بوکمارک خصوصی."
+
+#. Found in description list item.
+msgid "<strong>Online Status</strong>: Real-time presence indicator on member profiles and directory cards, with a per-member opt-out."
+msgstr "<strong>وضعیت آنلاین</strong>: نشانگر حضور real-time روی پروفایل‌های اعضا و کارت‌های فهرست، با opt-out به‌ازای هر عضو."
+
+#. Found in description list item.
+msgid "<strong>Captcha</strong> (a paid add-on, sold separately): Support for Google reCAPTCHA (v2/v3), Cloudflare Turnstile and hCaptcha, with per-form switches and fail-open behaviour on outages."
+msgstr "<strong>کپچا</strong> (یک افزونهٔ پولی که به‌صورت جداگانه فروخته می‌شود): پشتیبانی از گوگل reCAPTCHA (v2/v3)، Cloudflare Turnstile و hCaptcha، با سوئیچ‌های به‌ازای هر فرم و رفتار fail-open در قطعی‌ها."
+
+#. Found in description list item.
+msgid "<strong>Lightweight &amp; Privacy-Focused</strong>: No external tracking, no telemetry, no remote scripts and no database bloat. Verification files are kept secure outside the public uploads folder, and uploads are MIME-checked."
+msgstr "<strong>سبک و حریم‌خصوصی‌محور</strong>: هیچ ردیابی خارجی، هیچ تله‌متری، هیچ اسکریپت remote و هیچ bloat پایگاه داده. فایل‌های تأیید هویت خارج از پوشهٔ آپلودهای عمومی نگه‌داری می‌شوند و آپلودها از نظر MIME بررسی می‌شوند."
+
+#. Found in description list item.
+msgid "<strong>Translated, RTL Included</strong>: Complete catalogues in 11 languages besides English — Persian, Arabic, German, Spanish, French, Italian, Japanese, Portuguese, Russian, Turkish and Simplified Chinese — with right-to-left layouts where the language asks for one. Published through translate.wordpress.org, so WordPress delivers them as language packs. The language is the one WordPress resolves for the request, so the site language or a multilingual plugin is all it takes; the plugin has no language setting of its own."
+msgstr "<strong>ترجمه‌شده، RTL شامل</strong>: کاتالوگ‌های کامل در ۱۱ زبان علاوه بر انگلیسی — فارسی، عربی، آلمانی، اسپانیایی، فرانسوی، ایتالیایی، ژاپنی، پرتغالی، روسی، ترکی و چینی ساده‌شده — با چیدمان راست‌به‌چپ در صورت نیاز زبان. از طریق translate.wordpress.org منتشر می‌شوند، بنابراین وردپرس آن‌ها را به‌صورت بسته‌های زبانی تحویل می‌دهد. زبان همانی است که وردپرس برای درخواست resolve می‌کند، پس زبان سایت یا یک افزونهٔ چندزبانه کافی است؛ افزونه تنظیم زبان خود را ندارد."
+
+#. Found in description list item.
+msgid "<strong>Front-End Forms &amp; Shortcodes</strong>: Drop registration, login, profile, account, directory and password reset forms anywhere with shortcodes, plus a Gutenberg block for any form."
+msgstr "<strong>فرم‌ها و شورت‌کدهای ظاهر سایت</strong>: فرم‌های ثبت‌نام، ورود، پروفایل، حساب، فهرست و بازیابی رمز عبور را با شورت‌کدها هر جایی بگذارید، به‌علاوه یک بلوک Gutenberg برای هر فرم."
+
+#. Found in description list item.
+msgid "<strong>Content Restriction &amp; Access Rules</strong>: Protect posts, pages, directories, menu items or content blocks for guests, members or specific user roles, turning restricted content into a reason to join."
+msgstr "<strong>محدودسازی محتوا و قوانین دسترسی</strong>: نوشته‌ها، برگه‌ها، فهرست‌ها، آیتم‌های فهرست یا بلوک‌های محتوا را برای مهمان‌ها، اعضا یا نقش‌های کاربری خاص محافظت کنید و محتوای محدودشده را به دلیلی برای پیوستن تبدیل کنید."
+
+#. Found in description list item.
+msgid "<strong>Searchable Member Directories</strong>: Responsive grid and list views with real-time AJAX filtering, keyword search, role filters and sorting, so visitors find the right member fast."
+msgstr "<strong>فهرست‌های اعضای قابل جستجو</strong>: نماهای grid و list واکنش‌گرا با فیلتر AJAX real-time، جستجوی کلمهٔ کلیدی، فیلتر نقش و مرتب‌سازی، تا بازدیدکنندگان سریع‌تر عضو مناسب را پیدا کنند."
+
+#. Found in description list item.
+msgid "<strong>Account Management</strong>: A single front-end portal where members update personal info, change passwords, toggle privacy, manage email notifications and export or close their account."
+msgstr "<strong>مدیریت حساب</strong>: یک پرتال یکپارچه در ظاهر سایت که در آن اعضا اطلاعات شخصی را به‌روزرسانی، رمز عبور را تغییر، حریم خصوصی را toggle، اعلان‌های ایمیل را مدیریت و حساب خود را صادر یا ببندند."
+
+#. Found in description list item.
+msgid "<strong>Member Profiles</strong>: Front-end profiles with avatars, cover photos with focal-point selection, a bio/about tab, activity tabs and clean <code>/member/username/</code> URLs members are proud to share."
+msgstr "<strong>پروفایل‌های اعضا</strong>: پروفایل‌های ظاهر سایت با آواتارها، عکس‌های کاور با انتخاب focal-point، تب bio/about، تب‌های فعالیت و URLهای تمیز <code>/member/username/</code> که اعضا به اشتراک‌گذاری‌شان افتخار می‌کنند."
+
+#. Found in description list item.
+msgid "<strong>Flexible Registration Flows</strong>: Choose auto-approve, email confirmation with expiring hashed tokens, or manual admin review. Built-in honeypot and time-based anti-spam protection keep bots out without frustrating real visitors."
+msgstr "<strong>جریان‌های ثبت‌نام انعطاف‌پذیر</strong>: تأیید خودکار، تأیید ایمیل با توکن‌های hashed منقضی‌شونده، یا بررسی دستی مدیر را انتخاب کنید. محافظت honeypot و anti-spam مبتنی بر زمان داخلی ربات‌ها را بدون آزار بازدیدکنندگان واقعی بیرون نگه می‌دارد."
+
+#. Found in description list item.
+msgid "<strong>Visual Front-End Form Builder</strong>: Build Registration, Login, Profile and Password Reset forms visually. Supports 20+ field types, instant username availability checking and conditional logic, so your forms match your community instead of the other way around."
+msgstr "<strong>سازندهٔ بصری فرم‌های ظاهر سایت</strong>: فرم‌های ثبت‌نام، ورود، پروفایل و بازیابی رمز عبور را به‌صورت بصری بسازید. از ۲۰+ نوع فیلد، بررسی فوری در دسترس بودن نام کاربری و منطق شرطی پشتیبانی می‌کند، تا فرم‌های شما با community شما مطابقت داشته باشند نه برعکس."
+
+#. Found in description list item.
+msgid "<strong>Native Members &amp; Roles</strong>: Custom Member (<code>usercraft_member</code>) and Pending (<code>usercraft_pending</code>) roles with per-role permissions for directory visibility, upload rights, posting permissions and account deletion. Includes a built-in admin moderation queue to approve, reject and deactivate members."
+msgstr "<strong>اعضا و نقش‌های بومی</strong>: نقش‌های سفارشی Member (<code>usercraft_member</code>) و Pending (<code>usercraft_pending</code>) با مجوزهای به‌ازای هر نقش برای نمایش فهرست، حقوق آپلود، مجوزهای ارسال و حذف حساب. شامل یک صف moderation مدیریتی داخلی برای تأیید، رد و غیرفعال‌سازی اعضا."
+
+#. Found in description header.
+msgid "Support"
+msgstr "پشتیبانی"
+
+#. Found in description header.
+msgid "External services"
+msgstr "سرویس‌های خارجی"
+
+#. Found in description header.
+msgid "Shortcodes"
+msgstr "شورت‌کدها"
+
+#. Found in description header.
+msgid "Optional add-ons (separate plugins, not part of this one)"
+msgstr "افزونه‌های اختیاری (افزونه‌های جداگانه، بخشی از این یکی نیستند)"
+
+#. Found in description header.
+msgid "Key Features"
+msgstr "قابلیت‌های کلیدی"
+
+#. Screenshot description.
+msgid "Settings: membership rules, registration approval and the pages the forms use."
+msgstr "تنظیمات: قوانین عضویت، تأیید ثبت‌نام و صفحاتی که فرم‌ها استفاده می‌کنند."
+
+#. Screenshot description.
+msgid "Members in the admin: every account with its role, status and the actions on it."
+msgstr "اعضا در مدیریت: هر حساب با نقش، وضعیت و اقدامات روی آن."
+
+#. Screenshot description.
+msgid "The account area: details, password, privacy, notifications and account removal."
+msgstr "بخش حساب: جزئیات، رمز عبور، حریم خصوصی، اعلان‌ها و حذف حساب."
+
+#. Screenshot description.
+msgid "A member profile: cover photo, avatar, tabs and the about text the member wrote."
+msgstr "یک پروفایل عضو: عکس کاور، آواتار، تب‌ها و متن about که عضو نوشته است."
+
+#. Screenshot description.
+msgid "The member directory: search, role and country filters, and sort controls."
+msgstr "فهرست اعضا: جستجو، فیلترهای نقش و کشور، و کنترل‌های مرتب‌سازی."
+
+#. Screenshot description.
+msgid "The registration form, with the password rules checked as the member types."
+msgstr "فرم ثبت‌نام، با بررسی قوانین رمز عبور هنگام تایپ عضو."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "First public release: front-end registration, profiles, member directories, account portal, content restriction and an add-on layer."
+msgstr "اولین انتشار عمومی: ثبت‌نام در ظاهر سایت، پروفایل‌ها، فهرست‌های اعضا، پرتال حساب، محدودسازی محتوا و یک لایهٔ افزونه."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add-ons screen: the licence badge says enough; a sentence is shown only when it explains why there is no update."
+msgstr "صفحهٔ افزونه‌ها: badge لایسنس کافی است؛ یک جمله فقط زمانی نشان داده می‌شود که دلیل عدم وجود به‌روزرسانی را توضیح دهد."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add-ons screen: an update offer with no download address is remembered for fifteen minutes, not half a day."
+msgstr "صفحهٔ افزونه‌ها: یک پیشنهاد به‌روزرسانی بدون آدرس دانلود به مدت پانزده دقیقه به خاطر سپرده می‌شود، نه نیم روز."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add-ons screen: a licence is confirmed before a release is looked up, so a key entered a moment ago is not answered with “this site cannot download it yet”."
+msgstr "صفحهٔ افزونه‌ها: قبل از جستجوی یک release، لایسنس تأیید می‌شود، پس کلیدی که لحظه‌ای پیش وارد شده با پاسخ «این سایت هنوز نمی‌تواند آن را دانلود کند» مواجه نمی‌شود."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Removed the Add-ons screen's private updater. The core no longer asks a shop for a release, downloads one or unpacks one — nothing on that screen writes to <code>wp-content</code>, which is what WordPress.org guideline 8 asks of a plugin in the directory."
+msgstr "updater خصوصی صفحهٔ افزونه‌ها حذف شد. هسته دیگر از فروشگاه release نمی‌خواهد، دانلود یا unpack نمی‌کند — هیچ چیزی روی آن صفحه در <code>wp-content</code> نمی‌نویسد، که همان چیزی است که guideline 8 وردپرس.org از یک افزونه در دایرکتوری می‌خواهد."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add-on updates moved to Dashboard → Updates: WordPress installs them from each add-on's own <code>Update URI</code>, with its own backup, maintenance mode and rollback."
+msgstr "به‌روزرسانی‌های افزونه به Dashboard → Updates منتقل شدند: وردپرس آن‌ها را از <code>Update URI</code> خود هر افزونه نصب می‌کند، با backup، maintenance mode و rollback خود."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The text domain is now <code>usercraft-membership</code>, the plugin's own slug: the strings in the plugin directory's translation system are the ones this build reads, and the catalogues in <code>languages/</code> are found under that name."
+msgstr "text domain اکنون <code>usercraft-membership</code> است، slug خود افزونه: رشته‌های سیستم ترجمهٔ دایرکتوری افزونه همان‌هایی هستند که این build می‌خواند و کاتالوگ‌های <code>languages/</code> تحت آن نام یافت می‌شوند."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The plugin no longer calls <code>load_plugin_textdomain()</code>: WordPress loads the language packs the directory delivers. The catalogues in <code>languages/</code> are no longer part of the directory package."
+msgstr "افزونه دیگر <code>load_plugin_textdomain()</code> را فراخوانی نمی‌کند: وردپرس بسته‌های زبانی تحویل‌دادهٔ دایرکتوری را بارگذاری می‌کند. کاتالوگ‌های <code>languages/</code> دیگر بخشی از بستهٔ دایرکتوری نیستند."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Removed the Custom CSS box from the appearance screen. Styling belongs in the Customizer or the site editor, and a plugin that stores arbitrary CSS is what the directory's code rules ask us not to ship."
+msgstr "جعبهٔ Custom CSS از صفحهٔ appearance حذف شد. استایل متعلق به Customizer یا ویرایشگر سایت است، و افزونه‌ای که CSS دلخواه ذخیره می‌کند همان چیزی است که قوانین کد دایرکتوری از ما می‌خواهد ship نکنیم."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed a translation bridge that could exhaust the request's memory: the bridge re-entered itself when it looked a string up in the plugin's own catalogue, which is every string on a site whose language has no catalogue yet."
+msgstr "یک translation bridge که می‌توانست حافظهٔ درخواست را تمام کند رفع شد: bridge هنگام جستجوی رشته در کاتالوگ خود افزونه، که هر رشته روی سایتی که زبانش هنوز کاتالوگ ندارد است، دوباره وارد خود می‌شد."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Every identifier the plugin stores now carries its full <code>usercraft_</code> prefix — the two member roles, member and post metadata, form fields, the two post types, AJAX actions and nonces — instead of the two letters <code>uc_</code>, which the plugin directory asks a plugin to extend to at least four. Existing sites are carried over on the first request after the update: nothing is overwritten, and members keep their roles, verification flags, covers and bookmarks, while the forms, the directory and the role-restricted posts, menus and settings they already had keep working under the new names."
+msgstr "هر شناسه‌ای که افزونه ذخیره می‌کند اکنون پیشوند کامل <code>usercraft_</code> را حمل می‌کند — دو نقش عضو، متادیتای عضو و نوشته، فیلدهای فرم، دو نوع نوشته، اقدامات AJAX و nonceها — به‌جای دو حرف <code>uc_</code> که دایرکتوری افزونه از افزونه می‌خواهد حداقل به چهار گسترش دهد. سایت‌های موجود در اولین درخواست پس از به‌روزرسانی منتقل می‌شوند: چیزی بازنویسی نمی‌شود و اعضا نقش‌ها، پرچم‌های تأیید هویت، کاورها و بوکمارک‌های خود را نگه می‌دارند، در حالی که فرم‌ها، فهرست و نوشته‌ها، فهرست‌ها و تنظیمات محدود به نقش که قبلاً داشتند تحت نام‌های جدید کار می‌کنند."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed a PHP warning in the member directory search when the directory settings had not been read yet."
+msgstr "یک هشدار PHP در جستجوی فهرست اعضا زمانی که تنظیمات فهرست هنوز خوانده نشده بودند رفع شد."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The Telegram widget's button settings travel as data attributes, and the social-handle logo list no longer needs a <code>&lt;script type=\\\\\\\"application/json\\\\\\\"&gt;</code> block."
+msgstr "تنظیمات دکمهٔ widget تلگرام به‌صورت data attribute منتقل می‌شوند و لیست لوگوی social-handle دیگر به یک بلوک <code>&lt;script type=\\\\\\\"application/json\\\\\\\"&gt;</code> نیاز ندارد."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Everything the plugin prints is escaped where it is printed, through one allow-list instead of <code>phpcs:ignore</code> comments on individual echoes; <code>script</code> is no longer part of it, and the Telegram sign-in widget is built in the footer from a marker rather than passed through the filtered markup."
+msgstr "همهٔ چیزی که افزونه چاپ می‌کند در جایی که چاپ می‌شود escape می‌شود، از طریق یک allow-list به‌جای کامنت‌های <code>phpcs:ignore</code> روی echoهای جداگانه؛ <code>script</code> دیگر بخشی از آن نیست و widget ورود تلگرام در footer از یک marker ساخته می‌شود به‌جای عبور از markup فیلترشده."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The show-password eye now sits on the side opposite the one the password starts from, measured from the field itself rather than the page: on a right-to-left site whose theme forces inputs to left-to-right it no longer covers the dots, and the field keeps room for it on that same side."
+msgstr "چشم نمایش رمز عبور اکنون در سمت مقابل سمتی که رمز عبور از آن شروع می‌شود قرار می‌گیرد، اندازه‌گیری‌شده از خود فیلد نه صفحه: روی یک سایت راست‌به‌چپ که پوستهٔ آن ورودی‌ها را به چپ‌به‌راست مجبور می‌کند دیگر روی نقاط را نمی‌پوشاند و فیلد جا برای آن در همان سمت نگه می‌دارد."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The appearance font setting is validated as a font-family list before it reaches the inline stylesheet: a value that is not a comma-separated list of names — anything carrying <code>;</code>, braces, parentheses or a backslash — is dropped rather than written into the CSS."
+msgstr "تنظیم فونت appearance قبل از رسیدن به stylesheet inline به‌عنوان یک لیست font-family اعتبارسنجی می‌شود: مقداری که لیستی از نام‌ها جداشده با کاما نیست — هر چیزی که <code>;</code>، braces، parentheses یا backslash حمل می‌کند — به‌جای نوشته شدن در CSS حذف می‌شود."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "The <code>[usercraft_loggedin]</code>, <code>[usercraft_loggedout]</code> and <code>[usercraft_show_content]</code> shortcodes return their enclosed content through the same allow-list the templates use, instead of handing back whatever <code>do_shortcode()</code> produced."
+msgstr "شورت‌کدهای <code>[usercraft_loggedin]</code>، <code>[usercraft_loggedout]</code> و <code>[usercraft_show_content]</code> محتوای محصورشدهٔ خود را از طریق همان allow-list که قالب‌ها استفاده می‌کنند برمی‌گردانند، به‌جای برگرداندن هر چیزی که <code>do_shortcode()</code> تولید کرده بود."

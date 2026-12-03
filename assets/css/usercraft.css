@@ -1,0 +1,1882 @@
+/**
+ * Usercraft front-end stylesheet.
+ *
+ * Written with CSS logical properties so RTL and LTR share one file.
+ * Every value is driven by custom properties so themes add-ons can restyle
+ * the plugin without overriding selectors.
+ */
+
+:root {
+	--uc-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Vazirmatn", "IRANSans", Tahoma, sans-serif;
+
+	--uc-primary: #2f6fed;
+	--uc-primary-hover: #245bd0;
+	--uc-primary-contrast: #ffffff;
+	/* Slightly deeper than the fill so links stay AA on soft panels too. */
+	--uc-primary-text: #2b66da;
+	--uc-accent: #12b886;
+	--uc-danger: #e03131;
+	--uc-danger-hover: #c92a2a;
+	--uc-warning: #f08c00;
+	--uc-success: #2f9e44;
+	/* Text-safe variants: the fills above stay decorative, these pass WCAG AA
+	   as text on the surface, on soft panels and on the tinted status pills. */
+	--uc-danger-text: #b32727;
+	--uc-danger-contrast: #ffffff;
+	--uc-warning-text: #8a5200;
+	--uc-warning-contrast: #101418;
+	--uc-success-text: #227231;
+	--uc-success-contrast: #101418;
+
+	--uc-text: #16181d;
+	--uc-text-muted: #5c6470;
+	--uc-bg: #ffffff;
+	--uc-bg-soft: #f5f7fa;
+	--uc-bg-sunken: #eef1f6;
+	--uc-border: #dfe3ea;
+	--uc-border-strong: #c6ccd7;
+
+	--uc-radius-sm: 8px;
+	--uc-radius: 12px;
+	--uc-radius-lg: 18px;
+	--uc-radius-pill: 999px;
+
+	--uc-shadow-sm: 0 1px 2px rgba(16, 24, 40, .06), 0 1px 3px rgba(16, 24, 40, .08);
+	--uc-shadow: 0 4px 12px rgba(16, 24, 40, .08);
+	--uc-shadow-lg: 0 18px 40px rgba(16, 24, 40, .14);
+
+	--uc-space-1: .25rem;
+	--uc-space-2: .5rem;
+	--uc-space-3: .75rem;
+	--uc-space-4: 1rem;
+	--uc-space-5: 1.5rem;
+	--uc-space-6: 2rem;
+	--uc-space-7: 3rem;
+
+	--uc-transition: 160ms cubic-bezier(.2, .7, .3, 1);
+	--uc-field-gap: 1rem;
+	--uc-card-min: 240px;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--uc-text: #e9ecf1;
+		--uc-text-muted: #a2abb8;
+		--uc-bg: #15171c;
+		--uc-bg-soft: #1b1e24;
+		--uc-bg-sunken: #21242b;
+		--uc-border: #2b2f38;
+		--uc-border-strong: #3a3f4a;
+		--uc-shadow: 0 4px 16px rgba(0, 0, 0, .4);
+		--uc-shadow-lg: 0 18px 40px rgba(0, 0, 0, .5);
+		--uc-primary-text: #598cf1;
+		--uc-danger-text: #ec8383;
+		--uc-warning-text: #f4ae4c;
+		--uc-success-text: #6dbb7c;
+	}
+}
+
+/* ---------------------------------------------------- the site's own switch
+ *
+ * A theme that lets the visitor choose the scheme (the storefront theme does,
+ * with `data-theme` on <html>) has already decided what the page looks like.
+ * Usercraft follows it: an explicit attribute beats the device preference in
+ * both directions, so “light” on a dark-preference device is not dark here
+ * either. Add-ons read the same `--uc-*` values, so they move with it.
+ */
+
+:root[data-theme="dark"] {
+	--uc-text: #e9ecf1;
+	--uc-text-muted: #a2abb8;
+	--uc-bg: #15171c;
+	--uc-bg-soft: #1b1e24;
+	--uc-bg-sunken: #21242b;
+	--uc-border: #2b2f38;
+	--uc-border-strong: #3a3f4a;
+	--uc-shadow: 0 4px 16px rgba(0, 0, 0, .4);
+	--uc-shadow-lg: 0 18px 40px rgba(0, 0, 0, .5);
+	--uc-primary-text: #598cf1;
+	--uc-danger-text: #ec8383;
+	--uc-warning-text: #f4ae4c;
+	--uc-success-text: #6dbb7c;
+}
+
+:root[data-theme="light"] {
+	--uc-text: #16181d;
+	--uc-text-muted: #5c6470;
+	--uc-bg: #ffffff;
+	--uc-bg-soft: #f5f7fa;
+	--uc-bg-sunken: #eef1f6;
+	--uc-border: #dfe3ea;
+	--uc-border-strong: #c6ccd7;
+	--uc-shadow: 0 4px 12px rgba(16, 24, 40, .08);
+	--uc-shadow-lg: 0 18px 40px rgba(16, 24, 40, .14);
+	--uc-primary-text: #2b66da;
+	--uc-danger-text: #b32727;
+	--uc-warning-text: #8a5200;
+	--uc-success-text: #227231;
+}
+
+/* ---------------------------------------------------------------- layout */
+
+.uc-auth,
+.uc-profile,
+.uc-profile-edit,
+.uc-submission,
+.uc-account,
+.uc-directory,
+.uc-my-posts,
+.uc-form,
+.uc-panel,
+.uc-notice,
+.uc-member-card {
+	color: var(--uc-text);
+	font-family: var(--uc-font);
+	line-height: 1.6;
+	/* Widgets the browser draws (file buttons, scrollbars, the popup a select
+	 * opens) follow the palette the appearance screen put in force. */
+	color-scheme: var(--uc-color-scheme, normal);
+}
+
+.uc-form,
+.uc-panel,
+.uc-member-card {
+	background: var(--uc-bg);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius-lg);
+	box-shadow: var(--uc-shadow-sm);
+}
+
+.uc-form {
+	padding: clamp(var(--uc-space-4), 4vw, var(--uc-space-6));
+}
+
+.uc-form-title,
+.uc-panel-title {
+	margin-block: 0 var(--uc-space-4);
+	font-size: 1.35rem;
+	font-weight: 700;
+	letter-spacing: -.01em;
+	color: var(--uc-text);
+}
+
+/* Every plugin heading sets its own colour.
+ *
+ * Headings that inherited the theme colour became invisible on light plugin
+ * surfaces with dark themes (and only showed on hover, when the link colour
+ * changed). Never rely on inheritance for text colour again. */
+.uc-heading,
+.uc-directory-title,
+.uc-profile-name,
+.uc-account-name,
+.uc-member-name,
+.uc-post-title,
+.uc-my-post-title,
+.uc-about-value,
+.uc-section-title,
+.uc-submission-editing,
+.uc-field-heading h3,
+.uc-panel-title,
+.uc-form-title {
+	color: var(--uc-text);
+}
+
+.uc-directory-title { font-size: 1.5rem; margin-block: 0 var(--uc-space-4); }
+.uc-heading { font-size: 1.15rem; margin: 0; }
+.uc-divider { border: 0; border-block-start: 1px solid var(--uc-border); margin-block: var(--uc-space-4); }
+.uc-submission-editing a,
+.uc-upload-preview a { color: var(--uc-primary-text); }
+
+.uc-panel-description { color: var(--uc-text-muted); margin-block-start: -.5rem; }
+
+.uc-panel-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--uc-space-3);
+	flex-wrap: wrap;
+	margin-block-end: var(--uc-space-4);
+}
+
+.uc-panel-head .uc-panel-title { margin: 0; }
+
+/* ---------------------------------------------------------------- fields */
+
+.uc-fields {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: var(--uc-field-gap);
+}
+
+.uc-fields > .uc-notice,
+.uc-field-html,
+.uc-field-heading,
+.uc-field-textarea,
+.uc-field-wysiwyg,
+.uc-field-avatar,
+.uc-field-cover,
+/* A row of network pickers needs the whole width: half a form squeezed the
+ * dropdown and the username box into unreadable stubs. */
+.uc-field-social {
+	grid-column: 1 / -1;
+}
+
+.uc-field { display: flex; flex-direction: column; gap: var(--uc-space-2); min-width: 0; }
+
+.uc-label {
+	font-size: .875rem;
+	font-weight: 600;
+	color: var(--uc-text);
+	display: flex;
+	gap: .25rem;
+	align-items: center;
+}
+
+.uc-required-mark { color: var(--uc-danger-text); }
+
+.uc-field-control { display: flex; flex-direction: column; gap: var(--uc-space-2); }
+
+.uc-input {
+	width: 100%;
+	padding: .7rem .85rem;
+	font: inherit;
+	color: var(--uc-text);
+	background: var(--uc-bg);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+	transition: border-color var(--uc-transition), box-shadow var(--uc-transition);
+	box-sizing: border-box;
+}
+
+/* Soften the resting border and let the focus ring carry the emphasis, so the
+ * controls read as modern rounded fields instead of hard square boxes. */
+.uc-input:hover { border-color: var(--uc-border-strong); }
+
+.uc-input:focus {
+	outline: none;
+	border-color: var(--uc-primary);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--uc-primary) 25%, transparent);
+}
+
+.uc-input[aria-invalid="true"],
+.uc-field.has-error .uc-input {
+	border-color: var(--uc-danger);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--uc-danger) 18%, transparent);
+}
+
+.uc-textarea { min-height: 7rem; resize: vertical; }
+/* A plain chevron, the way every list in the admin and in a theme draws one.
+ * The colour is written by the appearance CSS as well, so the arrow follows
+ * the palette (including dark mode and the inherited theme palette). */
+.uc-select { appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: calc(100% - .8rem) center; background-size: 1.05rem 1.05rem; padding-inline-end: 2.4rem; }
+.uc-multiselect { min-height: 8rem; }
+
+.uc-field-help { font-size: .8rem; color: var(--uc-text-muted); }
+.uc-field-error { font-size: .8rem; color: var(--uc-danger-text); font-weight: 600; }
+
+.uc-choices { display: flex; flex-wrap: wrap; gap: var(--uc-space-3); }
+.uc-choice,
+.uc-checkbox { display: inline-flex; align-items: center; gap: .5rem; font-size: .9rem; cursor: pointer; }
+.uc-checkbox-list { display: flex; flex-direction: column; gap: .4rem; }
+.uc-checkbox input,
+.uc-choice input { accent-color: var(--uc-primary); width: 1.05rem; height: 1.05rem; }
+
+.uc-hp { position: absolute !important; inset-inline-start: -9999px; opacity: 0; height: 0; width: 0; }
+
+/* uploads */
+.uc-upload { display: flex; flex-direction: column; gap: var(--uc-space-3); }
+.uc-upload-preview img { max-width: 160px; border-radius: var(--uc-radius); display: block; }
+.uc-file { padding: .55rem; background: var(--uc-bg-soft); border-style: dashed; }
+
+/* buttons */
+.uc-form-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--uc-space-3);
+	margin-block-start: var(--uc-space-5);
+	grid-column: 1 / -1;
+}
+
+/* Themes commonly draw every `button` with an uppercase label, a gradient, a
+ * glow and a shadow. Usercraft paints its own buttons, so those are turned off
+ * here; a theme can still restyle them by setting the `--uc-*` properties or
+ * by targeting a `.uc-*` class with equal or higher specificity. */
+.uc-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: .45rem;
+	padding: .7rem 1.15rem;
+	font: inherit;
+	font-weight: 600;
+	line-height: 1.2;
+	text-transform: none;
+	letter-spacing: normal;
+	text-decoration: none;
+	appearance: none;
+	-webkit-appearance: none;
+	background-image: none;
+	box-shadow: none;
+	color: var(--uc-text);
+	background: var(--uc-bg-soft);
+	border: 1px solid var(--uc-border-strong);
+	border-radius: var(--uc-radius-pill);
+	cursor: pointer;
+	text-decoration: none;
+	transition: transform var(--uc-transition), background var(--uc-transition), border-color var(--uc-transition), opacity var(--uc-transition);
+}
+
+.uc-button:hover { transform: translateY(-1px); }
+.uc-button:active { transform: translateY(0); }
+.uc-button:focus-visible { outline: 3px solid color-mix(in srgb, var(--uc-primary) 40%, transparent); outline-offset: 2px; }
+
+.uc-button-primary { background: var(--uc-primary); border-color: var(--uc-primary); color: var(--uc-primary-contrast); }
+.uc-button-primary:hover { background: var(--uc-primary-hover); border-color: var(--uc-primary-hover); }
+.uc-button-danger { background: var(--uc-danger); border-color: var(--uc-danger); color: var(--uc-danger-contrast); }
+.uc-button-danger:hover { background: var(--uc-danger-hover); }
+.uc-button-ghost { background: transparent; }
+.uc-button-small { padding: .45rem .8rem; font-size: .85rem; }
+.uc-button[disabled] { opacity: .6; cursor: not-allowed; transform: none; }
+
+.uc-form-links { display: flex; flex-wrap: wrap; gap: var(--uc-space-4); font-size: .875rem; }
+.uc-form-link { color: var(--uc-primary-text); text-decoration: none; }
+.uc-form-link:hover { text-decoration: underline; }
+
+/* ---------------------------------------------------------------- notices */
+
+.uc-notice {
+	display: flex;
+	gap: var(--uc-space-3);
+	align-items: flex-start;
+	padding: .85rem 1rem;
+	margin-block-end: var(--uc-space-4);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+	background: var(--uc-bg-soft);
+	font-size: .925rem;
+}
+
+.uc-notice-icon {
+	flex: 0 0 auto;
+	width: 1.35rem;
+	height: 1.35rem;
+	display: grid;
+	place-items: center;
+	border-radius: 50%;
+	font-size: .8rem;
+	font-weight: 700;
+	background: var(--uc-border-strong);
+	/* Chrome on a coloured chip: never use the surface colour as text. */
+	color: #fff;
+}
+
+.uc-notice-success { border-color: var(--uc-success); background: color-mix(in srgb, var(--uc-success) 10%, var(--uc-bg)); }
+.uc-notice-success .uc-notice-icon { background: var(--uc-success); color: var(--uc-success-contrast); }
+.uc-notice-error { border-color: var(--uc-danger); background: color-mix(in srgb, var(--uc-danger) 10%, var(--uc-bg)); }
+.uc-notice-error .uc-notice-icon { background: var(--uc-danger); color: var(--uc-danger-contrast); }
+.uc-notice-info { border-color: var(--uc-primary); background: color-mix(in srgb, var(--uc-primary) 8%, var(--uc-bg)); }
+.uc-notice-info .uc-notice-icon { background: var(--uc-primary); color: var(--uc-primary-contrast); }
+.uc-notice-warning { border-color: var(--uc-warning); background: color-mix(in srgb, var(--uc-warning) 12%, var(--uc-bg)); }
+.uc-notice-warning .uc-notice-icon { background: var(--uc-warning); color: var(--uc-warning-contrast); }
+
+/* Messages the script raises without leaving the page. */
+.uc-notices {
+	position: fixed;
+	inset-block-start: var(--uc-space-4, 1rem);
+	inset-inline-end: var(--uc-space-4, 1rem);
+	z-index: 100000;
+	display: flex;
+	flex-direction: column;
+	gap: .5rem;
+	width: min( 24rem, calc( 100vw - 2rem ) );
+}
+
+.uc-notices .uc-notice {
+	margin: 0;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, .14);
+	background-color: var(--uc-bg);
+}
+
+.uc-notice-text { margin: 0; flex: 1 1 auto; }
+
+.uc-notice-close {
+	flex: 0 0 auto;
+	border: 0;
+	background: none;
+	color: inherit;
+	font-size: 1.1rem;
+	line-height: 1;
+	padding: .15rem .35rem;
+	cursor: pointer;
+	opacity: .7;
+}
+
+.uc-notice-close:hover,
+.uc-notice-close:focus-visible { opacity: 1; }
+
+/* Confirmation dialog: the script draws it for actions it used to ask about
+ * with a browser prompt. */
+.uc-dialog-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 100001;
+	display: grid;
+	place-items: center;
+	padding: var(--uc-space-4, 1rem);
+	background: rgba(0, 0, 0, .5);
+}
+
+.uc-dialog {
+	width: min( 30rem, 100% );
+	padding: 1.25rem;
+	border-radius: var(--uc-radius);
+	background: var(--uc-bg);
+	box-shadow: 0 20px 50px rgba(0, 0, 0, .3);
+}
+
+.uc-dialog-text { margin: 0 0 1rem; font-size: 1rem; }
+
+.uc-dialog-actions { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: flex-end; }
+
+.uc-notice a { color: inherit; font-weight: 600; }
+.uc-empty { color: var(--uc-text-muted); padding: var(--uc-space-5); text-align: center; background: var(--uc-bg-soft); border-radius: var(--uc-radius); }
+
+/* ---------------------------------------------------------------- avatar */
+
+.uc-avatar { border-radius: 50%; display: block; max-width: 100%; background: var(--uc-bg-sunken); object-fit: cover; }
+
+/* ---------------------------------------------------------------- profile */
+
+.uc-profile { position: relative; max-width: var(--uc-profile-max-width, none); margin-inline: auto; }
+/* The cover is the top of the same card as the header under it, so it carries
+ * the card's frame too: with a photo in it and the border missing, the profile
+ * looked like an image pasted above a boxed block instead of one card. The
+ * bottom edge is left to the header, which already draws it, so the frame is
+ * one rectangle rather than two stacked ones. `border-box` keeps the boxed
+ * cover exactly as wide as the header beside it. */
+.uc-profile-cover {
+	box-sizing: border-box;
+	border: 1px solid var(--uc-border);
+	border-block-end: 0;
+	border-radius: var(--uc-radius-lg) var(--uc-radius-lg) 0 0;
+	overflow: hidden;
+	background: linear-gradient(120deg, var(--uc-primary), var(--uc-accent));
+	/* The shape comes from the settings, one per screen size. A photo that is
+	 * taller than the box is cropped from its chosen point, never stretched. */
+	aspect-ratio: var(--uc-cover-ratio, 3 / 1);
+}
+.uc-profile-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* A cover bar with no photo behind it is a thin accent strip, not an empty
+ * picture frame: the full-height gradient looked like an image that failed to
+ * load, and it pushed the member’s name a third of a screen down for a file
+ * that was never uploaded. */
+.uc-profile-cover:not(.has-cover),
+.uc-account-cover:not(.has-cover) {
+	aspect-ratio: auto;
+	block-size: var(--uc-cover-empty-height, 64px);
+}
+
+/* A grid, not a wrapping flex row: the name, the location and the social
+ * links each own a column, so a long list of networks can never push the
+ * name onto the cover. Only the photo is pulled up, and only by its own
+ * negative margin, which leaves its grid row exactly where the cover ends. */
+.uc-profile-header {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr) auto;
+	gap: var(--uc-space-4);
+	align-items: start;
+	padding: var(--uc-space-5);
+	background: var(--uc-bg);
+	border: 1px solid var(--uc-border);
+	border-block-start: none;
+	border-radius: 0 0 var(--uc-radius-lg) var(--uc-radius-lg);
+}
+
+/* The photo stands outside the cover at every screen size: the header it sits
+ * in already begins where the cover ends, and nothing lifts it back up. */
+.uc-profile-avatar img { width: var(--uc-avatar-size, 120px); height: var(--uc-avatar-size, 120px); border-radius: 50%; border: 4px solid var(--uc-bg); box-shadow: var(--uc-shadow); }
+/* Everything under the photo reads as one centred block: the name with its
+ * badges, then the details and the networks. That is the phone layout, and it
+ * holds up to 782px; from there on the same block starts at the edge the page
+ * reads from — the right in a right-to-left language, the left otherwise. */
+.uc-profile-summary { min-width: 0; overflow-wrap: anywhere; text-align: center; }
+/* Two lines under the photo, not a stack of short rows: the name with the
+ * online badge beside it, then the location, the phone, the website and every
+ * network on the line below it. Each of them used to own a line of its own. */
+.uc-profile-name-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--uc-space-2); }
+.uc-profile-name { margin: 0 0 .25rem; font-size: 1.6rem; font-weight: 700; }
+.uc-profile-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; text-align: center; gap: .45rem var(--uc-space-3); margin-block-start: .2rem; font-size: .85rem; color: var(--uc-text-muted); }
+.uc-profile-detail { display: inline-flex; align-items: center; gap: .3rem; min-width: 0; }
+.uc-profile-detail a { color: var(--uc-primary-text); text-decoration: none; overflow-wrap: anywhere; }
+.uc-profile-detail a:hover { text-decoration: underline; }
+.uc-profile-detail-icon { font-size: .9rem; line-height: 1; }
+/* The chips share that line instead of taking a row of their own. */
+.uc-profile-meta .uc-social-links { flex: 0 1 auto; min-width: 0; }
+.uc-social { color: var(--uc-primary-text); text-decoration: none; }
+.uc-social:hover { text-decoration: underline; }
+.uc-profile-actions { display: flex; gap: var(--uc-space-2); flex-wrap: wrap; }
+
+.uc-profile-tabs { margin-block-start: var(--uc-space-4); }
+.uc-profile-tab-list,
+.uc-account-nav-list { display: flex; gap: var(--uc-space-1); list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
+.uc-profile-tab-item a {
+	display: inline-block;
+	padding: .6rem 1rem;
+	border-radius: var(--uc-radius-pill);
+	color: var(--uc-tab-text, var(--uc-text-muted));
+	text-decoration: none;
+	font-weight: 600;
+	font-size: .9rem;
+}
+
+.uc-profile-tab-item.is-active a { background: var(--uc-bg-soft); color: var(--uc-text); }
+.uc-profile-tab-item a:hover { color: var(--uc-text); }
+.uc-profile-body { margin-block-start: var(--uc-space-4); }
+
+.uc-about-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--uc-space-4); margin: 0; padding: var(--uc-space-5); }
+.uc-about-item { min-width: 0; }
+/* The biography carries no label above it, so it takes the whole row and reads
+ * as the paragraph it is. */
+.uc-about-item.uc-about-bare { grid-column: 1 / -1; }
+.uc-about-label { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--uc-text-muted); font-weight: 700; }
+.uc-about-value { margin: .15rem 0 0; word-break: break-word; }
+.uc-about-value a { color: var(--uc-primary-text); }
+
+.uc-post-list,
+.uc-comment-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--uc-space-4); }
+.uc-post-item,
+.uc-comment-item { background: var(--uc-bg); border: 1px solid var(--uc-border); border-radius: var(--uc-radius); padding: var(--uc-space-4); }
+.uc-post-title { margin: 0 0 .25rem; font-size: 1.05rem; }
+.uc-post-title a { color: inherit; text-decoration: none; }
+.uc-post-title a:hover { color: var(--uc-primary-text); }
+.uc-post-meta,
+.uc-comment-meta { font-size: .8rem; color: var(--uc-text-muted); margin: 0; }
+
+/* ---------------------------------------------------------------- account */
+
+.uc-account { max-width: var(--uc-account-max-width, none); margin-inline: auto; }
+.uc-account-header {
+	display: flex;
+	gap: var(--uc-space-4);
+	align-items: center;
+	padding: var(--uc-space-5);
+	background: var(--uc-bg);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius-lg) var(--uc-radius-lg) 0 0;
+}
+
+.uc-account-avatar img { width: 72px; height: 72px; border-radius: 50%; }
+.uc-account-name { margin: 0; font-size: 1.3rem; }
+.uc-account-meta { margin: .15rem 0 .5rem; color: var(--uc-text-muted); font-size: .9rem; display: flex; gap: .6rem; flex-wrap: wrap; }
+
+.uc-status-badge,
+.uc-account-status {
+	display: inline-block;
+	padding: .1rem .55rem;
+	border-radius: var(--uc-radius-pill);
+	font-size: .75rem;
+	font-weight: 700;
+	background: var(--uc-bg-sunken);
+	color: var(--uc-text-muted);
+}
+
+.uc-status-published,
+.uc-status-approved { background: color-mix(in srgb, var(--uc-success) 15%, var(--uc-bg)); color: var(--uc-success-text); }
+.uc-status-pending,
+.uc-status-email { background: color-mix(in srgb, var(--uc-warning) 18%, var(--uc-bg)); color: var(--uc-warning-text); }
+.uc-status-rejected,
+.uc-status-deactivated { background: color-mix(in srgb, var(--uc-danger) 14%, var(--uc-bg)); color: var(--uc-danger-text); }
+
+.uc-account-body { display: grid; gap: var(--uc-space-5); grid-template-columns: 240px minmax(0, 1fr); padding: var(--uc-space-5); background: var(--uc-bg-soft); border: 1px solid var(--uc-border); border-block-start: none; border-radius: 0 0 var(--uc-radius-lg) var(--uc-radius-lg); }
+.uc-account-nav-list { flex-direction: column; }
+.uc-account-nav-item a { display: flex; align-items: center; gap: .6rem; padding: .6rem .8rem; border-radius: var(--uc-radius-sm); color: var(--uc-tab-text, var(--uc-text-muted)); text-decoration: none; font-weight: 600; font-size: .9rem; }
+.uc-account-nav-item a:hover { background: var(--uc-bg); color: var(--uc-text); }
+.uc-account-nav-item.is-active a { background: var(--uc-bg); color: var(--uc-primary-text); box-shadow: var(--uc-shadow-sm); }
+.uc-account-content { min-width: 0; }
+.uc-panel { padding: var(--uc-space-5); }
+.uc-panel-danger { border-color: color-mix(in srgb, var(--uc-danger) 40%, var(--uc-border)); }
+
+.uc-login-required { text-align: center; }
+.uc-login-required-actions { display: flex; gap: var(--uc-space-3); justify-content: center; flex-wrap: wrap; }
+
+/* ---------------------------------------------------------------- directory */
+
+.uc-directory-toolbar { display: flex; flex-wrap: wrap; gap: var(--uc-space-3); align-items: center; justify-content: space-between; margin-block-end: var(--uc-space-4); }
+.uc-search-form { flex: 1 1 320px; }
+.uc-search-fields { display: flex; flex-wrap: wrap; gap: var(--uc-space-2); align-items: center; }
+.uc-search-input-wrap { position: relative; flex: 1 1 240px; }
+.uc-search-icon { position: absolute; inset-inline-start: .75rem; inset-block-start: 50%; transform: translateY(-50%); opacity: .6; pointer-events: none; }
+.uc-search-input { padding-inline-start: 2.25rem; }
+.uc-search-filter select { min-width: 140px; }
+.uc-search-reset { font-size: .85rem; color: var(--uc-text-muted); }
+.uc-sort-form { display: flex; align-items: center; gap: var(--uc-space-2); margin: 0; }
+.uc-sort-label { font-size: .85rem; color: var(--uc-text-muted); }
+.uc-sort-select { min-width: 150px; }
+.uc-directory-count { color: var(--uc-text-muted); font-size: .875rem; }
+
+.uc-members { display: grid; gap: var(--uc-space-4); }
+.uc-members-grid { grid-template-columns: repeat(auto-fill, minmax(var(--uc-card-min), 1fr)); }
+.uc-members-list { grid-template-columns: 1fr; }
+
+.uc-member-card { overflow: hidden; transition: transform var(--uc-transition), box-shadow var(--uc-transition); }
+.uc-member-card:hover { transform: translateY(-2px); box-shadow: var(--uc-shadow); }
+.uc-member-card-grid { display: flex; flex-direction: column; align-items: center; text-align: center; padding: var(--uc-space-5); gap: var(--uc-space-3); }
+.uc-member-card-grid .uc-member-avatar img { width: min(var(--uc-avatar-size, 120px), 88px); height: min(var(--uc-avatar-size, 120px), 88px); border-radius: 50%; object-fit: cover; }
+.uc-member-card-list { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--uc-space-4); align-items: center; padding: var(--uc-space-4); }
+.uc-member-card-list .uc-member-avatar img { width: min(var(--uc-avatar-size, 120px), 64px); height: min(var(--uc-avatar-size, 120px), 64px); border-radius: 50%; object-fit: cover; }
+.uc-member-name { margin: 0; font-size: 1.05rem; }
+.uc-member-name a { color: inherit; text-decoration: none; }
+.uc-member-name a:hover { color: var(--uc-primary-text); }
+.uc-member-fields { list-style: none; margin: 0; padding: 0; font-size: .85rem; color: var(--uc-text-muted); display: grid; gap: .1rem; }
+.uc-member-field-label { font-weight: 600; }
+.uc-member-location,
+.uc-member-bio { margin: .25rem 0 0; color: var(--uc-text-muted); font-size: .875rem; }
+.uc-member-actions { display: flex; gap: var(--uc-space-2); flex-wrap: wrap; justify-content: center; }
+.uc-member-card-list .uc-member-actions { justify-content: flex-end; }
+
+.uc-pagination-list { display: flex; gap: .35rem; list-style: none; margin: var(--uc-space-5) 0 0; padding: 0; flex-wrap: wrap; justify-content: center; }
+.uc-pagination-list .page-numbers { display: inline-flex; min-width: 2.25rem; height: 2.25rem; align-items: center; justify-content: center; padding: 0 .5rem; border-radius: var(--uc-radius-sm); border: 1px solid var(--uc-border); text-decoration: none; color: var(--uc-text); }
+.uc-pagination-list .page-numbers.current { background: var(--uc-primary); border-color: var(--uc-primary); color: var(--uc-primary-contrast); }
+.uc-pagination-list .page-numbers:hover { border-color: var(--uc-primary); }
+
+/* ---------------------------------------------------------------- language */
+
+
+/* ---------------------------------------------------------------- submissions */
+
+.uc-my-posts-header { display: flex; align-items: center; justify-content: space-between; gap: var(--uc-space-4); flex-wrap: wrap; margin-block-end: var(--uc-space-4); }
+.uc-my-posts-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--uc-space-3); }
+.uc-my-post { display: flex; flex-wrap: wrap; gap: var(--uc-space-3); align-items: center; justify-content: space-between; padding: var(--uc-space-4); background: var(--uc-bg); border: 1px solid var(--uc-border); border-radius: var(--uc-radius); }
+.uc-my-post-title { margin: 0; font-size: 1rem; }
+.uc-my-post-title a { color: inherit; text-decoration: none; }
+.uc-my-post-title a:hover { color: var(--uc-primary-text); }
+.uc-my-post-meta { margin: .25rem 0 0; display: flex; gap: .6rem; align-items: center; font-size: .8rem; color: var(--uc-text-muted); flex-wrap: wrap; }
+.uc-my-post-actions { display: flex; gap: var(--uc-space-2); align-items: center; }
+.uc-my-post-note { font-size: .8rem; color: var(--uc-text-muted); }
+.uc-button.uc-danger { color: var(--uc-danger-text); border-color: color-mix(in srgb, var(--uc-danger) 40%, var(--uc-border)); }
+
+.uc-restricted { padding: var(--uc-space-5); text-align: center; background: var(--uc-bg-soft); border: 1px dashed var(--uc-border-strong); border-radius: var(--uc-radius); }
+.uc-restricted-icon { font-size: 1.5rem; }
+
+/* ---------------------------------------------------------------- states */
+
+.uc-is-loading { position: relative; opacity: .55; pointer-events: none; }
+.uc-spinner { width: 1.1rem; height: 1.1rem; border: 2px solid currentColor; border-block-start-color: transparent; border-radius: 50%; animation: uc-spin .7s linear infinite; display: inline-block; }
+@keyframes uc-spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+	.uc-button,
+	.uc-member-card,
+	.uc-input { transition: none; }
+	.uc-spinner { animation-duration: 2s; }
+}
+
+/* ---------------------------------------------------------------- responsive */
+
+.uc-account-body { grid-template-columns: 1fr; }
+.uc-account-nav-list { flex-direction: row; overflow-x: auto; }
+.uc-account-nav-item a { white-space: nowrap; }
+.uc-profile-header { flex-direction: column; align-items: flex-start; }
+.uc-member-card-list { grid-template-columns: auto minmax(0, 1fr); }
+.uc-member-card-list .uc-member-actions { grid-column: 1 / -1; justify-content: flex-start; }
+
+.uc-fields { grid-template-columns: 1fr; }
+.uc-form-actions { flex-direction: column; align-items: stretch; }
+.uc-form-links { justify-content: center; }
+
+/* ---------------------------------------------------------------- input sizing */
+
+/* Themes routinely ship oversized form controls. Pin the typography and let
+ * the box grow instead of clipping, so a select's options stay readable. */
+.uc-input,
+.uc-select,
+.uc-textarea,
+.uc-file {
+	font-size: 1rem;
+	line-height: 1.45;
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+/* The same idea for the text controls: a theme's inner shadow or gradient must
+ * not sit on top of the field Usercraft draws. Selects are left out on purpose
+ * - their background image is the chevron. */
+input.uc-input,
+.uc-textarea,
+.uc-file {
+	box-shadow: none;
+	background-image: none;
+}
+
+/* Themes that set `box-sizing: content-box` on form controls would make every
+ * padded Usercraft field overflow its column. */
+.uc-input,
+.uc-select,
+.uc-textarea,
+.uc-file,
+.uc-button {
+	box-sizing: border-box;
+}
+
+.uc-select {
+	height: auto;
+	min-height: 2.7rem;
+	text-overflow: ellipsis;
+}
+
+.uc-select option { font-size: 1rem; line-height: 1.4; }
+
+.uc-multiselect { font-size: .95rem; line-height: 1.5; }
+
+.uc-search-filter { flex: 0 1 auto; min-width: 0; max-width: 100%; }
+.uc-search-filter select { min-width: 9rem; max-width: 100%; }
+.uc-sort-select { min-width: 9rem; max-width: 100%; }
+
+/* =========================================================== v0.3 additions */
+
+/* ---------------------------------------------------- inline code & confirm */
+
+.uc-code {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+	font-size: .85em;
+	padding: .1em .4em;
+	border-radius: 6px;
+	background: var(--uc-bg-sunken);
+	border: 1px solid var(--uc-border);
+	color: var(--uc-text);
+	word-break: break-word;
+}
+
+/* The word a member must type to confirm a destructive action. It used to be
+ * a bare <code> element, which the active theme styled — several themes set a
+ * white foreground, so the word vanished. Pin the colours here. */
+.uc-confirm-word {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+	font-weight: 700;
+	letter-spacing: .08em;
+	padding: .12em .5em;
+	border-radius: 6px;
+	background: color-mix(in srgb, var(--uc-danger) 14%, var(--uc-bg));
+	border: 1px solid color-mix(in srgb, var(--uc-danger) 40%, var(--uc-border));
+	color: var(--uc-danger-text);
+}
+
+/* ---------------------------------------------------------- upload previews */
+
+.uc-upload { gap: var(--uc-space-2); }
+
+.uc-upload-drop {
+	position: relative;
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--uc-space-2);
+	padding: var(--uc-space-4);
+	width: 100%;
+	max-width: 340px;
+	background: var(--uc-bg-soft);
+	border: 2px dashed var(--uc-border-strong);
+	border-radius: var(--uc-radius);
+	color: var(--uc-text-muted);
+	cursor: pointer;
+	text-align: center;
+	transition: border-color var(--uc-transition), background var(--uc-transition);
+}
+
+.uc-upload-drop:hover,
+.uc-upload-drop:focus-visible { border-color: var(--uc-primary); color: var(--uc-text); outline: none; }
+.uc-upload-drop[hidden] { display: none; }
+.uc-upload-drop-text { font-size: .85rem; font-weight: 600; }
+.uc-upload-drop .uc-upload-cam { width: 2rem; height: 2rem; opacity: .75; }
+
+/* Visually hide the real file input but keep it focusable. */
+.uc-upload .uc-file {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+.uc-upload-media {
+	position: relative;
+	display: inline-block;
+	border-radius: var(--uc-radius);
+	overflow: hidden;
+	line-height: 0;
+}
+
+.uc-upload-media img { display: block; width: 100%; max-width: 100%; object-fit: cover; }
+.uc-upload-preview img { border-radius: var(--uc-radius); display: block; }
+
+.uc-upload-actions { position: absolute; inset-block-start: .5rem; inset-inline-end: .5rem; display: flex; gap: .35rem; }
+
+.uc-upload-icon-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2rem;
+	height: 2rem;
+	padding: 0;
+	border: 0;
+	border-radius: var(--uc-radius-pill);
+	background: rgba(16, 20, 24, .72);
+	color: #fff;
+	font-size: 1rem;
+	line-height: 1;
+	cursor: pointer;
+	transition: background var(--uc-transition), transform var(--uc-transition);
+}
+
+.uc-upload-icon-btn:hover { background: rgba(16, 20, 24, .9); transform: translateY(-1px); }
+.uc-upload-icon-btn.uc-upload-remove:hover { background: var(--uc-danger); }
+
+/* --------------------------------------------------------------- repeaters */
+
+.uc-repeater { display: flex; flex-direction: column; gap: var(--uc-space-3); }
+.uc-repeater-rows { display: flex; flex-direction: column; gap: var(--uc-space-2); }
+
+.uc-repeater-row {
+	display: grid;
+	gap: var(--uc-space-2);
+	align-items: start;
+	padding: var(--uc-space-3);
+	background: var(--uc-bg-soft);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+}
+
+.uc-repeater-ingredients .uc-repeater-row { grid-template-columns: 5.5rem 7rem minmax(0, 1fr) minmax(0, .8fr) auto; }
+
+/* A recipe step reads as: number, then a full-width text box, then the photo
+ * and the delete button on their own line. Named grid areas keep that layout
+ * at every width, so the text box never shares a row with the photo or the
+ * delete button - not even on phones whose theme omits a responsive viewport. */
+.uc-repeater-instructions .uc-repeater-row {
+	grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+	grid-template-areas:
+		"index text text"
+		".     media remove";
+	align-items: start;
+}
+.uc-repeater-instructions .uc-repeater-index { grid-area: index; align-self: start; }
+.uc-repeater-instructions .uc-repeater-step-text { grid-area: text; box-sizing: border-box; width: 100%; min-height: 6rem; }
+.uc-repeater-instructions .uc-step-media { grid-area: media; flex-direction: row; align-items: center; }
+.uc-repeater-instructions .uc-repeater-remove { grid-area: remove; justify-self: end; min-width: 2.6rem; }
+
+/* The step text needs room to breathe on every screen, not just on phones. */
+.uc-repeater-step-text { min-height: 6rem; }
+
+.uc-repeater-index {
+	display: grid;
+	place-items: center;
+	width: 1.75rem;
+	height: 1.75rem;
+	border-radius: 50%;
+	background: var(--uc-primary);
+	color: var(--uc-primary-contrast);
+	font-size: .8rem;
+	font-weight: 700;
+}
+
+.uc-repeater-remove {
+	align-self: stretch;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 2.4rem;
+	padding: .4rem .6rem;
+	border: 1px solid color-mix(in srgb, var(--uc-danger) 35%, var(--uc-border));
+	border-radius: var(--uc-radius-sm);
+	background: transparent;
+	color: var(--uc-danger-text);
+	cursor: pointer;
+	font-size: 1rem;
+}
+
+.uc-repeater-remove:hover { background: color-mix(in srgb, var(--uc-danger) 12%, var(--uc-bg)); }
+.uc-repeater-add { align-self: flex-start; }
+.uc-repeater-row .uc-field-error { grid-column: 1 / -1; }
+
+.uc-step-media { display: flex; flex-direction: column; gap: var(--uc-space-1); align-items: center; }
+.uc-step-media img { width: 4.5rem; height: 4.5rem; object-fit: cover; border-radius: var(--uc-radius-sm); border: 1px solid var(--uc-border); }
+.uc-step-media .uc-upload-drop { max-width: 4.5rem; padding: var(--uc-space-2); }
+.uc-step-media .uc-upload-drop-text { display: none; }
+
+/* ---------------------------------------------------------------- bookmarks */
+
+.uc-bookmark-bar { display: flex; justify-content: flex-end; margin-block-end: var(--uc-space-3); }
+
+.uc-bookmark {
+	display: inline-flex;
+	align-items: center;
+	gap: .4rem;
+	padding: .45rem .85rem;
+	font: inherit;
+	font-size: .85rem;
+	font-weight: 600;
+	color: var(--uc-text);
+	background: var(--uc-bg-soft);
+	border: 1px solid var(--uc-border-strong);
+	border-radius: var(--uc-radius-pill);
+	cursor: pointer;
+	text-decoration: none;
+	transition: background var(--uc-transition), border-color var(--uc-transition), color var(--uc-transition);
+}
+
+.uc-bookmark:hover { border-color: var(--uc-primary); color: var(--uc-primary-text); }
+.uc-bookmark.is-active { background: color-mix(in srgb, var(--uc-primary) 14%, var(--uc-bg)); border-color: var(--uc-primary); color: var(--uc-primary-text); }
+.uc-bookmark .uc-bookmark-icon { font-size: 1rem; line-height: 1; }
+.uc-bookmark[disabled] { opacity: .6; cursor: progress; }
+
+/* Button designs selectable in Settings → Bookmarks (and per post). */
+.uc-bookmark-style-solid { background: var(--uc-primary); border-color: var(--uc-primary); border-radius: var(--uc-radius-sm); color: var(--uc-primary-contrast); }
+.uc-bookmark-style-solid:hover { background: color-mix(in srgb, var(--uc-primary) 85%, #000); border-color: color-mix(in srgb, var(--uc-primary) 85%, #000); color: var(--uc-primary-contrast); }
+.uc-bookmark-style-solid.is-active { background: color-mix(in srgb, var(--uc-primary) 82%, #000); border-color: color-mix(in srgb, var(--uc-primary) 82%, #000); color: var(--uc-primary-contrast); }
+.uc-bookmark-style-outline { background: transparent; border-color: var(--uc-primary); border-radius: var(--uc-radius-sm); color: var(--uc-primary-text); }
+.uc-bookmark-style-outline.is-active { background: color-mix(in srgb, var(--uc-primary) 12%, transparent); }
+.uc-bookmark-style-ghost { background: transparent; border-color: transparent; padding-inline: .25rem; color: var(--uc-primary-text); }
+.uc-bookmark-style-ghost:hover { border-color: transparent; text-decoration: underline; }
+.uc-bookmark-style-ghost.is-active { background: transparent; border-color: transparent; }
+.uc-bookmark-style-icon { padding: .45rem .6rem; }
+.uc-bookmark-style-icon .uc-bookmark-icon { font-size: 1.15rem; }
+/* Icon-only keeps the label in the accessibility tree. */
+.uc-bookmark-style-icon .uc-bookmark-label { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.uc-bookmark-bar-before { margin-block-end: var(--uc-space-3); }
+.uc-bookmark-bar-after { margin-block-start: var(--uc-space-4); }
+
+.uc-bookmark-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--uc-space-3); }
+.uc-bookmark-item { display: flex; flex-wrap: wrap; gap: var(--uc-space-3); align-items: center; justify-content: space-between; padding: var(--uc-space-4); background: var(--uc-bg); border: 1px solid var(--uc-border); border-radius: var(--uc-radius); }
+.uc-bookmark-item .uc-bookmark-item-title { margin: 0; font-size: 1rem; }
+.uc-bookmark-item .uc-bookmark-item-title a { color: inherit; text-decoration: none; }
+.uc-bookmark-item .uc-bookmark-item-title a:hover { color: var(--uc-primary-text); }
+.uc-bookmark-item-meta { margin: .25rem 0 0; font-size: .8rem; color: var(--uc-text-muted); }
+.uc-bookmark-toggle-button { background: none; border: 0; padding: 0; color: var(--uc-danger-text); cursor: pointer; font-size: .85rem; font-weight: 600; }
+
+/* --------------------------------------------------------------- verified */
+
+.uc-verified-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 1.1em;
+	height: 1.1em;
+	margin-inline-start: .3em;
+	vertical-align: -.15em;
+	border-radius: 50%;
+	background: #1d9bf0;
+	color: #fff;
+	font-size: .8em;
+	line-height: 1;
+	flex: 0 0 auto;
+}
+
+.uc-verified-badge svg { width: .72em; height: .72em; fill: currentColor; }
+.uc-verified-name { display: inline-flex; align-items: center; gap: .15rem; flex-wrap: wrap; }
+
+.uc-verification-state { display: inline-flex; align-items: center; gap: .35rem; font-size: .85rem; font-weight: 600; }
+.uc-verification-state.is-pending { color: var(--uc-warning-text); }
+.uc-verification-state.is-approved { color: #1d9bf0; }
+.uc-verification-state.is-rejected { color: var(--uc-danger-text); }
+
+.uc-verification-criteria { margin: 0 0 var(--uc-space-4); padding-inline-start: 1.25rem; color: var(--uc-text-muted); }
+.uc-verification-criteria li { margin-block-end: .35rem; }
+
+/* -------------------------------------------------------------- social login */
+
+.uc-social-login { display: flex; flex-direction: column; gap: var(--uc-space-3); margin-block-start: var(--uc-space-4); padding-block-start: var(--uc-space-4); border-block-start: 1px solid var(--uc-border); }
+.uc-social-login-label { margin: 0; font-size: .85rem; font-weight: 600; color: var(--uc-text-muted); text-align: center; }
+.uc-social-buttons { display: flex; flex-wrap: wrap; gap: var(--uc-space-2); justify-content: center; }
+.uc-social-button { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1rem; border: 1px solid var(--uc-border-strong); border-radius: var(--uc-radius-pill); background: var(--uc-bg); color: var(--uc-text); font-size: .875rem; font-weight: 600; text-decoration: none; transition: border-color var(--uc-transition), transform var(--uc-transition); }
+.uc-social-button:hover { border-color: var(--uc-primary); transform: translateY(-1px); }
+.uc-social-button .uc-social-button-icon { width: 1.1rem; height: 1.1rem; display: inline-grid; place-items: center; }
+.uc-social-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }
+.uc-social-button-google { color: #1a73e8; }
+.uc-social-button-telegram { color: #229ed9; }
+.uc-social-button-facebook { color: #1877f2; }
+.uc-social-button-github { color: var(--uc-text); }
+
+/* ------------------------------------------------------- block placeholder */
+
+.uc-block-placeholder { padding: var(--uc-space-3); border: 1px dashed var(--uc-border-strong); border-radius: var(--uc-radius); color: var(--uc-text-muted); text-align: center; }
+
+/* ------------------------------------------------------- profile social links */
+
+.uc-social-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--uc-space-2); }
+.uc-social-links-item { margin: 0; }
+
+.uc-social-link {
+	display: inline-flex;
+	align-items: center;
+	gap: .4rem;
+	padding: .3rem .7rem;
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius-pill);
+	background: var(--uc-bg-soft);
+	color: var(--uc-text);
+	font-size: .8rem;
+	font-weight: 600;
+	text-decoration: none;
+	transition: border-color var(--uc-transition), color var(--uc-transition), transform var(--uc-transition);
+}
+
+.uc-social-link:hover { border-color: var(--uc-primary); color: var(--uc-primary-text); transform: translateY(-1px); }
+
+.uc-social-link-icon {
+	display: inline-grid;
+	place-items: center;
+	min-width: 1.15rem;
+	height: 1.15rem;
+	border-radius: 50%;
+	background: var(--uc-primary);
+	color: var(--uc-primary-contrast);
+	font-size: .62rem;
+	font-weight: 700;
+	line-height: 1;
+}
+
+/* The network's logo rides in the badge, drawn in the badge's own colour. */
+.uc-social-link-icon svg { display: block; width: .82rem; height: .82rem; }
+
+/* The social repeater has its own layout; see the v0.5 additions at the end
+ * of this file. */
+
+/* ------------------------------------------------------- mobile responsive */
+
+/* Profile on a phone: the photo sits below the cover instead of riding up
+ * over it, the way it already does on the account page, and the header never
+ * collapses into an unreadable column. */
+.uc-profile-cover { border-radius: var(--uc-radius) var(--uc-radius) 0 0; }
+.uc-profile-cover img { height: 100%; }
+.uc-profile-header {
+	grid-template-columns: minmax(0, 1fr);
+	justify-items: center;
+	text-align: center;
+	padding: var(--uc-space-4);
+	gap: var(--uc-space-3);
+}
+.uc-profile-avatar img { width: calc(var(--uc-avatar-size, 120px) * .8); height: calc(var(--uc-avatar-size, 120px) * .8); border-width: 3px; }
+.uc-profile-summary { width: 100%; }
+/* A two- or three-column form folds into one column on a phone. */
+.uc-form-columns-2 .uc-fields,
+.uc-form-columns-3 .uc-fields { grid-template-columns: minmax(0, 1fr); }
+.uc-profile-name { font-size: 1.3rem; }
+/* Centred on a phone: the details and the networks are centred as a group
+ * and wrap inside that group, instead of running off to the left. */
+.uc-profile-meta { justify-content: center; text-align: center; }
+.uc-profile-meta .uc-social-links { justify-content: center; }
+.uc-profile-actions { width: 100%; justify-content: center; }
+.uc-profile-actions .uc-button { flex: 1 1 auto; }
+
+/* Tabs scroll horizontally instead of wrapping into ragged rows. */
+.uc-profile-tab-list { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-block-end: .35rem; scrollbar-width: thin; }
+.uc-profile-tab-item a { white-space: nowrap; }
+
+.uc-about-list { grid-template-columns: 1fr; padding: var(--uc-space-4); }
+
+.uc-account-header { flex-direction: column; align-items: center; text-align: center; }
+.uc-account-meta { justify-content: center; }
+/* Stacked, the header's own buttons need room between them: side by side a
+ * margin would push one of them off the baseline, here they touch. */
+.uc-account-identity { display: flex; flex-direction: column; align-items: center; }
+.uc-account-identity .uc-button + .uc-button { margin-block-start: var(--uc-space-3); }
+.uc-account-body { padding: var(--uc-space-4); }
+/* One equal button per tab on a phone: a grid gives every tab the same size
+ * and centres its label inside it. Each tab carries its own surface and edge,
+ * so the strip reads as buttons on the panel instead of blending into it; the
+ * tabs that do not fit share the next row rather than scrolling away. */
+.uc-account-nav-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .5rem; overflow-x: visible; }
+.uc-account-nav-item { min-width: 0; }
+.uc-account-nav-item a { justify-content: center; text-align: center; white-space: normal; min-height: 2.6rem; padding: .5rem .6rem; font-size: .85rem; background: var(--uc-bg); border: 1px solid var(--uc-border); border-radius: var(--uc-radius-sm); box-shadow: var(--uc-shadow-sm); }
+.uc-account-nav-item.is-active a { border-color: var(--uc-primary); background: color-mix(in srgb, var(--uc-primary) 10%, var(--uc-bg)); }
+
+.uc-member-card-grid { padding: var(--uc-space-4); }
+.uc-members-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+
+.uc-repeater-ingredients .uc-repeater-row { grid-template-columns: 1fr 1fr; }
+.uc-repeater-ingredients .uc-repeater-row .uc-repeater-remove { grid-column: 1 / -1; }
+
+/* Recipe steps on small screens: the number and the text box take the full
+ * width, and the photo control plus the delete button move to a second line.
+ * Flex layout is used here on purpose: unlike grid template areas nothing
+ * in a theme's stylesheet can drop the text box back onto the same row as
+ * the photo and the delete button. */
+.uc-repeater-instructions .uc-repeater-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--uc-space-2);
+}
+/* Line 1: the step number plus the full-width text box.
+ * Line 2: the photo control and, pushed to the end, the delete button. */
+.uc-repeater-instructions .uc-repeater-index { order: 0; flex: 0 0 auto; align-self: flex-start; }
+.uc-repeater-instructions .uc-repeater-step-text {
+	order: 1;
+	flex: 1 1 calc(100% - 2.5rem);
+	width: auto;
+	min-width: 0;
+	max-width: none;
+}
+.uc-repeater-instructions .uc-step-media { order: 2; flex: 0 0 auto; }
+.uc-repeater-instructions .uc-repeater-remove { order: 3; flex: 0 0 auto; margin-inline-start: auto; }
+
+/* Keep every repeater input usable: full width once the columns collapse. */
+.uc-repeater-row .uc-input,
+.uc-repeater-row .uc-select { min-width: 0; max-width: none; }
+
+.uc-profile-avatar img { width: calc(var(--uc-avatar-size, 120px) * .8); height: calc(var(--uc-avatar-size, 120px) * .8); }
+.uc-profile-name { font-size: 1.15rem; }
+.uc-members-grid { grid-template-columns: 1fr; }
+.uc-search-fields > * { flex: 1 1 100%; }
+.uc-submit,
+.uc-button { width: 100%; }
+.uc-form-actions .uc-button { width: 100%; }
+.uc-upload-drop { max-width: 100%; }
+.uc-social-buttons { flex-direction: column; }
+.uc-social-button { justify-content: center; }
+
+/* Repeater fields span the whole form grid. */
+.uc-field-ingredients,
+.uc-field-instructions { grid-column: 1 / -1; }
+
+/* Bookmark button inside the saved list keeps its compact size. */
+.uc-bookmark-item .uc-bookmark { white-space: nowrap; }
+
+/* =========================================================== v0.5 additions */
+
+/* ------------------------------------------------------------------- fields
+ *
+ * Modern, calm controls. The rules are scoped to the plugin's own form
+ * wrappers on purpose: a theme's `input[type=text]` rules are heavy and
+ * square, and a single class would not be enough to win the cascade against
+ * them. Nothing here sets `box-shadow`, so the focus ring defined earlier in
+ * the file keeps working.
+ */
+.uc-form .uc-input,
+.uc-form .uc-select,
+.uc-form .uc-textarea,
+.uc-form .uc-file,
+.uc-repeater-row .uc-input,
+.uc-repeater-row .uc-select,
+.uc-about-add-form .uc-textarea {
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+	background-color: var(--uc-bg);
+	padding: .7rem .9rem;
+	font-size: 1rem;
+	line-height: 1.5;
+	color: var(--uc-text);
+}
+
+.uc-form .uc-input:hover,
+.uc-form .uc-select:hover,
+.uc-form .uc-textarea:hover,
+.uc-repeater-row .uc-input:hover,
+.uc-repeater-row .uc-select:hover { border-color: var(--uc-border-strong); }
+
+.uc-form .uc-input:focus,
+.uc-form .uc-select:focus,
+.uc-form .uc-textarea:focus,
+.uc-repeater-row .uc-input:focus,
+.uc-repeater-row .uc-select:focus,
+.uc-about-add-form .uc-textarea:focus {
+	outline: none;
+	border-color: var(--uc-primary);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--uc-primary) 22%, transparent);
+}
+
+/* An error is louder than the focus ring, so a rejected field can never look
+ * valid while the member is fixing it. */
+.uc-form .uc-field.has-error .uc-input,
+.uc-form .uc-field.has-error .uc-select,
+.uc-form .uc-field.has-error .uc-textarea,
+.uc-form .uc-field.has-error .uc-input:focus,
+.uc-form .uc-field.has-error .uc-textarea:focus {
+	border-color: var(--uc-danger);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--uc-danger) 18%, transparent);
+}
+
+.uc-form .uc-field.has-error .uc-label { color: var(--uc-danger-text); }
+
+/* The username check reports a free name in green. */
+.uc-form .uc-field.is-valid .uc-input { border-color: var(--uc-success); }
+
+/* While the answer is on its way the border takes the accent colour: colour
+ * only, so the form never moves under the member's hands. */
+.uc-form .uc-field.is-checking .uc-input { border-color: var(--uc-accent); }
+.uc-field-hint-ok { font-size: .8rem; font-weight: 600; color: var(--uc-success-text); }
+
+/* The biography reads as a text editor: softer surface, generous padding and
+ * a rounder corner than the one-line controls around it. */
+.uc-form .uc-textarea,
+.uc-about-add-form .uc-textarea {
+	min-height: 8.5rem;
+	padding: 1rem 1.1rem;
+	line-height: 1.75;
+	border-radius: var(--uc-radius-lg);
+	background-color: var(--uc-bg-soft);
+}
+
+.uc-form .uc-textarea:focus,
+.uc-about-add-form .uc-textarea:focus { background-color: var(--uc-bg); }
+
+.uc-form .uc-textarea::placeholder { color: var(--uc-text-muted); opacity: .85; }
+
+.uc-field-help { display: block; font-size: .8rem; color: var(--uc-text-muted); }
+.uc-field-error:empty,
+.uc-field-hint-ok:empty,
+.uc-field-hint-check:empty { display: none; }
+.uc-field-hint-check { font-size: .8rem; color: var(--uc-text-muted); }
+
+/* ------------------------------------------------------------ auth screens
+ *
+ * Sign-in, registration and password reset are single-column cards, centred
+ * on the page: the two-column grid squeezed the fields next to each other and
+ * left the button floating. */
+.uc-auth { max-width: var(--uc-form-max-width, 520px); margin-inline: auto; }
+.uc-form { max-width: var(--uc-form-max-width, none); margin-inline: auto; }
+.uc-auth .uc-fields { grid-template-columns: 1fr; }
+
+/* A form may be laid out in two or three columns, like Ultimate Member's
+ * forms. The class is printed on the form itself, and every column may
+ * shrink, so a long label never widens the card. */
+.uc-form-columns-1 .uc-fields { grid-template-columns: minmax(0, 1fr); }
+.uc-form-columns-2 .uc-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.uc-form-columns-3 .uc-fields { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.uc-form-columns-2 .uc-fields > .uc-notice,
+.uc-form-columns-3 .uc-fields > .uc-notice,
+.uc-form-columns-2 .uc-field-textarea,
+.uc-form-columns-3 .uc-field-textarea,
+.uc-form-columns-2 .uc-field-wysiwyg,
+.uc-form-columns-3 .uc-field-wysiwyg,
+.uc-form-columns-2 .uc-field-social,
+.uc-form-columns-3 .uc-field-social { grid-column: 1 / -1; }
+.uc-auth .uc-form-actions { flex-direction: column; align-items: stretch; }
+.uc-auth .uc-submit { width: 100%; }
+.uc-auth .uc-form-links { justify-content: center; }
+.uc-auth .uc-social-login { max-width: none; }
+.uc-login-required { max-width: none; }
+.uc-auth .uc-field-checkbox { align-items: flex-start; }
+
+/* --------------------------------------------------------------- about tab */
+.uc-about-list + .uc-about-actions,
+.uc-about-list + .uc-about-empty { padding: 0 var(--uc-space-5) var(--uc-space-5); }
+
+.uc-about-empty { text-align: center; padding: var(--uc-space-5); }
+.uc-about-empty-text { margin: 0 0 var(--uc-space-4); color: var(--uc-text-muted); }
+
+.uc-about-add-toggle {
+	flex-direction: column;
+	gap: .15rem;
+	padding: var(--uc-space-4) var(--uc-space-5);
+	border-style: dashed;
+	border-radius: var(--uc-radius);
+	background: var(--uc-bg-soft);
+	color: var(--uc-text-muted);
+	font-size: .85rem;
+	font-weight: 600;
+}
+
+.uc-about-add-toggle:hover { color: var(--uc-primary-text); border-color: var(--uc-primary); }
+.uc-about-add-sign { font-size: 1.5rem; line-height: 1; font-weight: 400; }
+.uc-about-add-form { text-align: start; margin-block-start: var(--uc-space-4); }
+.uc-about-add-form[hidden] { display: none; }
+.uc-about-add-form .uc-form-actions { flex-direction: column; align-items: stretch; }
+
+/* ------------------------------------------------- profile media (photo & cover)
+ *
+ * The photo and the cover are edited by clicking them. The overlay is the
+ * button, so the whole area is the target, and a small badge keeps the
+ * affordance visible on touch screens where there is no hover. */
+.uc-profile-cover,
+.uc-account-cover,
+.uc-profile-avatar { position: relative; }
+
+.uc-media-edit {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: .4rem;
+	width: 100%;
+	border: 0;
+	padding: 0;
+	background: rgba(16, 20, 24, .34);
+	color: #fff;
+	font: inherit;
+	font-size: .85rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background var(--uc-transition), opacity var(--uc-transition);
+}
+
+.uc-media-edit:hover,
+.uc-media-edit:focus-visible { background: rgba(16, 20, 24, .55); outline: 2px solid #fff; outline-offset: -3px; }
+.uc-media-edit-cover {
+	inset: auto;
+	inset-block-end: .5rem;
+	inset-inline-start: .5rem;
+	width: auto;
+	height: auto;
+	padding: .35rem .75rem;
+	border-radius: var(--uc-radius-pill, 999px);
+	background: rgba(16, 20, 24, .68);
+	backdrop-filter: blur(4px);
+	box-shadow: 0 2px 6px rgba(0, 0, 0, .25);
+	opacity: 0;
+}
+.uc-profile-cover:hover .uc-media-edit-cover,
+.uc-account-cover:hover .uc-media-edit-cover,
+.uc-media-edit-cover:focus-visible {
+	opacity: 1;
+}
+@media (hover: none) {
+	.uc-media-edit-cover { opacity: 0.92; }
+}
+.uc-media-edit-icon { font-size: 1rem; line-height: 1; }
+
+/* The photo keeps its badge always visible; only the scrim waits for the
+ * pointer, so the control is discoverable without hovering. */
+.uc-profile-avatar .uc-media-edit-avatar,
+.uc-account-avatar .uc-media-edit-avatar { border-radius: 50%; background: transparent; }
+.uc-profile-avatar .uc-media-edit-avatar:hover,
+.uc-account-avatar .uc-media-edit-avatar:hover,
+.uc-media-edit-avatar:focus-visible { background: rgba(16, 20, 24, .45); }
+/* The photo is edited by clicking it; no plus badge sits on the corner. */
+.uc-media-edit-avatar .uc-media-edit-text { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* The reposition control is a small pill in the corner of the cover rather
+ * than a second full-area scrim, so it never covers the "change cover"
+ * target. It stays on screen without hovering: moving the photo has to be
+ * findable, and a touch device has no hover to reveal it with. */
+.uc-media-edit-position {
+	inset: auto;
+	inset-block-end: .5rem;
+	inset-inline-end: .5rem;
+	width: auto;
+	padding: .35rem .7rem;
+	border-radius: 999px;
+	background: rgba(16, 20, 24, .55);
+	top: auto;
+	z-index: 1;
+}
+
+/* Without a photo there is nothing to move: the control appears with the
+ * cover, including a cover uploaded during this visit. */
+.uc-profile-cover:not(.has-cover) .uc-media-edit-position,
+.uc-account-cover:not(.has-cover) .uc-media-edit-position,
+.uc-profile-cover:not(.has-cover) .uc-media-position-hint,
+.uc-account-cover:not(.has-cover) .uc-media-position-hint { display: none; }
+
+.uc-media-edit-position[aria-pressed="true"] {
+	opacity: 1;
+	background: var(--uc-primary);
+	color: var(--uc-primary-contrast);
+}
+
+/* While the photo is being moved, the cover itself is the handle: the upload
+ * scrim steps aside so a drag cannot turn into a new upload. */
+.uc-media-positioning .uc-media-edit-cover { display: none; }
+.uc-media-positioning .uc-cover-image { cursor: grab; touch-action: none; }
+.is-dragging .uc-cover-image { cursor: grabbing; }
+
+.uc-media-position-hint { display: none; }
+
+.uc-media-positioning .uc-media-position-hint {
+	position: absolute;
+	inset-block-start: .5rem;
+	inset-inline-start: .5rem;
+	display: block;
+	padding: .3rem .6rem;
+	border-radius: var(--uc-radius-sm);
+	background: rgba(16, 20, 24, .68);
+	color: #fff;
+	font-size: .78rem;
+}
+
+/* No hover on touch devices: keep the affordance on screen. */
+@media (hover: none) {
+	.uc-media-edit-cover { opacity: 1; }
+}
+
+.uc-account-avatar { position: relative; }
+
+/* The account cover keeps the account card's frame, exactly as the profile
+ * cover does: one rectangle around the whole card, photo included. */
+.uc-account-cover {
+	box-sizing: border-box;
+	border: 1px solid var(--uc-border);
+	border-block-end: 0;
+	border-radius: var(--uc-radius-lg) var(--uc-radius-lg) 0 0;
+	overflow: hidden;
+	aspect-ratio: var(--uc-cover-ratio, 3 / 1);
+	background: linear-gradient(120deg, var(--uc-primary), var(--uc-accent));
+}
+
+.uc-account-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.uc-account-header.has-media { border-radius: 0; border-block-start: 0; }
+
+/* ---------------------------------------------------- social links repeater
+ *
+ * One line per row on a desktop: the network picker (with the network's logo
+ * in a chip in front of it), then the username box, then the remove button.
+ * The row is given the full width of the form, and every column may shrink
+ * (`min-width: 0`), so a long network name or a theme's own control width can
+ * never make the boxes overlap each other.
+ */
+.uc-repeater-social .uc-social-row {
+	display: grid;
+	grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) auto;
+	align-items: center;
+	gap: var(--uc-space-3);
+}
+
+.uc-social-pick,
+.uc-social-value {
+	display: flex;
+	align-items: center;
+	gap: var(--uc-space-2);
+	min-width: 0;
+}
+
+/* The logo of the network the row is set to, next to the picker: a native
+ * dropdown cannot hold an image, and a letter or a misspelt mark is not a
+ * logo. It follows the palette, and takes the plugin's color once a network
+ * is chosen. */
+.uc-social-logo {
+	display: inline-grid;
+	place-items: center;
+	flex: 0 0 auto;
+	width: 2.75rem;
+	height: 2.75rem;
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius-sm);
+	background: var(--uc-bg);
+	color: var(--uc-text-muted);
+	font-size: 1.1rem;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.uc-social-logo svg { display: block; width: 1.25rem; height: 1.25rem; }
+.uc-social-logo.is-known { color: var(--uc-primary-text); border-color: color-mix(in srgb, var(--uc-primary) 35%, var(--uc-border)); }
+
+/* Both boxes in the row keep one height, the same as every other field. */
+.uc-repeater-social .uc-select,
+.uc-repeater-social .uc-input { min-height: 2.75rem; }
+
+.uc-social-pick .uc-select,
+.uc-social-value .uc-input {
+	flex: 1 1 auto;
+	width: 100%;
+	min-width: 0;
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+.uc-social-value .uc-repeater-remove {
+	flex: 0 0 auto;
+	align-self: stretch;
+}
+
+/* The network and the handle the row will produce, on their own line under the
+ * boxes. Plain text on purpose: the address itself belongs in the tooltip, not
+ * in a link that made a dotted username (john.doe) look like its own network. */
+.uc-handle-preview { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem; font-size: .78rem; color: var(--uc-text-muted); word-break: break-word; }
+.uc-handle-preview:empty { display: none; }
+.uc-handle-network { font-weight: 700; color: var(--uc-text); }
+.uc-handle-user { color: var(--uc-text-muted); }
+.uc-handle-preview a { color: var(--uc-primary-text); }
+
+/* On a phone the picker and the username box each own a full line. */
+.uc-repeater-social .uc-social-row { grid-template-columns: minmax(0, 1fr); }
+
+/* ========================================================= v0.5.1 additions */
+
+/* ------------------------------------------------------- narrow screens
+ *
+ * The sign-in card fills the width on a phone, and the About text is centred
+ * inside the panel so a short biography does not sit lopsided under the tabs. */
+.uc-auth { max-width: none; }
+.uc-panel-about .uc-about-list { text-align: center; }
+.uc-panel-about .uc-about-value { margin-inline: auto; }
+
+/* ------------------------------------------------- dropdown readability
+ *
+ * The list a <select> opens is drawn by the browser, not by these rules, and
+ * in dark mode it was painting dark text on a dark surface. The colours are
+ * therefore stated on the options themselves, so the popup follows the same
+ * palette as the box it belongs to, in either scheme. */
+.uc-select,
+.uc-select option,
+.uc-select optgroup {
+	background-color: var(--uc-bg);
+	color: var(--uc-text);
+}
+
+.uc-select option:checked,
+.uc-select option:hover {
+	background-color: var(--uc-primary);
+	color: var(--uc-primary-contrast);
+}
+
+/* ------------------------------------------------------- password fields
+ *
+ * The eye sits inside the box, at its end: the script wraps the input in
+ * .uc-input-affix and pins the button there, so the control keeps one height
+ * and the button can never fall under the field. */
+.uc-input-affix {
+	position: relative;
+	display: block;
+	min-width: 0;
+}
+
+/* The eye never sits where the password starts. A theme may force inputs to
+ * left-to-right inside a right-to-left page, so the page's direction cannot
+ * decide this: the script measures the field and marks the side opposite the
+ * one its text begins at, and the box keeps room on that same side. */
+.uc-input-affix[data-uc-toggle-side="right"] .uc-input { padding-right: 3rem; }
+.uc-input-affix[data-uc-toggle-side="left"] .uc-input { padding-left: 3rem; }
+
+.uc-password-toggle {
+	position: absolute;
+	inset-block-start: 50%;
+	transform: translateY(-50%);
+	display: grid;
+	place-items: center;
+	width: 2.15rem;
+	height: 2.15rem;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: transparent;
+	color: var(--uc-text-muted);
+	font: inherit;
+	font-size: 1.05rem;
+	line-height: 1;
+	cursor: pointer;
+	transition: background var(--uc-transition), color var(--uc-transition);
+}
+
+.uc-password-toggle:hover { background: var(--uc-bg-sunken); color: var(--uc-text); }
+.uc-password-toggle:focus-visible { outline: 2px solid var(--uc-primary); outline-offset: 1px; }
+
+/* Physical sides on purpose: they follow the field the script measured, not the
+ * document, so an RTL page with LTR inputs gets the eye on the right. */
+.uc-input-affix[data-uc-toggle-side="right"] .uc-password-toggle { right: .35rem; }
+.uc-input-affix[data-uc-toggle-side="left"] .uc-password-toggle { left: .35rem; }
+
+
+/* While the password is visible the eye is struck through, so the state is
+ * readable at a glance and not only through the button's label. */
+.uc-password-toggle .uc-password-eye { position: relative; display: block; }
+.uc-password-toggle .uc-password-eye::after {
+	content: "";
+	position: absolute;
+	inset-inline: -.25rem;
+	inset-block-start: 50%;
+	border-block-start: 2px solid currentColor;
+	transform: rotate(-32deg);
+	display: none;
+}
+.uc-password-toggle.is-visible { color: var(--uc-primary-text); }
+.uc-password-toggle.is-visible .uc-password-eye::after { display: block; }
+
+/* The rules under a new password, checked one by one as the member types.
+ * A met rule turns green; the box itself turns green only once every rule is
+ * met, so the field answers the question without the member counting ticks. */
+.uc-password-rules {
+	list-style: none;
+	margin: .5rem 0 0;
+	padding: 0;
+	display: grid;
+	gap: .2rem;
+	font-size: .82rem;
+	color: var(--uc-text-muted);
+}
+
+.uc-password-rule { display: flex; align-items: flex-start; gap: .45rem; line-height: 1.35; }
+
+.uc-password-rule-mark {
+	position: relative;
+	flex: 0 0 auto;
+	width: 1rem;
+	height: 1rem;
+	margin-block-start: .1rem;
+	border: 1.5px solid var(--uc-border-strong);
+	border-radius: 50%;
+	transition: background var(--uc-transition), border-color var(--uc-transition);
+}
+
+.uc-password-rule-mark::after {
+	content: "";
+	position: absolute;
+	inset-inline-start: .26rem;
+	inset-block-start: .1rem;
+	width: .26rem;
+	height: .48rem;
+	border: solid #fff;
+	border-width: 0 2px 2px 0;
+	transform: rotate(45deg);
+	opacity: 0;
+}
+
+.uc-password-rule.is-met { color: var(--uc-success-text); }
+.uc-password-rule.is-met .uc-password-rule-mark { background: var(--uc-success); border-color: var(--uc-success); }
+.uc-password-rule.is-met .uc-password-rule-mark::after { opacity: 1; }
+
+/* Green when every rule is met, and the confirm box matches it exactly. */
+.uc-input.is-valid { border-color: var(--uc-success); box-shadow: 0 0 0 1px var(--uc-success); }
+.uc-input.is-valid:focus { outline-color: var(--uc-success); }
+.uc-input.is-invalid { border-color: var(--uc-danger); box-shadow: 0 0 0 1px var(--uc-danger); }
+
+/* ------------------------------------------------------- add-media badges
+ *
+ * “Add here” is a plus, in the photo badge and in the file cards alike. */
+.uc-media-edit-icon { font-size: 1.1rem; font-weight: 700; line-height: 1; }
+.uc-upload-cam { font-size: 1.1rem; font-weight: 700; line-height: 1; }
+
+/* ------------------------------------------------------ access meta box
+ *
+ * The restriction picker on the post screen: a full-width select and one
+ * role per line. Kept here, not in a style attribute, so a theme can own it.
+ */
+.uc-access-select { width: 100%; }
+.uc-access-role { display: block; }
+
+/* ---------------------------------------------------------------- mobile-first restores
+ *
+ * The rules above are the phone layout: they used to live inside max-width
+ * queries, so a phone renders correctly with no query at all. These two
+ * blocks put the wider layouts back, and nothing else.
+ */
+
+/* Tablet and small laptop: what the 782px query used to give. */
+@media (min-width: 481px) {
+	.uc-button { width: auto; }
+	.uc-fields { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+	.uc-form-actions { align-items: center;	flex-direction: row; }
+	.uc-form-actions .uc-button { width: auto; }
+	.uc-form-links { justify-content: flex-start; }
+	.uc-members-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+	.uc-profile-avatar img { width: calc(var(--uc-avatar-size, 120px) * .85);	height: calc(var(--uc-avatar-size, 120px) * .85); }
+	.uc-profile-name { font-size: 1.3rem; }
+	.uc-search-fields > * { flex: 0 1 auto; }
+	.uc-social-button { justify-content: flex-start; }
+	.uc-social-buttons { flex-direction: row; }
+	.uc-submit { width: auto; }
+	.uc-upload-drop { max-width: 340px; }
+}
+
+/* Desktop: the layout the base rules used to hold. */
+@media (min-width: 783px) {
+	.uc-about-list { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));	padding: var(--uc-space-5); }
+	.uc-account-body { grid-template-columns: 240px minmax(0, 1fr);	padding: var(--uc-space-5); }
+	.uc-account-header { flex-direction: row;	text-align: start; }
+	.uc-account-identity { display: block;	flex-direction: row;	align-items: stretch; }
+	.uc-account-identity .uc-button + .uc-button { margin-block-start: 0; }
+	.uc-account-meta { justify-content: flex-start; }
+	/* On a computer the tabs are a plain sidebar again: no phone grid, no
+	 * centred label and no surface of their own. */
+	.uc-account-nav-item a { padding: .6rem .8rem;	font-size: .9rem;	white-space: normal;	justify-content: flex-start;	text-align: start;	min-height: 0;	background: transparent;	border: 0;	box-shadow: none; }
+	.uc-account-nav-item.is-active a { background: var(--uc-bg);	border: 0;	box-shadow: var(--uc-shadow-sm); }
+	.uc-account-nav-list { display: flex;	gap: var(--uc-space-1);	justify-content: flex-start;	flex-direction: column;	overflow-x: visible; }
+	.uc-auth { max-width: var(--uc-form-max-width, 520px); }
+	.uc-button { width: auto; }
+	.uc-fields { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+	.uc-form-actions { align-items: center;	flex-direction: row; }
+	.uc-form-actions .uc-button { width: auto; }
+	.uc-form-links { justify-content: flex-start; }
+	.uc-member-card-grid { padding: var(--uc-space-5); }
+	.uc-member-card-list { grid-template-columns: auto minmax(0, 1fr) auto; }
+	.uc-member-card-list .uc-member-actions { justify-content: flex-end;	grid-column: auto; }
+	.uc-members-grid { grid-template-columns: repeat(auto-fill, minmax(var(--uc-card-min), 1fr)); }
+	.uc-panel-about .uc-about-list { text-align: start; }
+	.uc-panel-about .uc-about-value { margin-inline: 0; }
+	.uc-profile-actions { width: auto;	justify-content: flex-start; }
+	.uc-profile-actions .uc-button { flex: 0 1 auto; }
+	.uc-profile-avatar img { width: var(--uc-avatar-size, 120px);	height: var(--uc-avatar-size, 120px);	border-width: 4px; }
+	.uc-profile-cover { border-radius: var(--uc-radius-lg) var(--uc-radius-lg) 0 0; }
+	.uc-profile-header { grid-template-columns: auto minmax(0, 1fr) auto;	gap: var(--uc-space-4);	align-items: start;	padding: var(--uc-space-5);	flex-direction: row;	justify-items: normal;	text-align: start; }
+	/* On a computer the block follows the language instead of being centred:
+	 * `start` is the right edge in a right-to-left language and the left edge
+	 * in the other one, and so is `flex-start` in each row. */
+	.uc-profile-meta { justify-content: flex-start;	text-align: start; }
+	.uc-profile-meta .uc-social-links { justify-content: flex-start; }
+	.uc-profile-name-row { justify-content: flex-start; }
+	.uc-profile-name { font-size: 1.6rem; }
+	.uc-profile-summary { width: auto;	text-align: start; }
+	.uc-profile-tab-item a { white-space: normal; }
+	.uc-profile-tab-list { flex-wrap: wrap;	overflow-x: visible;	-webkit-overflow-scrolling: auto;	padding-block-end: 0;	scrollbar-width: auto; }
+	.uc-repeater-ingredients .uc-repeater-row { grid-template-columns: 5.5rem 7rem minmax(0, 1fr) minmax(0, .8fr) auto; }
+	.uc-repeater-ingredients .uc-repeater-row .uc-repeater-remove { grid-column: auto; }
+	.uc-repeater-instructions .uc-repeater-index { align-self: start;	order: 0;	flex: 0 1 auto; }
+	.uc-repeater-instructions .uc-repeater-remove { order: 0;	flex: 0 1 auto;	margin-inline-start: 0; }
+	.uc-repeater-instructions .uc-repeater-row { align-items: start;	display: grid;	flex-wrap: nowrap;	gap: var(--uc-space-2); }
+	.uc-repeater-instructions .uc-repeater-step-text { width: 100%;	order: 0;	flex: 0 1 auto;	min-width: auto;	max-width: 100%; }
+	.uc-repeater-instructions .uc-step-media { order: 0;	flex: 0 1 auto; }
+	.uc-repeater-row .uc-input { min-width: auto;	max-width: 100%; }
+	.uc-repeater-row .uc-select { min-width: auto;	max-width: 100%; }
+	.uc-repeater-social .uc-social-row { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) auto; }
+	.uc-search-fields > * { flex: 0 1 auto; }
+	.uc-social-button { justify-content: flex-start; }
+	.uc-social-buttons { flex-direction: row; }
+	.uc-submit { width: auto; }
+	.uc-upload-drop { max-width: 340px; }
+}
+
+/* ------------------------------------------------------------- ratings */
+
+/* One row: the label, the average as a number, one line of stars (the
+ * buttons a visitor may click, or the stars drawn to the average when they
+ * may not), the number of votes and — when they may vote — nothing else.
+ * The row follows the language of the page because every side of it is a
+ * logical property. */
+.uc-rating {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--uc-space-2);
+	font-size: .95em;
+}
+
+.uc-rating-label { font-weight: 600; }
+
+.uc-stars {
+	position: relative;
+	display: inline-block;
+	line-height: 1;
+	letter-spacing: .12em;
+	font-size: 1.2em;
+	white-space: nowrap;
+}
+
+.uc-stars-base { color: var(--uc-border); }
+
+/* The filled half is the same row of stars, clipped to the average: the
+ * stars of a 3.4 line up with the stars of a 5.0 exactly. */
+.uc-stars-fill {
+	position: absolute;
+	inset-block-start: 0;
+	inset-inline-start: 0;
+	overflow: hidden;
+	width: var(--uc-stars, 0%);
+	color: var(--uc-accent);
+}
+
+.uc-rating-average { font-weight: 700; }
+.uc-rating-count { color: var(--uc-text-muted); }
+
+.uc-rating-buttons { display: inline-flex; gap: 2px; }
+
+.uc-rating-star {
+	border: 0;
+	background: none;
+	padding: 0 2px;
+	font-size: 1.2em;
+	line-height: 1;
+	color: var(--uc-border);
+	cursor: pointer;
+	transition: color var(--uc-transition, .15s ease);
+}
+
+/* A star lights up when it is part of the saved score, and when it stands
+ * at or before the star under the pointer: hovering the fourth star keeps
+ * the three before it lit, so the row shows the score the click would give. */
+.uc-rating-star.is-on,
+.uc-rating-star.is-preview,
+.uc-rating-star:focus-visible { color: var(--uc-accent); }
+
+.uc-rating-star:focus-visible { outline: 2px solid var(--uc-accent); outline-offset: 1px; }
+
+/* The sign-in note takes a line of its own under the stars. */
+.uc-rating-note {
+	flex-basis: 100%;
+	margin: 0;
+	font-size: .85em;
+	color: var(--uc-text-muted);
+}
+
+.uc-rating-bar {
+	margin-block-start: var(--uc-space-4);
+	padding-block-start: var(--uc-space-4);
+	border-block-start: 1px solid var(--uc-border);
+}
+
+/* The two figures under a member's name. On a phone the row takes the whole
+ * column and everything in it — the average, the stars, the number of votes
+ * and the note — sits in the middle, under the name; from the width where the
+ * header stands aside, they start at the edge the language starts on. */
+.uc-profile-stats {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: var(--uc-space-2) var(--uc-space-4);
+	width: 100%;
+	margin-block-start: var(--uc-space-2);
+	text-align: center;
+}
+
+/* A row is a flex item, so its own `justify-content` alone would not move it:
+ * it has to span the column before the contents can be centred in it. */
+.uc-profile-stats .uc-rating {
+	flex: 1 1 100%;
+	justify-content: center;
+	text-align: center;
+}
+
+/* ------------------------------------------------------------- trophies */
+
+/* The badges a member carries, in one row that wraps. The row is centred on
+ * a phone, like the name above it, and starts at the edge on a computer. */
+.uc-trophies {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: var(--uc-space-2);
+	margin-block: var(--uc-space-3);
+}
+
+.uc-trophy {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 3px 10px;
+	border-radius: var(--uc-radius-pill, 999px);
+	border: 1px solid var(--uc-border);
+	background: var(--uc-bg-soft);
+	font-size: .85em;
+}
+
+.uc-trophy-label { font-weight: 600; }
+
+/* A badge carries its tier the way the long-running badge systems do it:
+ * bronze for the first step, silver for steady writing, gold for the long
+ * run. Only the border takes the colour, so a row of them stays quiet. */
+.uc-trophy-tier-bronze { border-color: #c9834a; }
+.uc-trophy-tier-silver { border-color: #9aa3ad; }
+.uc-trophy-tier-gold { border-color: #cfa93c; }
+
+@media (min-width: 783px) {
+	.uc-profile-stats {
+		justify-content: flex-start;
+		width: auto;
+		text-align: start;
+	}
+
+	.uc-profile-stats .uc-rating {
+		flex: 0 1 auto;
+		justify-content: flex-start;
+		text-align: start;
+	}
+
+	.uc-trophies { justify-content: flex-start; }
+}
