@@ -19,7 +19,7 @@ $user_id = (int) $args['user_id'];
 $types   = Usercraft()->account()->tab_items( 'notifications' );
 ?>
 <section class="uc-panel uc-panel-notifications">
-	<h2 class="uc-panel-title"><?php esc_html_e( 'Notifications', 'usercraft-membership' ); ?></h2>
+	<h2 class="uc-panel-title"><?php echo usercraft_icon( 'bell' ); ?><?php esc_html_e( 'Notifications', 'usercraft-membership' ); ?></h2>
 	<p class="uc-panel-description"><?php esc_html_e( 'Choose which emails you would like to receive.', 'usercraft-membership' ); ?></p>
 
 	<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" class="uc-form uc-form-account">
@@ -41,7 +41,7 @@ $types   = Usercraft()->account()->tab_items( 'notifications' );
 		<?php endforeach; ?>
 
 		<div class="uc-form-actions">
-			<button type="submit" class="uc-button uc-button-primary"><?php esc_html_e( 'Save preferences', 'usercraft-membership' ); ?></button>
+			<button type="submit" class="uc-button uc-button-primary"><?php echo usercraft_icon( 'bell' ); ?><?php esc_html_e( 'Save preferences', 'usercraft-membership' ); ?></button>
 		</div>
 	</form>
 </section>

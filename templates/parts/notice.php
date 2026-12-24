@@ -20,13 +20,13 @@ if ( ! $message ) {
 }
 
 $icons = array(
-	'success' => '✓',
-	'error'   => '!',
-	'info'    => 'i',
-	'warning' => '!',
+	'success' => 'check-circle',
+	'error'   => 'alert-circle',
+	'info'    => 'info',
+	'warning' => 'alert-triangle',
 );
 ?>
 <div class="uc-notice uc-notice-<?php echo esc_attr( $type ); ?>" role="<?php echo 'error' === $type ? 'alert' : 'status'; ?>">
-	<span class="uc-notice-icon" aria-hidden="true"><?php echo esc_html( isset( $icons[ $type ] ) ? $icons[ $type ] : 'i' ); ?></span>
+	<span class="uc-notice-icon" aria-hidden="true"><?php echo usercraft_icon( isset( $icons[ $type ] ) ? (string) $icons[ $type ] : 'help-circle' ); ?></span>
 	<span class="uc-notice-text"><?php echo wp_kses_post( $message ); ?></span>
 </div>

@@ -668,68 +668,105 @@ class Settings {
 		$tabs    = $this->tabs();
 		$tab     = $this->current_tab();
 		$options = Usercraft()->options();
+		$icons   = $this->tab_icons();
+		$intros  = $this->tab_intros();
+		$current = isset( $tabs[ $tab ] ) ? $tabs[ $tab ] : array(
+			'label'  => __( 'Settings', 'usercraft-membership' ),
+			'fields' => array(),
+		);
+		$intro   = '';
+
+		if ( isset( $current['description'] ) && '' !== trim( (string) $current['description'] ) ) {
+			$intro = (string) $current['description'];
+		} elseif ( isset( $intros[ $tab ] ) ) {
+			$intro = (string) $intros[ $tab ];
+		}
 		?>
-		<div class="wrap uc-admin">
-			<h1 class="uc-admin-title">
-				<?php echo wp_kses( Admin::logo_image(), usercraft_allowed_html() ); ?>
-				<?php esc_html_e( 'UserCraft settings', 'usercraft-membership' ); ?>
-			</h1>
+		<div class="wrap uc-admin uc-settings">
+			<h1 class="screen-reader-text"><?php esc_html_e( 'UserCraft settings', 'usercraft-membership' ); ?></h1>
 
-			<?php if ( isset( $_GET['usercraft_saved'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- a read-only request parameter on a screen that changes nothing; a nonce would only break shared and bookmarked filter links. ?>
-				<?php self::admin_notice( __( 'Settings saved.', 'usercraft-membership' ) ); ?>
-			<?php endif; ?>
+			<div class="uc-settings-shell">
+				<nav class="uc-settings-sidebar" aria-label="<?php esc_attr_e( 'UserCraft settings', 'usercraft-membership' ); ?>">
+					<p class="uc-settings-sidebar-title"><?php esc_html_e( 'Settings', 'usercraft-membership' ); ?></p>
+					<ul class="uc-settings-nav">
+						<?php foreach ( $tabs as $slug => $definition ) : ?>
+							<?php
+							$icon  = isset( $icons[ $slug ] ) ? (string) $icons[ $slug ] : 'dashicons-admin-generic';
+							$is_on = $slug === $tab;
+							?>
+							<li>
+								<a class="uc-settings-nav-link<?php echo $is_on ? ' is-active' : ''; ?>" href="<?php echo esc_url( add_query_arg( array( 'page' => 'usercraft-settings', 'tab' => $slug ), admin_url( 'admin.php' ) ) ); ?>"<?php echo $is_on ? ' aria-current="page"' : ''; ?>>
+									<span class="dashicons <?php echo esc_attr( $icon ); ?>" aria-hidden="true"></span>
+									<span class="uc-settings-nav-label"><?php echo esc_html( $definition['label'] ); ?></span>
+								</a>
+							</li>
+						<?php endforeach; ?>
+					</ul>
+				</nav>
 
-			<?php if ( isset( $_GET['usercraft_reset'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- a read-only request parameter on a screen that changes nothing; a nonce would only break shared and bookmarked filter links. ?>
-				<?php
-				// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- a read-only request parameter on a screen that changes nothing; a nonce would only break shared and bookmarked filter links.
-				$scope = sanitize_key( wp_unslash( $_GET['usercraft_reset'] ) );
-				self::admin_notice(
-					'all' === $scope
-						? __( 'The settings are back to their defaults.', 'usercraft-membership' )
-						: __( 'The settings on this tab are back to their defaults.', 'usercraft-membership' )
-				);
-				?>
-			<?php endif; ?>
+				<main class="uc-settings-main">
+					<header class="uc-settings-page-head">
+						<h2 class="uc-settings-page-title">
+							<?php echo wp_kses( Admin::logo_image(), usercraft_allowed_html() ); ?>
+							<?php echo esc_html( $current['label'] ); ?>
+						</h2>
+						<?php if ( '' !== $intro ) : ?>
+							<p class="uc-settings-page-desc"><?php echo esc_html( $intro ); ?></p>
+						<?php endif; ?>
+					</header>
 
-			<h2 class="nav-tab-wrapper">
-				<?php foreach ( $tabs as $slug => $definition ) : ?>
-					<a class="nav-tab<?php echo esc_attr( $slug === $tab ? ' nav-tab-active' : '' ); ?>" href="<?php echo esc_url( add_query_arg( array( 'page' => 'usercraft-settings', 'tab' => $slug ), admin_url( 'admin.php' ) ) ); ?>">
-						<?php echo esc_html( $definition['label'] ); ?>
-					</a>
-				<?php endforeach; ?>
-			</h2>
+					<?php if ( isset( $_GET['usercraft_saved'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- a read-only request parameter on a screen that changes nothing; a nonce would only break shared and bookmarked filter links. ?>
+						<?php self::admin_notice( __( 'Settings saved.', 'usercraft-membership' ) ); ?>
+					<?php endif; ?>
 
-			<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" class="uc-settings-form">
-				<input type="hidden" name="action" value="usercraft_save_settings" />
-				<input type="hidden" name="usercraft_tab" value="<?php echo esc_attr( $tab ); ?>" />
-				<?php wp_nonce_field( 'usercraft_save_settings' ); ?>
+					<?php if ( isset( $_GET['usercraft_reset'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- a read-only request parameter on a screen that changes nothing; a nonce would only break shared and bookmarked filter links. ?>
+						<?php
+						// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- a read-only request parameter on a screen that changes nothing; a nonce would only break shared and bookmarked filter links.
+						$scope = sanitize_key( wp_unslash( $_GET['usercraft_reset'] ) );
+						self::admin_notice(
+							'all' === $scope
+								? __( 'The settings are back to their defaults.', 'usercraft-membership' )
+								: __( 'The settings on this tab are back to their defaults.', 'usercraft-membership' )
+						);
+						?>
+					<?php endif; ?>
 
-				<?php
-				if ( 'pages' === $tab ) {
-					$this->render_pages( $options );
-				} elseif ( 'emails' === $tab ) {
-					$this->render_emails( $options, $tabs['emails']['fields'] );
-				} elseif ( 'appearance' === $tab ) {
-					$this->render_appearance();
-				} elseif ( 'access' === $tab ) {
-					$this->render_access( $options );
-				} elseif ( 'security' === $tab ) {
-					$this->render_security( $options, $tabs['security']['fields'] );
-				} else {
-					$this->render_fields( $this->with_headings( $tab, $tabs[ $tab ]['fields'] ), $options );
-				}
-				?>
+					<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" class="uc-settings-form">
+						<input type="hidden" name="action" value="usercraft_save_settings" />
+						<input type="hidden" name="usercraft_tab" value="<?php echo esc_attr( $tab ); ?>" />
+						<?php wp_nonce_field( 'usercraft_save_settings' ); ?>
 
-				<?php submit_button( __( 'Save changes', 'usercraft-membership' ), 'submit', 'usercraft_save_settings' ); ?>
-			</form>
+						<?php
+						if ( 'pages' === $tab ) {
+							$this->render_pages( $options );
+						} elseif ( 'emails' === $tab ) {
+							$this->render_emails( $options, $tabs['emails']['fields'] );
+						} elseif ( 'appearance' === $tab ) {
+							$this->render_appearance();
+						} elseif ( 'access' === $tab ) {
+							$this->render_access( $options );
+						} elseif ( 'security' === $tab ) {
+							$this->render_security( $options, $tabs['security']['fields'] );
+						} else {
+							$this->render_fields( $this->with_headings( $tab, $tabs[ $tab ]['fields'] ), $options, (string) $current['label'] );
+						}
+						?>
 
-			<?php
-			if ( 'pages' === $tab ) {
-				$this->render_page_confirmation();
-			}
+						<div class="uc-settings-actions">
+							<p class="uc-settings-unsaved" data-uc-unsaved hidden><?php esc_html_e( 'You have unsaved changes. Save them before leaving this screen.', 'usercraft-membership' ); ?></p>
+							<?php submit_button( __( 'Save changes', 'usercraft-membership' ), 'primary', 'usercraft_save_settings', false ); ?>
+						</div>
+					</form>
 
-			$this->render_restore( $tab, $tabs );
-			?>
+					<?php
+					if ( 'pages' === $tab ) {
+						$this->render_page_confirmation();
+					}
+
+					$this->render_restore( $tab, $tabs );
+					?>
+				</main>
+			</div>
 		</div>
 		<?php
 	}
@@ -756,36 +793,39 @@ class Settings {
 
 		$label = isset( $tabs[ $tab ]['label'] ) ? (string) $tabs[ $tab ]['label'] : '';
 		?>
-		<h2><?php esc_html_e( 'Restore this section', 'usercraft-membership' ); ?></h2>
-		<p class="description">
+		<section class="uc-settings-card uc-settings-danger">
+			<header class="uc-settings-card-head">
+				<h3 class="uc-settings-card-title"><?php esc_html_e( 'Restore this section', 'usercraft-membership' ); ?></h3>
+				<p class="uc-settings-card-help description">
+					<?php
+					printf(
+						/* translators: %s: label of the settings tab the button sits on. */
+						esc_html__( 'Puts the settings on this tab (%s) back to the way the plugin ships. The other tabs keep the values you chose, and forms, directories, members and their data are never touched.', 'usercraft-membership' ),
+						esc_html( $label )
+					);
+					?>
+				</p>
+			</header>
+			<div class="uc-settings-card-body uc-settings-danger-actions">
+				<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" onsubmit="return confirm('<?php echo esc_js( __( 'Put the settings on this tab back to their default values? Your own choices on this tab are lost; the other tabs and the member data stay.', 'usercraft-membership' ) ); ?>');">
+					<input type="hidden" name="action" value="usercraft_reset_settings" />
+					<input type="hidden" name="usercraft_tab" value="<?php echo esc_attr( $tab ); ?>" />
+					<input type="hidden" name="usercraft_scope" value="section" />
+					<?php wp_nonce_field( 'usercraft_reset_settings' ); ?>
+					<?php submit_button( __( 'Restore this section', 'usercraft-membership' ), 'secondary', 'usercraft_reset_settings', false ); ?>
+				</form>
+				<?php if ( 'general' === $tab ) : ?>
+					<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" onsubmit="return confirm('<?php echo esc_js( __( 'Put every UserCraft setting back to its default value? Your own choices are lost; the pages and the member data stay.', 'usercraft-membership' ) ); ?>');">
+						<input type="hidden" name="action" value="usercraft_reset_settings" />
+						<input type="hidden" name="usercraft_tab" value="<?php echo esc_attr( $tab ); ?>" />
+						<input type="hidden" name="usercraft_scope" value="all" />
+						<?php wp_nonce_field( 'usercraft_reset_settings' ); ?>
+						<?php submit_button( __( 'Restore all settings', 'usercraft-membership' ), 'secondary', 'usercraft_reset_settings_all', false ); ?>
+					</form>
+				<?php endif; ?>
+			</div>
+		</section>
 		<?php
-			printf(
-				/* translators: %s: label of the settings tab the button sits on. */
-				esc_html__( 'Puts the settings on this tab (%s) back to the way the plugin ships. The other tabs keep the values you chose, and forms, directories, members and their data are never touched.', 'usercraft-membership' ),
-				esc_html( $label )
-								);
-		?>
-		</p>
-		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" onsubmit="return confirm('<?php echo esc_js( __( 'Put the settings on this tab back to their default values? Your own choices on this tab are lost; the other tabs and the member data stay.', 'usercraft-membership' ) ); ?>');">
-			<input type="hidden" name="action" value="usercraft_reset_settings" />
-			<input type="hidden" name="usercraft_tab" value="<?php echo esc_attr( $tab ); ?>" />
-			<input type="hidden" name="usercraft_scope" value="section" />
-			<?php wp_nonce_field( 'usercraft_reset_settings' ); ?>
-			<?php submit_button( __( 'Restore this section', 'usercraft-membership' ), 'secondary', 'usercraft_reset_settings' ); ?>
-		</form>
-
-		<?php if ( 'general' === $tab ) : ?>
-			<h2><?php esc_html_e( 'Restore all settings', 'usercraft-membership' ); ?></h2>
-			<p class="description"><?php esc_html_e( 'Puts every UserCraft setting back to the way the plugin ships: colours, tabs, limits, wording and the rest. The pages you chose stay as they are, and forms, directories, members and their data are never touched.', 'usercraft-membership' ); ?></p>
-			<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" onsubmit="return confirm('<?php echo esc_js( __( 'Put every UserCraft setting back to its default value? Your own choices are lost; the pages and the member data stay.', 'usercraft-membership' ) ); ?>');">
-				<input type="hidden" name="action" value="usercraft_reset_settings" />
-				<input type="hidden" name="usercraft_tab" value="<?php echo esc_attr( $tab ); ?>" />
-				<input type="hidden" name="usercraft_scope" value="all" />
-				<?php wp_nonce_field( 'usercraft_reset_settings' ); ?>
-				<?php submit_button( __( 'Restore all settings', 'usercraft-membership' ), 'secondary', 'usercraft_reset_settings_all' ); ?>
-			</form>
-			<?php
-		endif;
 	}
 
 	/**
@@ -908,8 +948,10 @@ class Settings {
 	 * @param object $options Options service.
 	 * @return void
 	 */
-	private function render_fields( $fields, $options ) {
-		echo '<table class="form-table" role="presentation"><tbody>';
+	private function render_fields( $fields, $options, $title = '' ) {
+		$open = false;
+		$head = array( 'title' => (string) $title, 'help' => '' );
+		$body = '';
 
 		foreach ( $fields as $id => $field ) {
 			$field = wp_parse_args(
@@ -923,230 +965,364 @@ class Settings {
 				)
 			);
 
-			// An `order` or `tab_items` field only exists so its values are
+			// An `order` or `tab_items` row only exists so its values are
 			// sanitized: the tab rows above it carry the inputs themselves.
 			if ( 'order' === $field['type'] || 'tab_items' === $field['type'] ) {
 				continue;
 			}
 
-			// A heading groups the rows under it and stores nothing of its own.
 			if ( 'heading' === $field['type'] ) {
-				echo '<tr class="uc-settings-heading"><th colspan="2"><h2>' . esc_html( $field['label'] ) . '</h2>';
-
-				if ( '' !== (string) $field['help'] ) {
-					echo '<p class="description">' . esc_html( $field['help'] ) . '</p>';
+				if ( $open ) {
+					$this->print_card( $head, $body );
 				}
 
-				echo '</th></tr>';
+				$head = array( 'title' => (string) $field['label'], 'help' => (string) $field['help'] );
+				$body = '';
+				$open = true;
 				continue;
 			}
 
-			// A field's own default answers for an option that was never saved: an
-			// add-on registers a tab with defaults of 1, and without this the box
-			// rendered unchecked until the tab was saved once, while the feature
-			// it switches on was already running.
-			$field_default = array_key_exists( 'default', $field ) ? $field['default'] : null;
-			$value         = $options->get( $id, $field_default );
-			$name          = 'usercraft_options[' . $id . ']';
+			if ( ! $open ) {
+				$head = array( 'title' => (string) $title, 'help' => '' );
+				$body = '';
+				$open = true;
+			}
 
-			echo '<tr><th scope="row"><label for="uc-opt-' . esc_attr( $id ) . '">' . esc_html( $field['label'] ) . '</label></th><td>';
+			$body .= $this->render_field( (string) $id, $field, $options );
+		}
 
-			switch ( $field['type'] ) {
-				case 'html':
-					echo wp_kses_post( $field['help'] );
-					$field['help'] = '';
-					break;
+		if ( $open ) {
+			$this->print_card( $head, $body );
+		}
+	}
 
-				case 'textarea':
-					printf(
-						'<textarea class="large-text code" rows="5" id="uc-opt-%s" name="%s">%s</textarea>',
-						esc_attr( $id ),
+	/**
+	 * Print one card of the settings form.
+	 *
+	 * @param array  $head Card title and help.
+	 * @param string $body Field markup, escaped as it was built.
+	 * @return void
+	 */
+	private function print_card( $head, $body ) {
+		$title = isset( $head['title'] ) ? (string) $head['title'] : '';
+		$help  = isset( $head['help'] ) ? (string) $head['help'] : '';
+
+		echo '<section class="uc-settings-card">';
+
+		if ( '' !== $title || '' !== $help ) {
+			echo '<header class="uc-settings-card-head uc-settings-heading">';
+
+			if ( '' !== $title ) {
+				echo '<h3 class="uc-settings-card-title">' . esc_html( $title ) . '</h3>';
+			}
+
+			if ( '' !== $help ) {
+				echo '<p class="uc-settings-card-help description">' . esc_html( $help ) . '</p>';
+			}
+
+			echo '</header>';
+		}
+
+		echo '<div class="uc-settings-card-body">' . $body . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- every field is escaped in render_field().
+		echo '</section>';
+	}
+
+	/**
+	 * Print the tabs and descriptions of each settings screen.
+	 *
+	 * @return array<string,string>
+	 */
+	private function tab_intros() {
+		// Every line is one the plugin already prints elsewhere, so the
+		// heading above each group and the line under the tab title come from
+		// the same translated sentence.
+		$intros = array(
+			'general'    => __( 'Who may join, what a new account becomes and what it can do.', 'usercraft-membership' ),
+			'members'    => __( 'An account page is what every site needs. A public profile is a second screen, and it is published from the first request — this is where it is turned off, together with the button that links to it.', 'usercraft-membership' ),
+			'forms'      => __( 'How large a file may be, at what size the stored copy is made and how far it is compressed. Zero in a photo or cover limit follows the profile limit above it.', 'usercraft-membership' ),
+			'appearance' => __( 'Pick a preset to match UserCraft pages to your site design, then fine-tune single colors below. Leave an override empty to keep the preset value.', 'usercraft-membership' ),
+			'access'     => __( 'Choose who may open the member directory page.', 'usercraft-membership' ),
+			'security'   => __( 'Words a username may not contain, addresses that may not be used, and how often a password may be reset.', 'usercraft-membership' ),
+			'emails'     => __( 'Where the site’s own messages go, what they are sent from, and whether they are styled.', 'usercraft-membership' ),
+			'pages'      => __( 'Each UserCraft screen renders on one WordPress page. Activation creates the pages that are missing, with an English address; an existing page is never claimed or changed on its own.', 'usercraft-membership' ),
+		);
+
+		/**
+		 * Filter the line each settings tab opens with.
+		 *
+		 * @param array $intros Tab slug => description.
+		 */
+		return (array) apply_filters( 'usercraft_settings_tab_intros', $intros );
+	}
+
+	/**
+	 * The icon each settings tab carries in the sidebar.
+	 *
+	 * @return array<string,string>
+	 */
+	private function tab_icons() {
+		$icons = array(
+			'general'    => 'dashicons-admin-generic',
+			'members'    => 'dashicons-groups',
+			'forms'      => 'dashicons-feedback',
+			'bookmarks'  => 'dashicons-star-filled',
+			'appearance' => 'dashicons-admin-appearance',
+			'access'     => 'dashicons-lock',
+			'security'   => 'dashicons-shield',
+			'emails'     => 'dashicons-email-alt',
+			'pages'      => 'dashicons-admin-page',
+			// Add-ons: each package brings its own settings tab, so it gets a
+			// matching mark in the sidebar instead of the generic cog.
+			'captcha'       => 'dashicons-shield-alt',
+			'presence'      => 'dashicons-visibility',
+			'publishing'    => 'dashicons-edit',
+			'ratings'       => 'dashicons-star-half',
+			'recipes'       => 'dashicons-book',
+			'sms'           => 'dashicons-smartphone',
+			'social'        => 'dashicons-groups',
+			'social-links'  => 'dashicons-share',
+			'verification'  => 'dashicons-yes-alt',
+			'woocommerce'   => 'dashicons-cart',
+			'edd'           => 'dashicons-download',
+			'support'       => 'dashicons-sos',
+		);
+
+		/**
+		 * Filter the icon of each settings tab.
+		 *
+		 * @param array $icons Tab slug => Dashicon class.
+		 */
+		return (array) apply_filters( 'usercraft_settings_tab_icons', $icons );
+	}
+
+	/**
+	 * One field of the settings form.
+	 *
+	 * @param string $id      Field id.
+	 * @param array  $field   Field definition.
+	 * @param object $options Options service.
+	 * @return string Escaped markup.
+	 */
+	private function render_field( $id, $field, $options ) {
+		$field_default = array_key_exists( 'default', $field ) ? $field['default'] : null;
+		$value         = $options->get( $id, $field_default );
+		$name          = 'usercraft_options[' . $id . ']';
+		$label         = (string) $field['label'];
+		$help          = isset( $field['help'] ) ? (string) $field['help'] : '';
+		$help_id       = '' !== $help ? 'uc-help-' . $id : '';
+		$described     = '' !== $help_id ? ' aria-describedby="' . esc_attr( $help_id ) . '"' : '';
+		$classes       = 'uc-field uc-field-' . sanitize_html_class( (string) $field['type'] );
+		$control       = '';
+		$label_html    = '';
+
+		if ( 'html' === $field['type'] ) {
+			return '<div class="uc-field uc-field-notice">' . wp_kses_post( $help ) . '</div>';
+		}
+
+		switch ( $field['type'] ) {
+			case 'textarea':
+				$control = sprintf(
+					'<textarea class="large-text code" rows="5" id="uc-opt-%1$s" name="%2$s"%3$s>%4$s</textarea>',
+					esc_attr( $id ),
+					esc_attr( $name ),
+					$described,
+					esc_textarea( is_scalar( $value ) ? (string) $value : '' )
+				);
+				break;
+
+			case 'checkbox':
+				$classes .= ' uc-field-toggle';
+				$control  = sprintf(
+					'<input type="hidden" name="%1$s" value="0" /><label class="uc-switch"><input type="checkbox" id="uc-opt-%2$s" name="%1$s" value="1"%3$s%4$s /><span class="uc-switch-track" aria-hidden="true"></span><span class="uc-switch-text">%5$s</span></label>',
+					esc_attr( $name ),
+					esc_attr( $id ),
+					checked( $value, 1, false ),
+					$described,
+					esc_html( isset( $field['checkbox_label'] ) ? (string) $field['checkbox_label'] : __( 'Enabled', 'usercraft-membership' ) )
+				);
+				break;
+
+			case 'select':
+				$choices = '';
+
+				foreach ( (array) $field['options'] as $key => $choice ) {
+					$choices .= sprintf(
+						'<option value="%s"%s>%s</option>',
+						esc_attr( $key ),
+						selected( (string) $value, (string) $key, false ),
+						esc_html( translate_user_role( (string) $choice ) )
+					);
+				}
+
+				$control = sprintf(
+					'<select id="uc-opt-%1$s" name="%2$s"%3$s>%4$s</select>',
+					esc_attr( $id ),
+					esc_attr( $name ),
+					$described,
+					$choices
+				);
+				break;
+
+			case 'checkboxes':
+				$choices = '';
+
+				foreach ( (array) $field['options'] as $key => $choice ) {
+					$choices .= sprintf(
+						'<label class="uc-option-stack"><input type="checkbox" name="%1$s[]" value="%2$s"%3$s /> %4$s</label>',
 						esc_attr( $name ),
-						esc_textarea( is_scalar( $value ) ? (string) $value : '' )
+						esc_attr( $key ),
+						checked( in_array( (string) $key, array_map( 'strval', (array) $value ), true ), true, false ),
+						esc_html( is_array( $choice ) ? (string) ( $choice['label'] ?? $choice['native'] ?? '' ) : (string) $choice )
 					);
-					break;
+				}
 
-				case 'checkbox':
-					echo '<input type="hidden" name="' . esc_attr( $name ) . '" value="0" />';
-					echo '<label><input type="checkbox" id="uc-opt-' . esc_attr( $id ) . '" name="' . esc_attr( $name ) . '" value="1"' . checked( $value, 1, false ) . ' /> ';
-					echo esc_html( isset( $field['checkbox_label'] ) ? $field['checkbox_label'] : __( 'Enabled', 'usercraft-membership' ) ) . '</label>';
-					break;
+				$control = '<fieldset class="uc-checkboxes"' . $described . '>' . $choices . '</fieldset>';
+				break;
 
-				case 'tabs':
-					$order_option = isset( $field['order_option'] ) ? $field['order_option'] : $id . '_order';
-					$order        = usercraft_tab_positions( (array) $options->get( $order_option, array() ) );
-					$enabled      = array_map( 'strval', (array) $value );
-					$slugs        = array_keys( (array) $field['options'] );
-					$default      = array_flip( $slugs );
-					$items        = isset( $field['items'] ) ? (array) $field['items'] : array();
-					$items_option = isset( $field['items_option'] ) ? (string) $field['items_option'] : '';
-					$shown_items  = array();
+			case 'color':
+				$control = sprintf(
+					'<input type="text" class="uc-color-field" id="uc-opt-%1$s" name="%2$s" value="%3$s"%4$s />',
+					esc_attr( $id ),
+					esc_attr( $name ),
+					esc_attr( is_scalar( $value ) ? (string) $value : '' ),
+					$described
+				);
+				break;
 
-					if ( '' !== $items_option ) {
-						$shown_items = (array) $options->get( $items_option, array() );
+			case 'number':
+				$step = isset( $field['step'] ) ? (string) $field['step'] : '';
+				$min  = isset( $field['min'] ) ? (string) $field['min'] : '';
+				$max  = isset( $field['max'] ) ? (string) $field['max'] : '';
+				$box  = sprintf(
+					'<input type="number" class="small-text uc-number" id="uc-opt-%1$s" name="%2$s" value="%3$s"%4$s%5$s%6$s%7$s />',
+					esc_attr( $id ),
+					esc_attr( $name ),
+					esc_attr( is_scalar( $value ) ? (string) $value : '' ),
+					'' !== $step ? ' step="' . esc_attr( $step ) . '"' : '',
+					'' !== $min ? ' min="' . esc_attr( $min ) . '"' : '',
+					'' !== $max ? ' max="' . esc_attr( $max ) . '"' : '',
+					$described
+				);
+
+				$control = '' === $step ? $box : '<span class="uc-stepper">'
+					. '<button type="button" class="uc-stepper-button" data-uc-stepper="-1" aria-label="' . esc_attr__( 'Decrease', 'usercraft-membership' ) . '">&minus;</button>'
+					. $box
+					. '<button type="button" class="uc-stepper-button" data-uc-stepper="1" aria-label="' . esc_attr__( 'Increase', 'usercraft-membership' ) . '">+</button>'
+					. '</span>';
+				break;
+
+			case 'email':
+				$control = sprintf(
+					'<input type="email" class="regular-text" id="uc-opt-%1$s" name="%2$s" value="%3$s"%4$s />',
+					esc_attr( $id ),
+					esc_attr( $name ),
+					esc_attr( is_scalar( $value ) ? (string) $value : '' ),
+					$described
+				);
+				break;
+
+			case 'tabs':
+				$order_option = isset( $field['order_option'] ) ? $field['order_option'] : $id . '_order';
+				$order        = usercraft_tab_positions( (array) $options->get( $order_option, array() ) );
+				$enabled      = array_map( 'strval', (array) $value );
+				$slugs        = array_keys( (array) $field['options'] );
+				$default      = array_flip( $slugs );
+				$items        = isset( $field['items'] ) ? (array) $field['items'] : array();
+				$items_option = isset( $field['items_option'] ) ? (string) $field['items_option'] : '';
+				$shown_items  = array();
+
+				if ( '' !== $items_option ) {
+					$shown_items = (array) $options->get( $items_option, array() );
+				}
+
+				// Rows follow the saved order, and a tab that was never
+				// placed keeps its own position at the end.
+				usort(
+					$slugs,
+					function ( $a, $b ) use ( $order, $default ) {
+						$oa = isset( $order[ $a ] ) ? (int) $order[ $a ] : 1000 + ( isset( $default[ $a ] ) ? $default[ $a ] : 0 );
+						$ob = isset( $order[ $b ] ) ? (int) $order[ $b ] : 1000 + ( isset( $default[ $b ] ) ? $default[ $b ] : 0 );
+
+						return $oa <=> $ob;
 					}
+				);
 
-					// Rows follow the saved order, and a tab that was never placed
-					// keeps its own position at the end instead of jumping to the top.
-					// The row order is the single source of truth: a checkbox is the
-					// only value submitted, and the browser sends them in the order
-					// they appear, so moving a row is all it takes to move the tab.
-					usort(
-						$slugs,
-						function ( $a, $b ) use ( $order, $default ) {
-							$oa = isset( $order[ $a ] ) ? (int) $order[ $a ] : 1000 + ( isset( $default[ $a ] ) ? $default[ $a ] : 0 );
-							$ob = isset( $order[ $b ] ) ? (int) $order[ $b ] : 1000 + ( isset( $default[ $b ] ) ? $default[ $b ] : 0 );
+				ob_start();
+				echo '<fieldset class="uc-tab-order" data-uc-tab-order="' . esc_attr( $id ) . '">';
 
-							return $oa <=> $ob;
-						}
+				foreach ( $slugs as $index => $slug ) {
+					$position = $index + 1;
+
+					printf(
+						'<div class="uc-tab-order-row" data-uc-tab-slug="%s"><label class="uc-tab-order-name"><input type="checkbox" name="%s[]" value="%s"%s /> %s</label><span class="uc-tab-order-position" aria-hidden="true">%d</span><span class="screen-reader-text">%s</span><span class="uc-tab-order-move"><button type="button" class="button-link uc-tab-up" aria-label="%s" data-uc-tip="%s">&#9650;</button><button type="button" class="button-link uc-tab-down" aria-label="%s" data-uc-tip="%s">&#9660;</button></span>',
+						esc_attr( $slug ),
+						esc_attr( $name ),
+						esc_attr( $slug ),
+						checked( in_array( (string) $slug, $enabled, true ), true, false ),
+						esc_html( $field['options'][ $slug ] ),
+						absint( $position ),
+						/* translators: %d: position of the tab in the list. */
+						esc_html( sprintf( __( 'Position %d', 'usercraft-membership' ), $position ) ),
+						esc_attr__( 'Move up', 'usercraft-membership' ),
+						esc_attr__( 'Move up', 'usercraft-membership' ),
+						esc_attr__( 'Move down', 'usercraft-membership' ),
+						esc_attr__( 'Move down', 'usercraft-membership' )
 					);
 
-					echo '<fieldset class="uc-tab-order" data-uc-tab-order="' . esc_attr( $id ) . '">';
-					foreach ( $slugs as $index => $slug ) {
-						$position = $index + 1;
-						printf(
-							'<div class="uc-tab-order-row" data-uc-tab-slug="%s"><label class="uc-tab-order-name"><input type="checkbox" name="%s[]" value="%s"%s /> %s</label><span class="uc-tab-order-position" aria-hidden="true">%d</span><span class="screen-reader-text">%s</span><span class="uc-tab-order-move"><button type="button" class="button-link uc-tab-up" aria-label="%s">▲</button><button class="button-link uc-tab-down" aria-label="%s">▼</button></span>',
-							esc_attr( $slug ),
-							esc_attr( $name ),
-							esc_attr( $slug ),
-							checked( in_array( (string) $slug, $enabled, true ), true, false ),
-							esc_html( $field['options'][ $slug ] ),
-							absint( $position ),
-							/* translators: %d: position of the tab in the list. */
-							esc_html( sprintf( __( 'Position %d', 'usercraft-membership' ), $position ) ),
-							esc_attr__( 'Move up', 'usercraft-membership' ),
-							esc_attr__( 'Move down', 'usercraft-membership' )
-						);
+					if ( '' !== $items_option && ! empty( $items[ $slug ] ) ) {
+						$item_name = 'usercraft_options[' . $items_option . '][' . $slug . '][]';
 
-						// The options that sit inside the tab. They are drawn with it,
-						// so the owner reads the whole tab in one place; the tab row
-						// itself keeps carrying only its own checkbox.
-						if ( '' !== $items_option && ! empty( $items[ $slug ] ) ) {
-							$item_name = 'usercraft_options[' . $items_option . '][' . $slug . '][]';
+						echo '<div class="uc-tab-items">';
+						printf( '<input type="hidden" name="%s" value="" />', esc_attr( $item_name ) );
 
-							echo '<div class="uc-tab-items">';
-							// A tab with nothing ticked must still be distinguishable
-							// from a tab that was never saved, so the empty list is
-							// posted explicitly.
-							printf( '<input type="hidden" name="%s" value="" />', esc_attr( $item_name ) );
+						foreach ( (array) $items[ $slug ] as $item => $item_label ) {
+							$is_shown = ! array_key_exists( (string) $slug, $shown_items )
+								|| in_array( (string) $item, array_map( 'strval', (array) $shown_items[ $slug ] ), true );
 
-							foreach ( (array) $items[ $slug ] as $item => $item_label ) {
-								$is_shown = ! array_key_exists( (string) $slug, $shown_items )
-									|| in_array( (string) $item, array_map( 'strval', (array) $shown_items[ $slug ] ), true );
-
-								printf(
-									'<label class="uc-tab-item"><input type="checkbox" name="%s" value="%s"%s /> %s</label>',
-									esc_attr( $item_name ),
-									esc_attr( $item ),
-									checked( $is_shown, true, false ),
-									esc_html( (string) $item_label )
-								);
-							}
-
-							echo '</div>';
+							printf(
+								'<label class="uc-tab-item"><input type="checkbox" name="%s" value="%s"%s /> %s</label>',
+								esc_attr( $item_name ),
+								esc_attr( $item ),
+								checked( $is_shown, true, false ),
+								esc_html( (string) $item_label )
+							);
 						}
 
 						echo '</div>';
 					}
-					echo '</fieldset>';
-					break;
 
-				case 'checkboxes':
-					echo '<fieldset>';
+					echo '</div>';
+				}
 
-					foreach ( (array) $field['options'] as $key => $option ) {
-						printf(
-							'<label class="uc-option-stack"><input type="checkbox" name="%s[]" value="%s"%s /> %s</label>',
-							esc_attr( $name ),
-							esc_attr( $key ),
-							checked( in_array( (string) $key, array_map( 'strval', (array) $value ), true ), true, false ),
-							esc_html( is_array( $option ) ? (string) ( $option['label'] ?? $option['native'] ?? '' ) : (string) $option )
-						);
-					}
+				echo '</fieldset>';
+				$control = (string) ob_get_clean();
+				break;
 
-					echo '</fieldset>';
-					break;
-
-				case 'select':
-					echo '<select id="uc-opt-' . esc_attr( $id ) . '" name="' . esc_attr( $name ) . '">';
-					foreach ( (array) $field['options'] as $key => $label ) {
-						printf( '<option value="%s"%s>%s</option>', esc_attr( $key ), selected( (string) $value, (string) $key, false ), esc_html( translate_user_role( $label ) ) );
-					}
-					echo '</select>';
-					break;
-
-				case 'color':
-					printf(
-						'<input type="text" class="uc-color-field" id="uc-opt-%s" name="%s" value="%s" />',
-						esc_attr( $id ),
-						esc_attr( $name ),
-						esc_attr( is_scalar( $value ) ? (string) $value : '' )
-					);
-					break;
-
-				case 'number':
-					// A field that declares a step is a fractional one, and a
-					// fractional box gets the two buttons that move it: a value
-					// like 0.7 cannot be typed into a box that only counts in
-					// whole numbers, and clicking is easier than typing anyway.
-					$step = isset( $field['step'] ) ? (string) $field['step'] : '';
-					$min  = isset( $field['min'] ) ? (string) $field['min'] : '';
-					$max  = isset( $field['max'] ) ? (string) $field['max'] : '';
-
-					$step_attr = '' !== $step ? sprintf( ' step="%s"', esc_attr( $step ) ) : '';
-					$min_attr  = '' !== $min ? sprintf( ' min="%s"', esc_attr( $min ) ) : '';
-					$max_attr  = '' !== $max ? sprintf( ' max="%s"', esc_attr( $max ) ) : '';
-
-					$input = wp_kses(
-						sprintf(
-							'<input type="number" class="small-text uc-number" id="uc-opt-%s" name="%s" value="%s"%s%s%s />',
-							esc_attr( $id ),
-							esc_attr( $name ),
-							esc_attr( is_scalar( $value ) ? (string) $value : '' ),
-							$step_attr,
-							$min_attr,
-							$max_attr
-						),
-						usercraft_allowed_html()
-					);
-
-					if ( '' === $step ) {
-						echo wp_kses( $input, usercraft_allowed_html() );
-						break;
-					}
-
-					printf(
-						'<span class="uc-stepper">%s%s%s</span>',
-							sprintf(
-								'<button type="button" class="uc-stepper-button" data-uc-stepper="-1" aria-label="%s">&minus;</button>',
-								esc_attr__( 'Decrease', 'usercraft-membership' )
-							),
-							wp_kses( $input, usercraft_allowed_html() ),
-							sprintf(
-								'<button type="button" class="uc-stepper-button" data-uc-stepper="1" aria-label="%s">+</button>',
-								esc_attr__( 'Increase', 'usercraft-membership' )
-							)
-						);
-					break;
-
-				default:
-					printf(
-						'<input type="text" class="regular-text" id="uc-opt-%s" name="%s" value="%s" />',
-						esc_attr( $id ),
-						esc_attr( $name ),
-						esc_attr( is_scalar( $value ) ? (string) $value : '' )
-					);
-					break;
-			}
-
-			if ( $field['help'] ) {
-				echo '<p class="description">' . esc_html( $field['help'] ) . '</p>';
-			}
-
-			echo '</td></tr>';
+			default:
+				$control = sprintf(
+					'<input type="text" class="regular-text" id="uc-opt-%1$s" name="%2$s" value="%3$s"%4$s />',
+					esc_attr( $id ),
+					esc_attr( $name ),
+					esc_attr( is_scalar( $value ) ? (string) $value : '' ),
+					$described
+				);
+				break;
 		}
 
-		echo '</tbody></table>';
+		if ( 'checkbox' === $field['type'] ) {
+			$label_html = '<span class="uc-field-name" id="uc-label-' . esc_attr( $id ) . '">' . esc_html( $label ) . '</span>';
+		} else {
+			$label_html = '<label class="uc-field-name" for="uc-opt-' . esc_attr( $id ) . '">' . esc_html( $label ) . '</label>';
+		}
+
+		$help_html = '' !== $help
+			? '<p class="description uc-field-help" id="' . esc_attr( $help_id ) . '">' . esc_html( $help ) . '</p>'
+			: '';
+
+		return '<div class="' . esc_attr( $classes ) . '" id="uc-field-' . esc_attr( $id ) . '">'
+			. '<div class="uc-field-text">' . $label_html . $help_html . '</div>'
+			. '<div class="uc-field-control">' . $control . '</div>'
+			. '</div>';
 	}
 
 	/**
@@ -1612,7 +1788,90 @@ class Settings {
 		$mode        = $themes->dark_mode();
 		// The preset palette (no overrides) drives the picker's default swatch.
 		$defaults = $themes->base_colors();
+
+		// The shipped palette, used for the Neutral profile: its preset carries
+		// no colours of its own because the stylesheet already declares them.
+		$shipped      = array(
+			'primary' => '#2f6fed',
+			'accent'  => '#12b886',
+			'text'    => '#16181d',
+			'bg'      => '#ffffff',
+			'soft'    => '#f5f7fa',
+			'border'  => '#dfe3ea',
+		);
+		$shipped_dark = array(
+			'primary' => '#598cf1',
+			'accent'  => '#12b886',
+			'text'    => '#e9ecf1',
+			'bg'      => '#15171c',
+			'soft'    => '#1b1e24',
+			'border'  => '#2b2f38',
+		);
+
+		// Both palettes of every preset, handed to the screen as data: choosing
+		// a profile repaints the preview — and the color rows under it — at
+		// once, without a request and before anything is saved. A profile with
+		// no night palette of its own keeps the shipped dark surfaces and
+		// carries its light primary and accent into them, which is what the
+		// stylesheet does with the preset once it is saved.
+		$palettes = array();
+		foreach ( $presets as $slug => $preset ) {
+			$light = array_merge( $shipped, ! empty( $preset['colors'] ) ? (array) $preset['colors'] : array() );
+			$night = array_merge(
+				$shipped_dark,
+				array(
+					'primary' => $light['primary'],
+					'accent'  => $light['accent'],
+				),
+				! empty( $preset['dark'] ) ? (array) $preset['dark'] : array()
+			);
+
+			$palettes[ $slug ] = array( 'light' => $light, 'dark' => $night );
+		}
 		?>
+		<div class="uc-appearance-live" data-uc-presets="<?php echo esc_attr( (string) wp_json_encode( $palettes ) ); ?>">
+			<h3 class="uc-appearance-live-title"><?php esc_html_e( 'Preview', 'usercraft-membership' ); ?></h3>
+
+			<div class="uc-appearance-previews">
+				<?php if ( 'dark' !== $mode ) : ?>
+					<div class="uc-theme-preview" data-uc-theme-preview="light" style="--uc-preview-primary: <?php echo esc_attr( $colors['primary'] ); ?>; --uc-preview-accent: <?php echo esc_attr( $colors['accent'] ); ?>; --uc-preview-bg: <?php echo esc_attr( $colors['bg'] ); ?>; --uc-preview-text: <?php echo esc_attr( $colors['text'] ); ?>; --uc-preview-border: <?php echo esc_attr( $colors['border'] ); ?>; --uc-preview-soft: <?php echo esc_attr( $colors['soft'] ); ?>;">
+						<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $colors['primary'] ); ?>"></span>
+						<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $colors['accent'] ); ?>"></span>
+						<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $colors['soft'] ); ?>"></span>
+						<span class="uc-theme-sample"><?php esc_html_e( 'A member card looks like this.', 'usercraft-membership' ); ?></span>
+
+						<span class="uc-preview-card" aria-hidden="true">
+							<span class="uc-preview-avatar"></span>
+							<span class="uc-preview-lines"><i></i><i></i></span>
+							<span class="uc-preview-actions"><i class="uc-preview-btn is-primary"></i><i class="uc-preview-btn"></i></span>
+						</span>
+					</div>
+				<?php endif; ?>
+				<div class="uc-theme-preview is-dark" data-uc-theme-preview="dark" style="--uc-preview-primary: <?php echo esc_attr( $dark_colors['primary'] ); ?>; --uc-preview-accent: <?php echo esc_attr( $dark_colors['accent'] ); ?>; --uc-preview-bg: <?php echo esc_attr( $dark_colors['bg'] ); ?>; --uc-preview-text: <?php echo esc_attr( $dark_colors['text'] ); ?>; --uc-preview-border: <?php echo esc_attr( $dark_colors['border'] ); ?>; --uc-preview-soft: <?php echo esc_attr( $dark_colors['soft'] ); ?>;">
+					<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $dark_colors['primary'] ); ?>"></span>
+					<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $dark_colors['accent'] ); ?>"></span>
+					<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $dark_colors['soft'] ); ?>"></span>
+					<span class="uc-theme-sample">
+						<?php
+						if ( 'dark' === $mode ) {
+							esc_html_e( 'Dark mode is in force for every visitor.', 'usercraft-membership' );
+						} elseif ( 'light' === $mode ) {
+							esc_html_e( 'Dark mode is off. These dark colors are kept, but nothing shows them.', 'usercraft-membership' );
+						} else {
+							esc_html_e( 'Dark mode, when the device prefers it.', 'usercraft-membership' );
+						}
+						?>
+					</span>
+
+					<span class="uc-preview-card" aria-hidden="true">
+						<span class="uc-preview-avatar"></span>
+						<span class="uc-preview-lines"><i></i><i></i></span>
+						<span class="uc-preview-actions"><i class="uc-preview-btn is-primary"></i><i class="uc-preview-btn"></i></span>
+					</span>
+				</div>
+			</div>
+		</div>
+
 		<p class="description">
 			<?php esc_html_e( 'Pick a preset to match UserCraft pages to your site design, then fine-tune single colors below. Leave an override empty to keep the preset value.', 'usercraft-membership' ); ?>
 		</p>
@@ -1641,14 +1900,42 @@ class Settings {
 		<?php endif; ?>
 
 		<table class="form-table" role="presentation"><tbody>
-			<tr>
-				<th scope="row"><label for="uc-appearance-preset"><?php esc_html_e( 'Theme preset', 'usercraft-membership' ); ?></label></th>
+			<tr class="uc-appearance-profiles">
+				<th scope="row"><?php esc_html_e( 'Theme preset', 'usercraft-membership' ); ?></th>
 				<td>
-					<select id="uc-appearance-preset" name="usercraft_appearance[preset]">
-						<?php foreach ( $presets as $slug => $preset ) : ?>
-							<option value="<?php echo esc_attr( $slug ); ?>"<?php selected( $settings['preset'], $slug ); ?>><?php echo esc_html( $preset['label'] ); ?></option>
+					<fieldset class="uc-profile-picker">
+						<legend class="screen-reader-text"><?php esc_html_e( 'Theme preset', 'usercraft-membership' ); ?></legend>
+						<?php
+						foreach ( $presets as $slug => $preset ) :
+							$light = $palettes[ $slug ]['light'];
+							$night = $palettes[ $slug ]['dark'];
+							?>
+							<label class="uc-profile-option">
+								<input type="radio" class="screen-reader-text" name="usercraft_appearance[preset]" value="<?php echo esc_attr( $slug ); ?>"<?php checked( $settings['preset'], $slug ); ?> />
+								<span class="uc-profile-chip">
+									<span class="uc-profile-swatch" aria-hidden="true">
+										<span class="uc-profile-swatch-light" style="background: <?php echo esc_attr( $light['primary'] ); ?>"></span>
+										<span class="uc-profile-swatch-dark" style="background: <?php echo esc_attr( $night['bg'] ); ?>"></span>
+									</span>
+									<span class="uc-profile-text">
+										<span class="uc-profile-name"><?php echo esc_html( $preset['label'] ); ?></span>
+										<span class="uc-profile-dots" aria-hidden="true">
+											<i style="background: <?php echo esc_attr( $light['primary'] ); ?>"></i>
+											<i style="background: <?php echo esc_attr( $light['accent'] ); ?>"></i>
+											<i style="background: <?php echo esc_attr( $light['soft'] ); ?>"></i>
+											<i style="background: <?php echo esc_attr( $night['primary'] ); ?>"></i>
+										</span>
+									</span>
+								</span>
+							</label>
 						<?php endforeach; ?>
-					</select>
+					</fieldset>
+
+					<p class="description">
+						<button type="button" class="button uc-appearance-reset" data-uc-appearance-reset>
+							<?php esc_html_e( 'Reset', 'usercraft-membership' ); ?>
+						</button>
+					</p>
 				</td>
 			</tr>
 			<?php foreach ( $themes->custom_fields() as $id => $field ) : ?>
@@ -1683,7 +1970,10 @@ class Settings {
 							?>
 						<input type="text" class="uc-color-field" id="uc-appearance-<?php echo esc_attr( $id ); ?>" value="<?php echo esc_attr( $effective ); ?>" data-default-color="<?php echo esc_attr( $fallback ); ?>" data-uc-color-target="uc-appearance-value-<?php echo esc_attr( $id ); ?>" />
 						<input type="hidden" id="uc-appearance-value-<?php echo esc_attr( $id ); ?>" name="usercraft_appearance[<?php echo esc_attr( $id ); ?>]" value="<?php echo esc_attr( $override ); ?>" />
-						<code class="uc-code"><?php echo esc_html( $effective ); ?></code>
+						<span class="uc-color-preview" data-uc-color-preview="uc-appearance-<?php echo esc_attr( $id ); ?>">
+							<span class="uc-color-chip" data-uc-color-chip aria-hidden="true" style="background-color: <?php echo esc_attr( $effective ); ?>"></span>
+							<code class="uc-code" data-uc-color-code><?php echo esc_html( $effective ); ?></code>
+						</span>
 						<?php elseif ( 'textarea' === $field['type'] ) : ?>
 							<textarea class="large-text code" rows="10" id="uc-appearance-<?php echo esc_attr( $id ); ?>" name="usercraft_appearance[<?php echo esc_attr( $id ); ?>]"><?php echo esc_textarea( isset( $settings[ $id ] ) ? (string) $settings[ $id ] : '' ); ?></textarea>
 						<?php elseif ( 'select' === $field['type'] ) : ?>
@@ -1704,35 +1994,6 @@ class Settings {
 					</td>
 				</tr>
 			<?php endforeach; ?>
-			<tr>
-				<th scope="row"><?php esc_html_e( 'Preview', 'usercraft-membership' ); ?></th>
-				<td>
-					<?php if ( 'dark' !== $mode ) : ?>
-						<div class="uc-theme-preview" style="--uc-preview-primary: <?php echo esc_attr( $colors['primary'] ); ?>; --uc-preview-accent: <?php echo esc_attr( $colors['accent'] ); ?>; --uc-preview-bg: <?php echo esc_attr( $colors['bg'] ); ?>; --uc-preview-text: <?php echo esc_attr( $colors['text'] ); ?>; --uc-preview-border: <?php echo esc_attr( $colors['border'] ); ?>;">
-							<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $colors['primary'] ); ?>"></span>
-							<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $colors['accent'] ); ?>"></span>
-							<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $colors['soft'] ); ?>"></span>
-							<span class="uc-theme-sample"><?php esc_html_e( 'A member card looks like this.', 'usercraft-membership' ); ?></span>
-						</div>
-					<?php endif; ?>
-					<div class="uc-theme-preview" style="--uc-preview-primary: <?php echo esc_attr( $dark_colors['primary'] ); ?>; --uc-preview-accent: <?php echo esc_attr( $dark_colors['accent'] ); ?>; --uc-preview-bg: <?php echo esc_attr( $dark_colors['bg'] ); ?>; --uc-preview-text: <?php echo esc_attr( $dark_colors['text'] ); ?>; --uc-preview-border: <?php echo esc_attr( $dark_colors['border'] ); ?>; background: <?php echo esc_attr( $dark_colors['bg'] ); ?>; color: <?php echo esc_attr( $dark_colors['text'] ); ?>;">
-							<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $dark_colors['primary'] ); ?>"></span>
-							<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $dark_colors['accent'] ); ?>"></span>
-							<span class="uc-theme-swatch" style="background: <?php echo esc_attr( $dark_colors['soft'] ); ?>"></span>
-							<span class="uc-theme-sample">
-								<?php
-								if ( 'dark' === $mode ) {
-									esc_html_e( 'Dark mode is in force for every visitor.', 'usercraft-membership' );
-								} elseif ( 'light' === $mode ) {
-									esc_html_e( 'Dark mode is off. These dark colors are kept, but nothing shows them.', 'usercraft-membership' );
-								} else {
-									esc_html_e( 'Dark mode, when the device prefers it.', 'usercraft-membership' );
-								}
-								?>
-							</span>
-						</div>
-				</td>
-			</tr>
 		</tbody></table>
 		<?php
 	}
@@ -1973,12 +2234,9 @@ class Settings {
 		$emails = Usercraft()->mail()->templates();
 		$tags   = Usercraft()->config()->email_tags();
 
-		echo '<h2>' . esc_html__( 'Delivery', 'usercraft-membership' ) . '</h2>';
-		echo '<p class="description">' . esc_html__( 'Where the site’s own messages go, what they are sent from, and whether they are styled.', 'usercraft-membership' ) . '</p>';
+		$this->render_fields( $fields, $options, __( 'Delivery', 'usercraft-membership' ) );
 
-		$this->render_fields( $fields, $options );
-
-		echo '<h2>' . esc_html__( 'Templates', 'usercraft-membership' ) . '</h2>';
+		echo '<h2 class="uc-settings-group-title">' . esc_html__( 'Templates', 'usercraft-membership' ) . '</h2>';
 		echo '<p class="description">' . esc_html__( 'Each template is switched on or off on its own, so a message the site does not need is never sent.', 'usercraft-membership' ) . '</p>';
 
 		echo '<p class="description">' . esc_html__( 'Available tags:', 'usercraft-membership' ) . ' ';

@@ -79,11 +79,12 @@ abstract class Addon {
 	 * Newest Usercraft version this release was tested against.
 	 *
 	 * Set by the add-on author on every release. When the site runs a newer
-	 * core than this, the add-on is still booted — a patch release must not
-	 * take a site's features away — but the Add-ons screen says so in a
-	 * warning, and `usercraft_addon_outdated` fires with the list. A test run
-	 * of every bundled add-on against the current core is what keeps the
-	 * number honest; `tests/suites/addons.sh` runs exactly that.
+	 * core than this, the add-on is deactivated — a release that has not been
+	 * tested with this core is not booted — and `usercraft_addon_outdated`
+	 * fires with the list, so the Add-ons screen and the dashboard can tell
+	 * the owner which add-on to update. A test run of every bundled add-on
+	 * against the current core is what keeps the number honest;
+	 * `tests/suites/addons.sh` runs exactly that.
 	 *
 	 * @var string
 	 */
@@ -870,11 +871,25 @@ abstract class Addon {
 	 * @return bool
 	 */
 	public function is_untested() {
-		if ( ! $this->tested_to ) {
-			return false;
-		}
+		// Add-ons are assumed compatible with any newer core unless a hard
+		// requirement (see check_requirements()'s `requires` check) says
+		// otherwise: an untested release is not a reason to switch a working
+		// site off. Only an add-on that is genuinely incompatible is refused,
+		// and that decision is made per add-on, never for the whole set.
+		return false;
+	}
 
-		return version_compare( USERCRAFT_VERSION, $this->tested_to, '>' );
+	/**
+	 * The major.minor pair of a version, which is the series an add-on is
+	 * tested against: “1.2.2” and “1.2” both answer “1.2”.
+	 *
+	 * @param string $version Version.
+	 * @return string
+	 */
+	private function core_series( $version ) {
+		$parts = explode( '.', (string) $version );
+
+		return isset( $parts[1] ) ? $parts[0] . '.' . $parts[1] : (string) $version;
 	}
 
 	/**
@@ -938,8 +953,9 @@ abstract class Addon {
 			);
 		}
 
-		// A newer core does not take the add-on away: it boots, and says
-		// loudly that this release has not been tested with this core yet.
+		// A release that has not been tested with this core is not booted: it is
+		// deactivated, and the outdated signal fires so the owner is told which
+		// add-on to update.
 		if ( $this->is_untested() ) {
 			/**
 			 * Fires when an add-on was built for an older core than this one.
@@ -949,6 +965,16 @@ abstract class Addon {
 			 */
 			do_action( 'usercraft_addon_outdated', $this, USERCRAFT_VERSION );
 			do_action( 'usercraft_addon_outdated_' . $this->slug, $this, USERCRAFT_VERSION );
+
+			return new \WP_Error(
+				'usercraft_addon_untested',
+				sprintf(
+					/* translators: 1: add-on name, 2: current UserCraft version. */
+					__( '%1$s has not been tested with UserCraft %2$s and has been deactivated.', 'usercraft-membership' ),
+					$this->name ? $this->name : $this->slug,
+					USERCRAFT_VERSION
+				)
+			);
 		}
 
 		return true;

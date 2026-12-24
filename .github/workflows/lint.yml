@@ -1,0 +1,53 @@
+name: lint
+
+# The plugin ships as plain PHP and vanilla JS. Every PHP file is parsed on the
+# oldest and a recent supported version, and every script is parsed by Node.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  php:
+    name: PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.3']
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+
+      - name: Parse every PHP file
+        run: |
+          set -euo pipefail
+          status=0
+          while IFS= read -r file; do
+            php -l "$file" >/dev/null || { php -l "$file"; status=1; }
+          done < <(git ls-files '*.php')
+          exit "$status"
+
+  js:
+    name: JavaScript syntax
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Parse every script
+        run: |
+          set -euo pipefail
+          for file in assets/js/*.js; do
+            node --check "$file"
+          done

@@ -145,7 +145,6 @@
 .uc-theme-preview { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 14px 16px; background: var(--uc-preview-bg, #fff); color: var(--uc-preview-text, #16181d); border: 1px solid var(--uc-preview-border, #dfe3ea); border-radius: 10px; max-width: 640px; }
 .uc-theme-swatch { width: 26px; height: 26px; border-radius: 6px; display: inline-block; border: 1px solid rgba(0, 0, 0, .08); }
 .uc-theme-sample { font-weight: 600; }
-.uc-color-field + .uc-code { margin-inline-start: 8px; }
 
 /* Setup screen (Usercraft → Setup) and the Pages tab. */
 .uc-setup-form { max-width: 1180px; }
@@ -313,4 +312,984 @@
 .uc-stepper-button:focus-visible {
 	outline: 2px solid #2271b1;
 	outline-offset: 1px;
+}
+
+/* =========================================================================
+ * Settings screen — the admin design system
+ *
+ * One set of tokens, cards and form rows for every settings tab: the core
+ * tabs, the tabs an add-on adds, and the custom screens (Appearance, Access,
+ * Pages, Security, Emails) all read as one screen. Everything is built on
+ * logical properties, so RTL needs no separate rules, and the palette follows
+ * the WordPress admin colour scheme and the visitor's dark-mode preference.
+ * ========================================================================= */
+.uc-admin.uc-settings {
+	--uc-accent: var(--wp-admin-theme-color, #2271b1);
+	--uc-accent-strong: var(--wp-admin-theme-color-darker-10, #135e96);
+	--uc-canvas: #f0f0f1;
+	--uc-surface: #fff;
+	--uc-surface-muted: #f6f7f7;
+	--uc-border: #dcdcde;
+	--uc-border-strong: #c3c4c7;
+	--uc-text: #1d2327;
+	--uc-text-muted: #646970;
+	--uc-danger: #b32d2e;
+	--uc-warning-bg: #fcf9e8;
+	--uc-warning-ink: #8a6100;
+	--uc-radius: 12px;
+	--uc-radius-sm: 8px;
+	--uc-shadow: 0 1px 2px rgba( 0, 0, 0, .06 );
+	background: var(--uc-canvas);
+	color: var(--uc-text);
+	margin: 0 20px 0 2px;
+	padding: 24px 20px 40px;
+}
+
+@media (max-width: 782px) {
+	.uc-admin.uc-settings {
+		margin-inline-end: 10px;
+		padding: 16px 10px 32px;
+	}
+}
+
+@media (prefers-color-scheme: dark) {
+	.uc-admin.uc-settings {
+		--uc-canvas: #101418;
+		--uc-surface: #1d2327;
+		--uc-surface-muted: #2c3338;
+		--uc-border: #3c434a;
+		--uc-border-strong: #50575e;
+		--uc-text: #f0f0f1;
+		--uc-text-muted: #a7aaad;
+		--uc-danger: #f86368;
+		--uc-warning-bg: #2c2508;
+		--uc-warning-ink: #f0c33c;
+		--uc-shadow: 0 1px 2px rgba( 0, 0, 0, .4 );
+	}
+}
+
+/* ------------------------------------------------------------- the shell
+ * A section list beside the settings themselves on a wide screen, a wrapped
+ * row of tabs on a phone. */
+.uc-settings-shell {
+	display: grid;
+	grid-template-columns: minmax( 0, 1fr );
+	gap: 24px;
+	align-items: start;
+}
+
+@media (min-width: 961px) {
+	.uc-settings-shell {
+		grid-template-columns: 240px minmax( 0, 1fr );
+	}
+}
+
+.uc-settings-sidebar {
+	background: var(--uc-surface);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+	box-shadow: var(--uc-shadow);
+	padding: 12px;
+}
+
+@media (min-width: 961px) {
+	.uc-settings-sidebar {
+		position: sticky;
+		top: 46px;
+	}
+}
+
+.uc-settings-sidebar-title {
+	margin: 6px 10px 10px;
+	color: var(--uc-text-muted);
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: .06em;
+	text-transform: uppercase;
+}
+
+.uc-settings-nav {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.uc-settings-nav li {
+	margin: 0;
+}
+
+.uc-settings-nav-link {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 9px 10px;
+	border-radius: var(--uc-radius-sm);
+	color: var(--uc-text);
+	font-weight: 500;
+	line-height: 1.3;
+	text-decoration: none;
+}
+
+.uc-settings-nav-link:hover {
+	background: var(--uc-surface-muted);
+	color: var(--uc-accent-strong);
+}
+
+.uc-settings-nav-link.is-active {
+	background: var(--uc-accent);
+	box-shadow: var(--uc-shadow);
+	color: #fff;
+}
+
+.uc-settings-nav-link .dashicons {
+	flex: 0 0 auto;
+	width: 18px;
+	height: 18px;
+	font-size: 18px;
+}
+
+.uc-settings-nav-link:focus-visible {
+	outline: 2px solid var(--uc-accent);
+	outline-offset: 2px;
+}
+
+@media (max-width: 960px) {
+	.uc-settings-sidebar-title {
+		display: none;
+	}
+
+	.uc-settings-nav {
+		flex-direction: row;
+		flex-wrap: wrap;
+	}
+
+	.uc-settings-nav li {
+		flex: 1 1 auto;
+	}
+
+	.uc-settings-nav-link {
+		padding: 8px 10px;
+	}
+}
+
+.uc-settings-main {
+	min-width: 0;
+}
+
+/* --------------------------------------------------------- page heading */
+.uc-settings-page-head {
+	margin: 0 0 18px;
+}
+
+.uc-settings-page-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	color: var(--uc-text);
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.uc-settings-page-title .uc-admin-logo {
+	width: 24px;
+	height: 24px;
+	margin: 0;
+}
+
+.uc-settings-page-desc {
+	max-width: 74ch;
+	margin: 6px 0 0;
+	color: var(--uc-text-muted);
+	font-size: 13px;
+	line-height: 1.55;
+}
+
+.uc-settings-group-title {
+	margin: 26px 0 8px;
+	color: var(--uc-text);
+	font-size: 16px;
+}
+
+.uc-settings-main > .description {
+	max-width: 80ch;
+	color: var(--uc-text-muted);
+}
+
+/* ---------------------------------------------------------------- cards */
+.uc-settings-card {
+	margin: 0 0 16px;
+	overflow: clip;
+	background: var(--uc-surface);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+	box-shadow: var(--uc-shadow);
+}
+
+.uc-settings-card-head {
+	padding: 16px 20px 0;
+}
+
+.uc-settings-card-title {
+	margin: 0;
+	color: var(--uc-text);
+	font-size: 15px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.uc-settings-card-help {
+	max-width: 82ch;
+	margin: 4px 0 0;
+	color: var(--uc-text-muted);
+	font-size: 12px;
+	line-height: 1.55;
+}
+
+.uc-settings-card-body {
+	padding: 2px 20px 18px;
+}
+
+/* ------------------------------------------------------------ one field
+ * Label and help on one side, the control on the other; stacked on a phone.
+ * The same shape is used by the core tabs and by the several custom screens
+ * that still build their rows as a `form-table`. */
+.uc-settings .uc-field {
+	display: grid;
+	gap: 4px 20px;
+	padding: 14px 0;
+	border-block-start: 1px solid var(--uc-border);
+}
+
+.uc-settings .uc-field:first-child {
+	padding-block-start: 10px;
+	border-block-start: 0;
+}
+
+@media (min-width: 783px) {
+	.uc-settings .uc-field {
+		grid-template-columns: minmax( 180px, 300px ) minmax( 0, 1fr );
+		align-items: start;
+	}
+}
+
+.uc-settings .uc-field-text {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	min-width: 0;
+}
+
+.uc-settings .uc-field-name {
+	color: var(--uc-text);
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.uc-settings .uc-field-help {
+	max-width: 46ch;
+	margin: 0;
+	color: var(--uc-text-muted);
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.uc-settings .uc-field-control {
+	min-width: 0;
+}
+
+.uc-settings .uc-field-notice {
+	padding: 10px 0 0;
+	border-block-start: 0;
+}
+
+.uc-settings .uc-field-notice .description {
+	max-width: 82ch;
+	margin: 0;
+}
+
+/* -------------------------------------------------------- form controls */
+.uc-settings input[type="text"],
+.uc-settings input[type="email"],
+.uc-settings input[type="url"],
+.uc-settings input[type="password"],
+.uc-settings input[type="number"],
+.uc-settings select,
+.uc-settings textarea {
+	background: var(--uc-surface-muted);
+	border: 1px solid var(--uc-border-strong);
+	border-radius: var(--uc-radius-sm);
+	color: var(--uc-text);
+	box-shadow: none;
+}
+
+.uc-settings select,
+.uc-settings input[type="text"],
+.uc-settings input[type="email"],
+.uc-settings input[type="url"],
+.uc-settings input[type="password"] {
+	min-height: 36px;
+}
+
+.uc-settings .uc-field-control input[type="text"],
+.uc-settings .uc-field-control input[type="email"],
+.uc-settings .uc-field-control input[type="url"],
+.uc-settings .uc-field-control input[type="password"],
+.uc-settings .uc-field-control select {
+	width: 100%;
+	max-width: 460px;
+}
+
+.uc-settings .uc-field-control textarea {
+	width: 100%;
+	max-width: 100%;
+}
+
+.uc-settings input:focus,
+.uc-settings select:focus,
+.uc-settings textarea:focus {
+	border-color: var(--uc-accent);
+	box-shadow: 0 0 0 1px var(--uc-accent);
+	outline: 2px solid transparent;
+}
+
+.uc-settings input:user-invalid,
+.uc-settings select:user-invalid,
+.uc-settings textarea:user-invalid {
+	border-color: var(--uc-danger);
+	box-shadow: 0 0 0 1px var(--uc-danger);
+}
+
+.uc-settings .uc-checkboxes {
+	display: grid;
+	gap: 6px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.uc-settings .uc-color-field {
+	width: 120px;
+}
+
+/* --------------------------------------------------------- the switch */
+.uc-settings .uc-field-toggle .uc-field-control {
+	display: flex;
+	align-items: flex-start;
+	padding-block-start: 2px;
+}
+
+.uc-settings .uc-switch {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+}
+
+.uc-settings .uc-switch input {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect( 0 0 0 0 );
+	clip-path: inset( 50% );
+	border: 0;
+	white-space: nowrap;
+}
+
+.uc-settings .uc-switch-track {
+	position: relative;
+	flex: 0 0 auto;
+	width: 40px;
+	height: 22px;
+	background: var(--uc-border-strong);
+	border-radius: 999px;
+	transition: background .15s ease;
+}
+
+.uc-settings .uc-switch-track::after {
+	content: "";
+	position: absolute;
+	inset-block-start: 3px;
+	inset-inline-start: 3px;
+	width: 16px;
+	height: 16px;
+	background: #fff;
+	border-radius: 50%;
+	box-shadow: 0 1px 2px rgba( 0, 0, 0, .25 );
+	transition: transform .15s ease;
+}
+
+.uc-settings .uc-switch input:checked + .uc-switch-track {
+	background: var(--uc-accent);
+}
+
+.uc-settings .uc-switch input:checked + .uc-switch-track::after {
+	transform: translateX( 18px );
+}
+
+body.rtl .uc-settings .uc-switch input:checked + .uc-switch-track::after,
+[dir="rtl"] .uc-settings .uc-switch input:checked + .uc-switch-track::after {
+	transform: translateX( -18px );
+}
+
+.uc-settings .uc-switch input:focus-visible + .uc-switch-track {
+	outline: 2px solid var(--uc-accent);
+	outline-offset: 2px;
+}
+
+.uc-settings .uc-switch-text {
+	color: var(--uc-text-muted);
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+/* ------------------------------------------------------- the save bar */
+.uc-settings-actions {
+	position: sticky;
+	bottom: 0;
+	z-index: 2;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 12px;
+	margin-block-start: 16px;
+	padding: 12px 16px;
+	background: var(--uc-surface);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+	box-shadow: 0 -1px 0 var(--uc-border), var(--uc-shadow);
+}
+
+.uc-settings-actions .button {
+	margin: 0;
+}
+
+.uc-settings-unsaved {
+	margin: 0 auto 0 0;
+	padding: 4px 10px;
+	background: var(--uc-warning-bg);
+	border-radius: 999px;
+	color: var(--uc-warning-ink);
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.uc-settings-unsaved[hidden] {
+	display: none;
+}
+
+/* ---------------------------------------------------------- the danger
+ * zone: the reset buttons, kept apart from the settings they undo. */
+.uc-settings-danger {
+	border-color: var(--uc-border);
+}
+
+.uc-settings-danger .uc-settings-card-title {
+	color: var(--uc-danger);
+}
+
+.uc-settings-danger-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 14px;
+	padding-block-start: 14px;
+}
+
+.uc-settings-danger-actions form {
+	margin: 0;
+}
+
+.uc-settings-danger-actions .button {
+	margin: 0;
+}
+
+/* ----------------------------------------------------- tables in a tab
+ * Appearance, Access, Pages and Security still build matrices as tables;
+ * they take the same card surface and field rhythm as the rest. */
+.uc-settings .form-table {
+	width: 100%;
+	margin: 0 0 16px;
+	overflow: clip;
+	background: var(--uc-surface);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+	border-collapse: separate;
+	border-spacing: 0;
+	box-shadow: var(--uc-shadow);
+}
+
+.uc-settings .form-table > tbody > tr {
+	display: grid;
+	gap: 4px 20px;
+	padding: 14px 20px;
+	border-block-start: 1px solid var(--uc-border);
+}
+
+.uc-settings .form-table > tbody > tr:first-child {
+	border-block-start: 0;
+}
+
+@media (min-width: 783px) {
+	.uc-settings .form-table > tbody > tr {
+		grid-template-columns: minmax( 180px, 300px ) minmax( 0, 1fr );
+	}
+
+	.uc-settings .form-table > tbody > tr > th,
+	.uc-settings .form-table > tbody > tr > td {
+		grid-column: auto;
+	}
+}
+
+.uc-settings .form-table > tbody > tr > th,
+.uc-settings .form-table > tbody > tr > td {
+	display: block;
+	width: auto;
+	padding: 0;
+}
+
+.uc-settings .form-table th {
+	color: var(--uc-text);
+	font-weight: 600;
+	padding: 0;
+}
+
+.uc-settings .form-table .description {
+	max-width: 62ch;
+	margin: 4px 0 0;
+	color: var(--uc-text-muted);
+}
+
+.uc-settings .uc-appearance-section > th {
+	grid-column: 1 / -1;
+}
+
+.uc-settings .uc-appearance-section h3 {
+	margin: 6px 0 0;
+	color: var(--uc-text-muted);
+	font-size: 12px;
+	letter-spacing: .05em;
+	text-transform: uppercase;
+}
+
+.uc-settings .widefat {
+	overflow: clip;
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+	box-shadow: var(--uc-shadow);
+}
+
+.uc-settings .widefat thead th {
+	background: var(--uc-surface-muted);
+	color: var(--uc-text);
+}
+
+.uc-settings .widefat td,
+.uc-settings .widefat th {
+	border-color: var(--uc-border);
+	color: var(--uc-text);
+}
+
+.uc-settings .uc-pages-table select {
+	max-width: 340px;
+}
+
+.uc-settings .uc-pages-table .uc-setup-warning {
+	max-width: 62ch;
+}
+
+.uc-settings .uc-visibility-table th,
+.uc-settings .uc-visibility-table td {
+	vertical-align: middle;
+}
+
+/* ------------------------------------------------------- email templates */
+.uc-settings .uc-email-template {
+	background: var(--uc-surface);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius);
+	box-shadow: var(--uc-shadow);
+	padding: 16px 20px;
+	margin-bottom: 14px;
+}
+
+.uc-settings .uc-email-template h3 {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin: 0 0 10px;
+	color: var(--uc-text);
+}
+
+.uc-settings .uc-email-template p {
+	margin: 10px 0 0;
+}
+
+.uc-settings .uc-email-template label {
+	display: inline-block;
+	margin-bottom: 4px;
+	color: var(--uc-text);
+	font-weight: 600;
+}
+
+.uc-settings .uc-email-toggle {
+	font-size: 12px;
+	font-weight: 400;
+}
+
+/* -------------------------------------------------------------- notices */
+.uc-settings .notice {
+	margin: 0 0 16px;
+	background: var(--uc-surface);
+	border-radius: var(--uc-radius-sm);
+	box-shadow: var(--uc-shadow);
+	color: var(--uc-text);
+}
+
+.uc-settings .notice p {
+	color: var(--uc-text);
+}
+
+/* -------------------------------------------------------------- tooltips */
+.uc-settings [data-uc-tip] {
+	position: relative;
+}
+
+.uc-settings [data-uc-tip]::after {
+	content: attr( data-uc-tip );
+	position: absolute;
+	bottom: calc( 100% + 6px );
+	inset-inline-start: 50%;
+	z-index: 20;
+	transform: translateX( -50% );
+	padding: 4px 8px;
+	background: #1d2327;
+	border-radius: 6px;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 400;
+	white-space: nowrap;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity .12s ease;
+}
+
+.uc-settings [data-uc-tip]:hover::after,
+.uc-settings [data-uc-tip]:focus-visible::after {
+	opacity: 1;
+}
+
+/* --------------------------------------------- tab order and its options */
+.uc-settings .uc-tab-order {
+	display: grid;
+	gap: 6px;
+	max-width: 660px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.uc-settings .uc-tab-order-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 12px;
+	background: var(--uc-surface-muted);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius-sm);
+	color: var(--uc-text);
+}
+
+.uc-settings .uc-tab-order-name {
+	flex: 1 1 220px;
+	font-weight: 600;
+}
+
+.uc-settings .uc-tab-order-position {
+	display: inline-grid;
+	place-items: center;
+	min-width: 22px;
+	height: 22px;
+	padding: 0 4px;
+	background: var(--uc-surface);
+	color: var(--uc-text-muted);
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.uc-settings .uc-tab-order-move .button-link {
+	padding: 2px 6px;
+	color: var(--uc-accent);
+	text-decoration: none;
+}
+
+.uc-settings .uc-tab-items {
+	flex: 1 1 100%;
+	display: grid;
+	gap: 4px;
+	margin: 2px 0 0 26px;
+	padding-block-start: 6px;
+	border-block-start: 1px dashed var(--uc-border);
+}
+
+.uc-settings .uc-tab-item {
+	color: var(--uc-text-muted);
+	font-size: 12px;
+}
+
+/* --------------------------------------------------------- reduced motion */
+@media (prefers-reduced-motion: reduce) {
+	.uc-settings .uc-switch-track,
+	.uc-settings .uc-switch-track::after,
+	.uc-settings [data-uc-tip]::after {
+		transition: none;
+	}
+}
+
+/* ------------------------------------------------------- appearance profiles
+ *
+ * The profile picker is the centre of the appearance screen: every palette is
+ * shown as the product it produces — a split light/dark chip, the name and the
+ * four colours it is built from — instead of a line in a dropdown. Selecting
+ * one is a native radio, so it works with a keyboard, a screen reader and the
+ * browser's own form restore.
+ */
+
+.uc-profile-picker {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+	gap: 10px;
+	margin: 0 0 10px;
+	padding: 0;
+	border: 0;
+}
+
+.uc-profile-option {
+	display: block;
+	margin: 0;
+	cursor: pointer;
+}
+
+.uc-profile-chip {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	height: 100%;
+	padding: 9px 11px;
+	border: 1px solid var(--uc-admin-border, #dcdcde);
+	border-radius: 10px;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, .04);
+	transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+
+.uc-profile-option:hover .uc-profile-chip {
+	border-color: #8c8f94;
+	box-shadow: 0 4px 12px rgba(16, 24, 40, .1);
+	transform: translateY(-1px);
+}
+
+.uc-profile-option input:checked + .uc-profile-chip {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1, 0 4px 12px rgba(34, 113, 177, .16);
+}
+
+.uc-profile-option input:focus-visible + .uc-profile-chip {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.uc-profile-swatch {
+	position: relative;
+	flex: 0 0 auto;
+	width: 34px;
+	height: 34px;
+	border-radius: 9px;
+	overflow: hidden;
+	border: 1px solid rgba(0, 0, 0, .08);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .4);
+}
+
+.uc-profile-swatch-light,
+.uc-profile-swatch-dark {
+	position: absolute;
+	inset: 0;
+}
+
+.uc-profile-swatch-dark {
+	clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+.uc-profile-text {
+	display: grid;
+	gap: 5px;
+	min-width: 0;
+}
+
+.uc-profile-name {
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.3;
+	color: #1d2327;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+.uc-profile-dots { display: flex; gap: 3px; }
+
+.uc-profile-dots i {
+	width: 10px;
+	height: 10px;
+	border-radius: 3px;
+	border: 1px solid rgba(0, 0, 0, .08);
+}
+
+/* ------------------------------------------------------- live theme preview */
+
+.uc-appearance-previews {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 12px;
+	max-width: 720px;
+}
+
+/* The live preview sits above the rows it follows: picking a preset or typing
+ * a colour repaints it, so the screen is read before it is saved. */
+.uc-appearance-live {
+	margin-block-end: 18px;
+	padding: 16px 18px;
+	max-width: 760px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 12px;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, .06);
+}
+
+.uc-appearance-live-title {
+	margin: 0 0 12px;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+	color: #50575e;
+}
+
+/* The colour a row holds, beside its box: the chip is what it looks like, the
+ * code is what it is. Both follow what was typed, before anything is saved. */
+.uc-color-preview {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin-inline-start: 8px;
+	vertical-align: middle;
+}
+
+.uc-color-chip {
+	display: inline-block;
+	width: 18px;
+	height: 18px;
+	border-radius: 5px;
+	border: 1px solid rgba(0, 0, 0, .14);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .45);
+}
+
+.uc-theme-preview {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	align-items: center;
+	gap: 10px;
+	padding: 16px;
+	border-radius: 12px;
+	max-width: none;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, .06);
+	background: var(--uc-preview-bg, #fff);
+	color: var(--uc-preview-text, #16181d);
+	border-color: var(--uc-preview-border, #dfe3ea);
+	transition: background-color .18s ease, color .18s ease;
+}
+
+.uc-theme-preview .uc-theme-swatch { grid-row: 1; width: 22px; height: 22px; border-radius: 5px; }
+.uc-theme-preview .uc-theme-swatch:nth-child(1) { grid-column: 1; }
+.uc-theme-preview .uc-theme-swatch:nth-child(2) { display: none; }
+.uc-theme-preview .uc-theme-swatch:nth-child(3) { display: none; }
+
+.uc-theme-preview .uc-theme-sample {
+	grid-column: 2;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.uc-theme-preview .uc-preview-card {
+	grid-column: 1 / -1;
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 10px;
+	margin-top: 12px;
+	padding: 12px;
+	border-radius: 10px;
+	border: 1px solid var(--uc-preview-border, #dfe3ea);
+	background: color-mix(in srgb, var(--uc-preview-soft, #f5f7fa) 70%, var(--uc-preview-bg, #fff));
+}
+
+.uc-preview-avatar {
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, var(--uc-preview-primary, #2f6fed), var(--uc-preview-accent, #12b886));
+	box-shadow: 0 0 0 2px var(--uc-preview-bg, #fff);
+}
+
+.uc-preview-lines { display: grid; gap: 6px; }
+
+.uc-preview-lines i {
+	display: block;
+	height: 7px;
+	border-radius: 999px;
+	background: currentColor;
+	opacity: .18;
+}
+
+.uc-preview-lines i:last-child { width: 62%; opacity: .12; }
+
+.uc-preview-actions { display: flex; gap: 6px; }
+
+.uc-preview-btn {
+	display: block;
+	width: 34px;
+	height: 16px;
+	border-radius: 999px;
+	border: 1px solid var(--uc-preview-border, #dfe3ea);
+	background: var(--uc-preview-bg, #fff);
+}
+
+.uc-preview-btn.is-primary {
+	border-color: transparent;
+	background: linear-gradient(135deg, var(--uc-preview-primary, #2f6fed), var(--uc-preview-accent, #12b886));
+}
+
+/* The settings screen keeps its own dark surfaces; these rules only paint the
+ * preview card, never the admin itself. */
+@media (prefers-color-scheme: dark) {
+	.uc-profile-chip { background: #1d2327; border-color: #3c434a; }
+	.uc-profile-name { color: #f0f0f1; }
+	.uc-profile-option input:checked + .uc-profile-chip { border-color: #72aee6; box-shadow: 0 0 0 1px #72aee6; }
 }

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-hidden="true">
+  <title>WooCommerce</title>
+  <defs>
+    <linearGradient id="ucg-woocommerce" x1="6" y1="44" x2="42" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6b21a8"/>
+      <stop offset="1" stop-color="#d8b4fe"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 15h28a4 4 0 0 1 4 3.8l-1.6 20a4 4 0 0 1-4 3.2H11.6a4 4 0 0 1-4-3.2L6 18.8A4 4 0 0 1 10 15Z" fill="url(#ucg-woocommerce)" fill-opacity=".2" stroke="none"/>
+  <g fill="none" stroke="url(#ucg-woocommerce)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 15h28a4 4 0 0 1 4 3.8l-1.6 20a4 4 0 0 1-4 3.2H11.6a4 4 0 0 1-4-3.2L6 18.8A4 4 0 0 1 10 15Z"/>
+    <path d="M17 15v-3a7 7 0 0 1 14 0v3"/>
+  </g>
+</svg>

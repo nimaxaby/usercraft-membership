@@ -50,7 +50,7 @@ foreach ( Usercraft()->access()->profile_details() as $key => $label ) {
 }
 ?>
 <section class="uc-panel uc-panel-privacy">
-	<h2 class="uc-panel-title"><?php esc_html_e( 'Privacy', 'usercraft-membership' ); ?></h2>
+	<h2 class="uc-panel-title"><?php echo usercraft_icon( 'shield-check' ); ?><?php esc_html_e( 'Privacy', 'usercraft-membership' ); ?></h2>
 
 	<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" class="uc-form uc-form-account">
 		<input type="hidden" name="action" value="usercraft_account" />
@@ -120,7 +120,7 @@ foreach ( Usercraft()->access()->profile_details() as $key => $label ) {
 		<?php endif; ?>
 
 		<div class="uc-form-actions">
-			<button type="submit" class="uc-button uc-button-primary"><?php esc_html_e( 'Save privacy settings', 'usercraft-membership' ); ?></button>
+			<button type="submit" class="uc-button uc-button-primary"><?php echo usercraft_icon( 'shield-check' ); ?><?php esc_html_e( 'Save privacy settings', 'usercraft-membership' ); ?></button>
 		</div>
 	</form>
 </section>

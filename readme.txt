@@ -1,10 +1,10 @@
-=== UserCraft Membership ===
+=== UserCraft Membership – User Profiles & Member Directory ===
 Contributors: usercraft
 Tags: membership, user profiles, member directory, content restriction, user registration
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.2
+Stable tag: 1.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,9 +12,11 @@ Membership plugin for WordPress with front-end user registration, profiles, memb
 
 == Description ==
 
-UserCraft turns your WordPress site into a complete membership and community platform without heavy page builders or separate user tables. Everything integrates natively with standard WordPress users, roles and metadata, so it stays lightweight, fast and compatible with the rest of your stack.
+UserCraft is a membership plugin for WordPress that turns your site into a complete membership and community platform without heavy page builders or separate user tables. Everything integrates natively with standard WordPress users, roles and metadata, so it stays lightweight, fast and compatible with the rest of your stack.
 
 Designed for site owners who want real membership features without bloat, UserCraft gives you front-end registration, customizable profiles, searchable member directories, a unified account portal and granular content restriction. It is lightweight, secure and developer-friendly, with built-in moderation, privacy controls and a modular add-on ecosystem for when you need more.
+
+The front end is designed rather than themed around: one type scale, one radius family, one set of cards, buttons and fields, seven curated palettes each with a designed light and dark side, and a layout that follows the owner's colours instead of hard-coding any of its own.
 
 = Key Features =
 
@@ -26,14 +28,22 @@ Designed for site owners who want real membership features without bloat, UserCr
 * **Searchable Member Directories**: Responsive grid and list views with real-time AJAX filtering, keyword search, role filters and sorting, so visitors find the right member fast.
 * **Content Restriction & Access Rules**: Protect posts, pages, directories, menu items or content blocks for guests, members or specific user roles, turning restricted content into a reason to join.
 * **Front-End Forms & Shortcodes**: Drop registration, login, profile, account, directory and password reset forms anywhere with shortcodes, plus a Gutenberg block for any form.
-* **Translated, RTL Included**: Complete catalogues in 11 languages besides English — Persian, Arabic, German, Spanish, French, Italian, Japanese, Portuguese, Russian, Turkish and Simplified Chinese — with right-to-left layouts where the language asks for one. Published through translate.wordpress.org, so WordPress delivers them as language packs. The language is the one WordPress resolves for the request, so the site language or a multilingual plugin is all it takes; the plugin has no language setting of its own.
+* **RTL Ready**: Right-to-left layouts are supported wherever the site language asks for one. Interface strings follow the site language through the WordPress translation system, so a multilingual plugin is all it takes; the plugin has no language setting of its own.
+* **Modular Add-on Ecosystem**: Extend the core with free and paid add-ons installed as separate plugins — e-commerce integration, support tickets, SMS, captcha, social sign-in and more — without changing the core.
 * **Lightweight & Privacy-Focused**: No external tracking, no telemetry, no remote scripts and no database bloat. Verification files are kept secure outside the public uploads folder, and uploads are MIME-checked.
 
 = Optional add-ons (separate plugins, not part of this one) =
 
 Everything below is a separate plugin you install only if you want it. None of it is required: the features above are the plugin on its own. The core is complete and free, with no feature locked, limited or disabled, and it never checks a licence.
 
-* **Captcha** (a paid add-on, sold separately): Support for Google reCAPTCHA (v2/v3), Cloudflare Turnstile and hCaptcha, with per-form switches and fail-open behaviour on outages.
+= Free add-ons =
+
+* **Easy Digital Downloads**: Full integration with Easy Digital Downloads: adds Orders, Downloads, Subscriptions and Discounts tabs to the UserCraft account area, showing purchase history, digital downloads, recurring subscriptions and discount coupons.
+* **WooCommerce**: Read-only WooCommerce integration: shows orders, digital downloads, addresses, payment methods and subscriptions as tabs in the UserCraft account area without changing WooCommerce behaviour.
+
+= Paid add-ons =
+
+* **Captcha**: Support for Google reCAPTCHA (v2/v3), Cloudflare Turnstile and hCaptcha, with per-form switches and fail-open behaviour on outages.
 * **Online Status**: Real-time presence indicator on member profiles and directory cards, with a per-member opt-out.
 * **Bookmarks**: Let members save posts and recipes to a private bookmarks tab.
 * **Ratings & Trophies**: 5-star ratings for posts and members with gamified achievement badges.
@@ -42,10 +52,10 @@ Everything below is a separate plugin you install only if you want it. None of i
 * **Social Links**: Social profile icons and link badges for all major networks.
 * **Front-End Submissions**: Allow members to submit and edit blog posts directly from the front end, with a moderation queue.
 * **Recipe Submissions**: Front-end recipe publishing fully compatible with WP Recipe Maker.
-* **Easy Digital Downloads**: Sales, orders and customer downloads inside the member area.
-* **Support & Tickets**: Member support tickets, staff replies and secure attachments inside the account area.
+* **SMS**: Verifies a member's mobile number with a one-time code on registration and profile forms, and sends account notifications through an Iranian SMS panel (FarazSMS, Kavenegar or SMS.ir).
+* **Support & Tickets**: A dedicated ticketing system: members open support tickets from their account, staff reply from the Tickets screen in the dashboard, with categories, priorities, internal notes, secure attachments and email notifications.
 
-The add-ons are separate plugins, downloaded from usercraft.org and installed like any other WordPress plugin. A paid add-on carries its shop's public key, verifies the shop's answer offline, and the key is pasted on the *Add-ons* screen by a site administrator.
+The add-ons are separate plugins, downloaded from usercraft.org and installed like any other WordPress plugin. Free add-ons need no licence key and update from usercraft.org like any other plugin. A paid add-on carries its shop's public key, verifies the shop's answer offline, and the key is pasted on the *Add-ons* screen by a site administrator.
 
 Official add-on information and downloads: https://usercraft.org
 
@@ -67,14 +77,14 @@ Official add-on information and downloads: https://usercraft.org
 
 1. In the WordPress Admin go to *Plugins → Add New → Upload Plugin* and upload the plugin's zip file. Installing by hand works too: upload the plugin's folder to your `/wp-content/plugins/` directory.
 2. Activate the plugin through the *Plugins* menu in WordPress.
-3. UserCraft automatically generates essential pages (Login, Register, Profile, Account, Directory, Password Reset) with shortcodes configured.
-4. Go to **UserCraft → Settings** to choose your registration approval flow, password complexity rules, and color palette.
+3. UserCraft generates the essential pages (Login, Register, Profile, Account, Directory, Password Reset) with their shortcodes, opens registration so the first test account can be made, and lands you on **UserCraft → Dashboard**, which lists the three steps left: check registration, open your pages, and add them to your menu.
+4. Go to **UserCraft → Settings** to choose your registration approval flow, password rules, and color palette.
 5. (Optional) Install any modular add-on zips from **UserCraft → Add-ons** or upload them as standard WordPress plugins.
 
 == Frequently Asked Questions ==
 
 = Is UserCraft free? =
-Yes. The core plugin is free and complete on its own, with no feature locked or limited and no licence check. The optional add-ons are separate plugins downloaded from usercraft.org. Captcha is sold as a paid add-on; the other add-ons are available from the same site.
+Yes. The core plugin is free and complete on its own, with no feature locked or limited and no licence check. The optional add-ons are separate plugins downloaded from usercraft.org. Easy Digital Downloads and WooCommerce are free add-ons; the other add-ons are paid packages sold separately.
 
 = Does UserCraft require a specific WordPress theme? =
 No specific theme is required. UserCraft is built for most modern WordPress block and classic themes. All front-end templates can also be overridden inside your child theme (`your-theme/usercraft/`).
@@ -89,13 +99,13 @@ Yes. Under **UserCraft → Forms**, you can edit any form, reorder fields, add c
 You can restrict any post or page from the WordPress block editor sidebar, use shortcodes (`[usercraft_loggedin]`), or set visibility rules on nav menu items under *Appearance → Menus*.
 
 = Does UserCraft support multiple languages and RTL? =
-Yes. It ships complete catalogues in 11 languages besides English, including Persian and Arabic, with right-to-left layouts where the language asks for one. Translations are delivered by WordPress.org as language packs, so they follow the site language automatically.
+Yes. Right-to-left layouts are supported wherever the site language asks for one, and interface strings follow the site language through the WordPress translation system. The plugin has no language setting of its own.
 
 = What happens to data if I deactivate or delete the plugin? =
 Deactivating removes nothing. When deleting the plugin, user accounts and uploads are always preserved. Plugin settings and forms are only wiped if you explicitly enable the "Data removal on uninstall" toggle under *UserCraft → Settings → General*.
 
 = Does the plugin send data to external servers? =
-No. UserCraft contains zero tracking or telemetry. It only connects to third parties if you explicitly install and configure one of the separate add-ons: Social Login (Google, Facebook, GitHub, Telegram) or the paid Captcha add-on (reCAPTCHA, Turnstile, hCaptcha).
+No. UserCraft contains zero tracking or telemetry. It only connects to third parties if you explicitly install and configure one of the separate add-ons: Social Login (Google, Facebook, GitHub, Telegram), the paid Captcha add-on (reCAPTCHA, Turnstile, hCaptcha) or the paid SMS add-on (FarazSMS, Kavenegar, SMS.ir).
 
 == External services ==
 
@@ -103,8 +113,9 @@ UserCraft itself contacts no outside service. Two optional add-ons do, and only 
 
 * **Social sign-in** (the *UserCraft — Social sign-in* add-on). Once the owner adds application credentials for Google, Facebook, GitHub or Telegram, a member may sign in with that provider. The provider receives the sign-in request and the callback address, and returns the account id, name, avatar and email address the member allowed it to share. Google: https://policies.google.com/privacy and https://policies.google.com/terms. Facebook: https://www.facebook.com/privacy/policy and https://www.facebook.com/legal/terms. GitHub: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement and https://docs.github.com/site-policy/github-terms/github-terms-of-service. Telegram: https://telegram.org/privacy and https://telegram.org/tos.
 * **Captcha** (the *UserCraft — Captcha* add-on, a paid add-on sold separately). Once the owner picks a service and adds its keys, the registration, sign-in, lost-password and submission forms send the visitor's CAPTCHA response token and IP address to that service to be checked. Google reCAPTCHA: https://policies.google.com/privacy and https://policies.google.com/terms. Cloudflare Turnstile: https://www.cloudflare.com/privacypolicy/ and https://www.cloudflare.com/website-terms/. hCaptcha: https://www.hcaptcha.com/privacy and https://www.hcaptcha.com/terms.
+* **SMS** (the *UserCraft — SMS* add-on, a paid add-on sold separately). Once the owner saves a panel key, the member's mobile number and the message are sent to the chosen Iranian SMS panel to deliver the verification code and account notifications. FarazSMS: https://farazsms.com. Kavenegar: https://kavenegar.com. SMS.ir: https://sms.ir.
 
-Neither add-on is required, and nothing is sent while it is switched off or left unconfigured.
+These add-ons are not required, and nothing is sent while they are switched off or left unconfigured.
 
 == Support ==
 
@@ -114,14 +125,45 @@ Neither add-on is required, and nothing is sent while it is switched off or left
 
 == Screenshots ==
 
-1. The registration form, with the password rules checked as the member types.
-2. The member directory: search, role and country filters, and sort controls.
-3. A member profile: cover photo, avatar, tabs and the about text the member wrote.
-4. The account area: details, password, privacy, notifications and account removal.
-5. Members in the admin: every account with its role, status and the actions on it.
-6. Settings: membership rules, registration approval and the pages the forms use.
+1. A member profile in the Indigo palette: cover photo, portrait, details, rating and the About tab.
+2. The same profile in dark mode.
+3. The member directory with search, role and country filters, sort controls and photo cards.
+4. The directory in dark mode, in the Emerald palette.
+5. Registration, with the password rules checked as the member types.
+6. The account area: details, password, privacy, notifications and account removal.
+7. Members in the admin: every account with its role, status and the actions on it.
+8. Settings: membership rules, registration approval and the pages the forms use.
 
 == Changelog ==
+
+= 1.2.5 =
+* Add-ons are assumed compatible with newer core versions: an add-on now stops only when it declares a higher `Requires Usercraft`, not when it was tested with an earlier release.
+* New: the premium licence key panel is translated in all eleven languages.
+* Documentation: the readme lists every free and paid add-on and explains how each set updates.
+
+= 1.2.4 =
+* New: support add-on email notifications now use the core email templates, so the site owner edits the messages sent to members and staff from the Emails settings tab.
+* New: settings tabs for every add-on now carry their own icon in the sidebar.
+
+= 1.2.3 =
+* New: the first-run card on the dashboard now builds itself, so the dashboard code stays easier to read and maintain.
+
+= 1.2.2 =
+* Activation now lands on the UserCraft dashboard, which lists the three steps that finish a new site: registration, the pages it just made, and the menu they belong in.
+* A new install starts with registration open, and the terms box no longer blocks a member until a terms page is chosen, so the first test account can be made without changing a setting. A site that already runs the plugin keeps the switch and the rules it has.
+* The register page no longer leaves an administrator at “Registrations are currently closed”: an administrator gets a link to open it.
+* An add-on tested with an earlier patch release of the same version keeps running: compatibility is judged on the major and minor numbers, so a patch of the core no longer switches off every add-on on the site.
+
+= 1.2.1 =
+* Tested with WordPress 7.2.
+
+= 1.2.0 =
+* Redesigned the entire front end around a single design system: one type scale, one radius and elevation family, and one set of cards, buttons, fields, tabs and dialogs across every screen.
+* Introduced a new appearance system with seven curated palettes (each with a designed light and dark side), a live preview while editing colours, and full support for inheriting colours from the active theme.
+* Replaced all front-end icons with one consistent inline icon set that follows the palette, dark mode and right-to-left layout.
+* Redesigned member profiles, the account area and the member directory with quieter chrome, flatter surfaces and a single shared frame for cover, header and content.
+* Polished interactions and states: hover, focus rings, empty states, notices, dialogs and loading skeletons.
+* Improved accessibility across icons, navigation and directional elements.
 
 = 1.1.2 =
 * The `[usercraft_loggedin]`, `[usercraft_loggedout]` and `[usercraft_show_content]` shortcodes return their enclosed content through the same allow-list the templates use, instead of handing back whatever `do_shortcode()` produced.

@@ -14,7 +14,7 @@ $comments = isset( $args['comments'] ) ? (array) $args['comments'] : array();
 ?>
 <section class="uc-panel uc-panel-comments">
 	<?php if ( ! $comments ) : ?>
-		<p class="uc-empty"><?php esc_html_e( 'No comments yet.', 'usercraft-membership' ); ?></p>
+		<p class="uc-empty"><span class="uc-empty-icon" aria-hidden="true"><?php echo usercraft_icon( 'message' ); ?></span><?php esc_html_e( 'No comments yet.', 'usercraft-membership' ); ?></p>
 	<?php else : ?>
 		<ul class="uc-comment-list">
 			<?php foreach ( $comments as $comment ) : ?>

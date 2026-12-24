@@ -57,6 +57,7 @@ $add_args  = array(
 		<?php elseif ( $edit_url ) : ?>
 			<div class="uc-about-actions">
 				<a class="uc-button uc-button-ghost uc-button-small uc-about-edit" href="<?php echo esc_url( $edit_url ); ?>">
+					<?php echo usercraft_icon( 'pencil' ); ?>
 					<?php esc_html_e( 'Edit profile', 'usercraft-membership' ); ?>
 				</a>
 			</div>
@@ -65,6 +66,6 @@ $add_args  = array(
 		<p class="uc-about-empty-text"><?php esc_html_e( 'Nothing has been shared yet.', 'usercraft-membership' ); ?></p>
 		<?php usercraft_template( 'profile/about-add', $add_args ); ?>
 	<?php else : ?>
-		<p class="uc-empty"><?php esc_html_e( 'Nothing has been shared yet.', 'usercraft-membership' ); ?></p>
+		<p class="uc-empty"><span class="uc-empty-icon" aria-hidden="true"><?php echo usercraft_icon( 'inbox' ); ?></span><?php esc_html_e( 'Nothing has been shared yet.', 'usercraft-membership' ); ?></p>
 	<?php endif; ?>
 </section>

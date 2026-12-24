@@ -568,6 +568,17 @@ function usercraft_allowed_html() {
 		'lang'             => true,
 		'dir'              => true,
 		'aria-pressed'     => true,
+		'aria-hidden'      => true,
+		'aria-label'       => true,
+		'aria-labelledby'  => true,
+		'aria-live'        => true,
+		'aria-current'     => true,
+		'aria-expanded'    => true,
+		'aria-controls'    => true,
+		'aria-busy'        => true,
+		'aria-invalid'     => true,
+		'aria-atomic'      => true,
+		'aria-relevant'    => true,
 		'aria-selected'    => true,
 		'aria-checked'     => true,
 		'aria-describedby' => true,
@@ -647,7 +658,10 @@ function usercraft_allowed_html() {
 	);
 
 	foreach ( array( 'svg', 'path', 'circle', 'rect', 'g', 'line', 'polyline', 'polygon', 'ellipse', 'defs', 'use', 'symbol', 'title', 'desc', 'lineargradient', 'radialgradient', 'stop', 'clippath', 'mask' ) as $tag ) {
-		$allowed[ $tag ] = array_merge( isset( $allowed[ $tag ] ) ? (array) $allowed[ $tag ] : array(), $svg );
+		// The shared attributes too: an icon carries its own class and its
+		// `aria-hidden`, and kses would otherwise strip both from the artwork
+		// and leave an SVG a stylesheet cannot size and a reader cannot skip.
+		$allowed[ $tag ] = array_merge( isset( $allowed[ $tag ] ) ? (array) $allowed[ $tag ] : array(), $svg, $extra );
 	}
 
 	// `script` is not allowed on purpose: the only script the plugin prints is the
@@ -729,5 +743,33 @@ function usercraft_print_telegram_widgets() {
 	wp_print_inline_script_tag(
 		"document.querySelectorAll('.uc-telegram-login').forEach(function(holder){var script=document.createElement('script');holder.getAttributeNames().forEach(function(name){if(name!=='class'&&name!=='data-telegram-src'){script.setAttribute(name,holder.getAttribute(name));}});script.async=true;script.src=holder.getAttribute('data-telegram-src');holder.parentNode.replaceChild(script,holder);});"
 	);
+}
+
+
+/**
+ * An icon from the plugin's own set.
+ *
+ * Every front-end icon is drawn by `Usercraft\Icons`, so a tab, a notice and a
+ * button share one 24×24 box, one stroke width and one colour rule. An icon
+ * that is not in the set renders as a readable “unknown” glyph, never as an
+ * empty box, which is what the old CSS-drawn dots became.
+ *
+ * @param string              $name Icon name, for example `bookmark`, `user` or `lock`.
+ * @param array<string,mixed> $args Optional. class, tone, size, label, flip.
+ * @return string SVG markup, safe to print.
+ */
+function usercraft_icon( $name, $args = array() ) {
+	return Usercraft\Icons::svg( $name, $args );
+}
+
+/**
+ * Print an icon from the plugin's own set.
+ *
+ * @param string              $name Icon name.
+ * @param array<string,mixed> $args Optional. class, tone, size, label, flip.
+ * @return void
+ */
+function usercraft_the_icon( $name, $args = array() ) {
+	echo usercraft_icon( $name, $args ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Icons::svg() escapes every attribute and label itself.
 }
 

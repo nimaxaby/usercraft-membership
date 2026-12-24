@@ -488,15 +488,15 @@ class Profile {
 			),
 			'posts'     => array(
 				'title' => __( 'Posts', 'usercraft-membership' ),
-				'icon'  => 'post',
+				'icon'  => 'file-text',
 			),
 			'comments'  => array(
 				'title' => __( 'Comments', 'usercraft-membership' ),
-				'icon'  => 'comment',
+				'icon'  => 'message',
 			),
 			'bookmarks' => array(
 				'title' => __( 'Bookmarks', 'usercraft-membership' ),
-				'icon'  => 'star',
+				'icon'  => 'bookmark',
 			),
 		);
 

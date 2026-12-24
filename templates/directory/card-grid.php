@@ -103,7 +103,7 @@ $url = ( $settings['profile_link'] && Usercraft()->options()->get( 'profile_enab
 
 	<footer class="uc-member-actions">
 		<?php if ( $url ) : ?>
-			<a class="uc-button uc-button-small uc-button-primary" href="<?php echo esc_url( $url ); ?>"><?php esc_html_e( 'View profile', 'usercraft-membership' ); ?></a>
+			<a class="uc-button uc-button-small uc-button-primary" href="<?php echo esc_url( $url ); ?>"><?php echo usercraft_icon( 'arrow-up-right' ); ?><?php esc_html_e( 'View profile', 'usercraft-membership' ); ?></a>
 		<?php endif; ?>
 
 		<?php

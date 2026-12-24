@@ -682,7 +682,7 @@ class Fields {
 					esc_attr( $labels[ $key ] )
 				);
 			}
-			$html .= '<button type="button" class="uc-repeater-remove" data-uc-repeater-remove aria-label="' . esc_attr__( 'Remove this ingredient', 'usercraft-membership' ) . '">✕</button>';
+			$html .= '<button type="button" class="uc-repeater-remove" data-uc-repeater-remove aria-label="' . esc_attr__( 'Remove this ingredient', 'usercraft-membership' ) . '">' . usercraft_icon( 'x' ) . '</button>';
 			$html .= '</div>';
 		}
 
@@ -697,7 +697,7 @@ class Fields {
 				esc_attr( $labels[ $key ] )
 			);
 		}
-		$html .= '<button type="button" class="uc-repeater-remove" data-uc-repeater-remove aria-label="' . esc_attr__( 'Remove this ingredient', 'usercraft-membership' ) . '">✕</button></div></template>';
+		$html .= '<button type="button" class="uc-repeater-remove" data-uc-repeater-remove aria-label="' . esc_attr__( 'Remove this ingredient', 'usercraft-membership' ) . '">' . usercraft_icon( 'x' ) . '</button></div></template>';
 		$html .= '</div>';
 
 		return $html;
@@ -798,7 +798,7 @@ class Fields {
 				esc_attr( '' !== $base ? '@username' : 'https://example.com/you' ),
 				esc_attr__( 'Username', 'usercraft-membership' )
 			);
-			$html .= '<button type="button" class="uc-repeater-remove" data-uc-repeater-remove aria-label="' . esc_attr__( 'Remove this network', 'usercraft-membership' ) . '">✕</button>';
+			$html .= '<button type="button" class="uc-repeater-remove" data-uc-repeater-remove aria-label="' . esc_attr__( 'Remove this network', 'usercraft-membership' ) . '">' . usercraft_icon( 'x' ) . '</button>';
 			$html .= '</div>';
 			$html .= '<span class="uc-handle-preview" data-uc-handle-preview aria-live="polite"></span>';
 			$html .= '</div>';
@@ -869,7 +869,7 @@ class Fields {
 			if ( $can_upload ) {
 				$html .= sprintf( '<input type="file" class="uc-file" name="usercraft_step_images[]" accept="image/*" />' );
 			}
-			$html .= '<button type="button" class="uc-upload-drop uc-step-photo" data-uc-upload-trigger' . ( $url ? ' hidden' : '' ) . ' aria-label="' . esc_attr__( 'Add a photo to this step', 'usercraft-membership' ) . '">📷</button>';
+			$html .= '<button type="button" class="uc-upload-drop uc-step-photo" data-uc-upload-trigger' . ( $url ? ' hidden' : '' ) . ' aria-label="' . esc_attr__( 'Add a photo to this step', 'usercraft-membership' ) . '">' . usercraft_icon( 'camera' ) . '</button>';
 			$html .= '<div class="uc-upload-media uc-upload-preview uc-step-preview" data-uc-upload-preview' . ( $url ? '' : ' hidden' ) . '>';
 			if ( $url ) {
 				$html .= '<img src="' . esc_url( $url ) . '" alt="" />';
@@ -878,7 +878,7 @@ class Fields {
 			$html .= '<input type="hidden" name="' . esc_attr( $name . '[existing_image][]' ) . '" value="' . esc_attr( $is_template ? '0' : (string) $image ) . '" data-uc-upload-existing />';
 			$html .= '</div>';
 
-			$html .= '<button type="button" class="uc-repeater-remove" data-uc-repeater-remove aria-label="' . esc_attr__( 'Remove this step', 'usercraft-membership' ) . '">✕</button>';
+			$html .= '<button type="button" class="uc-repeater-remove" data-uc-repeater-remove aria-label="' . esc_attr__( 'Remove this step', 'usercraft-membership' ) . '">' . usercraft_icon( 'x' ) . '</button>';
 			$html .= '</div>';
 
 			++$index;
@@ -948,7 +948,7 @@ class Fields {
 		);
 
 		$html .= '<button type="button" class="uc-upload-drop" data-uc-upload-trigger' . ( $has ? ' hidden' : '' ) . '>';
-		$html .= '<span class="uc-upload-cam" aria-hidden="true">+</span>';
+		$html .= '<span class="uc-upload-cam" aria-hidden="true">' . usercraft_icon( 'image' ) . '</span>';
 		$html .= '<span class="uc-upload-drop-text">';
 		$html .= $is_image ? esc_html__( 'Click to choose a photo', 'usercraft-membership' ) : esc_html__( 'Click to choose a file', 'usercraft-membership' );
 		$html .= '</span></button>';
@@ -960,8 +960,8 @@ class Fields {
 			$html .= '<a href="' . esc_url( $url ) . '" target="_blank" rel="noopener">' . esc_html( basename( $url ) ) . '</a>';
 		}
 		$html .= '<div class="uc-upload-actions">';
-		$html .= '<button type="button" class="uc-upload-icon-btn uc-upload-replace" data-uc-upload-replace title="' . esc_attr__( 'Replace', 'usercraft-membership' ) . '" aria-label="' . esc_attr__( 'Replace', 'usercraft-membership' ) . '">↻</button>';
-		$html .= '<button type="button" class="uc-upload-icon-btn uc-upload-remove" data-uc-upload-remove title="' . esc_attr__( 'Remove', 'usercraft-membership' ) . '" aria-label="' . esc_attr__( 'Remove', 'usercraft-membership' ) . '">✕</button>';
+		$html .= '<button type="button" class="uc-upload-icon-btn uc-upload-replace" data-uc-upload-replace title="' . esc_attr__( 'Replace', 'usercraft-membership' ) . '" aria-label="' . esc_attr__( 'Replace', 'usercraft-membership' ) . '">' . usercraft_icon( 'refresh-cw' ) . '</button>';
+		$html .= '<button type="button" class="uc-upload-icon-btn uc-upload-remove" data-uc-upload-remove title="' . esc_attr__( 'Remove', 'usercraft-membership' ) . '" aria-label="' . esc_attr__( 'Remove', 'usercraft-membership' ) . '">' . usercraft_icon( 'x' ) . '</button>';
 		$html .= '</div></div>';
 
 		// Server-side hooks: keep the current attachment and flag an explicit removal.

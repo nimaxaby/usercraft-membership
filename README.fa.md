@@ -1,6 +1,6 @@
 # UserCraft Membership — افزونهٔ عضویت و پروفایل کاربری وردپرس
 
-[![نسخه](https://img.shields.io/badge/version-1.1.2-blue.svg)](https://github.com/nimaxaby/usercraft-membership/releases/latest)
+[![نسخه](https://img.shields.io/badge/version-1.2.5-blue.svg)](https://github.com/nimaxaby/usercraft-membership/releases/latest)
 [![سازگار با وردپرس](https://img.shields.io/badge/WordPress-6.0%2B-blue.svg)](https://wordpress.org/plugins/usercraft-membership/)
 [![نسخه پی‌اچ‌پی](https://img.shields.io/badge/PHP-7.4--8.4-purple.svg)](https://php.net)
 [![مجوز GPL-2.0](https://img.shields.io/badge/License-GPL--2.0--or--later-green.svg)](LICENSE)
@@ -108,6 +108,23 @@ usercraft-membership/
 ├── assets/                  # CSS و جاوااسکریپت
 └── languages/               # کاتالوگ‌های ترجمه
 ```
+
+---
+
+## مشارکت و پشتیبانی
+
+- **باگ دیدید یا قابلیتی می‌خواهید؟** یک
+  [Issue](https://github.com/nimaxaby/usercraft-membership/issues/new/choose)
+  باز کنید؛ قالب‌ها جزئیات لازم برای بازتولید را می‌پرسند.
+- **برای استفاده از افزونه راهنما می‌خواهید؟** [مستندات](https://usercraft.org/docs/) و
+  [انجمن پشتیبانی وردپرس](https://wordpress.org/support/plugin/usercraft-membership/)
+  سریع‌ترین راه‌اند.
+- **می‌خواهید افزونه را بهتر کنید؟** [CONTRIBUTING.md](CONTRIBUTING.md) را بخوانید.
+  پول‌ریکوئست‌ها خوش‌آمدند.
+- **مشکل امنیتی پیدا کرده‌اید؟** لطفاً طبق [SECURITY.md](SECURITY.md) خصوصی گزارش دهید.
+- **از افزونه راضی هستید؟** یک
+  [دیدگاه در وردپرس](https://wordpress.org/support/plugin/usercraft-membership/reviews/#new-post)
+  یا ستاره در این مخزن به دیده‌شدن آن توسط سایت‌داران بیشتر کمک می‌کند.
 
 ---
 

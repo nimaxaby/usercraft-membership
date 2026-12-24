@@ -67,7 +67,17 @@ class Setup {
 		$stored  = get_option( Options::OPTION, array() );
 
 		if ( ! is_array( $stored ) || ! $stored ) {
-			add_option( Options::OPTION, $options->defaults() );
+			$defaults = $options->defaults();
+
+			// A membership plugin that installs with registration closed looks
+			// broken: the Register page it just made says “Registrations are
+			// currently closed” before the owner has touched a setting, and the
+			// first test account cannot be made. A new site starts open. A site
+			// that already runs the plugin keeps the switch it has, and a site
+			// whose WordPress registration was already on stays on.
+			$defaults['registrations_open'] = 1;
+
+			add_option( Options::OPTION, $defaults );
 			$options->refresh();
 		} else {
 			$options->refresh();
@@ -118,11 +128,9 @@ class Setup {
 			5 * MINUTE_IN_SECONDS
 		);
 
-		// A page that already existed is answered in the activation notice, so
-		// nothing opens Settings → Pages behind the owner's back.
-		if ( $result['review'] ) {
-			set_transient( 'usercraft_pages_redirect', 1, 5 * MINUTE_IN_SECONDS );
-		}
+		// A page that already existed is reported by the activation notice and
+		// on the dashboard; the question waits there. Nothing redirects the
+		// owner out of the screen they opened on activation day.
 	}
 
 	/**

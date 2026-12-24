@@ -38,7 +38,7 @@ $cover      = Usercraft()->user()->cover( $user->ID );
 				?>
 				<span class="uc-media-position-hint"><?php esc_html_e( 'Drag the photo to choose the part that shows.', 'usercraft-membership' ); ?></span>
 				<button type="button" class="uc-media-edit uc-media-edit-position" data-uc-media-edit="cover-position" aria-pressed="false" title="<?php esc_attr_e( 'Move the photo inside the cover', 'usercraft-membership' ); ?>">
-					<span class="uc-media-edit-icon" aria-hidden="true">✥</span>
+					<span class="uc-media-edit-icon" aria-hidden="true"><?php echo usercraft_icon( 'move' ); ?></span>
 					<span class="uc-media-edit-text"><?php esc_html_e( 'Reposition', 'usercraft-membership' ); ?></span>
 				</button>
 			<?php endif; ?>
@@ -83,10 +83,12 @@ $cover      = Usercraft()->user()->cover( $user->ID );
 			</p>
 			<?php if ( Usercraft()->options()->get( 'profile_enabled', 1 ) ) : ?>
 				<a class="uc-button uc-button-ghost uc-button-small" href="<?php echo esc_url( usercraft_get_profile_url( $user->ID ) ); ?>">
+					<?php echo usercraft_icon( 'user' ); ?>
 					<?php esc_html_e( 'View profile', 'usercraft-membership' ); ?>
 				</a>
 			<?php endif; ?>
 			<a class="uc-button uc-button-ghost uc-button-small uc-signout" href="<?php echo esc_url( wp_logout_url( usercraft_get_page_url( 'login' ) ) ); ?>">
+				<?php echo usercraft_icon( 'log-out', array( 'flip' => true ) ); ?>
 				<?php esc_html_e( 'Sign out', 'usercraft-membership' ); ?>
 			</a>
 		</div>
@@ -100,7 +102,7 @@ $cover      = Usercraft()->user()->cover( $user->ID );
 				<?php foreach ( $tabs as $slug => $tab ) : ?>
 					<li class="uc-account-nav-item<?php echo esc_attr( $slug === $active ? ' is-active' : '' ); ?>">
 						<a href="<?php echo esc_url( usercraft_get_account_url( $user->ID, $slug ) ); ?>" data-uc-tab="<?php echo esc_attr( $slug ); ?>"<?php echo $slug === $active ? ' aria-current="page"' : ''; ?>>
-							<span class="uc-tab-icon uc-icon-<?php echo esc_attr( isset( $tab['icon'] ) ? $tab['icon'] : 'dot' ); ?>" aria-hidden="true"></span>
+							<span class="uc-tab-icon" aria-hidden="true"><?php echo usercraft_icon( isset( $tab['icon'] ) ? (string) $tab['icon'] : 'user-round' ); ?></span>
 							<span class="uc-tab-title"><?php echo esc_html( $tab['title'] ); ?></span>
 						</a>
 					</li>

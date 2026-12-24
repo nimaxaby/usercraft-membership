@@ -32,7 +32,191 @@ class Themes {
 	}
 
 	/**
+	 * The curated colour profiles.
+	 *
+	 * Each profile is a complete palette, not a set of accents: every surface,
+	 * border and foreground is chosen for the light side, and the dark side is
+	 * designed rather than derived, so “Indigo at night” is as deliberate as
+	 * “Indigo in daylight”. `default` keeps the shipped stylesheet's own
+	 * palette and its automatic dark values.
+	 *
+	 * A profile may be printed, inherited from the theme or overridden one
+	 * colour at a time; the settings screen only ever stores the slug.
+	 *
+	 * @return array<string,array<string,mixed>>
+	 */
+	public function profiles() {
+		$profiles = array(
+			'default'    => array(
+				'label'  => __( 'Neutral — the default palette', 'usercraft-membership' ),
+				'colors' => array(),
+				'dark'   => array(),
+			),
+			'indigo'     => array(
+				'label'  => __( 'Indigo — confident and modern', 'usercraft-membership' ),
+				'colors' => array(
+					'primary' => '#4f46e5',
+					'accent'  => '#818cf8',
+					'text'    => '#1b1b2f',
+					'muted'   => '#5b5b74',
+					'bg'      => '#ffffff',
+					'soft'    => '#f7f7ff',
+					'sunken'  => '#eef0ff',
+					'border'  => '#e4e4f2',
+					'strong'  => '#cfcfe4',
+				),
+				'dark'   => array(
+					'primary' => '#818cf8',
+					'accent'  => '#a5b4fc',
+					'text'    => '#ecebfa',
+					'muted'   => '#a8a7c0',
+					'bg'      => '#12121c',
+					'soft'    => '#191926',
+					'sunken'  => '#212132',
+					'border'  => '#2c2c3f',
+					'strong'  => '#3b3b52',
+				),
+			),
+			'ocean-blue' => array(
+				'label'  => __( 'Ocean Blue — clear and calm', 'usercraft-membership' ),
+				'colors' => array(
+					'primary' => '#0369a1',
+					'accent'  => '#0ea5e9',
+					'text'    => '#0c2233',
+					'muted'   => '#5b7285',
+					'bg'      => '#ffffff',
+					'soft'    => '#f0f9ff',
+					'sunken'  => '#e0f2fe',
+					'border'  => '#cfe7f5',
+					'strong'  => '#a9cbe0',
+				),
+				'dark'   => array(
+					'primary' => '#38bdf8',
+					'accent'  => '#7dd3fc',
+					'text'    => '#e6f1f8',
+					'muted'   => '#9fb6c6',
+					'bg'      => '#0b1620',
+					'soft'    => '#101f2b',
+					'sunken'  => '#152a3a',
+					'border'  => '#1e3648',
+					'strong'  => '#2c4a60',
+				),
+			),
+			'emerald'    => array(
+				'label'  => __( 'Emerald — fresh and grounded', 'usercraft-membership' ),
+				'colors' => array(
+					'primary' => '#047857',
+					'accent'  => '#34d399',
+					'text'    => '#08231b',
+					'muted'   => '#4f7064',
+					'bg'      => '#ffffff',
+					'soft'    => '#ecfdf5',
+					'sunken'  => '#d1fae5',
+					'border'  => '#cdeadd',
+					'strong'  => '#a7d3c1',
+				),
+				'dark'   => array(
+					'primary' => '#34d399',
+					'accent'  => '#6ee7b7',
+					'text'    => '#e3f6ee',
+					'muted'   => '#96b8a9',
+					'bg'      => '#08150f',
+					'soft'    => '#0d1f18',
+					'sunken'  => '#122a21',
+					'border'  => '#1c3a2e',
+					'strong'  => '#2a5041',
+				),
+			),
+			'violet'     => array(
+				'label'  => __( 'Violet — rich and expressive', 'usercraft-membership' ),
+				'colors' => array(
+					'primary' => '#7c3aed',
+					'accent'  => '#c084fc',
+					'text'    => '#20122f',
+					'muted'   => '#6b5a7e',
+					'bg'      => '#ffffff',
+					'soft'    => '#faf5ff',
+					'sunken'  => '#f3e8ff',
+					'border'  => '#e9d5ff',
+					'strong'  => '#cdb3e3',
+				),
+				'dark'   => array(
+					'primary' => '#a78bfa',
+					'accent'  => '#d8b4fe',
+					'text'    => '#f1eafb',
+					'muted'   => '#b4a4c8',
+					'bg'      => '#150e21',
+					'soft'    => '#1c142b',
+					'sunken'  => '#251a38',
+					'border'  => '#332647',
+					'strong'  => '#46335e',
+				),
+			),
+			'rose'       => array(
+				'label'  => __( 'Rose — warm and inviting', 'usercraft-membership' ),
+				'colors' => array(
+					'primary' => '#be123c',
+					'accent'  => '#fb7185',
+					'text'    => '#251016',
+					'muted'   => '#7d5b64',
+					'bg'      => '#fffafc',
+					'soft'    => '#fff1f2',
+					'sunken'  => '#ffe4e6',
+					'border'  => '#fecdd3',
+					'strong'  => '#e4b4bd',
+				),
+				'dark'   => array(
+					'primary' => '#fb7185',
+					'accent'  => '#fda4af',
+					'text'    => '#fbeef1',
+					'muted'   => '#c3a3ac',
+					'bg'      => '#1a0f13',
+					'soft'    => '#22151a',
+					'sunken'  => '#2c1b21',
+					'border'  => '#3b242c',
+					'strong'  => '#54323c',
+				),
+			),
+			'slate'      => array(
+				'label'  => __( 'Slate — quiet and precise', 'usercraft-membership' ),
+				'colors' => array(
+					'primary' => '#334155',
+					'accent'  => '#64748b',
+					'text'    => '#0f172a',
+					'muted'   => '#5a6b80',
+					'bg'      => '#ffffff',
+					'soft'    => '#f8fafc',
+					'sunken'  => '#f1f5f9',
+					'border'  => '#e2e8f0',
+					'strong'  => '#cbd5e1',
+				),
+				'dark'   => array(
+					'primary' => '#94a3b8',
+					'accent'  => '#cbd5e1',
+					'text'    => '#e8eef7',
+					'muted'   => '#9aabc0',
+					'bg'      => '#0b0f16',
+					'soft'    => '#111824',
+					'sunken'  => '#182131',
+					'border'  => '#232f42',
+					'strong'  => '#33445c',
+				),
+			),
+		);
+
+		/**
+		 * Filter the curated colour profiles.
+		 *
+		 * @param array $profiles slug => array( label, colors, dark ).
+		 */
+		return apply_filters( 'usercraft_theme_profiles', $profiles );
+	}
+
+	/**
 	 * Colour presets shipped with the plugin.
+	 *
+	 * The curated profiles come first; the presets older versions shipped stay
+	 * available so a site that chose one keeps exactly the palette it had.
 	 *
 	 * @return array<string,array<string,mixed>>
 	 */
@@ -155,6 +339,10 @@ class Themes {
 				),
 			),
 		);
+
+		// The curated profiles win a slug clash: `rose` is both a profile and a
+		// preset an older version shipped, and the profile is the complete one.
+		$presets = array_merge( $presets, $this->profiles() );
 
 		/**
 		 * Filter the shipped appearance presets.
@@ -538,6 +726,14 @@ class Themes {
 				'border'  => '#2b2f38',
 				'strong'  => '#3a3f4a',
 			);
+
+			// A curated profile brings its own night palette. It is applied
+			// before the site owner's single colours, so an edit still wins.
+			$designed = $this->preset_dark_colors();
+
+			if ( $designed ) {
+				$dark = array_merge( $dark, $designed );
+			}
 		}
 
 		// The shape of the interface does not change with the light.
@@ -565,8 +761,10 @@ class Themes {
 
 		// A hand-picked dark surface gets its matching partners (panels,
 		// borders, muted labels) derived from it, so the surfaces never mix a
-		// custom background with the stock ones.
-		if ( $edited && ! empty( $dark['bg'] ) && ! empty( $dark['text'] ) ) {
+		// custom background with the stock ones. Only a background edit needs
+		// this: recolouring the button must not throw away the designed panels
+		// of the active profile.
+		if ( ! empty( $settings['dark_bg'] ) && ! empty( $dark['bg'] ) && ! empty( $dark['text'] ) ) {
 			if ( empty( $settings['dark_soft'] ) ) {
 				$dark['soft']   = $this->mix( $dark['text'], $dark['bg'], 6 );
 				$dark['sunken'] = $this->mix( $dark['text'], $dark['bg'], 11 );
@@ -886,6 +1084,32 @@ class Themes {
 	}
 
 	/**
+	 * The dark palette the active profile ships, if it has one.
+	 *
+	 * Empty for the neutral profile (the stylesheet's own dark values are the
+	 * design there) and while the palette is inherited from the site theme,
+	 * because then the theme, not a profile, decides the light side and the
+	 * dark side follows from it.
+	 *
+	 * @return array<string,string>
+	 */
+	private function preset_dark_colors() {
+		if ( $this->inherits_theme() ) {
+			return array();
+		}
+
+		$settings = $this->settings();
+		$presets  = $this->presets();
+		$slug     = isset( $settings['preset'] ) ? (string) $settings['preset'] : 'default';
+
+		if ( isset( $presets[ $slug ]['dark'] ) && is_array( $presets[ $slug ]['dark'] ) ) {
+			return $presets[ $slug ]['dark'];
+		}
+
+		return array();
+	}
+
+	/**
 	 * The colour palette the active theme publishes.
 	 *
 	 * Slugs come from the theme's `theme.json` (block themes, and most modern
@@ -903,6 +1127,26 @@ class Themes {
 
 			if ( is_array( $theme ) ) {
 				foreach ( $theme as $entry ) {
+					if ( ! is_array( $entry ) || empty( $entry['slug'] ) || empty( $entry['color'] ) ) {
+						continue;
+					}
+
+					$hex = sanitize_hex_color( (string) $entry['color'] );
+					if ( $hex ) {
+						$palette[ (string) $entry['slug'] ] = $hex;
+					}
+				}
+			}
+		}
+
+		// A classic theme publishes its palette through the editor palette
+		// instead of theme.json. Reading it keeps “inherit” working on the
+		// themes that still use add_theme_support( 'editor-color-palette' ).
+		if ( empty( $palette ) && function_exists( 'get_theme_support' ) ) {
+			$support = get_theme_support( 'editor-color-palette' );
+
+			if ( is_array( $support ) && isset( $support[0] ) && is_array( $support[0] ) ) {
+				foreach ( $support[0] as $entry ) {
 					if ( ! is_array( $entry ) || empty( $entry['slug'] ) || empty( $entry['color'] ) ) {
 						continue;
 					}

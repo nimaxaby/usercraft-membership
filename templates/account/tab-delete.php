@@ -16,7 +16,7 @@ $flash = Usercraft()->auth()->flash_get( 'usercraft_account_delete' );
 $errors = isset( $flash['errors'] ) ? $flash['errors'] : array();
 ?>
 <section class="uc-panel uc-panel-delete uc-panel-danger">
-	<h2 class="uc-panel-title"><?php esc_html_e( 'Delete account', 'usercraft-membership' ); ?></h2>
+	<h2 class="uc-panel-title"><?php echo usercraft_icon( 'trash', array( 'tone' => 'danger' ) ); ?><?php esc_html_e( 'Delete account', 'usercraft-membership' ); ?></h2>
 	<p class="uc-panel-description">
 		<?php esc_html_e( 'This permanently removes your account and personal data. This action cannot be undone.', 'usercraft-membership' ); ?>
 	</p>
@@ -62,7 +62,7 @@ $errors = isset( $flash['errors'] ) ? $flash['errors'] : array();
 		</div>
 
 		<div class="uc-form-actions">
-			<button type="submit" class="uc-button uc-button-danger"><?php esc_html_e( 'Delete my account', 'usercraft-membership' ); ?></button>
+			<button type="submit" class="uc-button uc-button-danger"><?php echo usercraft_icon( 'trash' ); ?><?php esc_html_e( 'Delete my account', 'usercraft-membership' ); ?></button>
 		</div>
 	</form>
 </section>

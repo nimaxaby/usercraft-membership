@@ -46,19 +46,19 @@ class Account {
 			),
 			'privacy'       => array(
 				'title' => __( 'Privacy', 'usercraft-membership' ),
-				'icon'  => 'shield',
+				'icon'  => 'shield-check',
 			),
 			'posts'         => array(
 				'title' => __( 'My posts', 'usercraft-membership' ),
-				'icon'  => 'post',
+				'icon'  => 'file-text',
 			),
 			'bookmarks'     => array(
 				'title' => __( 'Bookmarks', 'usercraft-membership' ),
-				'icon'  => 'star',
+				'icon'  => 'bookmark',
 			),
 			'verification'  => array(
 				'title' => __( 'Verification', 'usercraft-membership' ),
-				'icon'  => 'badge',
+				'icon'  => 'badge-check',
 			),
 			'notifications' => array(
 				'title' => __( 'Notifications', 'usercraft-membership' ),

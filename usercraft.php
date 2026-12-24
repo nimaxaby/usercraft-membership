@@ -5,7 +5,7 @@ declare(strict_types=1);
  * Plugin Name:       UserCraft Membership
  * Plugin URI:       https://usercraft.org
  * Description:       Membership, user profiles and member directories for WordPress. Multilingual (RTL ready) and extendable through add-ons.
- * Version:           1.1.2
+ * Version:           1.2.5
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            UserCraft
@@ -33,7 +33,7 @@ declare(strict_types=1);
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'USERCRAFT_VERSION', '1.1.2' );
+define( 'USERCRAFT_VERSION', '1.2.5' );
 define( 'USERCRAFT_DB_VERSION', '1.0.0' );
 define( 'USERCRAFT_FILE', __FILE__ );
 define( 'USERCRAFT_DIR', rtrim( plugin_dir_path( __FILE__ ), '/' ) . '/' );

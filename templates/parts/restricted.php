@@ -11,6 +11,6 @@ declare(strict_types=1);
 defined( 'ABSPATH' ) || exit;
 ?>
 <div class="uc-restricted">
-	<span class="uc-restricted-icon" aria-hidden="true">🔒</span>
+	<span class="uc-restricted-icon" aria-hidden="true"><?php echo usercraft_icon( 'lock' ); ?></span>
 	<p><?php echo wp_kses_post( isset( $args['message'] ) ? $args['message'] : '' ); ?></p>
 </div>

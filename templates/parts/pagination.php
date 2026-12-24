@@ -31,8 +31,8 @@ if ( 'directory' === $type ) {
 			'mid_size'  => 1,
 			'end_size'  => 1,
 			'type'      => 'array',
-			'prev_text' => esc_html__( 'Previous', 'usercraft-membership' ),
-			'next_text' => esc_html__( 'Next', 'usercraft-membership' ),
+			'prev_text' => usercraft_icon( 'chevron-left', array( 'flip' => true ) ) . esc_html__( 'Previous', 'usercraft-membership' ),
+			'next_text' => esc_html__( 'Next', 'usercraft-membership' ) . usercraft_icon( 'chevron-right', array( 'flip' => true ) ),
 		)
 	);
 } else {
@@ -45,8 +45,8 @@ if ( 'directory' === $type ) {
 			'mid_size'  => 1,
 			'end_size'  => 1,
 			'type'      => 'array',
-			'prev_text' => esc_html__( 'Previous', 'usercraft-membership' ),
-			'next_text' => esc_html__( 'Next', 'usercraft-membership' ),
+			'prev_text' => usercraft_icon( 'chevron-left', array( 'flip' => true ) ) . esc_html__( 'Previous', 'usercraft-membership' ),
+			'next_text' => esc_html__( 'Next', 'usercraft-membership' ) . usercraft_icon( 'chevron-right', array( 'flip' => true ) ),
 		)
 	);
 }
@@ -58,7 +58,7 @@ if ( ! $links ) {
 <nav class="uc-pagination" aria-label="<?php esc_attr_e( 'Pagination', 'usercraft-membership' ); ?>">
 	<ul class="uc-pagination-list">
 		<?php foreach ( $links as $link ) : ?>
-			<li class="uc-pagination-item"><?php echo wp_kses_post( $link ); ?></li>
+			<li class="uc-pagination-item"><?php echo usercraft_safe_html( $link ); ?></li>
 		<?php endforeach; ?>
 	</ul>
 </nav>

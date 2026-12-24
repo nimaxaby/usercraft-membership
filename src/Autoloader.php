@@ -54,6 +54,7 @@ class Autoloader {
 		'Usercraft\Pages'                       => 'src/Pages.php',
 		'Usercraft\I18n'                        => 'src/I18n.php',
 		'Usercraft\Assets'                      => 'src/Assets.php',
+		'Usercraft\Icons'                       => 'src/Icons.php',
 		'Usercraft\Themes'                      => 'src/Themes.php',
 		'Usercraft\Recipe'                      => 'src/Recipe.php',
 		'Usercraft\Bookmarks'                   => 'src/Bookmarks.php',

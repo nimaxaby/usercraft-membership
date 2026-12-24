@@ -170,6 +170,24 @@ class Addon_Manager {
 				'intro'       => 'Brings your member’s Easy Digital Downloads purchase history, digital file downloads, active recurring subscriptions and discount coupons straight into their UserCraft account portal.',
 				'purchase'    => '',
 			),
+			'support'      => array(
+				'name'        => 'UserCraft — Support & Tickets',
+				'description' => 'A dedicated ticketing system for UserCraft: members open support tickets from their account, staff reply from the dashboard, with EDD purchases, licences and secure attachments.',
+				'intro'       => 'Members open a ticket from the Support tab in their account, staff answer from Tickets in the dashboard with categories, priorities, internal notes and secure attachments, and email tells both sides when an answer arrives.',
+				'purchase'    => '',
+			),
+			'woocommerce'  => array(
+				'name'        => 'UserCraft — WooCommerce',
+				'description' => 'Shows WooCommerce orders, downloads, addresses, payment methods and subscriptions as tabs in the Usercraft account area. Compatibility only: it does not change WooCommerce behaviour.',
+				'intro'       => 'Reads WooCommerce orders, digital downloads, saved addresses, saved payment methods and subscriptions and shows them in the Usercraft account panel, each in its own tab that can be switched on or off. WooCommerce itself is left untouched.',
+				'purchase'    => '',
+			),
+			'sms'          => array(
+				'name'        => 'UserCraft — SMS',
+				'description' => 'Verifies a member’s mobile number with a one-time code on registration and profile forms, and sends account notifications through an Iranian SMS panel (FarazSMS, Kavenegar or SMS.ir).',
+				'intro'       => 'Adds a mobile field and a one-time code to the registration and profile forms, verifies the number with the SMS panel you choose, and texts the member when their account is created, approved, activated, deactivated or rejected, or when their password changes. Nothing is added to the forms until a panel key is saved.',
+				'purchase'    => '',
+			),
 		);
 
 		/**

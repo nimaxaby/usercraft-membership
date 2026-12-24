@@ -15,7 +15,7 @@ defined( 'ABSPATH' ) || exit;
 $users = isset( $args['users'] ) ? (array) $args['users'] : array();
 ?>
 <?php if ( ! $users ) : ?>
-	<p class="uc-empty uc-directory-empty"><?php esc_html_e( 'No members found.', 'usercraft-membership' ); ?></p>
+	<p class="uc-empty uc-directory-empty"><span class="uc-empty-icon" aria-hidden="true"><?php echo usercraft_icon( 'users' ); ?></span><?php esc_html_e( 'No members found.', 'usercraft-membership' ); ?></p>
 <?php else : ?>
 	<div class="uc-members uc-members-<?php echo esc_attr( $args['settings']['template'] ); ?>">
 		<?php

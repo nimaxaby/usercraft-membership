@@ -1,0 +1,56 @@
+name: Bug report
+description: Report something that does not work in UserCraft Membership.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve UserCraft Membership.
+        Please do not include passwords, licence keys or private member data.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Tell us what you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: UserCraft Membership version
+      placeholder: "1.2.5"
+    validations:
+      required: true
+  - type: input
+    id: wp-version
+    attributes:
+      label: WordPress version
+      placeholder: "6.7"
+    validations:
+      required: true
+  - type: input
+    id: php-version
+    attributes:
+      label: PHP version
+      placeholder: "8.2"
+    validations:
+      required: true
+  - type: input
+    id: theme
+    attributes:
+      label: Theme and other plugins
+      description: The active theme, and any membership, multilingual or forms plugins that may matter.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See ...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error log or screenshot
+      description: Paste any PHP error or debug log lines. Screenshots can be attached after the issue is opened.
+      render: text

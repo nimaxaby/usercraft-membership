@@ -40,7 +40,9 @@ $logos = Usercraft()->social_links()->network_logos();
 				if ( isset( $logos[ $network ] ) ) {
 					echo wp_kses( $logos[ $network ], usercraft_allowed_html() );
 				} else {
-					echo esc_html( strtoupper( mb_substr( $label, 0, 1 ) ) );
+					// A network an add-on added without a logo still carries a
+					// meaning: a link, not the first letter of its name.
+					echo usercraft_icon( 'globe' );
 				}
 				?>
 				</span>

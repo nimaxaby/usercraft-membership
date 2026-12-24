@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation and guides
+    url: https://usercraft.org/docs/
+    about: Setup guides, shortcodes and add-on documentation.
+  - name: WordPress.org support forum
+    url: https://wordpress.org/support/plugin/usercraft-membership/
+    about: Ask a usage question or search older threads.
+  - name: Report a security issue privately
+    url: https://usercraft.org/contact/
+    about: Please do not open a public issue for a security problem. See SECURITY.md.

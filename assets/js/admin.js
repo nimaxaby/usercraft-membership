@@ -358,7 +358,99 @@
 		} );
 	}
 
+	/**
+	 * Settings: keep the save bar honest.
+	 *
+	 * The bar says there are unsaved changes as soon as one is made, and the
+	 * browser asks before a reload or a closed tab would throw it away. A
+	 * submitted form is no longer dirty.
+	 */
+	function initSettings() {
+		const form = document.querySelector( '.uc-settings-form' );
+
+		if ( ! form ) {
+			return;
+		}
+
+		const flag = form.querySelector( '[data-uc-unsaved]' );
+		let dirty = false;
+
+		function mark() {
+			if ( dirty ) {
+				return;
+			}
+
+			dirty = true;
+
+			if ( flag ) {
+				flag.hidden = false;
+			}
+
+			form.classList.add( 'is-dirty' );
+		}
+
+		form.addEventListener( 'input', mark );
+		form.addEventListener( 'change', mark );
+		form.addEventListener( 'submit', function () {
+			dirty = false;
+
+			if ( flag ) {
+				flag.hidden = true;
+			}
+
+			form.classList.remove( 'is-dirty' );
+		} );
+
+		window.addEventListener( 'beforeunload', function ( event ) {
+			if ( ! dirty ) {
+				return;
+			}
+
+			event.preventDefault();
+			event.returnValue = '';
+		} );
+	}
+
+	/**
+	 * Settings: a number field that declares a range says so in the
+	 * visitor's language, instead of the browser's untranslated default.
+	 */
+	function initSettingsValidation() {
+		const form = document.querySelector( '.uc-settings-form' );
+
+		if ( ! form ) {
+			return;
+		}
+
+		const template = ( data.i18n || {} ).outOfRange || '';
+
+		if ( ! template ) {
+			return;
+		}
+
+		Array.prototype.forEach.call( form.querySelectorAll( 'input[type="number"]' ), function ( input ) {
+			function check() {
+				const raw = input.value;
+				const min = '' !== ( input.getAttribute( 'min' ) || '' ) ? parseFloat( input.getAttribute( 'min' ) ) : -Infinity;
+				const max = '' !== ( input.getAttribute( 'max' ) || '' ) ? parseFloat( input.getAttribute( 'max' ) ) : Infinity;
+				const value = parseFloat( raw );
+
+				if ( '' === raw || isNaN( value ) || ( value >= min && value <= max ) ) {
+					input.setCustomValidity( '' );
+					return;
+				}
+
+				input.setCustomValidity( template.replace( '%1$s', String( min ) ).replace( '%2$s', String( max ) ) );
+			}
+
+			input.addEventListener( 'input', check );
+			check();
+		} );
+	}
+
 	ready( function () {
+		initSettings();
+		initSettingsValidation();
 		initTabOrder();
 		initPages();
 		initVisibility();
@@ -566,3 +658,261 @@
 		} );
 	} );
 } )();
+
+/* ------------------------------------------------------------ appearance
+ *
+ * The profile picker is a native radio group, so the only job here is the
+ * preview: as a colour row changes, the light and dark samples above show the
+ * result immediately, before anything is saved. “Reset” puts the screen back
+ * on the neutral profile with no overrides, which is what a site that has
+ * never touched the appearance screen looks like.
+ */
+( function () {
+	'use strict';
+
+	function ready( callback ) {
+		if ( document.readyState !== 'loading' ) {
+			callback();
+		} else {
+			document.addEventListener( 'DOMContentLoaded', callback );
+		}
+	}
+
+	ready( function () {
+		const picker = document.querySelector( '.uc-profile-picker' );
+
+		if ( ! picker ) {
+			return;
+		}
+
+		const previews = document.querySelectorAll( '[data-uc-theme-preview]' );
+		const fields   = document.querySelectorAll( '.uc-color-field' );
+		const source   = document.querySelector( '[data-uc-presets]' );
+
+		// Both palettes of every preset, written into the screen by the server: a
+		// profile can be shown without asking for it again.
+		let presets = {};
+
+		try {
+			presets = JSON.parse( source ? source.getAttribute( 'data-uc-presets' ) || '{}' : '{}' );
+		} catch ( error ) {
+			presets = {};
+		}
+
+		const VARS = {
+			primary: '--uc-preview-primary',
+			accent: '--uc-preview-accent',
+			text: '--uc-preview-text',
+			bg: '--uc-preview-bg',
+			soft: '--uc-preview-soft',
+			border: '--uc-preview-border'
+		};
+
+		/**
+		 * What a colour row stands for: its palette key, and whether it is the
+		 * dark one.
+		 *
+		 * @param {HTMLElement} field Colour input.
+		 * @return {{key: string, dark: boolean}}
+		 */
+		function describe( field ) {
+			const name = ( field.id || '' ).replace( 'uc-appearance-', '' );
+			const dark = 0 === name.indexOf( 'dark_' );
+
+			return { key: dark ? name.slice( 5 ) : name, dark: dark };
+		}
+
+		/**
+		 * Whether a typed value is a colour the browser can paint.
+		 *
+		 * @param {string} value Typed value.
+		 * @return {boolean}
+		 */
+		function isColor( value ) {
+			if ( ! value ) {
+				return false;
+			}
+
+			if ( window.CSS && window.CSS.supports ) {
+				return window.CSS.supports( 'color', value );
+			}
+
+			return /^#([0-9a-f]{3,8})$/i.test( value );
+		}
+
+		/**
+		 * The colour a row will produce: what was typed, or the palette value it
+		 * falls back to while the box is empty.
+		 *
+		 * @param {HTMLElement} field Colour input.
+		 * @return {string}
+		 */
+		function valueOf( field ) {
+			const typed = ( field.value || '' ).trim();
+
+			return isColor( typed ) ? typed : ( field.getAttribute( 'data-default-color' ) || '' );
+		}
+
+		/**
+		 * Show a row's colour in the chip and the code beside the box.
+		 *
+		 * @param {HTMLElement} field Colour input.
+		 * @return {void}
+		 */
+		function showColor( field ) {
+			const cell = field.closest( 'td' );
+			const box  = cell ? cell.querySelector( '[data-uc-color-preview]' ) : null;
+
+			if ( ! box ) {
+				return;
+			}
+
+			const shown = valueOf( field );
+			const chip  = box.querySelector( '[data-uc-color-chip]' );
+			const code  = box.querySelector( '[data-uc-color-code]' );
+
+			if ( chip && shown ) {
+				chip.style.backgroundColor = shown;
+			}
+
+			if ( code ) {
+				code.textContent = shown;
+			}
+		}
+
+		/**
+		 * Push one field's value into the sample it belongs to, and into its own
+		 * row, so the screen never shows two different colours for one setting.
+		 *
+		 * @param {HTMLElement} field Colour input.
+		 * @return {void}
+		 */
+		function paint( field ) {
+			const info   = describe( field );
+			const value  = valueOf( field );
+			const target = info.dark ? 'dark' : 'light';
+
+			if ( VARS[ info.key ] && value ) {
+				previews.forEach( function ( preview ) {
+					if ( preview.getAttribute( 'data-uc-theme-preview' ) === target ) {
+						preview.style.setProperty( VARS[ info.key ], value );
+					}
+				} );
+			}
+
+			showColor( field );
+		}
+
+		/**
+		 * Repaint the whole screen for a preset: every row without an override of
+		 * its own takes the new palette, and each preview follows its own rows.
+		 *
+		 * @param {string} slug Preset slug.
+		 * @return {void}
+		 */
+		function applyPreset( slug ) {
+			const chosen = presets[ slug ];
+
+			if ( ! chosen ) {
+				return;
+			}
+
+			fields.forEach( function ( field ) {
+				const info    = describe( field );
+				const palette = chosen[ info.dark ? 'dark' : 'light' ];
+				const next    = palette ? palette[ info.key ] : '';
+				const hidden  = document.getElementById( field.getAttribute( 'data-uc-color-target' ) );
+				const kept    = ! ! hidden && '' !== ( hidden.value || '' ).trim();
+
+				if ( next ) {
+					field.setAttribute( 'data-default-color', next );
+				}
+
+				if ( next && ! kept ) {
+					field.value = next;
+
+					if ( window.jQuery && window.jQuery.fn.wpColorPicker ) {
+						try {
+							window.jQuery( field ).wpColorPicker( 'color', next );
+						} catch ( error ) {
+							showColor( field );
+						}
+					}
+
+					// Picking a preset is not an override: the hidden field keeps
+					// following the palette, so the next preset still moves it. The
+					// picker echoes the value it was handed, so that echo is cleared
+					// once more after the picker has had its turn.
+					if ( hidden ) {
+						hidden.value = '';
+
+						window.setTimeout( function () {
+							if ( hidden.value === next ) {
+								hidden.value = '';
+							}
+						}, 0 );
+					}
+				}
+
+				paint( field );
+			} );
+		}
+
+		fields.forEach( function ( field ) {
+			field.addEventListener( 'input', function () {
+				paint( field );
+			} );
+			field.addEventListener( 'change', function () {
+				paint( field );
+			} );
+		} );
+
+		/**
+		 * Mark the chosen chip for browsers without :has().
+		 *
+		 * @return {void}
+		 */
+		function mark() {
+			picker.querySelectorAll( '.uc-profile-option' ).forEach( function ( option ) {
+				const input = option.querySelector( 'input' );
+				option.classList.toggle( 'is-selected', !! ( input && input.checked ) );
+			} );
+		}
+
+		picker.addEventListener( 'change', function ( event ) {
+			mark();
+
+			const input = event.target;
+
+			if ( input && 'radio' === input.type && 0 === input.name.indexOf( 'usercraft_appearance[preset]' ) ) {
+				applyPreset( input.value );
+			}
+		} );
+		mark();
+
+		const reset = document.querySelector( '[data-uc-appearance-reset]' );
+
+		if ( ! reset ) {
+			return;
+		}
+
+		reset.addEventListener( 'click', function () {
+			const neutral = picker.querySelector( 'input[value="default"]' );
+
+			if ( neutral ) {
+				neutral.checked = true;
+			}
+
+			fields.forEach( function ( field ) {
+				const hidden = document.getElementById( field.getAttribute( 'data-uc-color-target' ) );
+
+				if ( hidden ) {
+					hidden.value = '';
+				}
+			} );
+
+			applyPreset( 'default' );
+			mark();
+		} );
+	} );
+}() );

@@ -104,7 +104,7 @@ foreach ( $card_fields as $field_id ) {
 
 	<footer class="uc-member-actions">
 		<?php if ( $url ) : ?>
-			<a class="uc-button uc-button-small uc-button-primary" href="<?php echo esc_url( $url ); ?>"><?php esc_html_e( 'View profile', 'usercraft-membership' ); ?></a>
+			<a class="uc-button uc-button-small uc-button-primary" href="<?php echo esc_url( $url ); ?>"><?php echo usercraft_icon( 'arrow-up-right' ); ?><?php esc_html_e( 'View profile', 'usercraft-membership' ); ?></a>
 		<?php endif; ?>
 		<?php do_action( 'usercraft_directory_card_actions', $user_id, $args ); ?>
 	</footer>

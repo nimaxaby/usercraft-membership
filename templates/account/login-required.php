@@ -21,7 +21,7 @@ defined( 'ABSPATH' ) || exit;
 	);
 	?>
 	<div class="uc-login-required-actions">
-		<a class="uc-button uc-button-primary" href="<?php echo esc_url( $args['login_url'] ); ?>"><?php esc_html_e( 'Sign in', 'usercraft-membership' ); ?></a>
-		<a class="uc-button uc-button-ghost" href="<?php echo esc_url( $args['register_url'] ); ?>"><?php esc_html_e( 'Create an account', 'usercraft-membership' ); ?></a>
+		<a class="uc-button uc-button-primary" href="<?php echo esc_url( $args['login_url'] ); ?>"><?php echo usercraft_icon( 'log-in' ); ?><?php esc_html_e( 'Sign in', 'usercraft-membership' ); ?></a>
+		<a class="uc-button uc-button-ghost" href="<?php echo esc_url( $args['register_url'] ); ?>"><?php echo usercraft_icon( 'user-plus' ); ?><?php esc_html_e( 'Create an account', 'usercraft-membership' ); ?></a>
 	</div>
 </div>

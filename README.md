@@ -1,6 +1,6 @@
 # UserCraft Membership — WordPress Membership Plugin
 
-[![Version](https://img.shields.io/badge/version-1.1.2-blue.svg)](https://github.com/nimaxaby/usercraft-membership/releases/latest)
+[![Version](https://img.shields.io/badge/version-1.2.5-blue.svg)](https://github.com/nimaxaby/usercraft-membership/releases/latest)
 [![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-blue.svg)](https://wordpress.org/plugins/usercraft-membership/)
 [![PHP](https://img.shields.io/badge/PHP-7.4--8.4-purple.svg)](https://php.net)
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL--2.0--or--later-green.svg)](LICENSE)
@@ -17,7 +17,7 @@ WordPress users, roles and metadata, with no extra tables and no page builder.
 - **Plugin on WordPress.org:** <https://wordpress.org/plugins/usercraft-membership/>
 - **Website, documentation and add-ons:** <https://usercraft.org>
 - **Translations:** <https://translate.wordpress.org/projects/wp-plugins/usercraft-membership/>
-- **Installable package:** [Releases](https://github.com/nimaxaby/usercraft-membership/releases/latest) — `usercraft-membership.zip`
+- **Installable package:** [Releases](https://github.com/nimaxaby/usercraft-membership/releases/latest) — `usercraft-membership-1.2.5.zip`
 
 If you are looking for a WordPress membership plugin that adds user profiles,
 a member directory and members-only content without slowing the site down,
@@ -154,6 +154,24 @@ MIME-checked and verification files are kept outside the public uploads folder.
 **Where do I report a bug or ask for a feature?**
 Open an issue in this repository, or use the support forum on
 [WordPress.org](https://wordpress.org/support/plugin/usercraft-membership/).
+
+---
+
+## Contributing and support
+
+- **Found a bug or want a feature?** Open an
+  [issue](https://github.com/nimaxaby/usercraft-membership/issues/new/choose);
+  the templates ask for the details needed to reproduce it.
+- **Need help using the plugin?** Start with the
+  [documentation](https://usercraft.org/docs/) or the
+  [WordPress.org support forum](https://wordpress.org/support/plugin/usercraft-membership/).
+- **Want to improve the plugin?** Read [CONTRIBUTING.md](CONTRIBUTING.md).
+  Pull requests are welcome.
+- **Found a security problem?** Please follow [SECURITY.md](SECURITY.md) and
+  report it privately.
+- **Like the plugin?** A
+  [review on WordPress.org](https://wordpress.org/support/plugin/usercraft-membership/reviews/#new-post)
+  or a star on this repository helps more site owners find it.
 
 ---
 

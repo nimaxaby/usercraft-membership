@@ -53,7 +53,7 @@ if ( Usercraft()->access()->profile_detail_visible( 'location', $user_id ) ) {
 
 	if ( $place ) {
 		$meta['location'] = array(
-			'icon' => '📍',
+			'icon' => 'map-pin',
 			'text' => implode( ', ', $place ),
 			'url'  => '',
 		);
@@ -68,7 +68,7 @@ if ( Usercraft()->access()->profile_detail_visible( 'phone', $user_id ) ) {
 		// A number is worth tapping on a phone, but only the dialable part of
 		// it: brackets and dashes are not part of an address.
 		$meta['phone'] = array(
-			'icon' => '📞',
+			'icon' => 'phone',
 			'text' => $value,
 			'url'  => 'tel:' . preg_replace( '/[^0-9+]/', '', (string) $value ),
 		);
@@ -99,7 +99,7 @@ if ( Usercraft()->access()->profile_detail_visible( 'website', $user_id ) && Use
 		$host = '' !== $host ? preg_replace( '#^www\.#i', '', $host ) : $url;
 
 		$meta['website'] = array(
-			'icon' => '🔗',
+			'icon' => 'link',
 			'text' => $host,
 			'url'  => $url,
 		);
@@ -143,7 +143,7 @@ $networks = Usercraft()->social_links()->links_html( $user_id, false, array( 'we
 			?>
 			<span class="uc-media-position-hint"><?php esc_html_e( 'Drag the photo to choose the part that shows.', 'usercraft-membership' ); ?></span>
 			<button type="button" class="uc-media-edit uc-media-edit-position" data-uc-media-edit="cover-position" aria-pressed="false" title="<?php esc_attr_e( 'Move the photo inside the cover', 'usercraft-membership' ); ?>">
-				<span class="uc-media-edit-icon" aria-hidden="true">✥</span>
+				<span class="uc-media-edit-icon" aria-hidden="true"><?php echo usercraft_icon( 'move' ); ?></span>
 				<span class="uc-media-edit-text"><?php esc_html_e( 'Reposition', 'usercraft-membership' ); ?></span>
 			</button>
 		<?php endif; ?>
@@ -186,7 +186,7 @@ $networks = Usercraft()->social_links()->links_html( $user_id, false, array( 'we
 				<div class="uc-profile-meta">
 					<?php foreach ( $meta as $key => $detail ) : ?>
 						<span class="uc-profile-detail uc-profile-detail-<?php echo esc_attr( $key ); ?>">
-							<span class="uc-profile-detail-icon" aria-hidden="true"><?php echo esc_html( $detail['icon'] ); ?></span>
+							<span class="uc-profile-detail-icon"><?php echo usercraft_icon( (string) $detail['icon'] ); ?></span>
 							<?php if ( $detail['url'] ) : ?>
 								<a href="<?php echo esc_url( $detail['url'] ); ?>"<?php echo 'website' === $key ? ' rel="nofollow noopener" target="_blank"' : ''; ?>><?php echo esc_html( $detail['text'] ); ?></a>
 							<?php else : ?>
@@ -222,6 +222,7 @@ $networks = Usercraft()->social_links()->links_html( $user_id, false, array( 'we
 		<div class="uc-profile-actions">
 			<?php if ( $args['is_own'] && $args['edit'] ) : ?>
 				<a class="uc-button uc-button-primary" href="<?php echo esc_url( usercraft_get_account_url( $user_id, 'general' ) ); ?>">
+					<?php echo usercraft_icon( 'pencil' ); ?>
 					<?php esc_html_e( 'Edit profile', 'usercraft-membership' ); ?>
 				</a>
 			<?php endif; ?>
@@ -249,6 +250,7 @@ $networks = Usercraft()->social_links()->links_html( $user_id, false, array( 'we
 			<?php foreach ( (array) $args['tabs'] as $slug => $tab ) : ?>
 				<li class="uc-profile-tab-item<?php echo esc_attr( $slug === $args['active'] ? ' is-active' : '' ); ?>">
 					<a href="<?php echo esc_url( add_query_arg( 'tab', $slug, $args['base'] ) ); ?>" data-uc-tab="<?php echo esc_attr( $slug ); ?>"<?php echo $slug === $args['active'] ? ' aria-current="page"' : ''; ?>>
+						<span class="uc-tab-icon" aria-hidden="true"><?php echo usercraft_icon( isset( $tab['icon'] ) ? (string) $tab['icon'] : 'user-round' ); ?></span>
 						<span class="uc-tab-title"><?php echo esc_html( $tab['title'] ); ?></span>
 					</a>
 				</li>

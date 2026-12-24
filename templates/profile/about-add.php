@@ -29,7 +29,7 @@ $box_id = 'uc-about-add-' . $user_id;
 ?>
 <div class="uc-about-empty">
 	<button type="button" class="uc-button uc-button-primary uc-about-add-toggle" data-uc-about-add-toggle aria-expanded="false" aria-controls="<?php echo esc_attr( $box_id ); ?>">
-		<span class="uc-about-add-sign" aria-hidden="true">+</span>
+		<span class="uc-about-add-sign" aria-hidden="true"><?php echo usercraft_icon( 'plus' ); ?></span>
 		<span><?php esc_html_e( 'Add an introduction', 'usercraft-membership' ); ?></span>
 	</button>
 
@@ -48,10 +48,10 @@ $box_id = 'uc-about-add-' . $user_id;
 		</div>
 
 		<div class="uc-form-actions">
-			<button type="submit" class="uc-button uc-button-primary" name="usercraft_submit" value="1"><?php esc_html_e( 'Save', 'usercraft-membership' ); ?></button>
-			<button type="button" class="uc-button uc-button-ghost" data-uc-about-add-cancel><?php esc_html_e( 'Cancel', 'usercraft-membership' ); ?></button>
+			<button type="submit" class="uc-button uc-button-primary" name="usercraft_submit" value="1"><?php echo usercraft_icon( 'save' ); ?><?php esc_html_e( 'Save', 'usercraft-membership' ); ?></button>
+			<button type="button" class="uc-button uc-button-ghost" data-uc-about-add-cancel><?php echo usercraft_icon( 'x' ); ?><?php esc_html_e( 'Cancel', 'usercraft-membership' ); ?></button>
 			<?php if ( $edit_url ) : ?>
-				<a class="uc-form-link uc-about-edit" href="<?php echo esc_url( $edit_url ); ?>"><?php esc_html_e( 'Edit the full profile', 'usercraft-membership' ); ?></a>
+				<a class="uc-form-link uc-about-edit" href="<?php echo esc_url( $edit_url ); ?>"><?php echo usercraft_icon( 'pencil' ); ?><?php esc_html_e( 'Edit the full profile', 'usercraft-membership' ); ?></a>
 			<?php endif; ?>
 		</div>
 	</form>

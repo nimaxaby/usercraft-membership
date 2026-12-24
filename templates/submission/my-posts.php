@@ -23,8 +23,9 @@ $statuses = array(
 ?>
 <div class="uc-my-posts">
 	<header class="uc-my-posts-header">
-		<h2 class="uc-panel-title"><?php esc_html_e( 'My posts', 'usercraft-membership' ); ?></h2>
+		<h2 class="uc-panel-title"><?php echo usercraft_icon( 'file-text' ); ?><?php esc_html_e( 'My posts', 'usercraft-membership' ); ?></h2>
 		<a class="uc-button uc-button-primary uc-button-small" href="<?php echo esc_url( $args['submit_url'] ); ?>">
+			<?php echo usercraft_icon( 'plus' ); ?>
 			<?php esc_html_e( 'New submission', 'usercraft-membership' ); ?>
 		</a>
 	</header>
@@ -32,7 +33,7 @@ $statuses = array(
 	<?php echo wp_kses( $args['notice'], usercraft_allowed_html() ); ?>
 
 	<?php if ( ! $query->have_posts() ) : ?>
-		<p class="uc-empty"><?php esc_html_e( 'You have not submitted anything yet.', 'usercraft-membership' ); ?></p>
+		<p class="uc-empty"><span class="uc-empty-icon" aria-hidden="true"><?php echo usercraft_icon( 'inbox' ); ?></span><?php esc_html_e( 'You have not submitted anything yet.', 'usercraft-membership' ); ?></p>
 	<?php else : ?>
 		<ul class="uc-my-posts-list">
 			<?php
@@ -65,6 +66,7 @@ $statuses = array(
 
 						<?php if ( $args['can_edit'] ) : ?>
 							<a class="uc-button uc-button-ghost uc-button-small" href="<?php echo esc_url( Usercraft()->submission()->edit_url( $post_id ) ); ?>">
+								<?php echo usercraft_icon( 'pencil' ); ?>
 								<?php esc_html_e( 'Edit', 'usercraft-membership' ); ?>
 							</a>
 						<?php endif; ?>
@@ -75,6 +77,7 @@ $statuses = array(
 							</span>
 						<?php elseif ( $args['can_delete'] ) : ?>
 							<a class="uc-button uc-button-ghost uc-button-small uc-danger" href="<?php echo esc_url( Usercraft()->submission()->delete_url( $post_id ) ); ?>" data-uc-confirm="<?php echo esc_attr( $args['approval'] ? __( 'Ask the site owner to delete this post?', 'usercraft-membership' ) : __( 'Delete this post?', 'usercraft-membership' ) ); ?>">
+								<?php echo usercraft_icon( 'trash', array( 'tone' => 'danger' ) ); ?>
 								<?php echo esc_html( $args['approval'] ? __( 'Request deletion', 'usercraft-membership' ) : __( 'Delete', 'usercraft-membership' ) ); ?>
 							</a>
 						<?php endif; ?>

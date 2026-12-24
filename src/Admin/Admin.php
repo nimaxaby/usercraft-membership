@@ -131,6 +131,7 @@ class Admin {
 		add_filter( 'display_post_states', array( $this, 'post_states' ), 10, 2 );
 		add_action( 'admin_notices', array( $this, 'page_migration_notice' ) );
 		add_action( 'admin_notices', array( $this, 'unlicensed_addons_notice' ) );
+		add_action( 'admin_notices', array( $this, 'incompatible_addons_notice' ) );
 		add_action( 'admin_post_usercraft_page_migration', array( $this, 'handle_page_migration' ) );
 
 		$this->settings        = new Settings( $this->plugin );
@@ -155,6 +156,8 @@ class Admin {
 		// The activation redirect is decided on `admin_init`: by then the
 		// Usercraft menu exists, so `wp_safe_redirect()` lands on a real screen.
 		add_action( 'admin_init', array( $this, 'maybe_pages_redirect' ) );
+		add_action( 'admin_init', array( $this, 'maybe_activation_redirect' ) );
+		add_action( 'admin_post_usercraft_open_registration', array( $this, 'handle_open_registration' ) );
 	}
 
 	/**
@@ -256,6 +259,76 @@ class Admin {
 	}
 
 	/**
+	 * Take the owner to the dashboard once, right after activation.
+	 *
+	 * Activation creates pages, forms and a directory, then leaves the owner on
+	 * the Plugins list with no sign of what happened. This lands them on the
+	 * screen that says what to do next, and never twice: the flag is read and
+	 * deleted in the same request.
+	 *
+	 * @return void
+	 */
+	public function maybe_activation_redirect() {
+		if ( ! get_transient( 'usercraft_activated' ) ) {
+			return;
+		}
+
+		if ( ! current_user_can( 'manage_options' ) || wp_doing_ajax() || is_network_admin() || is_user_admin() ) {
+			return;
+		}
+
+		if ( defined( 'DOING_CRON' ) && DOING_CRON ) {
+			return;
+		}
+
+		// Only a plain page view: a form post, an AJAX request or a bulk action
+		// must reach its own handler. The flag stays for the next page opened.
+		$method = isset( $_SERVER['REQUEST_METHOD'] ) ? strtoupper( sanitize_text_field( wp_unslash( $_SERVER['REQUEST_METHOD'] ) ) ) : 'GET';
+
+		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- a read-only redirect after activation; nothing is changed by reading the request here.
+		if ( 'GET' !== $method || ! empty( $_POST ) ) {
+			return;
+		}
+
+		// Only the Plugins screen, which is where WordPress leaves the owner
+		// after activation. Every other screen is served as usual: a redirect
+		// from the dashboard would hide the notice that answers a question the
+		// same activation raised.
+		$pagenow = isset( $GLOBALS['pagenow'] ) ? (string) $GLOBALS['pagenow'] : '';
+
+		if ( 'plugins.php' !== $pagenow ) {
+			return;
+		}
+
+		delete_transient( 'usercraft_activated' );
+
+		wp_safe_redirect( admin_url( 'admin.php?page=usercraft' ) );
+		exit;
+	}
+
+	/**
+	 * Open registration from the dashboard's first step.
+	 *
+	 * The same switch lives in Settings → General, but a fresh install that
+	 * cannot take a member is answered on the screen the owner lands on.
+	 *
+	 * @return void
+	 */
+	public function handle_open_registration() {
+		if ( ! current_user_can( 'manage_options' ) || ! check_admin_referer( 'usercraft_open_registration' ) ) {
+			wp_die( esc_html__( 'You are not allowed to do this.', 'usercraft-membership' ) );
+		}
+
+		Usercraft()->options()->update( 'registrations_open', 1 );
+		update_option( 'users_can_register', 1 );
+
+		Settings::queue_notice( __( 'Registration is open. The register page now shows the form.', 'usercraft-membership' ) );
+
+		wp_safe_redirect( admin_url( 'admin.php?page=usercraft' ) );
+		exit;
+	}
+
+	/**
 	 * A single notice listing add-ons that have no valid licence, so the owner
 	 * sees at a glance why some add-ons will not receive updates.
 	 *
@@ -303,6 +376,49 @@ class Admin {
 				<strong><?php esc_html_e( 'Some UserCraft add-ons are not licensed and will not receive updates:', 'usercraft-membership' ); ?></strong>
 				<?php echo esc_html( implode( ', ', $names ) ); ?>.
 				<a href="<?php echo esc_url( admin_url( 'admin.php?page=usercraft-addons' ) ); ?>"><?php esc_html_e( 'Enter a licence key', 'usercraft-membership' ); ?></a>
+			</p>
+		</div>
+		<?php
+	}
+
+	/**
+	 * A single notice listing add-ons that were deactivated because they are
+	 * not compatible with this version of UserCraft, so the owner sees at a
+	 * glance why a feature disappeared and which add-on to update.
+	 *
+	 * Shown on the dashboard and on UserCraft's own screens: a missing update
+	 * is answered there, and the dashboard belongs to the site.
+	 *
+	 * @return void
+	 */
+	public function incompatible_addons_notice() {
+		if ( ! current_user_can( 'manage_options' ) || is_network_admin() || wp_doing_ajax() ) {
+			return;
+		}
+
+		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+		if ( $screen && ! in_array( $screen->id, array( 'dashboard', 'plugins' ), true ) && false === strpos( (string) $screen->id, 'usercraft' ) ) {
+			return;
+		}
+
+		$names = array();
+
+		foreach ( Usercraft()->addons()->errors() as $slug => $message ) {
+			$addon = Usercraft()->addons()->get( $slug );
+			$name  = is_object( $addon ) && isset( $addon->name ) && '' !== (string) $addon->name ? (string) $addon->name : (string) $slug;
+			$names[] = $name;
+		}
+
+		if ( ! $names ) {
+			return;
+		}
+		?>
+		<div class="notice notice-warning uc-incompatible-addons-notice uc-outdated-addons-notice uc-deactivated-addons-notice">
+			<p>
+				<strong><?php esc_html_e( 'Some UserCraft add-ons are not compatible with this version of UserCraft and have been deactivated:', 'usercraft-membership' ); ?></strong>
+				<?php echo esc_html( implode( ', ', $names ) ); ?>.
+				<?php esc_html_e( 'Update them to restore their features.', 'usercraft-membership' ); ?>
+				<a href="<?php echo esc_url( admin_url( 'admin.php?page=usercraft-addons' ) ); ?>"><?php esc_html_e( 'View add-ons', 'usercraft-membership' ); ?></a>
 			</p>
 		</div>
 		<?php
@@ -643,6 +759,8 @@ class Admin {
 						'decisionReplace' => __( 'Replace the existing form', 'usercraft-membership' ),
 						'decisionAppend'  => __( 'Add UserCraft’s form as well', 'usercraft-membership' ),
 						'decisionCancel'  => __( 'Cancel', 'usercraft-membership' ),
+						/* translators: 1: smallest allowed value, 2: largest allowed value. */
+						'outOfRange'      => __( 'Enter a value between %1$s and %2$s.', 'usercraft-membership' ),
 					),
 				)
 			);
@@ -782,14 +900,6 @@ class Admin {
 		return $html . '</ul>';
 	}
 
-	/**
-	 * Dashboard screen.
-	 *
-	 * The cards at the top count what is waiting for the owner's decision, and
-	 * the list under them links straight to each queue.
-	 *
-	 * @return void
-	 */
 	/**
 	 * The plugin's own mark, when the package carries one.
 	 *
@@ -997,6 +1107,8 @@ class Admin {
 
 			<?php Settings::print_queued_notices(); ?>
 
+			<?php $this->start_here_card(); ?>
+
 			<?php if ( Usercraft()->pages()->missing_core() ) : ?>
 				<div class="notice notice-warning inline">
 					<p>
@@ -1102,6 +1214,71 @@ class Admin {
 					<span class="description"><?php esc_html_e( 'Existing forms, directories and member data are kept.', 'usercraft-membership' ); ?></span>
 				</p>
 			</form>
+		</div>
+		<?php
+	}
+
+	/**
+	 * The three steps that turn a new install into a working member site.
+	 *
+	 * Open registration, open the pages, put them in a menu: one card on the
+	 * first screen answers “what now?” instead of listing counters.
+	 *
+	 * @return void
+	 */
+	private function start_here_card() {
+		$pages = array(
+			'register' => __( 'Register', 'usercraft-membership' ),
+			'login'    => __( 'Sign in', 'usercraft-membership' ),
+			'account'  => __( 'Account', 'usercraft-membership' ),
+			'members'  => __( 'Members', 'usercraft-membership' ),
+		);
+		?>
+		<div class="card">
+			<h2><?php esc_html_e( 'Start here', 'usercraft-membership' ); ?></h2>
+			<ol class="uc-admin-steps">
+				<li>
+					<strong><?php esc_html_e( 'Registration', 'usercraft-membership' ); ?></strong>
+					<?php if ( Usercraft()->auth()->registration_open() ) : ?>
+						<p><?php esc_html_e( 'Open. Your register page shows the form, so you can make a test account now.', 'usercraft-membership' ); ?></p>
+					<?php else : ?>
+						<p><?php esc_html_e( 'Closed. Your register page says registrations are closed and nobody can join.', 'usercraft-membership' ); ?></p>
+						<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+							<input type="hidden" name="action" value="usercraft_open_registration" />
+							<?php wp_nonce_field( 'usercraft_open_registration' ); ?>
+							<button type="submit" class="button button-primary"><?php esc_html_e( 'Open registration', 'usercraft-membership' ); ?></button>
+						</form>
+					<?php endif; ?>
+				</li>
+				<li>
+					<strong><?php esc_html_e( 'Your pages', 'usercraft-membership' ); ?></strong>
+					<p>
+						<?php
+						$links = array();
+
+						foreach ( $pages as $key => $label ) {
+							$id = usercraft_get_page_id( $key );
+
+							if ( ! $id ) {
+								continue;
+							}
+
+							$links[] = '<a href="' . esc_url( get_permalink( $id ) ) . '" target="_blank" rel="noopener">' . esc_html( $label ) . '</a>';
+						}
+
+						echo wp_kses( implode( ' &middot; ', $links ), usercraft_allowed_html() );
+						?>
+					</p>
+					<p class="description"><?php esc_html_e( 'Open each one in a new tab to see what a visitor sees.', 'usercraft-membership' ); ?></p>
+				</li>
+				<li>
+					<strong><?php esc_html_e( 'Your menu', 'usercraft-membership' ); ?></strong>
+					<p>
+						<a href="<?php echo esc_url( admin_url( 'nav-menus.php' ) ); ?>"><?php esc_html_e( 'Add Sign in and Register to the site menu', 'usercraft-membership' ); ?></a>
+					</p>
+					<p class="description"><?php esc_html_e( 'A page works without a menu link, but visitors will not find it.', 'usercraft-membership' ); ?></p>
+				</li>
+			</ol>
 		</div>
 		<?php
 	}

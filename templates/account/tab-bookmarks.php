@@ -13,11 +13,11 @@ defined( 'ABSPATH' ) || exit;
 $posts = isset( $args['posts'] ) ? (array) $args['posts'] : array();
 ?>
 <section class="uc-panel uc-panel-bookmarks">
-	<h2 class="uc-panel-title"><?php esc_html_e( 'Bookmarks', 'usercraft-membership' ); ?></h2>
+	<h2 class="uc-panel-title"><?php echo usercraft_icon( 'bookmark' ); ?><?php esc_html_e( 'Bookmarks', 'usercraft-membership' ); ?></h2>
 	<p class="uc-panel-description"><?php esc_html_e( 'Posts and recipes you saved for later.', 'usercraft-membership' ); ?></p>
 
 	<?php if ( ! $posts ) : ?>
-		<p class="uc-empty"><?php esc_html_e( 'You have not bookmarked anything yet.', 'usercraft-membership' ); ?></p>
+		<p class="uc-empty"><span class="uc-empty-icon" aria-hidden="true"><?php echo usercraft_icon( 'bookmark' ); ?></span><?php esc_html_e( 'You have not bookmarked anything yet.', 'usercraft-membership' ); ?></p>
 	<?php else : ?>
 		<ul class="uc-bookmark-list">
 			<?php

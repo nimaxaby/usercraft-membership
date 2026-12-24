@@ -113,7 +113,11 @@ class Config {
 			'default_role'               => 'usercraft_member',
 			'registrations_open'         => $this->wp_registration(),
 			'registration_status'        => 'auto',
-			'require_terms'              => 1,
+			// The terms box is on the form, but it does not block a new member
+			// until the owner picks the page it links to: a fresh install has no
+			// terms page, and a required tick that links nowhere is a dead end
+			// on the first form a member ever fills in.
+			'require_terms'              => 0,
 			'terms_page'                 => 0,
 			'privacy_page'               => 0,
 			'honeypot'                   => 1,
@@ -240,7 +244,7 @@ class Config {
 	public function email_defaults() {
 		$site = $this->tag( 'site_name' );
 
-		return array(
+		$defaults = array(
 			'welcome'                 => array(
 				'enabled' => 1,
 				/* translators: %s: site name. */
@@ -362,6 +366,16 @@ class Config {
 				'body'    => __( "Hi {user_name},\n\nThe site owner declined your profile change, so your profile keeps its current details.", 'usercraft-membership' ),
 			),
 		);
+
+		/**
+		 * Filter the default email templates.
+		 *
+		 * Add-ons register their own templates here so the site owner can edit
+		 * them on the Emails settings tab alongside the core ones.
+		 *
+		 * @param array $defaults Default templates.
+		 */
+		return (array) apply_filters( 'usercraft_email_defaults', $defaults );
 	}
 
 	/**
@@ -370,7 +384,7 @@ class Config {
 	 * @return array<string,string>
 	 */
 	public function email_tags() {
-		return array(
+		$tags = array(
 			'{site_name}'          => __( 'Site name', 'usercraft-membership' ),
 			'{site_url}'           => __( 'Site URL', 'usercraft-membership' ),
 			'{user_name}'          => __( 'Member display name', 'usercraft-membership' ),
@@ -389,6 +403,15 @@ class Config {
 			'{review_url}'         => __( 'Link to the review screen', 'usercraft-membership' ),
 			'{admin_email}'        => __( 'Administrator email', 'usercraft-membership' ),
 		);
+
+		/**
+		 * Filter the list of email merge tags shown on the Emails tab.
+		 *
+		 * Add-ons add the tags their templates use so the site owner sees them.
+		 *
+		 * @param array $tags Tag => label.
+		 */
+		return (array) apply_filters( 'usercraft_email_tags_list', $tags );
 	}
 
 	/**

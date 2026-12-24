@@ -47,6 +47,17 @@ if ( isset( $blocked[ $notice ] ) ) {
 		}
 	}
 
+	// A closed registration on a site the owner is still setting up is not a
+	// dead end: the switch that opens it is one link away. A signed-in
+	// administrator gets the “already signed in” notice instead, so that case
+	// is answered here too.
+	$uc_registration_closed = 'registration_closed' === $notice
+		|| ( 'logged_in' === $notice && 'register' === $mode && ! Usercraft()->auth()->registration_open() );
+
+	if ( $uc_registration_closed && current_user_can( 'manage_options' ) ) {
+		$message .= ' &middot; <a href="' . esc_url( admin_url( 'admin.php?page=usercraft-settings&tab=general' ) ) . '">' . esc_html__( 'Open registration', 'usercraft-membership' ) . '</a>';
+	}
+
 	usercraft_template(
 		'parts/notice',
 		array(
@@ -91,6 +102,7 @@ if ( isset( $blocked[ $notice ] ) ) {
 
 	<div class="uc-form-actions">
 		<button type="submit" class="uc-button uc-button-primary uc-submit" name="usercraft_submit" value="1">
+			<?php echo usercraft_icon( 'send' ); ?>
 			<span class="uc-button-text"><?php echo esc_html( $args['submit_label'] ); ?></span>
 		</button>
 

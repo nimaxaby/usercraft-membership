@@ -16,7 +16,7 @@ $query = $args['query'];
 ?>
 <section class="uc-panel uc-panel-posts">
 	<?php if ( ! $query->have_posts() ) : ?>
-		<p class="uc-empty"><?php esc_html_e( 'No posts yet.', 'usercraft-membership' ); ?></p>
+		<p class="uc-empty"><span class="uc-empty-icon" aria-hidden="true"><?php echo usercraft_icon( 'file-text' ); ?></span><?php esc_html_e( 'No posts yet.', 'usercraft-membership' ); ?></p>
 	<?php else : ?>
 		<ul class="uc-post-list">
 			<?php

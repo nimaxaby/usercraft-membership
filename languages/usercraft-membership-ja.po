@@ -2,8 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: UserCraft 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/usercraft-membership/\n"
-"POT-Creation-Date: 2026-11-21 20:20+0000\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/usercraft/\n"
+"POT-Creation-Date: 2026-12-18 17:57+0000\n"
 "PO-Revision-Date: 2026-10-30 08:17+0000\n"
 "Last-Translator: UserCraft\n"
 "Language-Team: Japanese\n"
@@ -50,7 +50,8 @@ msgstr "このコンテンツは、サインインしていない訪問者も利
 msgid "This content is available to members only."
 msgstr "このコンテンツはメンバーのみが利用できます。"
 
-#: src/Access.php:302 src/Access.php:578 src/Form.php:219 src/Profile.php:607
+#: src/Access.php:302 src/Access.php:578 src/Admin/Admin.php:1232
+#: src/Form.php:219 src/Profile.php:607
 #: templates/account/login-required.php:24 templates/parts/form.php:44
 msgid "Sign in"
 msgstr "サインイン"
@@ -67,7 +68,7 @@ msgstr "サインインしたメンバー"
 msgid "Signed-out visitors"
 msgstr "サインアウトした訪問者"
 
-#: src/Access.php:323 src/Admin/Settings.php:1748
+#: src/Access.php:323 src/Admin/Settings.php:2002
 msgid "Administrators"
 msgstr "管理者"
 
@@ -182,7 +183,7 @@ msgid ""
 "shown below."
 msgstr "最後の変更はサイト管理者の承認待ちです。現在の詳細は以下に表示されています。"
 
-#: src/Account.php:245 src/Admin/Settings.php:723 src/Form.php:229
+#: src/Account.php:245 src/Admin/Settings.php:757 src/Form.php:229
 msgid "Save changes"
 msgstr "変更を保存"
 
@@ -190,7 +191,7 @@ msgstr "変更を保存"
 msgid "Your current password is incorrect."
 msgstr "現在のパスワードが正しくありません。"
 
-#: src/Account.php:374 src/Auth.php:1656 src/Auth.php:2011
+#: src/Account.php:374 src/Auth.php:1655 src/Auth.php:2010
 msgid "The passwords do not match."
 msgstr "パスワードが一致しません。"
 
@@ -210,38 +211,44 @@ msgstr "管理者はここで自分のアカウントを削除できません。
 msgid "Please type DELETE to confirm."
 msgstr "確認のため DELETE と入力してください。"
 
-#: src/Addon/Addon.php:854 src/Admin/Addons_Admin.php:530
-#: src/Admin/Admin.php:380 src/Admin/Admin.php:1117 src/Admin/Settings.php:805
-#: src/Admin/Settings.php:1941 src/Admin/Settings.php:2258
-#: src/Admin/Settings.php:2448 src/Admin/Users_Admin.php:222 src/Ajax.php:313
-#: src/Migrator.php:972 src/Profile.php:389 src/Profile.php:416
-#: src/Transfer.php:185 src/Transfer.php:211 src/Transfer.php:355
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1235
+#: src/Addon/Addon.php:855 src/Admin/Addons_Admin.php:520
+#: src/Admin/Admin.php:319 src/Admin/Admin.php:495 src/Admin/Admin.php:1293
+#: src/Admin/Settings.php:845 src/Admin/Settings.php:2195
+#: src/Admin/Settings.php:2509 src/Admin/Settings.php:2696
+#: src/Admin/Users_Admin.php:225 src/Ajax.php:313 src/Migrator.php:972
+#: src/Profile.php:389 src/Profile.php:416 src/Transfer.php:185
+#: src/Transfer.php:212 src/Transfer.php:356
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1280
 msgid "You are not allowed to do this."
 msgstr "この操作を行う権限がありません。"
 
-#: src/Addon/Addon.php:933
+#: src/Addon/Addon.php:951
 #, php-format
 msgid "%1$s requires UserCraft %2$s or newer (you have %3$s)."
 msgstr "%1$s には UserCraft %2$s 以降が必要です (現在 %3$s を使用中)。"
+
+#: src/Addon/Addon.php:976
+#, php-format
+msgid "%1$s has not been tested with UserCraft %2$s and has been deactivated."
+msgstr "%1$s は UserCraft %2$s でテストされていないため無効化されました。"
 
 #: src/Addon/Addon_Settings.php:105
 msgid "Save settings"
 msgstr "設定を保存"
 
-#: src/Admin/Addons_Admin.php:316
+#: src/Admin/Addons_Admin.php:330
 msgid "UserCraft add-ons"
 msgstr "UserCraft アドオン"
 
-#: src/Admin/Addons_Admin.php:319
+#: src/Admin/Addons_Admin.php:333
 msgid "Add-on settings saved."
 msgstr "アドオン設定を保存しました。"
 
-#: src/Admin/Addons_Admin.php:332
+#: src/Admin/Addons_Admin.php:346
 msgid "No add-ons are installed yet."
 msgstr "アドオンはまだインストールされていません。"
 
-#: src/Admin/Addons_Admin.php:337
+#: src/Admin/Addons_Admin.php:351
 #, php-format
 msgid ""
 "Drop an add-on folder into %s (create it if needed) or ship a plugin that "
@@ -250,91 +257,74 @@ msgstr ""
 "アドオンフォルダーを %s にドロップするか (必要に応じて作成してください)、usercraft_register_addon() "
 "を呼び出すプラグインをインストールしてください。"
 
-#: src/Admin/Addons_Admin.php:342
+#: src/Admin/Addons_Admin.php:356
 msgid "Read the add-on guide"
 msgstr "アドオンガイドを読む"
 
-#: src/Admin/Addons_Admin.php:393
+#: src/Admin/Addons_Admin.php:406
 msgid "Active"
 msgstr "有効"
 
-#: src/Admin/Addons_Admin.php:395
+#: src/Admin/Addons_Admin.php:408
 msgid "Inactive"
 msgstr "無効"
 
-#: src/Admin/Addons_Admin.php:398
+#: src/Admin/Addons_Admin.php:411
 msgid "Licensed"
 msgstr "ライセンス済み"
 
-#: src/Admin/Addons_Admin.php:400
+#: src/Admin/Addons_Admin.php:413
 msgid "No licence"
 msgstr "ライセンスなし"
 
-#: src/Admin/Addons_Admin.php:407
+#: src/Admin/Addons_Admin.php:420
 #, php-format
 msgid "By %s"
 msgstr "%s による"
 
-#: src/Admin/Addons_Admin.php:410
+#: src/Admin/Addons_Admin.php:423
 #, php-format
 msgid "Needs UserCraft %s or newer"
 msgstr "UserCraft %s 以降が必要です"
 
-#: src/Admin/Addons_Admin.php:413
+#: src/Admin/Addons_Admin.php:426
 #, php-format
 msgid "Tested up to %s"
 msgstr "テスト済みバージョン: %s"
 
-#: src/Admin/Addons_Admin.php:434
-#, php-format
-msgid "Version %s is available."
-msgstr "バージョン %s が利用可能です。"
-
-#: src/Admin/Addons_Admin.php:440
-msgid "Download update"
-msgstr "更新をダウンロード"
-
-#: src/Admin/Addons_Admin.php:441
-msgid "Download it, then install it from Plugins → Add New → Upload Plugin."
-msgstr "ダウンロードしてから、Plugins → Add New → Upload Plugin からインストールしてください。"
-
-#: src/Admin/Addons_Admin.php:445
-msgid "This site cannot download it yet."
-msgstr "このサイトではまだダウンロードできません。"
-
-#: src/Admin/Addons_Admin.php:469
+#: src/Admin/Addons_Admin.php:459
 msgid "Settings and details"
 msgstr "設定と詳細"
 
-#: src/Admin/Addons_Admin.php:485
+#: src/Admin/Addons_Admin.php:475
 #, php-format
 msgid "Configure in Settings: %s"
 msgstr "設定で構成: %s"
 
-#: src/Admin/Addons_Admin.php:489
+#: src/Admin/Addons_Admin.php:479
 msgid ""
 "This add-on is active and running. It has no extra configuration fields."
 msgstr "このアドオンは有効で動作しています。追加の設定項目はありません。"
 
-#: src/Admin/Addons_Admin.php:505
+#: src/Admin/Addons_Admin.php:495
 msgid "Get add-on"
 msgstr "アドオンを入手"
 
-#: src/Admin/Addons_Admin.php:513
+#: src/Admin/Addons_Admin.php:503
 msgid "Building an add-on"
 msgstr "アドオンの構築"
 
-#: src/Admin/Addons_Admin.php:515
+#: src/Admin/Addons_Admin.php:505
 msgid "Extend Usercraft\\Addon\\Addon and set the slug, name and version."
 msgstr "Usercraft\\Addon\\Addon を継承し、スラッグ、名前、バージョンを設定してください。"
 
-#: src/Admin/Addons_Admin.php:516
+#: src/Admin/Addons_Admin.php:506
 msgid ""
 "Register it with usercraft_register_addon( new My_Addon() ) from your plugin"
 " file."
 msgstr "プラグインファイルから usercraft_register_addon( new My_Addon() ) で登録してください。"
 
-#: src/Admin/Addons_Admin.php:517
+#: src/Admin/Addons_Admin.php:507
 msgid ""
 "Use add_profile_tab(), add_account_tab(), add_field(), add_shortcode() or "
 "plain WordPress hooks inside init()."
@@ -343,23 +333,41 @@ msgstr ""
 "add_profile_tab()、add_account_tab()、add_field()、add_shortcode()、または標準の "
 "WordPress フックを使用してください。"
 
-#: src/Admin/Addons_Admin.php:537
+#: src/Admin/Addons_Admin.php:527
 msgid "Invalid add-on settings request."
 msgstr "無効なアドオン設定リクエストです。"
 
-#: src/Admin/Admin.php:304
+#: src/Admin/Admin.php:325
+msgid "Registration is open. The register page now shows the form."
+msgstr "登録受付を開始しました。登録ページにフォームが表示されるようになりました。"
+
+#: src/Admin/Admin.php:376
 msgid "Some UserCraft add-ons are not licensed and will not receive updates:"
 msgstr "一部の UserCraft アドオンにはライセンスがなく、更新が届きません:"
 
-#: src/Admin/Admin.php:306
+#: src/Admin/Admin.php:378
 msgid "Enter a licence key"
 msgstr "ライセンスキーを入力してください"
 
-#: src/Admin/Admin.php:327
+#: src/Admin/Admin.php:418
+msgid ""
+"Some UserCraft add-ons are not compatible with this version of UserCraft and"
+" have been deactivated:"
+msgstr "一部の UserCraft アドオンはこのバージョンの UserCraft と互換性がないため無効化されました:"
+
+#: src/Admin/Admin.php:420
+msgid "Update them to restore their features."
+msgstr "機能を復元するには更新してください。"
+
+#: src/Admin/Admin.php:421
+msgid "View add-ons"
+msgstr "アドオンを表示"
+
+#: src/Admin/Admin.php:442
 msgid "Some pages on this site already look like UserCraft screens."
 msgstr "このサイトの一部のページは、すでに UserCraft の画面のように見えます。"
 
-#: src/Admin/Admin.php:328
+#: src/Admin/Admin.php:443
 msgid ""
 "UserCraft did not create a second page for these screens. You can use the "
 "pages below — the forms another plugin put on them are replaced with "
@@ -370,43 +378,43 @@ msgstr ""
 "UserCraft のフォームに置き換えられ、以前のコンテンツは復元できるように保存されます。または、ページをそのままにして、UserCraft "
 "に新しいページを作成させることもできます。"
 
-#: src/Admin/Admin.php:336
+#: src/Admin/Admin.php:451
 #, php-format
 msgid "%1$s — “%2$s”%3$s"
 msgstr "%1$s — “%2$s”%3$s"
 
-#: src/Admin/Admin.php:342 src/Admin/Settings.php:1453
+#: src/Admin/Admin.php:457 src/Admin/Settings.php:1622
 msgid "Edit page"
 msgstr "ページを編集"
 
-#: src/Admin/Admin.php:352
+#: src/Admin/Admin.php:467
 msgid "Use these pages and replace their forms (migrate to UserCraft)"
 msgstr "これらのページを使用してフォームを置き換える (UserCraft に移行)"
 
-#: src/Admin/Admin.php:355
+#: src/Admin/Admin.php:470
 msgid "Keep them and create new UserCraft pages"
 msgstr "そのままにして新しい UserCraft ページを作成する"
 
-#: src/Admin/Admin.php:359
+#: src/Admin/Admin.php:474
 msgid "Decide later"
 msgstr "後で決める"
 
-#: src/Admin/Admin.php:362
+#: src/Admin/Admin.php:477
 msgid "Choose pages myself"
 msgstr "自分でページを選択する"
 
-#: src/Admin/Admin.php:389
+#: src/Admin/Admin.php:504
 msgid "That question was already answered."
 msgstr "その質問にはすでに回答済みです。"
 
-#: src/Admin/Admin.php:404
+#: src/Admin/Admin.php:519
 msgid ""
 "The choice has been postponed. Whenever you are ready, open UserCraft → "
 "Settings → Pages to use these pages or to create new ones."
 msgstr ""
 "選択は延期されました。準備ができたら、UserCraft → 設定 → ページ を開き、これらのページを使用するか、新しいページを作成してください。"
 
-#: src/Admin/Admin.php:424
+#: src/Admin/Admin.php:539
 #, php-format
 msgid ""
 "%1$s existing pages are now UserCraft screens: %2$s. The forms that were on "
@@ -416,257 +424,314 @@ msgstr ""
 "%1$s 個の既存ページが UserCraft 画面になりました: %2$s。配置されていたフォームは置き換えられ、以前のコンテンツは "
 "UserCraft → 設定 → ページ から復元できるように保存されています。"
 
-#: src/Admin/Admin.php:434
+#: src/Admin/Admin.php:549
 #, php-format
 msgid ""
 "These screens could not take the existing page and still wait for one: %s. "
 "Pick a page for them on Settings → Pages."
 msgstr "これらの画面は既存のページを使用できず、ページを待機しています: %s。設定 → ページ で画面用のページを選択してください。"
 
-#: src/Admin/Admin.php:465
+#: src/Admin/Admin.php:580
 #, php-format
 msgid ""
 "New UserCraft pages were created for %1$s screens: %2$s. The pages that "
 "already existed were left exactly as they were."
 msgstr "%1$s 個の画面用に新しい UserCraft ページが作成されました: %2$s。既存のページはそのまま変更されませんでした。"
 
-#: src/Admin/Admin.php:522 src/Admin/Admin.php:535 src/Admin/Admin.php:995
+#: src/Admin/Admin.php:637 src/Admin/Admin.php:650 src/Admin/Admin.php:1104
 #: src/Blocks.php:75 src/Privacy.php:72 src/Privacy.php:87 src/Privacy.php:131
 msgid "UserCraft"
 msgstr "UserCraft"
 
-#: src/Admin/Admin.php:548
+#: src/Admin/Admin.php:663
 msgid "Dashboard"
 msgstr "ダッシュボード"
 
-#: src/Admin/Admin.php:549 src/Admin/Admin.php:1030 src/Admin/Settings.php:355
+#: src/Admin/Admin.php:664 src/Admin/Admin.php:1141 src/Admin/Settings.php:355
 msgid "Forms"
 msgstr "フォーム"
 
-#: src/Admin/Admin.php:550
+#: src/Admin/Admin.php:665
 msgid "Member directories"
 msgstr "メンバーディレクトリ"
 
-#: src/Admin/Admin.php:550 src/Admin/Settings.php:565
+#: src/Admin/Admin.php:665 src/Admin/Settings.php:565
 msgid "Directories"
 msgstr "ディレクトリ"
 
-#: src/Admin/Admin.php:551 src/Admin/Settings.php:165
+#: src/Admin/Admin.php:666 src/Admin/Admin.php:1234 src/Admin/Settings.php:165
 #: src/Admin/Users_Admin.php:89 src/Config.php:79 src/Config.php:80
-#: src/Setup.php:190
+#: src/Setup.php:198
 msgid "Members"
 msgstr "メンバー"
 
-#: src/Admin/Admin.php:555 src/Admin/Verifications_Admin.php:60
+#: src/Admin/Admin.php:670 src/Admin/Verifications_Admin.php:60
 #: src/Requests.php:80
 msgid "Verification requests"
 msgstr "認証リクエスト"
 
-#: src/Admin/Admin.php:555
+#: src/Admin/Admin.php:670
 msgid "Verifications"
 msgstr "認証"
 
-#: src/Admin/Admin.php:557 src/Admin/Profile_Changes_Admin.php:63
+#: src/Admin/Admin.php:672 src/Admin/Profile_Changes_Admin.php:63
 #: src/Requests.php:74
 msgid "Profile changes"
 msgstr "プロフィール変更"
 
-#: src/Admin/Admin.php:558 src/Admin/Admin.php:687
+#: src/Admin/Admin.php:673 src/Admin/Admin.php:804 src/Admin/Settings.php:674
+#: src/Admin/Settings.php:690
 msgid "Settings"
 msgstr "設定"
 
-#: src/Admin/Admin.php:559
+#: src/Admin/Admin.php:674
 msgid "Tools"
 msgstr "ツール"
 
-#: src/Admin/Admin.php:560 src/Admin/Migration.php:63
+#: src/Admin/Admin.php:675 src/Admin/Migration.php:63
 msgid "Migrate to UserCraft"
 msgstr "UserCraft に移行"
 
-#: src/Admin/Admin.php:560
+#: src/Admin/Admin.php:675
 msgid "Migrate"
 msgstr "移行"
 
-#: src/Admin/Admin.php:561 src/Admin/Admin.php:941 src/Admin/Admin.php:1034
+#: src/Admin/Admin.php:676 src/Admin/Admin.php:1050 src/Admin/Admin.php:1145
 msgid "Add-ons"
 msgstr "アドオン"
 
-#: src/Admin/Admin.php:562 src/Admin/Feedback_Admin.php:40
+#: src/Admin/Admin.php:677 src/Admin/Feedback_Admin.php:40
 msgid "Contact and feedback"
 msgstr "連絡先とフィードバック"
 
-#: src/Admin/Admin.php:640
+#: src/Admin/Admin.php:755
 msgid "Checking this page…"
 msgstr "このページを確認中…"
 
-#: src/Admin/Admin.php:641
+#: src/Admin/Admin.php:756
 msgid ""
 "The status of this page could not be determined, so saving is off. Choose "
 "the page again to retry."
 msgstr "このページのステータスを特定できなかったため、保存はオフになっています。ページを再度選択してやり直してください。"
 
-#: src/Admin/Admin.php:643
+#: src/Admin/Admin.php:758
 #, php-format
 msgid ""
 "This page also contains a form from another plugin: %s. Choose what happens "
 "to it, then save. Nothing is changed until you choose."
 msgstr "このページには他のプラグインのフォームも含まれています: %s。どうするかを選択してから保存してください。選択するまで何も変更されません。"
 
-#: src/Admin/Admin.php:644
+#: src/Admin/Admin.php:759
 msgid "Replace the existing form"
 msgstr "既存のフォームを置き換える"
 
-#: src/Admin/Admin.php:645
+#: src/Admin/Admin.php:760
 msgid "Add UserCraft’s form as well"
 msgstr "UserCraft のフォームも追加する"
 
-#: src/Admin/Admin.php:646 templates/profile/about-add.php:52
+#: src/Admin/Admin.php:761 templates/profile/about-add.php:52
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: src/Admin/Admin.php:663
+#: src/Admin/Admin.php:763
+#, php-format
+msgid "Enter a value between %1$s and %2$s."
+msgstr "%1$s から %2$s の間の値を入力してください。"
+
+#: src/Admin/Admin.php:780
 msgid "Field key"
 msgstr "フィールドキー"
 
-#: src/Admin/Admin.php:664 src/Admin/Forms_Admin.php:275
+#: src/Admin/Admin.php:781 src/Admin/Forms_Admin.php:275
 msgid "Label"
 msgstr "ラベル"
 
-#: src/Admin/Admin.php:665 src/Admin/Forms_Admin.php:266
+#: src/Admin/Admin.php:782 src/Admin/Forms_Admin.php:266
 #: src/Admin/Forms_Admin.php:528
 msgid "Type"
 msgstr "タイプ"
 
-#: src/Admin/Admin.php:666 src/Admin/Forms_Admin.php:327
+#: src/Admin/Admin.php:783 src/Admin/Forms_Admin.php:327
 msgid "Required"
 msgstr "必須"
 
-#: src/Admin/Admin.php:667 src/Admin/Forms_Admin.php:245 src/Fields.php:963
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1188
+#: src/Admin/Admin.php:784 src/Admin/Forms_Admin.php:245 src/Fields.php:964
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1233
 msgid "Remove"
 msgstr "削除"
 
-#: src/Admin/Admin.php:668
+#: src/Admin/Admin.php:785
 msgid "Remove this field?"
 msgstr "このフィールドを削除しますか？"
 
-#: src/Admin/Admin.php:724 src/Blocks.php:136
+#: src/Admin/Admin.php:841 src/Blocks.php:136
 #, php-format
 msgid "UserCraft: %s"
 msgstr "UserCraft: %s"
 
-#: src/Admin/Admin.php:741
+#: src/Admin/Admin.php:858
 msgid "UserCraft requests"
 msgstr "UserCraft リクエスト"
 
-#: src/Admin/Admin.php:753
+#: src/Admin/Admin.php:870
 msgid "Nothing is waiting for a decision."
 msgstr "保留中の決定はありません。"
 
-#: src/Admin/Admin.php:942
+#: src/Admin/Admin.php:1051
 msgid ""
 "Every feature beyond the core ships as its own package: each adds its own "
 "settings tab, and a site switches them on one at a time."
 msgstr ""
 "コア以外のすべての機能は個別のパッケージとして提供されます。それぞれが独自の設定タブを追加し、サイトごとにオン/オフを切り替えることができます。"
 
-#: src/Admin/Admin.php:997
+#: src/Admin/Admin.php:1106
 msgid ""
 "Membership, profiles, directories and front-end publishing for WordPress."
 msgstr "WordPress 用のメンバーシップ、プロフィール、ディレクトリ、フロントエンド投稿。"
 
-#: src/Admin/Admin.php:1007
+#: src/Admin/Admin.php:1118
 #, php-format
 msgid ""
 "One or more UserCraft screens still need a page, so their forms cannot be "
 "used yet. %s"
 msgstr "1 つ以上の UserCraft 画面でまだページが必要なため、フォームをまだ使用できません。%s"
 
-#: src/Admin/Admin.php:1008
+#: src/Admin/Admin.php:1119
 msgid "Choose the pages"
 msgstr "ページを選択"
 
-#: src/Admin/Admin.php:1018
+#: src/Admin/Admin.php:1129
 msgid "Users on this site"
 msgstr "サイトのユーザー"
 
-#: src/Admin/Admin.php:1022
+#: src/Admin/Admin.php:1133
 msgid "Members awaiting review"
 msgstr "レビュー待ちのメンバー"
 
-#: src/Admin/Admin.php:1026
+#: src/Admin/Admin.php:1137
 msgid "Decisions waiting"
 msgstr "保留中の決定"
 
-#: src/Admin/Admin.php:1041
+#: src/Admin/Admin.php:1152
 msgid "Awaiting your decision"
 msgstr "あなたの決定待ち"
 
-#: src/Admin/Admin.php:1045
+#: src/Admin/Admin.php:1156
 msgid "Shortcodes"
 msgstr "ショートコード"
 
-#: src/Admin/Admin.php:1049 src/Admin/Directories_Admin.php:207
+#: src/Admin/Admin.php:1160 src/Admin/Directories_Admin.php:207
 #: src/Admin/Directories_Admin.php:280 src/Admin/Forms_Admin.php:150
 #: src/Admin/Forms_Admin.php:529
 msgid "Shortcode"
 msgstr "ショートコード"
 
-#: src/Admin/Admin.php:1050
+#: src/Admin/Admin.php:1161
 msgid "What it does"
 msgstr "機能"
 
-#: src/Admin/Admin.php:1051
+#: src/Admin/Admin.php:1162
 msgid "Page"
 msgstr "ページ"
 
-#: src/Admin/Admin.php:1057
+#: src/Admin/Admin.php:1168
 msgid "Login form"
 msgstr "ログインフォーム"
 
-#: src/Admin/Admin.php:1058
+#: src/Admin/Admin.php:1169
 msgid "Registration form"
 msgstr "登録フォーム"
 
-#: src/Admin/Admin.php:1059
+#: src/Admin/Admin.php:1170
 msgid "Password reset flow"
 msgstr "パスワードリセットフロー"
 
-#: src/Admin/Admin.php:1060
+#: src/Admin/Admin.php:1171
 msgid "Member profile (add mode=\"edit\" to edit)"
 msgstr "メンバープロフィール (編集するには mode=\"edit\" を追加)"
 
-#: src/Admin/Admin.php:1061
+#: src/Admin/Admin.php:1172
 msgid "Account area with tabs"
 msgstr "タブ付きアカウントエリア"
 
-#: src/Admin/Admin.php:1062
+#: src/Admin/Admin.php:1173
 msgid "Member directory with search"
 msgstr "検索付きメンバーディレクトリ"
 
-#: src/Admin/Admin.php:1063
+#: src/Admin/Admin.php:1174
 msgid "Front-end post submission"
 msgstr "フロントエンド投稿送信"
 
-#: src/Admin/Admin.php:1064
+#: src/Admin/Admin.php:1175
 msgid "The current member’s posts"
 msgstr "現在のメンバーの投稿"
 
-#: src/Admin/Admin.php:1065
+#: src/Admin/Admin.php:1176
 msgid "WP Recipe Maker recipe submission"
 msgstr "WP Recipe Maker レシピ送信"
 
-#: src/Admin/Admin.php:1097
+#: src/Admin/Admin.php:1208
 msgid "Maintenance"
 msgstr "メンテナンス"
 
-#: src/Admin/Admin.php:1102
+#: src/Admin/Admin.php:1213
 msgid "Re-create missing default forms and directories"
 msgstr "不足しているデフォルトのフォームとディレクトリを再作成"
 
-#: src/Admin/Admin.php:1103
+#: src/Admin/Admin.php:1214
 msgid "Existing forms, directories and member data are kept."
 msgstr "既存のフォーム、ディレクトリ、メンバーデータは保持されます。"
+
+#: src/Admin/Admin.php:1231 src/Config.php:47
+msgid "Register"
+msgstr "登録"
+
+#: src/Admin/Admin.php:1233 src/Config.php:63 src/Config.php:64
+msgid "Account"
+msgstr "アカウント"
+
+#: src/Admin/Admin.php:1238
+msgid "Start here"
+msgstr "ここから始める"
+
+#: src/Admin/Admin.php:1241 src/Config.php:48 src/Forms.php:33
+msgid "Registration"
+msgstr "登録"
+
+#: src/Admin/Admin.php:1243
+msgid ""
+"Open. Your register page shows the form, so you can make a test account now."
+msgstr "登録受付中です。登録ページにフォームが表示されているので、今すぐテスト用のアカウントを作成できます。"
+
+#: src/Admin/Admin.php:1245
+msgid ""
+"Closed. Your register page says registrations are closed and nobody can "
+"join."
+msgstr "登録停止中です。登録ページには登録受付を停止している旨が表示され、誰も参加できません。"
+
+#: src/Admin/Admin.php:1249 templates/parts/form.php:58
+msgid "Open registration"
+msgstr "登録受付を開始"
+
+#: src/Admin/Admin.php:1254
+msgid "Your pages"
+msgstr "あなたのページ"
+
+#: src/Admin/Admin.php:1272
+msgid "Open each one in a new tab to see what a visitor sees."
+msgstr "それぞれを新しいタブで開いて、訪問者に見える画面を確認してください。"
+
+#: src/Admin/Admin.php:1275
+msgid "Your menu"
+msgstr "あなたのメニュー"
+
+#: src/Admin/Admin.php:1277
+msgid "Add Sign in and Register to the site menu"
+msgstr "「サインイン」と「登録」をサイトメニューに追加"
+
+#: src/Admin/Admin.php:1279
+msgid "A page works without a menu link, but visitors will not find it."
+msgstr "ページはメニューリンクなしでも動作しますが、訪問者は見つけられません。"
 
 #: src/Admin/Bookmarks_Admin.php:76
 msgid "UserCraft bookmark button"
@@ -722,7 +787,7 @@ msgstr "ディレクトリ設定"
 msgid "Follow the site-wide setting"
 msgstr "サイト全体の設定に従う"
 
-#: src/Admin/Directories_Admin.php:95 src/Admin/Settings.php:1834
+#: src/Admin/Directories_Admin.php:95 src/Admin/Settings.php:2088
 msgid "Average rating"
 msgstr "平均評価"
 
@@ -735,7 +800,7 @@ msgid "Who can see this directory"
 msgstr "このディレクトリを表示できるユーザー"
 
 #: src/Admin/Directories_Admin.php:112 src/Admin/Menus_Admin.php:100
-#: src/Admin/Settings.php:1764
+#: src/Admin/Settings.php:2018
 msgid "Roles allowed"
 msgstr "許可された権限グループ"
 
@@ -930,15 +995,17 @@ msgstr "フィールドを追加"
 msgid "Add custom field"
 msgstr "カスタムフィールドを追加"
 
-#: src/Admin/Forms_Admin.php:241 src/Admin/Settings.php:1782
+#: src/Admin/Forms_Admin.php:241 src/Admin/Settings.php:2036
 msgid "Field"
 msgstr "フィールド"
 
-#: src/Admin/Forms_Admin.php:243 src/Admin/Settings.php:1017
+#: src/Admin/Forms_Admin.php:243 src/Admin/Settings.php:1252
+#: src/Admin/Settings.php:1253
 msgid "Move up"
 msgstr "上に移動"
 
-#: src/Admin/Forms_Admin.php:244 src/Admin/Settings.php:1018
+#: src/Admin/Forms_Admin.php:244 src/Admin/Settings.php:1254
+#: src/Admin/Settings.php:1255
 msgid "Move down"
 msgstr "下に移動"
 
@@ -1243,7 +1310,7 @@ msgid "Edit member"
 msgstr "メンバーを編集"
 
 #: src/Admin/Profile_Changes_Admin.php:99 src/Admin/Verifications_Admin.php:95
-#: templates/account/account.php:85 templates/directory/card-grid.php:106
+#: templates/account/account.php:87 templates/directory/card-grid.php:106
 #: templates/directory/card-list.php:107
 msgid "View profile"
 msgstr "プロフィールを表示"
@@ -1261,7 +1328,7 @@ msgstr "拒否"
 msgid "Removed"
 msgstr "削除済み"
 
-#: src/Admin/Settings.php:56 src/Pages.php:1533 src/Pages.php:1565
+#: src/Admin/Settings.php:56 src/Pages.php:1532 src/Pages.php:1564
 msgid "— Select a page —"
 msgstr "— ページを選択 —"
 
@@ -1371,7 +1438,7 @@ msgstr "パスワードに特殊文字を含める必要がある"
 msgid "Require at least one symbol such as ! ? @ #"
 msgstr "! ? @ # などの記号を少なくとも1つ含める"
 
-#: src/Admin/Settings.php:129 src/Auth.php:767
+#: src/Admin/Settings.php:129 src/Auth.php:766
 msgid "English letters, numbers and symbols only"
 msgstr "英数字と記号のみを許可する"
 
@@ -1952,7 +2019,7 @@ msgstr ""
 msgid "Membership and accounts"
 msgstr "メンバーシップとアカウント"
 
-#: src/Admin/Settings.php:529
+#: src/Admin/Settings.php:529 src/Admin/Settings.php:1040
 msgid "Who may join, what a new account becomes and what it can do."
 msgstr "参加資格、新規アカウントの権限、およびその操作について設定します。"
 
@@ -1981,7 +2048,7 @@ msgid ""
 "These need no outside service. Captcha, when you want it, has its own tab."
 msgstr "これらは外部サービスを必要としません。Captchaが必要な場合は、専用のタブで設定してください。"
 
-#: src/Admin/Settings.php:549
+#: src/Admin/Settings.php:549 src/Admin/Settings.php:1041
 msgid ""
 "An account page is what every site needs. A public profile is a second "
 "screen, and it is published from the first request — this is where it is "
@@ -2046,7 +2113,7 @@ msgstr ""
 msgid "Uploads and stored copies"
 msgstr "アップロードと保存されたコピー"
 
-#: src/Admin/Settings.php:586
+#: src/Admin/Settings.php:586 src/Admin/Settings.php:1042
 msgid ""
 "How large a file may be, at what size the stored copy is made and how far it"
 " is compressed. Zero in a photo or cover limit follows the profile limit "
@@ -2081,27 +2148,31 @@ msgid ""
 "How many failed attempts lock a client out, and how long the lock lasts."
 msgstr "クライアントをロックアウトするまでの失敗回数と、ロック期間です。"
 
-#: src/Admin/Settings.php:675
+#: src/Admin/Settings.php:686 src/Admin/Settings.php:689
 msgid "UserCraft settings"
 msgstr "UserCraft 設定"
 
-#: src/Admin/Settings.php:679
+#: src/Admin/Settings.php:719
 msgid "Settings saved."
 msgstr "設定を保存しました。"
 
-#: src/Admin/Settings.php:688
+#: src/Admin/Settings.php:728
 msgid "The settings are back to their defaults."
 msgstr "設定がデフォルトに戻りました。"
 
-#: src/Admin/Settings.php:689
+#: src/Admin/Settings.php:729
 msgid "The settings on this tab are back to their defaults."
 msgstr "このタブの設定がデフォルトに戻りました。"
 
-#: src/Admin/Settings.php:759 src/Admin/Settings.php:774
+#: src/Admin/Settings.php:756
+msgid "You have unsaved changes. Save them before leaving this screen."
+msgstr "保存されていない変更があります。この画面を離れる前に保存してください。"
+
+#: src/Admin/Settings.php:798 src/Admin/Settings.php:815
 msgid "Restore this section"
 msgstr "このセクションを復元"
 
-#: src/Admin/Settings.php:764
+#: src/Admin/Settings.php:803
 #, php-format
 msgid ""
 "Puts the settings on this tab (%s) back to the way the plugin ships. The "
@@ -2111,100 +2182,123 @@ msgstr ""
 "このタブ (%s) "
 "の設定をプラグインの初期状態に戻します。他のタブの設定は保持され、フォーム、ディレクトリ、メンバー、およびそのデータは変更されません。"
 
-#: src/Admin/Settings.php:769
+#: src/Admin/Settings.php:810
 msgid ""
 "Put the settings on this tab back to their default values? Your own choices "
 "on this tab are lost; the other tabs and the member data stay."
 msgstr "このタブの設定をデフォルト値に戻しますか？このタブで行った変更は失われますが、他のタブやメンバーデータは保持されます。"
 
-#: src/Admin/Settings.php:778 src/Admin/Settings.php:785
-msgid "Restore all settings"
-msgstr "すべての設定を復元"
-
-#: src/Admin/Settings.php:779
-msgid ""
-"Puts every UserCraft setting back to the way the plugin ships: colours, "
-"tabs, limits, wording and the rest. The pages you chose stay as they are, "
-"and forms, directories, members and their data are never touched."
-msgstr ""
-"すべてのUserCraft設定をプラグインの初期状態（色、タブ、制限、文言など）に戻します。選択したページはそのまま保持され、フォーム、ディレクトリ、メンバー、およびそのデータは変更されません。"
-
-#: src/Admin/Settings.php:780
+#: src/Admin/Settings.php:818
 msgid ""
 "Put every UserCraft setting back to its default value? Your own choices are "
 "lost; the pages and the member data stay."
 msgstr "すべてのUserCraft設定をデフォルト値に戻しますか？変更内容は失われますが、ページとメンバーデータは保持されます。"
 
-#: src/Admin/Settings.php:972 src/Admin/Settings.php:2001
+#: src/Admin/Settings.php:823
+msgid "Restore all settings"
+msgstr "すべての設定を復元"
+
+#: src/Admin/Settings.php:1043 src/Admin/Settings.php:1862
+msgid ""
+"Pick a preset to match UserCraft pages to your site design, then fine-tune "
+"single colors below. Leave an override empty to keep the preset value."
+msgstr ""
+"プリセットを選択してUserCraftページをサイトデザインに合わせ、以下の単色設定で微調整してください。プリセット値を維持する場合は、上書き設定を空のままにしてください。"
+
+#: src/Admin/Settings.php:1044 src/Admin/Settings.php:2005
+msgid "Choose who may open the member directory page."
+msgstr "メンバーディレクトリページを開くことができるユーザーを選択してください。"
+
+#: src/Admin/Settings.php:1045 src/Admin/Settings.php:2132
+msgid ""
+"Words a username may not contain, addresses that may not be used, and how "
+"often a password may be reset."
+msgstr "ユーザー名に使用できない単語、使用できないアドレス、パスワードリセットの頻度を設定します。"
+
+#: src/Admin/Settings.php:1046
+msgid ""
+"Where the site’s own messages go, what they are sent from, and whether they "
+"are styled."
+msgstr "サイトのメッセージの送信先、送信元、およびスタイル設定について管理します。"
+
+#: src/Admin/Settings.php:1047 src/Admin/Settings.php:1556
+msgid ""
+"Each UserCraft screen renders on one WordPress page. Activation creates the "
+"pages that are missing, with an English address; an existing page is never "
+"claimed or changed on its own."
+msgstr ""
+"各UserCraft画面は1つのWordPressページでレンダリングされます。有効化すると不足しているページが英語のアドレスで作成されます。既存のページが勝手に変更されることはありません。"
+
+#: src/Admin/Settings.php:1127 src/Admin/Settings.php:2252
 msgid "Enabled"
 msgstr "有効"
 
-#: src/Admin/Settings.php:1016
+#: src/Admin/Settings.php:1194
+msgid "Decrease"
+msgstr "下げる"
+
+#: src/Admin/Settings.php:1196
+msgid "Increase"
+msgstr "上げる"
+
+#: src/Admin/Settings.php:1251
 #, php-format
 msgid "Position %d"
 msgstr "位置 %d"
 
-#: src/Admin/Settings.php:1115
-msgid "Decrease"
-msgstr "下げる"
-
-#: src/Admin/Settings.php:1120
-msgid "Increase"
-msgstr "上げる"
-
-#: src/Admin/Settings.php:1184
+#: src/Admin/Settings.php:1353
 #, php-format
 msgid "Nothing was changed: “%s” kept its content and was not assigned."
 msgstr "変更なし: 「%s」はコンテンツが保持され、割り当てられませんでした。"
 
-#: src/Admin/Settings.php:1197 src/Admin/Settings.php:2488
+#: src/Admin/Settings.php:1366 src/Admin/Settings.php:2736
 msgid ""
 "The other plugin’s shortcode could not be found in the page content, so "
 "nothing was replaced."
 msgstr "他のプラグインのショートコードがページコンテンツに見つからなかったため、何も置換されませんでした。"
 
-#: src/Admin/Settings.php:1247 src/Admin/Settings.php:2497
+#: src/Admin/Settings.php:1416 src/Admin/Settings.php:2745
 #, php-format
 msgid ""
 "The form on “%1$s” (%2$s) was replaced with %3$s. The previous content was "
 "saved, so it can be restored from this screen."
 msgstr "「%1$s」(%2$s) のフォームは %3$s に置換されました。以前のコンテンツは保存されているため、この画面から復元できます。"
 
-#: src/Admin/Settings.php:1261 src/Admin/Settings.php:1299
+#: src/Admin/Settings.php:1430 src/Admin/Settings.php:1468
 #, php-format
 msgid ""
 "“%1$s” was chosen, but the form could not be added to it. Add %2$s to the "
 "page by hand."
 msgstr "「%1$s」が選択されましたが、フォームを追加できませんでした。手動で %2$s をページに追加してください。"
 
-#: src/Admin/Settings.php:1274
+#: src/Admin/Settings.php:1443
 #, php-format
 msgid ""
 "The %1$s form was added to “%2$s”, next to the existing form (%3$s). Both "
 "now show on that page."
 msgstr "%1$s フォームが「%2$s」に追加され、既存のフォーム (%3$s) の隣に配置されました。両方がそのページに表示されます。"
 
-#: src/Admin/Settings.php:1289
+#: src/Admin/Settings.php:1458
 #, php-format
 msgid ""
 "The %1$s form was added to “%2$s” automatically. %3$s is now on that page."
 msgstr "%1$s フォームが「%2$s」に自動的に追加されました。%3$s がそのページに表示されます。"
 
-#: src/Admin/Settings.php:1326 src/Admin/Settings.php:2478
+#: src/Admin/Settings.php:1495 src/Admin/Settings.php:2726
 msgid "That page does not exist any more."
 msgstr "そのページはもう存在しません。"
 
-#: src/Admin/Settings.php:1331
+#: src/Admin/Settings.php:1500
 msgid "There is no saved content to restore for that page."
 msgstr "そのページ用に復元できる保存済みコンテンツはありません。"
 
-#: src/Admin/Settings.php:1338
+#: src/Admin/Settings.php:1507
 #, php-format
 msgid ""
 "The content of “%s” was restored to the copy saved before the replacement."
 msgstr "「%s」のコンテンツは、置換前に保存されたコピーに復元されました。"
 
-#: src/Admin/Settings.php:1366
+#: src/Admin/Settings.php:1535
 #, php-format
 msgid ""
 "%s UserCraft page was created automatically, with its form already on it."
@@ -2213,7 +2307,7 @@ msgid_plural ""
 "them."
 msgstr[0] "%s UserCraft ページが自動的に作成され、フォームが配置されました。"
 
-#: src/Admin/Settings.php:1373
+#: src/Admin/Settings.php:1542
 msgid ""
 "Some screens already had a page at their address. Those pages were left "
 "exactly as they were: choose each one below and UserCraft adds its form to "
@@ -2221,15 +2315,7 @@ msgid ""
 msgstr ""
 "一部の画面には既にページが存在していました。それらのページは変更されていません。以下からそれぞれを選択し、UserCraftのフォームを追加してください。"
 
-#: src/Admin/Settings.php:1387
-msgid ""
-"Each UserCraft screen renders on one WordPress page. Activation creates the "
-"pages that are missing, with an English address; an existing page is never "
-"claimed or changed on its own."
-msgstr ""
-"各UserCraft画面は1つのWordPressページでレンダリングされます。有効化すると不足しているページが英語のアドレスで作成されます。既存のページが勝手に変更されることはありません。"
-
-#: src/Admin/Settings.php:1390
+#: src/Admin/Settings.php:1559
 msgid ""
 "Choose an existing page and its form is added automatically; a page made "
 "with your theme builder works too, as long as it ends up containing the "
@@ -2240,28 +2326,28 @@ msgid ""
 msgstr ""
 "既存のページを選択するとフォームが自動的に追加されます。テーマビルダーで作成されたページも、ショートコードが含まれていれば機能します。各オプションにはページを作成したプラグイン名が表示されます。ページに他のプラグインのフォームが既に含まれている場合、選択直後にその行の下に警告が表示されます。保存はページがチェックされるまで待機します。"
 
-#: src/Admin/Settings.php:1393
+#: src/Admin/Settings.php:1562
 msgid ""
 "The Pages list labels each page with its UserCraft screen name, for example "
 "“UserCraft: Login”."
 msgstr "ページ一覧では、各ページに「UserCraft: Login」のようにUserCraft画面名がラベル付けされます。"
 
-#: src/Admin/Settings.php:1401
+#: src/Admin/Settings.php:1570
 #, php-format
 msgid ""
 "These required screens still have no page: %s. Choose a page below or create"
 " one."
 msgstr "必要な画面にページが割り当てられていません: %s。以下からページを選択するか、作成してください。"
 
-#: src/Admin/Settings.php:1451
+#: src/Admin/Settings.php:1620
 msgid "View"
 msgstr "表示"
 
-#: src/Admin/Settings.php:1458
+#: src/Admin/Settings.php:1627
 msgid "Create a page automatically"
 msgstr "ページを自動作成"
 
-#: src/Admin/Settings.php:1469
+#: src/Admin/Settings.php:1638
 #, php-format
 msgid ""
 "A page already exists at “/%1$s/”: “%2$s”. It was not changed. Choose it in "
@@ -2269,42 +2355,42 @@ msgid ""
 msgstr ""
 "「/%1$s/」にページ「%2$s」が既に存在します。変更は行われませんでした。上記リストから選択すると、UserCraftがこの画面のフォームを自動的に追加します。"
 
-#: src/Admin/Settings.php:1476
+#: src/Admin/Settings.php:1645
 #, php-format
 msgid ""
 "“%s” already looks like this screen. It was not changed — choose it in the "
 "list above and the form is added to it automatically."
 msgstr "「%s」は既にこの画面のように見えます。変更は行われませんでした。上記リストから選択すると、フォームが自動的に追加されます。"
 
-#: src/Admin/Settings.php:1489
+#: src/Admin/Settings.php:1658
 #, php-format
 msgid ""
 "“%1$s” does not contain %2$s yet. Save this screen to add it automatically, "
 "or add the shortcode to the page by hand."
 msgstr "「%1$s」にはまだ %2$s が含まれていません。この画面を保存して自動追加するか、手動でショートコードをページに追加してください。"
 
-#: src/Admin/Settings.php:1504 src/Ajax.php:328
+#: src/Admin/Settings.php:1673 src/Ajax.php:328
 msgid ""
 "The page that was chosen here no longer exists. Pick another page or create "
 "one."
 msgstr "ここで選択されたページは存在しません。別のページを選択するか、作成してください。"
 
-#: src/Admin/Settings.php:1509
+#: src/Admin/Settings.php:1678
 msgid "Undo: restore the content saved before the form was replaced"
 msgstr "元に戻す: フォーム置換前に保存されたコンテンツを復元"
 
-#: src/Admin/Settings.php:1552
+#: src/Admin/Settings.php:1721
 msgid "Replace the existing form?"
 msgstr "既存のフォームを置換しますか？"
 
-#: src/Admin/Settings.php:1557
+#: src/Admin/Settings.php:1726
 #, php-format
 msgid ""
 "You chose “%2$s” for %1$s. That page already contains a form from another "
 "plugin: %3$s."
 msgstr "%1$s に「%2$s」を選択しました。そのページには他のプラグインのフォーム (%3$s) が既に含まれています。"
 
-#: src/Admin/Settings.php:1568
+#: src/Admin/Settings.php:1737
 #, php-format
 msgid ""
 "Are you sure you want UserCraft to replace the existing form on “%1$s” with "
@@ -2314,22 +2400,35 @@ msgstr ""
 "「%1$s」の既存フォームを %2$s に置換してもよろしいですか？他のプラグインのフォーム (%3$s) "
 "は表示されなくなります。現在のコンテンツは先に保存されるため、後で元に戻すことができます。"
 
-#: src/Admin/Settings.php:1583
+#: src/Admin/Settings.php:1752
 msgid "Yes, replace the existing form"
 msgstr "はい、既存のフォームを置換します"
 
-#: src/Admin/Settings.php:1586
+#: src/Admin/Settings.php:1755
 msgid "Cancel — leave the page unchanged"
 msgstr "キャンセル — ページを変更しない"
 
-#: src/Admin/Settings.php:1610
-msgid ""
-"Pick a preset to match UserCraft pages to your site design, then fine-tune "
-"single colors below. Leave an override empty to keep the preset value."
-msgstr ""
-"プリセットを選択してUserCraftページをサイトデザインに合わせ、以下の単色設定で微調整してください。プリセット値を維持する場合は、上書き設定を空のままにしてください。"
+#: src/Admin/Settings.php:1819
+msgid "Preview"
+msgstr "プレビュー"
 
-#: src/Admin/Settings.php:1624
+#: src/Admin/Settings.php:1827
+msgid "A member card looks like this."
+msgstr "メンバーカードはこのような見た目になります。"
+
+#: src/Admin/Settings.php:1843
+msgid "Dark mode is in force for every visitor."
+msgstr "すべての訪問者に対してダークモードが強制されています。"
+
+#: src/Admin/Settings.php:1845
+msgid "Dark mode is off. These dark colors are kept, but nothing shows them."
+msgstr "ダークモードはオフです。ダークカラーは保持されますが、表示はされません。"
+
+#: src/Admin/Settings.php:1847
+msgid "Dark mode, when the device prefers it."
+msgstr "デバイスの設定がダークモードの場合に適用されます。"
+
+#: src/Admin/Settings.php:1876
 #, php-format
 msgid ""
 "UserCraft is inheriting colors from the active theme (background %1$s, text "
@@ -2339,7 +2438,7 @@ msgstr ""
 "UserCraftは有効なテーマから色を継承しています（背景 %1$s、テキスト "
 "%2$s）。これがオンの間はプリセットは使用されませんが、以下で設定した単色はテーマを上書きします。"
 
-#: src/Admin/Settings.php:1630
+#: src/Admin/Settings.php:1882
 msgid ""
 "The active theme publishes no color palette UserCraft can read, so its own "
 "palette still supplies the colors. Any single color set below still "
@@ -2347,66 +2446,46 @@ msgid ""
 msgstr ""
 "有効なテーマはUserCraftが読み取れるカラーパレットを公開していないため、独自のパレットが色を提供します。以下で設定した単色はパレットを上書きします。"
 
-#: src/Admin/Settings.php:1638
+#: src/Admin/Settings.php:1890 src/Admin/Settings.php:1893
 msgid "Theme preset"
 msgstr "テーマプリセット"
 
-#: src/Admin/Settings.php:1651 src/Themes.php:216
+#: src/Admin/Settings.php:1922 templates/directory/search-form.php:52
+msgid "Reset"
+msgstr "リセット"
+
+#: src/Admin/Settings.php:1931 src/Themes.php:404
 msgid "Dark mode"
 msgstr "ダークモード"
 
-#: src/Admin/Settings.php:1692
+#: src/Admin/Settings.php:1975
 #, php-format
 msgid "Used for: %s."
 msgstr "使用対象: %s。"
 
-#: src/Admin/Settings.php:1701
-msgid "Preview"
-msgstr "プレビュー"
-
-#: src/Admin/Settings.php:1708
-msgid "A member card looks like this."
-msgstr "メンバーカードはこのような見た目になります。"
-
-#: src/Admin/Settings.php:1718
-msgid "Dark mode is in force for every visitor."
-msgstr "すべての訪問者に対してダークモードが強制されています。"
-
-#: src/Admin/Settings.php:1720
-msgid "Dark mode is off. These dark colors are kept, but nothing shows them."
-msgstr "ダークモードはオフです。ダークカラーは保持されますが、表示はされません。"
-
-#: src/Admin/Settings.php:1722
-msgid "Dark mode, when the device prefers it."
-msgstr "デバイスの設定がダークモードの場合に適用されます。"
-
-#: src/Admin/Settings.php:1750
+#: src/Admin/Settings.php:2004
 msgid "Members directory"
 msgstr "メンバーディレクトリ"
 
-#: src/Admin/Settings.php:1751
-msgid "Choose who may open the member directory page."
-msgstr "メンバーディレクトリページを開くことができるユーザーを選択してください。"
-
-#: src/Admin/Settings.php:1754
+#: src/Admin/Settings.php:2008
 msgid "Who can view the directory"
 msgstr "ディレクトリを閲覧できるユーザー"
 
-#: src/Admin/Settings.php:1775
+#: src/Admin/Settings.php:2029
 msgid "What each member may see"
 msgstr "各メンバーが閲覧できる内容"
 
-#: src/Admin/Settings.php:1777
+#: src/Admin/Settings.php:2031
 msgid ""
 "For every profile field choose the audience that is allowed to see it. Leave"
 " everything unchecked to keep the field’s own public setting."
 msgstr "プロフィールフィールドごとに、閲覧を許可する対象を選択してください。すべてチェックを外すと、フィールド自体の公開設定が維持されます。"
 
-#: src/Admin/Settings.php:1801
+#: src/Admin/Settings.php:2055
 msgid "Navigation menus"
 msgstr "ナビゲーションメニュー"
 
-#: src/Admin/Settings.php:1806
+#: src/Admin/Settings.php:2060
 #, php-format
 msgid ""
 "Every menu item can carry a rule of its own: signed-in members, signed-out "
@@ -2416,121 +2495,109 @@ msgstr ""
 "すべてのメニュー項目に独自のルールを設定できます（サインイン済みメンバー、サインアウト済み訪問者、または特定の権限を持つメンバー）。%s "
 "のメニュー項目自体で設定してください。"
 
-#: src/Admin/Settings.php:1807
+#: src/Admin/Settings.php:2061
 msgid "Appearance → Menus"
 msgstr "外観 → メニュー"
 
-#: src/Admin/Settings.php:1877
+#: src/Admin/Settings.php:2131
 msgid "Joining and signing in"
 msgstr "参加とサインイン"
 
-#: src/Admin/Settings.php:1878
-msgid ""
-"Words a username may not contain, addresses that may not be used, and how "
-"often a password may be reset."
-msgstr "ユーザー名に使用できない単語、使用できないアドレス、パスワードリセットの頻度を設定します。"
-
-#: src/Admin/Settings.php:1886
+#: src/Admin/Settings.php:2140
 msgid "Locked out right now"
 msgstr "現在ロックアウト中"
 
-#: src/Admin/Settings.php:1887
+#: src/Admin/Settings.php:2141
 msgid ""
 "A client is listed here once it has failed to sign in too often. The lock "
 "lifts on its own when its time runs out; “Unlock” lets it try again now."
 msgstr ""
 "サインインに何度も失敗したクライアントがここにリストされます。ロックは時間が経過すると自動的に解除されます。「ロック解除」で今すぐ再試行させることができます。"
 
-#: src/Admin/Settings.php:1890
+#: src/Admin/Settings.php:2144
 msgid "No client is locked out."
 msgstr "ロックアウトされているクライアントはありません。"
 
-#: src/Admin/Settings.php:1899
+#: src/Admin/Settings.php:2153
 msgid "Username tried"
 msgstr "試行されたユーザー名"
 
-#: src/Admin/Settings.php:1900
+#: src/Admin/Settings.php:2154
 msgid "Address"
 msgstr "アドレス"
 
-#: src/Admin/Settings.php:1901
+#: src/Admin/Settings.php:2155
 msgid "Failed attempts"
 msgstr "失敗回数"
 
-#: src/Admin/Settings.php:1902
+#: src/Admin/Settings.php:2156
 msgid "Locked for"
 msgstr "ロック期間"
 
-#: src/Admin/Settings.php:1903
+#: src/Admin/Settings.php:2157
 msgid "Action"
 msgstr "アクション"
 
-#: src/Admin/Settings.php:1916
+#: src/Admin/Settings.php:2170
 #, php-format
 msgid "%s left"
 msgstr "残り %s"
 
-#: src/Admin/Settings.php:1916
+#: src/Admin/Settings.php:2170
 msgid "not locked"
 msgstr "ロックされていません"
 
-#: src/Admin/Settings.php:1919
+#: src/Admin/Settings.php:2173
 msgid "Unlock"
 msgstr "ロック解除"
 
-#: src/Admin/Settings.php:1928
+#: src/Admin/Settings.php:2182
 msgid "Unlock every client"
 msgstr "すべてのクライアントをロック解除"
 
-#: src/Admin/Settings.php:1948
+#: src/Admin/Settings.php:2202
 msgid "Every lockout was lifted."
 msgstr "すべてのロックアウトが解除されました。"
 
-#: src/Admin/Settings.php:1950
+#: src/Admin/Settings.php:2204
 msgid "That client may try again now."
 msgstr "そのクライアントは今すぐ再試行できます。"
 
-#: src/Admin/Settings.php:1952
+#: src/Admin/Settings.php:2206
 msgid "That lockout had already ended."
 msgstr "そのロックアウトは既に終了していました。"
 
-#: src/Admin/Settings.php:1969
+#: src/Admin/Settings.php:2223
 msgid "Delivery"
 msgstr "配信"
 
-#: src/Admin/Settings.php:1970
-msgid ""
-"Where the site’s own messages go, what they are sent from, and whether they "
-"are styled."
-msgstr "サイトのメッセージの送信先、送信元、およびスタイル設定について管理します。"
-
-#: src/Admin/Settings.php:1974
+#: src/Admin/Settings.php:2225
 msgid "Templates"
 msgstr "テンプレート"
 
-#: src/Admin/Settings.php:1975
+#: src/Admin/Settings.php:2226
 msgid ""
 "Each template is switched on or off on its own, so a message the site does "
 "not need is never sent."
 msgstr "各テンプレートは個別にオン/オフを切り替えられるため、不要なメッセージが送信されることはありません。"
 
-#: src/Admin/Settings.php:1977
+#: src/Admin/Settings.php:2228
 msgid "Available tags:"
 msgstr "利用可能なタグ:"
 
-#: src/Admin/Settings.php:2005
+#: src/Admin/Settings.php:2256
 msgid "Subject"
 msgstr "件名"
 
-#: src/Admin/Settings.php:2009
+#: src/Admin/Settings.php:2260
 msgid "Body"
 msgstr "本文"
 
-#: src/Admin/Settings.php:2465
+#: src/Admin/Settings.php:2713
 msgid "That choice expired before it was confirmed. Choose the page again."
 msgstr "選択が確認される前に期限切れになりました。もう一度ページを選択してください。"
 
-#: src/Admin/Settings.php:2470
+#: src/Admin/Settings.php:2718
 msgid "Nothing was changed: the page kept its original content."
 msgstr "変更なし: ページは元のコンテンツを保持しました。"
 
@@ -2687,7 +2754,7 @@ msgstr "無効化"
 msgid "Resend activation"
 msgstr "有効化メールを再送"
 
-#: src/Admin/Users_Admin.php:231
+#: src/Admin/Users_Admin.php:234
 msgid "You are not allowed to change the status of an administrator."
 msgstr "管理者のステータスを変更する権限がありません。"
 
@@ -2738,7 +2805,7 @@ msgstr "ユーザー名の確認回数が多すぎます。数分後にもう一
 msgid "You must be signed in."
 msgstr "ログインする必要があります。"
 
-#: src/Ajax.php:195 src/Fields.php:938 src/Uploader.php:559
+#: src/Ajax.php:195 src/Fields.php:939 src/Uploader.php:559
 msgid "You are not allowed to upload files."
 msgstr "ファイルのアップロードは許可されていません。"
 
@@ -2792,7 +2859,7 @@ msgstr "よろしいですか？"
 msgid "This field is required."
 msgstr "この項目は必須です。"
 
-#: src/Assets.php:120 src/Auth.php:1804 src/Auth.php:2045
+#: src/Assets.php:120 src/Auth.php:1803 src/Auth.php:2046
 msgid "Please enter a valid email address."
 msgstr "有効なメールアドレスを入力してください。"
 
@@ -2829,7 +2896,7 @@ msgstr "確認中…"
 msgid "This username is available."
 msgstr "このユーザー名は使用可能です。"
 
-#: src/Assets.php:129 src/Auth.php:1795
+#: src/Assets.php:129 src/Auth.php:1794
 msgid "This username is already taken."
 msgstr "このユーザー名は既に使用されています。"
 
@@ -2843,201 +2910,201 @@ msgstr "現在このユーザー名を確認できませんでした。フォー
 msgid "Password strength"
 msgstr "パスワードの強度"
 
-#: src/Auth.php:510
+#: src/Auth.php:509
 msgid "Your session expired. Please try again."
 msgstr "セッションが期限切れです。もう一度お試しください。"
 
-#: src/Auth.php:518 src/Auth.php:527 src/Auth.php:531
+#: src/Auth.php:517 src/Auth.php:526 src/Auth.php:530
 msgid "Your submission was flagged as spam."
 msgstr "送信内容がスパムとしてフラグされました。"
 
-#: src/Auth.php:617 src/Builtin.php:110
+#: src/Auth.php:616 src/Builtin.php:110
 msgid "At least 8 characters."
 msgstr "8文字以上"
 
-#: src/Auth.php:619 src/Auth.php:802
+#: src/Auth.php:618 src/Auth.php:801
 #, php-format
 msgid "The password must be at least %d characters long."
 msgstr "パスワードは%d文字以上である必要があります。"
 
-#: src/Auth.php:623
+#: src/Auth.php:622
 msgid "Include at least one English letter."
 msgstr "英字を少なくとも1文字含めてください。"
 
-#: src/Auth.php:626
+#: src/Auth.php:625
 msgid "Include at least one number."
 msgstr "数字を少なくとも1文字含めてください。"
 
-#: src/Auth.php:629
+#: src/Auth.php:628
 msgid "Include at least one capital letter."
 msgstr "大文字を少なくとも1文字含めてください。"
 
-#: src/Auth.php:632
+#: src/Auth.php:631
 msgid "Include at least one symbol such as ! ? @ #."
 msgstr "! ? @ # などの記号を少なくとも1文字含めてください。"
 
-#: src/Auth.php:635
+#: src/Auth.php:634
 msgid "Use English characters only."
 msgstr "半角英数字のみを使用してください。"
 
-#: src/Auth.php:720
+#: src/Auth.php:719
 #, php-format
 msgid "At least %d character"
 msgid_plural "At least %d characters"
 msgstr[0] "%d文字以上"
 
-#: src/Auth.php:731
+#: src/Auth.php:730
 msgid "At least one English letter (a-z)"
 msgstr "英字を少なくとも1文字 (a-z)"
 
-#: src/Auth.php:740
+#: src/Auth.php:739
 msgid "At least one capital letter (A-Z)"
 msgstr "大文字を少なくとも1文字 (A-Z)"
 
-#: src/Auth.php:749
+#: src/Auth.php:748
 msgid "At least one number (0-9)"
 msgstr "数字を少なくとも1文字 (0-9)"
 
-#: src/Auth.php:758
+#: src/Auth.php:757
 msgid "At least one symbol such as ! ? @ #"
 msgstr "! ? @ # などの記号を少なくとも1文字"
 
-#: src/Auth.php:805
+#: src/Auth.php:804
 msgid "The password must contain at least one English letter."
 msgstr "パスワードには英字を少なくとも1文字含める必要があります。"
 
-#: src/Auth.php:806
+#: src/Auth.php:805
 msgid "The password must contain at least one capital letter."
 msgstr "パスワードには大文字を少なくとも1文字含める必要があります。"
 
-#: src/Auth.php:807
+#: src/Auth.php:806
 msgid "The password must contain at least one number."
 msgstr "パスワードには数字を少なくとも1文字含める必要があります。"
 
-#: src/Auth.php:808
+#: src/Auth.php:807
 msgid "The password must contain at least one symbol such as ! ? @ #."
 msgstr "パスワードには ! ? @ # などの記号を少なくとも1文字含める必要があります。"
 
-#: src/Auth.php:809
+#: src/Auth.php:808
 msgid "The password may only contain English letters, numbers and symbols."
 msgstr "パスワードには英数字と記号のみ使用できます。"
 
-#: src/Auth.php:823
+#: src/Auth.php:822
 msgid "Please choose a stronger password."
 msgstr "より強力なパスワードを選択してください。"
 
-#: src/Auth.php:1011 src/Auth.php:2117
+#: src/Auth.php:1010 src/Auth.php:2118
 msgid "This account is not allowed to sign in on this site."
 msgstr "このアカウントは、このサイトへのログインを許可されていません。"
 
-#: src/Auth.php:1084
+#: src/Auth.php:1083
 msgid "Choose a username."
 msgstr "ユーザー名を選択してください。"
 
-#: src/Auth.php:1101
+#: src/Auth.php:1100
 msgid "The username must be at least 3 characters long."
 msgstr "ユーザー名は3文字以上である必要があります。"
 
-#: src/Auth.php:1105
+#: src/Auth.php:1104
 msgid "The username must be no more than 30 characters long."
 msgstr "ユーザー名は30文字以内である必要があります。"
 
-#: src/Auth.php:1112 src/Auth.php:1801
+#: src/Auth.php:1111 src/Auth.php:1800
 msgid ""
 "The username may only contain English letters, numbers, underscores and "
 "dashes."
 msgstr "ユーザー名には英字、数字、アンダースコア、ハイフンのみ使用できます。"
 
-#: src/Auth.php:1116
+#: src/Auth.php:1115
 msgid "The username cannot be only numbers."
 msgstr "ユーザー名を数字だけにすることはできません。"
 
-#: src/Auth.php:1120
+#: src/Auth.php:1119
 msgid "This username is reserved. Choose another one."
 msgstr "このユーザー名は予約済みです。別の名前を選んでください。"
 
-#: src/Auth.php:1128
+#: src/Auth.php:1127
 #, php-format
 msgid ""
 "This username contains a word the site does not allow (%s). Choose another "
 "one."
 msgstr "このユーザー名には許可されていない単語 (%s) が含まれています。別のものを選んでください。"
 
-#: src/Auth.php:1135
+#: src/Auth.php:1134
 msgid "This username is already taken. Please choose another one."
 msgstr "このユーザー名は既に使用されています。別の名前を選んでください。"
 
-#: src/Auth.php:1205
+#: src/Auth.php:1204
 #, php-format
 msgid "I agree to the %1$s and the %2$s"
 msgstr "%1$sおよび%2$sに同意します"
 
-#: src/Auth.php:1208 src/Auth.php:1211
+#: src/Auth.php:1207 src/Auth.php:1210
 #, php-format
 msgid "I agree to the %s"
 msgstr "%sに同意します"
 
-#: src/Auth.php:1213 src/Builtin.php:128
+#: src/Auth.php:1212 src/Builtin.php:128
 msgid "I agree to the terms and conditions"
 msgstr "利用規約に同意します"
 
-#: src/Auth.php:1532
+#: src/Auth.php:1531
 msgid "Too many failed attempts. Please try again later."
 msgstr "ログインの失敗回数が多すぎます。後でもう一度お試しください。"
 
-#: src/Auth.php:1537
+#: src/Auth.php:1536
 msgid "Please enter your username and password."
 msgstr "ユーザー名とパスワードを入力してください。"
 
-#: src/Auth.php:1552
+#: src/Auth.php:1551
 msgid "The username or password you entered is incorrect."
 msgstr "入力されたユーザー名またはパスワードが正しくありません。"
 
-#: src/Auth.php:1636 templates/parts/form.php:26
+#: src/Auth.php:1635 templates/parts/form.php:26
 msgid "Registrations are currently closed."
 msgstr "現在、登録は受け付けておりません。"
 
-#: src/Auth.php:1660 src/Fields.php:1162
+#: src/Auth.php:1659 src/Fields.php:1163
 msgid "You must accept the terms and conditions."
 msgstr "利用規約に同意する必要があります。"
 
-#: src/Auth.php:1712 src/Email.php:655
+#: src/Auth.php:1711 src/Email.php:655
 msgid "Please enter an email address."
 msgstr "メールアドレスを入力してください。"
 
-#: src/Auth.php:1730
+#: src/Auth.php:1729
 msgid "This email address cannot be used on this site."
 msgstr "このメールアドレスはこのサイトでは使用できません。"
 
-#: src/Auth.php:1798
+#: src/Auth.php:1797
 msgid ""
 "This email address is already registered. Sign in instead, or choose another"
 " address."
 msgstr "このメールアドレスは既に登録されています。ログインするか、別のメールアドレスを選択してください。"
 
-#: src/Auth.php:1815 src/Form.php:274
+#: src/Auth.php:1814 src/Form.php:274
 msgid "Something went wrong. Please try again."
 msgstr "エラーが発生しました。もう一度お試しください。"
 
-#: src/Auth.php:2005
+#: src/Auth.php:2004
 msgid "This password reset link is invalid or has expired."
 msgstr "このパスワードリセットリンクは無効か、期限切れです。"
 
-#: src/Auth.php:2113 src/Auth.php:2139
+#: src/Auth.php:2114 src/Auth.php:2140
 msgid "You are not allowed to sign in."
 msgstr "ログインする権限がありません。"
 
-#: src/Auth.php:2123
+#: src/Auth.php:2124
 msgid "Please confirm your email address before signing in."
 msgstr "ログインする前にメールアドレスを確認してください。"
 
-#: src/Auth.php:2126
+#: src/Auth.php:2127
 msgid ""
 "Your account is awaiting review. We will email you as soon as it has been "
 "approved."
 msgstr "アカウントは承認待ちです。承認され次第、メールでお知らせします。"
 
-#: src/Auth.php:2129 src/Form.php:268
+#: src/Auth.php:2130 src/Form.php:268
 msgid "This account is not active. Please contact the site administrator."
 msgstr "このアカウントは有効ではありません。サイト管理者に連絡してください。"
 
@@ -3170,7 +3237,7 @@ msgstr "区切り線"
 msgid "Custom HTML"
 msgstr "カスタムHTML"
 
-#: src/Builtin.php:91 src/Config.php:377 src/Fields.php:798
+#: src/Builtin.php:91 src/Config.php:381 src/Fields.php:799
 msgid "Username"
 msgstr "ユーザー名"
 
@@ -3178,7 +3245,7 @@ msgstr "ユーザー名"
 msgid "3 to 30 characters: English letters, numbers, underscores and dashes."
 msgstr "3〜30文字：英字、数字、アンダースコア、ハイフンのみ。"
 
-#: src/Builtin.php:100 src/Config.php:378
+#: src/Builtin.php:100 src/Config.php:382
 msgid "Email address"
 msgstr "メールアドレス"
 
@@ -3218,7 +3285,7 @@ msgstr "姓"
 msgid "Nickname"
 msgstr "ニックネーム"
 
-#: src/Builtin.php:171 src/Config.php:379
+#: src/Builtin.php:171 src/Config.php:383
 msgid "Display name"
 msgstr "表示名"
 
@@ -3482,14 +3549,6 @@ msgstr "メンバーディレクトリ"
 msgid "Login"
 msgstr "ログイン"
 
-#: src/Config.php:47
-msgid "Register"
-msgstr "登録"
-
-#: src/Config.php:48 src/Forms.php:33
-msgid "Registration"
-msgstr "登録"
-
 #: src/Config.php:55
 msgid "User"
 msgstr "ユーザー"
@@ -3497,10 +3556,6 @@ msgstr "ユーザー"
 #: src/Config.php:56 src/Forms.php:35
 msgid "Profile"
 msgstr "プロフィール"
-
-#: src/Config.php:63 src/Config.php:64
-msgid "Account"
-msgstr "アカウント"
 
 #: src/Config.php:71
 msgid "Password Reset"
@@ -3518,12 +3573,12 @@ msgstr "投稿を送信"
 msgid "My Posts"
 msgstr "自分の投稿"
 
-#: src/Config.php:247
+#: src/Config.php:251
 #, php-format
 msgid "Welcome to %s"
 msgstr "%s へようこそ"
 
-#: src/Config.php:248
+#: src/Config.php:252
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3543,12 +3598,12 @@ msgstr ""
 "\n"
 "アカウントページ: {account_url}"
 
-#: src/Config.php:253
+#: src/Config.php:257
 #, php-format
 msgid "Activate your account on %s"
 msgstr "%s のアカウントを有効化してください"
 
-#: src/Config.php:254
+#: src/Config.php:258
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3564,12 +3619,12 @@ msgstr ""
 "\n"
 "このリンクは24時間で無効になります。"
 
-#: src/Config.php:259
+#: src/Config.php:263
 #, php-format
 msgid "Your account on %s is pending review"
 msgstr "%s のアカウントは承認待ちです"
 
-#: src/Config.php:260
+#: src/Config.php:264
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3579,12 +3634,12 @@ msgstr ""
 "\n"
 "ご登録ありがとうございます。管理者がまもなくアカウントを確認します。"
 
-#: src/Config.php:265
+#: src/Config.php:269
 #, php-format
 msgid "[%s] New member registration"
 msgstr "[%s] 新規メンバー登録"
 
-#: src/Config.php:266
+#: src/Config.php:270
 msgid ""
 "A new member registered.\n"
 "\n"
@@ -3598,12 +3653,12 @@ msgstr ""
 "メールアドレス: {user_email}\n"
 "プロフィール: {profile_url}"
 
-#: src/Config.php:271
+#: src/Config.php:275
 #, php-format
 msgid "Your %s account has been approved"
 msgstr "%s のアカウントが承認されました"
 
-#: src/Config.php:272
+#: src/Config.php:276
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3617,12 +3672,12 @@ msgstr ""
 "\n"
 "ログインはこちら: {login_url}"
 
-#: src/Config.php:277
+#: src/Config.php:281
 #, php-format
 msgid "Your %s account request was rejected"
 msgstr "%s のアカウント申請は却下されました"
 
-#: src/Config.php:278
+#: src/Config.php:282
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3632,12 +3687,12 @@ msgstr ""
 "\n"
 "残念ながら、アカウント申請は承認されませんでした。"
 
-#: src/Config.php:283
+#: src/Config.php:287
 #, php-format
 msgid "[%s] Password reset"
 msgstr "[%s] パスワードリセット"
 
-#: src/Config.php:284
+#: src/Config.php:288
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3655,12 +3710,12 @@ msgstr ""
 "\n"
 "身に覚えがない場合は、このメールを無視してください。"
 
-#: src/Config.php:289
+#: src/Config.php:293
 #, php-format
 msgid "[%s] Your password was changed"
 msgstr "[%s] パスワードが変更されました"
 
-#: src/Config.php:290
+#: src/Config.php:294
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3670,12 +3725,12 @@ msgstr ""
 "\n"
 "パスワードが正常に変更されました。"
 
-#: src/Config.php:295
+#: src/Config.php:299
 #, php-format
 msgid "[%s] Your profile was updated"
 msgstr "[%s] プロフィールが更新されました"
 
-#: src/Config.php:296
+#: src/Config.php:300
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3685,12 +3740,12 @@ msgstr ""
 "\n"
 "プロフィールが更新されました。"
 
-#: src/Config.php:301
+#: src/Config.php:305
 #, php-format
 msgid "[%s] Your account was deleted"
 msgstr "[%s] アカウントが削除されました"
 
-#: src/Config.php:302
+#: src/Config.php:306
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3700,12 +3755,12 @@ msgstr ""
 "\n"
 "{site_name} のアカウントが削除されました。"
 
-#: src/Config.php:307
+#: src/Config.php:311
 #, php-format
 msgid "[%s] Your submission is awaiting review"
 msgstr "[%s] 投稿がレビュー待ちです"
 
-#: src/Config.php:308
+#: src/Config.php:312
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3715,12 +3770,12 @@ msgstr ""
 "\n"
 "投稿「{post_title}」を受け付けました。現在レビュー待ちです。"
 
-#: src/Config.php:313
+#: src/Config.php:317
 #, php-format
 msgid "[%s] Your submission is live"
 msgstr "[%s] 投稿が公開されました"
 
-#: src/Config.php:314
+#: src/Config.php:318
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3732,12 +3787,12 @@ msgstr ""
 "投稿「{post_title}」が公開されました:\n"
 "{post_url}"
 
-#: src/Config.php:319
+#: src/Config.php:323
 #, php-format
 msgid "[%s] A member asked to change a post"
 msgstr "[%s] メンバーから投稿の変更依頼がありました"
 
-#: src/Config.php:320
+#: src/Config.php:324
 msgid ""
 "A member asked for a change to one of their posts.\n"
 "\n"
@@ -3755,12 +3810,12 @@ msgstr ""
 "\n"
 "確認はこちら: {review_url}"
 
-#: src/Config.php:325
+#: src/Config.php:329
 #, php-format
 msgid "[%s] Your post was deleted"
 msgstr "[%s] 投稿が削除されました"
 
-#: src/Config.php:326
+#: src/Config.php:330
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3770,12 +3825,12 @@ msgstr ""
 "\n"
 "サイト管理者が依頼を承認し、「{post_title}」は削除されました。"
 
-#: src/Config.php:331
+#: src/Config.php:335
 #, php-format
 msgid "[%s] Your post was kept"
 msgstr "[%s] 投稿が維持されました"
 
-#: src/Config.php:332
+#: src/Config.php:336
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3785,12 +3840,12 @@ msgstr ""
 "\n"
 "サイト管理者が依頼を却下したため、「{post_title}」は引き続き公開されています。"
 
-#: src/Config.php:337
+#: src/Config.php:341
 #, php-format
 msgid "[%s] Your edit was approved"
 msgstr "[%s] 編集が承認されました"
 
-#: src/Config.php:338
+#: src/Config.php:342
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3802,12 +3857,12 @@ msgstr ""
 "サイト管理者が編集を承認しました。「{post_title}」に新しいテキストが反映されました:\n"
 "{post_url}"
 
-#: src/Config.php:343
+#: src/Config.php:347
 #, php-format
 msgid "[%s] Your edit was not approved"
 msgstr "[%s] 編集が承認されませんでした"
 
-#: src/Config.php:344
+#: src/Config.php:348
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3817,12 +3872,12 @@ msgstr ""
 "\n"
 "サイト管理者が編集を却下したため、「{post_title}」は元のテキストのままです。"
 
-#: src/Config.php:349
+#: src/Config.php:353
 #, php-format
 msgid "[%s] A verified member asked to change their profile"
 msgstr "[%s] 認証済みメンバーからプロフィール変更の依頼がありました"
 
-#: src/Config.php:350
+#: src/Config.php:354
 msgid ""
 "A verified member asked to change their profile details.\n"
 "\n"
@@ -3838,12 +3893,12 @@ msgstr ""
 "\n"
 "確認はこちら: {review_url}"
 
-#: src/Config.php:355
+#: src/Config.php:359
 #, php-format
 msgid "[%s] Your profile change was approved"
 msgstr "[%s] プロフィール変更が承認されました"
 
-#: src/Config.php:356
+#: src/Config.php:360
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3855,12 +3910,12 @@ msgstr ""
 "サイト管理者がプロフィール変更を承認しました。新しい詳細が公開されました:\n"
 "{profile_url}"
 
-#: src/Config.php:361
+#: src/Config.php:365
 #, php-format
 msgid "[%s] Your profile change was not approved"
 msgstr "[%s] プロフィール変更が承認されませんでした"
 
-#: src/Config.php:362
+#: src/Config.php:366
 msgid ""
 "Hi {user_name},\n"
 "\n"
@@ -3870,83 +3925,83 @@ msgstr ""
 "\n"
 "サイト管理者がプロフィール変更を却下したため、プロフィールは現在の詳細のままです。"
 
-#: src/Config.php:374
+#: src/Config.php:378
 msgid "Site name"
 msgstr "サイト名"
 
-#: src/Config.php:375
+#: src/Config.php:379
 msgid "Site URL"
 msgstr "サイトURL"
 
-#: src/Config.php:376
+#: src/Config.php:380
 msgid "Member display name"
 msgstr "メンバー表示名"
 
-#: src/Config.php:380
+#: src/Config.php:384
 msgid "Email activation link"
 msgstr "メール有効化リンク"
 
-#: src/Config.php:381
+#: src/Config.php:385
 msgid "Set password link"
 msgstr "パスワード設定リンク"
 
-#: src/Config.php:382
+#: src/Config.php:386
 msgid "Password reset link"
 msgstr "パスワードリセットリンク"
 
-#: src/Config.php:383
+#: src/Config.php:387
 msgid "Login page URL"
 msgstr "ログインページURL"
 
-#: src/Config.php:384
+#: src/Config.php:388
 msgid "Account page URL"
 msgstr "アカウントページURL"
 
-#: src/Config.php:385
+#: src/Config.php:389
 msgid "Profile URL"
 msgstr "プロフィールURL"
 
-#: src/Config.php:386
+#: src/Config.php:390
 msgid "Submitted post title"
 msgstr "送信された投稿タイトル"
 
-#: src/Config.php:387
+#: src/Config.php:391
 msgid "Submitted post URL"
 msgstr "送信された投稿URL"
 
-#: src/Config.php:388
+#: src/Config.php:392
 msgid "What the request is for"
 msgstr "依頼内容"
 
-#: src/Config.php:389
+#: src/Config.php:393
 msgid "Link to the review screen"
 msgstr "レビュー画面へのリンク"
 
-#: src/Config.php:390
+#: src/Config.php:394
 msgid "Administrator email"
 msgstr "管理者メールアドレス"
 
-#: src/Config.php:402
+#: src/Config.php:406
 msgid "Default Registration Form"
 msgstr "デフォルト登録フォーム"
 
-#: src/Config.php:425
+#: src/Config.php:429
 msgid "Default Login Form"
 msgstr "デフォルトログインフォーム"
 
-#: src/Config.php:434
+#: src/Config.php:438
 msgid "Default Profile Form"
 msgstr "デフォルトプロフィールフォーム"
 
-#: src/Config.php:450
+#: src/Config.php:454
 msgid "Default Password Reset Form"
 msgstr "デフォルトパスワードリセットフォーム"
 
-#: src/Config.php:457
+#: src/Config.php:461
 msgid "Default Post Submission Form"
 msgstr "デフォルト投稿送信フォーム"
 
-#: src/Config.php:472
+#: src/Config.php:476
 msgid "Default Recipe Submission Form (WP Recipe Maker)"
 msgstr "デフォルトレシピ送信フォーム (WP Recipe Maker)"
 
@@ -4018,89 +4073,89 @@ msgstr "+ 材料を追加"
 msgid "No social network is enabled on this site."
 msgstr "このサイトではソーシャルネットワークは有効になっていません。"
 
-#: src/Fields.php:732
+#: src/Fields.php:733
 msgid ""
 "Pick the network and type your username - the profile address is filled in "
 "for you. Only “Website” asks for the full address."
 msgstr ""
 "ネットワークを選択してユーザー名を入力してください。プロフィールアドレスは自動的に入力されます。「ウェブサイト」のみ完全なアドレスが必要です。"
 
-#: src/Fields.php:736
+#: src/Fields.php:737
 msgid "+ Add a network"
 msgstr "+ ネットワークを追加"
 
-#: src/Fields.php:775
+#: src/Fields.php:776
 msgid "Network"
 msgstr "ネットワーク"
 
-#: src/Fields.php:776
+#: src/Fields.php:777
 msgid "— Choose a network —"
 msgstr "— ネットワークを選択 —"
 
-#: src/Fields.php:800
+#: src/Fields.php:801
 msgid "Remove this network"
 msgstr "このネットワークを削除"
 
-#: src/Fields.php:832
+#: src/Fields.php:833
 msgid "+ Add step"
 msgstr "+ 手順を追加"
 
-#: src/Fields.php:862
+#: src/Fields.php:863
 msgid "Describe this step…"
 msgstr "この手順を説明…"
 
-#: src/Fields.php:871
+#: src/Fields.php:872
 msgid "Add a photo to this step"
 msgstr "この手順に写真を追加"
 
-#: src/Fields.php:880
+#: src/Fields.php:881
 msgid "Remove this step"
 msgstr "この手順を削除"
 
-#: src/Fields.php:921 src/Uploader.php:576
+#: src/Fields.php:922 src/Uploader.php:576
 msgid "Uploading a cover photo is turned off on this site."
 msgstr "このサイトではカバー写真のアップロードが無効です。"
 
-#: src/Fields.php:922 src/Uploader.php:570
+#: src/Fields.php:923 src/Uploader.php:570
 msgid "Uploading a profile photo is turned off on this site."
 msgstr "このサイトではプロフィール写真のアップロードが無効です。"
 
-#: src/Fields.php:952
+#: src/Fields.php:953
 msgid "Click to choose a photo"
 msgstr "クリックして写真を選択"
 
-#: src/Fields.php:952
+#: src/Fields.php:953
 msgid "Click to choose a file"
 msgstr "クリックしてファイルを選択"
 
-#: src/Fields.php:962
+#: src/Fields.php:963
 msgid "Replace"
 msgstr "置換"
 
-#: src/Fields.php:1002 src/Fields.php:1009
+#: src/Fields.php:1003 src/Fields.php:1010
 #, php-format
 msgid "%s is required."
 msgstr "%s は必須です。"
 
-#: src/Fields.php:1101
+#: src/Fields.php:1102
 msgid ""
 "Please enter a username or a valid URL (starting with https://) for every "
 "network."
 msgstr "各ネットワークには、ユーザー名または有効なURL（https://で始まるもの）を入力してください。"
 
-#: src/Fields.php:1120
+#: src/Fields.php:1121
 msgid "This email address is already registered."
 msgstr "このメールアドレスは既に登録されています。"
 
-#: src/Fields.php:1127
+#: src/Fields.php:1128
 msgid "Please enter a valid URL."
 msgstr "有効なURLを入力してください。"
 
-#: src/Fields.php:1133
+#: src/Fields.php:1134
 msgid "Please enter a number."
 msgstr "数値を入力してください。"
 
-#: src/Fields.php:1140
+#: src/Fields.php:1141
 msgid "Please enter a valid date."
 msgstr "有効な日付を入力してください。"
 
@@ -4324,7 +4379,7 @@ msgid ""
 " that page."
 msgstr "「%1$s」には%2$sも含まれているため、複数のUserCraftフォームがそのページに表示されます。"
 
-#: src/Pages.php:1098 src/Pages.php:1441 src/Pages.php:1655
+#: src/Pages.php:1098 src/Pages.php:1441 src/Pages.php:1654
 msgid "Unknown UserCraft screen."
 msgstr "不明なUserCraft画面です。"
 
@@ -4351,11 +4406,11 @@ msgstr "%1$sページを作成できませんでした: %2$s"
 msgid "The %s page could not be created."
 msgstr "%sページを作成できませんでした。"
 
-#: src/Pages.php:1566
+#: src/Pages.php:1565
 msgid "This site has no pages yet — use “Create a new page” to make one."
 msgstr "このサイトにはまだページがありません。「新しいページを作成」を使用して作成してください。"
 
-#: src/Pages.php:1667
+#: src/Pages.php:1666
 #, php-format
 msgid ""
 "The %1$s page was created, but the slug “%2$s” is already used by “%4$s”, so"
@@ -4363,11 +4418,11 @@ msgid ""
 msgstr ""
 "%1$sページは作成されましたが、スラッグ「%2$s」は既に「%4$s」で使用されているため、代わりにアドレス「%3$s」が使用されました。既存のページは変更されていません。"
 
-#: src/Pages.php:1671
+#: src/Pages.php:1670
 msgid "another page"
 msgstr "別のページ"
 
-#: src/Pages.php:1680
+#: src/Pages.php:1679
 #, php-format
 msgid "The %1$s page was created at “/%2$s”."
 msgstr "%1$sページが「/%2$s」に作成されました。"
@@ -4470,7 +4525,7 @@ msgid "Verification documents"
 msgstr "認証ドキュメント"
 
 #: src/Privacy.php:237 src/Verification.php:69
-#: templates/account/account.php:74
+#: templates/account/account.php:75
 msgid "Verified"
 msgstr "検証済み"
 
@@ -4554,7 +4609,7 @@ msgstr "このレシピを編集する権限がありません。"
 msgid "Edit recipe"
 msgstr "レシピを編集"
 
-#: src/Shortcodes.php:355 templates/account/account.php:89
+#: src/Shortcodes.php:355 templates/account/account.php:92
 msgid "Sign out"
 msgstr "サインアウト"
 
@@ -4564,55 +4619,83 @@ msgid ""
 " them from the Add-ons screen."
 msgstr "フロントエンド投稿機能はこのサイトにインストールされていません。サイト所有者はアドオン画面から追加できます。"
 
-#: src/Themes.php:42
+#: src/Themes.php:51
+msgid "Neutral — the default palette"
+msgstr "ニュートラル — 既定のパレット"
+
+#: src/Themes.php:56
+msgid "Indigo — confident and modern"
+msgstr "インディゴ — 自信と現代性"
+
+#: src/Themes.php:81
+msgid "Ocean Blue — clear and calm"
+msgstr "オーシャンブルー — 澄んで穏やか"
+
+#: src/Themes.php:106
+msgid "Emerald — fresh and grounded"
+msgstr "エメラルド — 爽やかで落ち着き"
+
+#: src/Themes.php:131
+msgid "Violet — rich and expressive"
+msgstr "バイオレット — 豊かで表現的"
+
+#: src/Themes.php:156
+msgid "Rose — warm and inviting"
+msgstr "ローズ — 温かく親しみやすい"
+
+#: src/Themes.php:181
+msgid "Slate — quiet and precise"
+msgstr "スレート — 静かで精緻"
+
+#: src/Themes.php:226
 msgid "Default (the plugin’s own colors)"
 msgstr "デフォルト (プラグイン独自のカラー)"
 
-#: src/Themes.php:46
+#: src/Themes.php:230
 msgid "Light — clean white and blue"
 msgstr "ライト — クリーンな白と青"
 
-#: src/Themes.php:60
+#: src/Themes.php:244
 msgid "Ocean — teal and deep blue"
 msgstr "オーシャン — ティールと深い青"
 
-#: src/Themes.php:74
+#: src/Themes.php:258
 msgid "Sunset — warm orange and red"
 msgstr "サンセット — 温かみのあるオレンジと赤"
 
-#: src/Themes.php:88
+#: src/Themes.php:272
 msgid "Forest — natural green"
 msgstr "フォレスト — ナチュラルグリーン"
 
-#: src/Themes.php:102
+#: src/Themes.php:286
 msgid "Rose — soft pink"
 msgstr "ローズ — ソフトピンク"
 
-#: src/Themes.php:116
+#: src/Themes.php:300
 msgid "Nord — calm slate blue"
 msgstr "ノード — 落ち着いたスレートブルー"
 
-#: src/Themes.php:130
+#: src/Themes.php:314
 msgid "Mono — minimal black and white"
 msgstr "モノ — ミニマルな黒と白"
 
-#: src/Themes.php:144
+#: src/Themes.php:328
 msgid "Midnight — dark surfaces"
 msgstr "ミッドナイト — ダークサーフェス"
 
-#: src/Themes.php:177
+#: src/Themes.php:365
 msgid "Color source"
 msgstr "カラーソース"
 
-#: src/Themes.php:180
+#: src/Themes.php:368
 msgid "UserCraft palette (pick a preset or single colors below)"
 msgstr "UserCraftパレット (プリセットまたは以下の単色を選択)"
 
-#: src/Themes.php:181
+#: src/Themes.php:369
 msgid "Inherit from the active theme"
 msgstr "有効なテーマから継承"
 
-#: src/Themes.php:183
+#: src/Themes.php:371
 msgid ""
 "Inheriting takes the main, box and text colors from your theme palette "
 "instead of the preset. A single color set below still overrides the theme. "
@@ -4620,72 +4703,72 @@ msgid ""
 msgstr ""
 "継承すると、プリセットの代わりにテーマパレットからメイン、ボックス、テキストの色が取得されます。以下で設定した単色は、引き続きテーマを上書きします。ダークモードはどちらの場合もUserCraft独自のものとなります。"
 
-#: src/Themes.php:186
+#: src/Themes.php:374
 msgid "Primary color"
 msgstr "プライマリカラー"
 
-#: src/Themes.php:188
+#: src/Themes.php:376
 msgid "buttons, links, active tabs, badges and the cover gradient"
 msgstr "ボタン、リンク、アクティブなタブ、バッジ、カバーのグラデーション"
 
-#: src/Themes.php:191
+#: src/Themes.php:379
 msgid "Accent color"
 msgstr "アクセントカラー"
 
-#: src/Themes.php:193
+#: src/Themes.php:381
 msgid "the second color of the cover gradient and highlighted details"
 msgstr "カバーグラデーションの2番目の色と強調表示された詳細"
 
-#: src/Themes.php:196
+#: src/Themes.php:384
 msgid "Text color"
 msgstr "テキストカラー"
 
-#: src/Themes.php:198
+#: src/Themes.php:386
 msgid "headings, body text, form labels and member cards"
 msgstr "見出し、本文テキスト、フォームラベル、メンバーカード"
 
-#: src/Themes.php:201
+#: src/Themes.php:389
 msgid "Surface / box background"
 msgstr "サーフェス / ボックスの背景"
 
-#: src/Themes.php:203
+#: src/Themes.php:391
 msgid "cards, panels, forms and input boxes"
 msgstr "カード、パネル、フォーム、入力ボックス"
 
-#: src/Themes.php:206
+#: src/Themes.php:394
 msgid "Soft background (panels, notices)"
 msgstr "ソフト背景 (パネル、通知)"
 
-#: src/Themes.php:208
+#: src/Themes.php:396
 msgid ""
 "the panel behind the tabs, notices, repeater rows and the account sidebar"
 msgstr "タブ、通知、リピーター行、アカウントサイドバーの背後にあるパネル"
 
-#: src/Themes.php:211
+#: src/Themes.php:399
 msgid "Border color"
 msgstr "ボーダーカラー"
 
-#: src/Themes.php:213
+#: src/Themes.php:401
 msgid "card edges, separators, input outlines and the tab strip"
 msgstr "カードの端、区切り線、入力アウトライン、タブストリップ"
 
-#: src/Themes.php:219
+#: src/Themes.php:407
 msgid "Always dark"
 msgstr "常にダーク"
 
-#: src/Themes.php:220
+#: src/Themes.php:408
 msgid "Always light"
 msgstr "常にライト"
 
-#: src/Themes.php:221
+#: src/Themes.php:409
 msgid "Follow the visitor’s device setting"
 msgstr "訪問者の端末設定に従う"
 
-#: src/Themes.php:222
+#: src/Themes.php:410
 msgid "Follow the site theme (default)"
 msgstr "サイトのテーマに従う (既定)"
 
-#: src/Themes.php:224
+#: src/Themes.php:412
 msgid ""
 "“Follow the site theme” takes the answer from your theme’s own light/dark "
 "switch and falls back to light when it has none. “Follow the visitor’s "
@@ -4694,117 +4777,104 @@ msgid ""
 msgstr ""
 "「サイトのテーマに従う」はテーマ自身のライト/ダーク切り替えに従い、切り替えがない場合はライトになります。「訪問者の端末設定に従う」はブラウザーに問い合わせます。「常に」の二つは、すべての訪問者に対してこの両方を上書きします。"
 
-#: src/Themes.php:225
+#: src/Themes.php:413
 msgid "every UserCraft screen and profile card, on any theme"
 msgstr "すべてのUserCraft画面とプロフィールカード (テーマを問わず)"
 
-#: src/Themes.php:228
+#: src/Themes.php:416
 msgid "Dark mode: primary color"
 msgstr "ダークモード: プライマリカラー"
 
-#: src/Themes.php:230
+#: src/Themes.php:418
 msgid "buttons, links and active tabs while dark mode shows"
 msgstr "ダークモード表示中のボタン、リンク、アクティブなタブ"
 
-#: src/Themes.php:233
+#: src/Themes.php:421
 msgid "Dark mode: accent color"
 msgstr "ダークモード: アクセントカラー"
 
-#: src/Themes.php:235
+#: src/Themes.php:423
 msgid "the cover gradient while dark mode shows"
 msgstr "ダークモード表示中のカバーグラデーション"
 
-#: src/Themes.php:238
+#: src/Themes.php:426
 msgid "Dark mode: text color"
 msgstr "ダークモード: テキストカラー"
 
-#: src/Themes.php:240
+#: src/Themes.php:428
 msgid "headings and body text while dark mode shows"
 msgstr "ダークモード表示中の見出しと本文テキスト"
 
-#: src/Themes.php:243
+#: src/Themes.php:431
 msgid "Dark mode: background"
 msgstr "ダークモード: 背景"
 
-#: src/Themes.php:245
+#: src/Themes.php:433
 msgid "Leave a color empty to keep the derived dark value."
 msgstr "派生したダーク値を維持する場合は、色を空のままにしてください。"
 
-#: src/Themes.php:246
+#: src/Themes.php:434
 msgid "cards, panels, forms and input boxes while dark mode shows"
 msgstr "ダークモード表示中のカード、パネル、フォーム、入力ボックス"
 
-#: src/Themes.php:249
+#: src/Themes.php:437
 msgid "Dark mode: soft background"
 msgstr "ダークモード: ソフト背景"
 
-#: src/Themes.php:251
+#: src/Themes.php:439
 msgid "panels, notices and repeater rows while dark mode shows"
 msgstr "ダークモード表示中のパネル、通知、リピーター行"
 
-#: src/Themes.php:254
+#: src/Themes.php:442
 msgid "Dark mode: border color"
 msgstr "ダークモード: ボーダーカラー"
 
-#: src/Themes.php:256
+#: src/Themes.php:444
 msgid "card edges, separators and input outlines while dark mode shows"
 msgstr "ダークモード表示中のカードの端、区切り線、入力アウトライン"
 
-#: src/Themes.php:259
+#: src/Themes.php:447
 msgid "Corner radius"
 msgstr "角丸半径"
 
-#: src/Themes.php:261
+#: src/Themes.php:449
 msgid "Any CSS length, for example 12px or 1rem."
 msgstr "任意のCSSの長さ (例: 12pxや1rem)"
 
-#: src/Themes.php:262
+#: src/Themes.php:450
 msgid "cards, buttons, inputs and panels"
 msgstr "カード、ボタン、入力、パネル"
 
-#: src/Themes.php:265
+#: src/Themes.php:453
 msgid "Font family"
 msgstr "フォントファミリー"
 
-#: src/Themes.php:267
+#: src/Themes.php:455
 msgid ""
 "Used inside UserCraft pages only. Leave empty to inherit your theme font."
 msgstr "UserCraftページ内でのみ使用されます。テーマのフォントを継承する場合は空のままにしてください。"
 
-#: src/Themes.php:270
+#: src/Themes.php:458
 msgid "Profile card style"
 msgstr "プロフィールカードスタイル"
 
-#: src/Themes.php:273
+#: src/Themes.php:461
 msgid "Default (rounded cards)"
 msgstr "デフォルト (角丸カード)"
 
-#: src/Themes.php:274
+#: src/Themes.php:462
 msgid "Flat (no shadows)"
 msgstr "フラット (影なし)"
 
-#: src/Themes.php:275
+#: src/Themes.php:463
 msgid "Bordered (strong outlines)"
 msgstr "ボーダー付き (太いアウトライン)"
 
-#: src/Themes.php:276
+#: src/Themes.php:464
 msgid "Compact (tighter spacing)"
 msgstr "コンパクト (狭い間隔)"
 
-#: src/Themes.php:280
-msgid "Custom CSS"
-msgstr "カスタムCSS"
-
-#: src/Themes.php:282
-msgid ""
-"Loaded after UserCraft’s own stylesheet, on UserCraft pages only. Anything "
-"that could run code or load a remote stylesheet (@import, expression(), "
-"javascript:) is removed before the CSS is saved."
-msgstr ""
-"UserCraftページでのみ、UserCraft独自のスタイルシートの後に読み込まれます。コードを実行したりリモートスタイルシートを読み込んだりする可能性のあるもの"
-" (@import, expression(), javascript:) は、CSSが保存される前に削除されます。"
-
-#: src/Transfer.php:242
+#: src/Transfer.php:243
 #, php-format
 msgid ""
 "The file was read. Nothing has been changed yet: check the summary below and"
@@ -4812,48 +4882,48 @@ msgid ""
 msgstr ""
 "ファイルが読み込まれました。まだ何も変更されていません。以下の概要を確認し、「これらの設定をインポート」を押してください。これは%sからのものです。"
 
-#: src/Transfer.php:243
+#: src/Transfer.php:244
 msgid "another site"
 msgstr "別のサイト"
 
-#: src/Transfer.php:258
+#: src/Transfer.php:259
 msgid ""
 "No file was uploaded, or the upload did not finish. Please choose the file "
 "again."
 msgstr "ファイルがアップロードされていないか、アップロードが完了しませんでした。もう一度ファイルを選択してください。"
 
-#: src/Transfer.php:265
+#: src/Transfer.php:266
 msgid "That upload could not be read. Please choose the file again."
 msgstr "そのアップロードは読み取れませんでした。もう一度ファイルを選択してください。"
 
-#: src/Transfer.php:269 src/Transfer.php:275
+#: src/Transfer.php:270 src/Transfer.php:276
 msgid "That file is far too large to be a settings file."
 msgstr "そのファイルは設定ファイルとしては大きすぎます。"
 
-#: src/Transfer.php:281
+#: src/Transfer.php:282
 msgid "That file is not JSON, so it is not a UserCraft settings file."
 msgstr "そのファイルはJSONではないため、UserCraft設定ファイルではありません。"
 
-#: src/Transfer.php:295
+#: src/Transfer.php:296
 msgid "That file was not written by UserCraft."
 msgstr "そのファイルはUserCraftによって作成されたものではありません。"
 
-#: src/Transfer.php:303
+#: src/Transfer.php:304
 #, php-format
 msgid ""
 "That file was written in a different format (%d is the one this version "
 "reads)."
 msgstr "そのファイルは異なる形式で記述されています (このバージョンが読み取れるのは%dです)。"
 
-#: src/Transfer.php:314
+#: src/Transfer.php:315
 msgid "That file holds no settings to import."
 msgstr "そのファイルにはインポートする設定が含まれていません。"
 
-#: src/Transfer.php:362
+#: src/Transfer.php:363
 msgid "That import expired before it was confirmed. Upload the file again."
 msgstr "そのインポートは確認される前に期限切れになりました。もう一度ファイルをアップロードしてください。"
 
-#: src/Transfer.php:384
+#: src/Transfer.php:385
 #, php-format
 msgid "%1$s settings, %2$s role rules and %3$s page choices were imported."
 msgstr "%1$s個の設定、%2$s個の権限グループルール、%3$s個のページ選択がインポートされました。"
@@ -4936,20 +5006,20 @@ msgstr "カバー内の写真を移動"
 msgid "Reposition"
 msgstr "位置調整"
 
-#: templates/account/account.php:51 templates/account/account.php:52
+#: templates/account/account.php:52 templates/account/account.php:53
 #: templates/profile/profile.php:156 templates/profile/profile.php:157
 msgid "Change photo"
 msgstr "写真を変更"
 
-#: templates/account/account.php:76
+#: templates/account/account.php:77
 msgid "Verification under review"
 msgstr "認証レビュー中"
 
-#: templates/account/account.php:78
+#: templates/account/account.php:79
 msgid "Get verified"
 msgstr "認証を受ける"
 
-#: templates/account/account.php:97
+#: templates/account/account.php:100
 msgid "Account sections"
 msgstr "アカウントセクション"
 
@@ -4958,7 +5028,7 @@ msgid "Please sign in to access your account."
 msgstr "アカウントにアクセスするにはサインインしてください。"
 
 #: templates/account/login-required.php:25 templates/parts/form.php:46
-#: templates/parts/form.php:103
+#: templates/parts/form.php:115
 msgid "Create an account"
 msgstr "アカウントを作成"
 
@@ -4968,7 +5038,7 @@ msgid "Posts and recipes you saved for later."
 msgstr "後で見るために保存した投稿とレシピ。"
 
 #: templates/account/tab-bookmarks.php:20
-#: templates/profile/tab-bookmarks.php:40
+#: templates/profile/tab-bookmarks.php:41
 msgid "You have not bookmarked anything yet."
 msgstr "まだブックマークしたものはありません。"
 
@@ -5007,11 +5077,11 @@ msgstr "設定を保存"
 msgid "Change password"
 msgstr "パスワードを変更"
 
-#: templates/account/tab-password.php:48 templates/auth/password.php:50
+#: templates/account/tab-password.php:48 templates/auth/password.php:77
 msgid "New password"
 msgstr "新しいパスワード"
 
-#: templates/account/tab-password.php:56 templates/auth/password.php:61
+#: templates/account/tab-password.php:56 templates/auth/password.php:88
 msgid "Confirm new password"
 msgstr "新しいパスワードを確認"
 
@@ -5127,11 +5197,11 @@ msgstr "上記の基準を満たしており、送信した情報が正確であ
 msgid "Send verification request"
 msgstr "認証リクエストを送信"
 
-#: templates/auth/password.php:26
+#: templates/auth/password.php:53
 msgid "Choose a new password"
 msgstr "新しいパスワードを選択"
 
-#: templates/auth/password.php:71
+#: templates/auth/password.php:98
 msgid "Save new password"
 msgstr "新しいパスワードを保存"
 
@@ -5161,10 +5231,6 @@ msgstr "すべての権限"
 msgid "Search"
 msgstr "検索"
 
-#: templates/directory/search-form.php:52
-msgid "Reset"
-msgstr "リセット"
-
 #: templates/directory/sort.php:37
 msgid "Sort by"
 msgstr "並び替え"
@@ -5173,12 +5239,12 @@ msgstr "並び替え"
 msgid "Apply"
 msgstr "適用"
 
-#: templates/parts/bookmark-button.php:24
+#: templates/parts/bookmark-button.php:29
 msgid "Bookmarked"
 msgstr "ブックマーク済み"
 
-#: templates/parts/bookmark-button.php:25
-#: templates/parts/bookmark-button.php:39
+#: templates/parts/bookmark-button.php:30
+#: templates/parts/bookmark-button.php:44
 msgid "Bookmark"
 msgstr "ブックマーク"
 
@@ -5194,15 +5260,15 @@ msgstr "続行するにはサインインしてください。"
 msgid "Go to your account"
 msgstr "アカウントへ移動"
 
-#: templates/parts/form.php:107 templates/parts/form.php:116
+#: templates/parts/form.php:119 templates/parts/form.php:128
 msgid "Forgot your password?"
 msgstr "パスワードをお忘れですか？"
 
-#: templates/parts/form.php:112
+#: templates/parts/form.php:124
 msgid "Already a member? Sign in"
 msgstr "すでにメンバーですか？サインイン"
 
-#: templates/parts/form.php:121
+#: templates/parts/form.php:133
 msgid "Back to sign in"
 msgstr "サインインに戻る"
 
@@ -5238,15 +5304,15 @@ msgstr "保存"
 msgid "Edit the full profile"
 msgstr "プロフィール全体を編集"
 
-#: templates/profile/profile.php:225 templates/profile/tab-about.php:60
+#: templates/profile/profile.php:226 templates/profile/tab-about.php:61
 msgid "Edit profile"
 msgstr "プロフィールを編集"
 
-#: templates/profile/profile.php:247
+#: templates/profile/profile.php:248
 msgid "Profile sections"
 msgstr "プロフィールセクション"
 
-#: templates/profile/tab-about.php:65 templates/profile/tab-about.php:68
+#: templates/profile/tab-about.php:66 templates/profile/tab-about.php:69
 msgid "Nothing has been shared yet."
 msgstr "まだ何も共有されていません。"
 
@@ -5254,11 +5320,11 @@ msgstr "まだ何も共有されていません。"
 msgid "Posts and recipes this member saved for later."
 msgstr "このメンバーが後で見るために保存した投稿とレシピ。"
 
-#: templates/profile/tab-bookmarks.php:41
+#: templates/profile/tab-bookmarks.php:42
 msgid "No bookmarks to show yet."
 msgstr "まだブックマークはありません。"
 
-#: templates/profile/tab-bookmarks.php:72
+#: templates/profile/tab-bookmarks.php:74
 msgid "Manage your bookmarks"
 msgstr "ブックマークを管理"
 
@@ -5300,95 +5366,95 @@ msgstr "予約済み"
 msgid "Private"
 msgstr "非公開"
 
-#: templates/submission/my-posts.php:28
+#: templates/submission/my-posts.php:29
 msgid "New submission"
 msgstr "新規投稿"
 
-#: templates/submission/my-posts.php:35
+#: templates/submission/my-posts.php:36
 msgid "You have not submitted anything yet."
 msgstr "まだ何も投稿していません。"
 
-#: templates/submission/my-posts.php:62
+#: templates/submission/my-posts.php:63
 msgid "Edit waiting for the site owner."
 msgstr "サイト所有者による編集待ち。"
 
-#: templates/submission/my-posts.php:68
+#: templates/submission/my-posts.php:70
 msgid "Edit"
 msgstr "編集"
 
-#: templates/submission/my-posts.php:74
+#: templates/submission/my-posts.php:76
 msgid "Deletion requested — waiting for the site owner."
 msgstr "削除リクエスト済み — サイト所有者による対応待ち。"
 
-#: templates/submission/my-posts.php:77
+#: templates/submission/my-posts.php:79
 msgid "Ask the site owner to delete this post?"
 msgstr "サイト所有者にこの投稿の削除を依頼しますか？"
 
-#: templates/submission/my-posts.php:77
+#: templates/submission/my-posts.php:79
 msgid "Delete this post?"
 msgstr "この投稿を削除しますか？"
 
-#: templates/submission/my-posts.php:78
+#: templates/submission/my-posts.php:81
 msgid "Request deletion"
 msgstr "削除をリクエスト"
 
-#: templates/submission/my-posts.php:78
+#: templates/submission/my-posts.php:81
 msgid "Delete"
 msgstr "削除"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:327
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1669
+#: usercraft-addons/licence/lib/uc-premium-licence.php:351
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1718
 msgid ""
 "There is no licence key for this add-on, so it will not receive updates."
 msgstr "このアドオンのライセンスキーがないため、更新は届きません。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:335
+#: usercraft-addons/licence/lib/uc-premium-licence.php:359
 msgid "The store could not be reached, so there are no updates for now."
 msgstr "ストアに接続できなかったため、今は更新がありません。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:352
-#: usercraft-addons/licence/lib/uc-premium-licence.php:395
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1583
+#: usercraft-addons/licence/lib/uc-premium-licence.php:376
+#: usercraft-addons/licence/lib/uc-premium-licence.php:419
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1628
 msgid "Licence confirmed."
 msgstr "ライセンスを確認しました。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:352
-#: usercraft-addons/licence/lib/uc-premium-licence.php:395
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1583
+#: usercraft-addons/licence/lib/uc-premium-licence.php:376
+#: usercraft-addons/licence/lib/uc-premium-licence.php:419
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1628
 msgid "This licence is not valid for this site."
 msgstr "このライセンスはこのサイトでは有効ではありません。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:367
-#: usercraft-addons/licence/lib/uc-premium-licence.php:384
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1545
+#: usercraft-addons/licence/lib/uc-premium-licence.php:391
+#: usercraft-addons/licence/lib/uc-premium-licence.php:408
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1590
 msgid "The store could not be reached."
 msgstr "ストアに接続できませんでした。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1135
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1180
 msgid "Licence keys"
 msgstr "ライセンスキー"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1137
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1182
 msgid "The key was saved."
 msgstr "キーを保存しました。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1140
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1185
 msgid "Your key"
 msgstr "お使いのキー"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1142
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1187
 msgid "This key is set in wp-config.php, so it is changed there."
 msgstr "このキーは wp-config.php で設定されているため、変更もそこで行います。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1149
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1194
 msgid "Paste a key from your receipt"
 msgstr "購入完了メールのキーを貼り付け"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1153
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1198
 msgid "Save key"
 msgstr "キーを保存"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1156
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1201
 msgid ""
 "A pack key licenses every add-on the pack contains — the ones installed now "
 "and the ones you install later. A key for a single add-on licenses only that"
@@ -5397,20 +5463,20 @@ msgstr ""
 "パックのキーは、パックに含まれるすべてのアドオン — 今インストールされているものも、後からインストールするものも — "
 "にライセンスを与えます。単体のアドオンのキーはそのアドオンだけを対象とし、この欄は別々に購入したアドオンごとに 1 つずつキーを保管します。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1161
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1206
 msgid "Keys saved on this site"
 msgstr "このサイトに保存されたキー"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1171
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1216
 #, php-format
 msgid "covers %s"
 msgstr "%s をカバー"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1175
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1220
 msgid "the store has not said what it covers yet"
 msgstr "ストアはまだ対象を通知していません"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1196
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1241
 #, php-format
 msgid ""
 "Covered by this key, not installed on this site: %s. Install them from your "
@@ -5419,104 +5485,110 @@ msgstr ""
 "このキーの対象ですが、このサイトにはインストールされていません: %s。パックからインストールしてください。それぞれがキーを自動で取得するため、2 "
 "つ目のキーを貼る必要はありません。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1207
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1252
 #, php-format
 msgid ""
 "Covered by this key, installed but not active: %s. Switching them on is all "
 "that is left — the key is already here."
 msgstr "このキーの対象ですが、有効になっていません: %s。有効化するだけで完了です。キーはすでにあります。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1241
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1323
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1286
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1368
 msgid "That add-on is not sold here."
 msgstr "このアドオンはここでは販売されていません。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1445
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1663
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1490
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1712
 msgid "This add-on did not register for licence checks."
 msgstr "このアドオンはライセンス確認を登録していません。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1457
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1502
 msgid "No licence server address is configured on this site."
 msgstr "このサイトにはライセンスサーバーのアドレスが設定されていません。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1461
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1506
 msgid ""
 "This copy was built without a store key, so it cannot check a licence. "
 "Install a build from your receipt."
 msgstr "このコピーはストアのキーなしでビルドされたため、ライセンスを確認できません。購入時の控えにあるビルドをインストールしてください。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1522
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1567
 msgid "The licence server is busy."
 msgstr "ライセンスサーバーが混み合っています。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1531
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1576
 msgid "The licence server sent no answer that could be read."
 msgstr "ライセンスサーバーから読み取れる応答がありませんでした。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1552
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1597
 msgid "The answer from the licence server could not be verified."
 msgstr "ライセンスサーバーの応答を検証できませんでした。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1558
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1603
 msgid "The answer from the licence server could not be read."
 msgstr "ライセンスサーバーの応答を読み取れませんでした。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1569
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1614
 msgid "The answer is about a different product."
 msgstr "応答は別の製品に関するものです。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1574
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1619
 msgid "The answer from the licence server is stale."
 msgstr "ライセンスサーバーの応答が古すぎます。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1688
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1737
 msgid ""
 "The store could not be reached; this site keeps the licence it last "
 "confirmed."
 msgstr "ストアに接続できませんでした。このサイトは最後に確認できたライセンスを保持します。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:1691
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1740
 msgid ""
 "The store could not be reached, so there are no updates for now. The add-on "
 "keeps working."
 msgstr "ストアに接続できなかったため、今は更新はありません。アドオンはそのまま動作します。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2119
+#: usercraft-addons/licence/lib/uc-premium-licence.php:1770
+msgid ""
+"The licence is confirmed, but this site could not take one of its seats yet."
+" It asks the store again in a few minutes."
+msgstr "ライセンスは確認されましたが、このサイトはまだ席の一つを取得できていません。数分後に再度ストアに問い合わせます。"
+
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2201
 msgid "No release notes were given for this version."
 msgstr "このバージョンのリリースノートは提供されていません。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2306
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2388
 #, php-format
 msgid "in %d days"
 msgstr "%d日後"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2307
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2389
 msgid "today"
 msgstr "今日"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2322
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2404
 msgid "The add-on keeps working. To receive updates, purchase a new licence."
 msgstr "アドオンは引き続き動作します。更新を受け取るには、新しいライセンスを購入してください。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2327
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2409
 msgid "Renew or buy a licence"
 msgstr "ライセンスを更新または購入"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2337
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2419
 #, php-format
 msgid "%1$s — the licence expires %2$s, on %3$s."
 msgstr "%1$s — ライセンスの有効期限は%2$s（%3$s）です。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2344
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2426
 msgid "Renew now"
 msgstr "今すぐ更新"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2352
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2434
 msgid "A licence on this site is about to expire."
 msgstr "このサイトのライセンスの有効期限がまもなく切れます。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2354
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2436
 msgid ""
 "After that date these add-ons stop receiving new versions. They keep "
 "working, and every version released while the licence was valid stays "
@@ -5524,1209 +5596,992 @@ msgid ""
 msgstr ""
 "その日付以降、これらのアドオンは新しいバージョンを受け取れなくなります。アドオン自体は引き続き動作し、ライセンスが有効な期間にリリースされたすべてのバージョンは引き続きダウンロード可能です。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2361
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2443
 msgid "These add-ons will not receive updates:"
 msgstr "次のアドオンには更新が届きません:"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2364
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2446
 msgid "Open the add-ons screen"
 msgstr "アドオン画面を開く"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2375
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2457
 msgid ""
 "No licence key is saved on this site, so the add-ons you bought receive no "
 "updates."
 msgstr "このサイトにはライセンスキーが保存されていないため、購入したアドオンに更新が届きません。"
 
-#: usercraft-addons/licence/lib/uc-premium-licence.php:2377
+#: usercraft-addons/licence/lib/uc-premium-licence.php:2459
 msgid "Enter your key above"
 msgstr "上にキーを入力"
 
-#: addons/usercraft-verification/class-verification-service.php:726
-msgid ""
-"A member asked to be verified.\n"
-"\n"
-"Name: %1$s\n"
-"Profile: %2$s\n"
-"Review: %3$s"
-msgstr ""
-"メンバーから検証リクエストがありました。\n"
-"\n"
-"名前: %1$s\n"
-"プロフィール: %2$s\n"
-"レビュー: %3$s"
-
-#: addons/usercraft-presence/class-presence-addon.php:120
-msgid ""
-"A member counts as online while their last activity is newer than the window"
-" below. The status is only ever shown to signed-in members."
-msgstr "最終アクティビティが以下の期間内である場合、オンラインとみなされます。ステータスはサインイン中のメンバーにのみ表示されます。"
-
-#: addons/usercraft-submission/class-submission-addon.php:169
-msgid "A member’s delete request waits for me to approve it"
-msgstr "メンバーからの削除リクエストは、管理者の承認待ちとなります"
-
-#: addons/usercraft-submission/class-submission-addon.php:159
-msgid "A member’s edit of a published post waits for me to review it"
-msgstr "公開済み投稿に対するメンバーの編集は、管理者のレビュー待ちとなります"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:125
-msgid ""
-"A provider with no credentials is not offered: fill its two boxes under "
-"“Application credentials” and it appears on the forms by itself."
-msgstr "認証情報がないプロバイダーは表示されません。「アプリケーション認証情報」の2つのボックスに入力すると、自動的にフォームに表示されます。"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:158
-msgid "A provider with no credentials stays hidden on the front end."
-msgstr "認証情報が設定されていないプロバイダーは、フロントエンドでは非表示になります。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:139
-msgid ""
-"A trophy is a badge a member earns, in three tiers the way the long-running "
-"badge systems do it: bronze for the first step, silver for steady work, gold"
-" for the long run. Each condition is its own switch, and every threshold is "
-"yours to set."
-msgstr ""
-"トロフィーはメンバーが獲得するバッジで、長く使われてきたバッジ制度と同じく三段階です。ブロンズは最初の一歩、シルバーは継続的な活動、ゴールドは長期の実績に。条件ごとにスイッチがあり、しきい値はすべて設定できます。"
-
-#: addons/usercraft-verification/class-verification-addon.php:152
-msgid "A verified member’s profile change waits for me to approve it"
-msgstr "検証済みメンバーのプロフィール変更は、管理者の承認待ちとなります"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:135
-msgid "Above the content"
-msgstr "コンテンツの上"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:161
-msgid "Account creation"
-msgstr "アカウント作成"
-
-#: addons/usercraft-presence/class-presence-addon.php:137
-msgid ""
-"After this many minutes without activity the member is shown as “last seen "
-"…”. Values from 1 to 120."
-msgstr "アクティビティがない状態がこの分数続くと、「最終アクセス…」と表示されます。1〜120の間で指定してください。"
-
-#: addons/usercraft-submission/class-submission-addon.php:173
-msgid "Allow file uploads in submission forms"
-msgstr "投稿フォームでのファイルアップロードを許可する"
-
-#: addons/usercraft-ratings/class-trophies-service.php:163
-msgid ""
-"Answered somebody else’s post within ten minutes of it being published."
-msgstr "投稿公開から10分以内に返信しました。"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:128
-msgid "Application credentials"
-msgstr "アプリケーション認証情報"
-
-#: addons/usercraft-submission/class-submission-service.php:980
-msgid "Approve deletion"
-msgstr "削除を承認"
-
-#: addons/usercraft-submission/class-submission-service.php:962
-msgid "Approve edit"
-msgstr "編集を承認"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:239
-msgid "Approved comments a member has to leave for each comment trophy."
-msgstr "コメントのトロフィーごとに必要な、承認済みコメントの数。"
-
-#: addons/usercraft-verification/class-verification-addon.php:137
-msgid ""
-"Approved members show a blue check next to their name; the account header "
-"links to the request form instead of showing a generic status."
-msgstr ""
-"承認されたメンバーの名前の横には青いチェックマークが表示されます。アカウントヘッダーには、一般的なステータスの代わりにリクエストフォームへのリンクが表示されます。"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:225
-msgid "Ask for the captcha on the post and recipe forms"
-msgstr "投稿およびレシピフォームでキャプチャを要求する"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:214
-msgid "Ask for the captcha on the sign-in form"
-msgstr "サインインフォームでキャプチャを要求する"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:219
-msgid "Ask for the captcha when a reset link is requested"
-msgstr "リセットリンク要求時にキャプチャを要求する"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:209
-msgid "Ask for the captcha when somebody creates an account"
-msgstr "アカウント作成時にキャプチャを要求する"
-
-#: addons/usercraft-ratings/class-rating-service.php:642
-msgid "Average of their posts"
-msgstr "投稿の平均"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:185
-msgid "Average on member cards"
-msgstr "メンバーカードの平均"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:216
-msgid "Award the bronze, silver and gold trophies for approved comments"
-msgstr "承認済みコメントにブロンズ・シルバー・ゴールドのトロフィーを授与"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:211
-msgid "Award the bronze, silver and gold trophies for published posts"
-msgstr "公開された投稿にブロンズ・シルバー・ゴールドのトロフィーを授与"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:221
-msgid "Award the quick reply trophy"
-msgstr "クイック返信のトロフィーを授与"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:199
-msgid "Award trophies for posts, comments and quick replies"
-msgstr "投稿、コメント、クイック返信に対してトロフィーを授与する"
-
-#: addons/usercraft-ratings/class-trophies-service.php:597
-msgid "Back to plugin settings"
-msgstr "プラグイン設定に戻る"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:136
-msgid "Below the content"
-msgstr "コンテンツの下"
-
-#: addons/usercraft-verification/class-verification-addon.php:134
-msgid "Blue-check verification"
-msgstr "青いチェックマークによる検証"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:159
-msgid "Bookmark ribbon (🏷 / 🔖)"
-msgstr "ブックマークリボン (🏷 / 🔖)"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:152
-msgid "Button icon"
-msgstr "ボタンのアイコン"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:157
-msgid "Button text"
-msgstr "ボタンのテキスト"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:124
-msgid "Captcha"
-msgstr "Captcha"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:158
-msgid "Captcha service"
-msgstr "キャプチャサービス"
-
-#: addons/usercraft-ratings/class-rating-service.php:714
-msgid "Choose a score from one to five stars."
-msgstr "1〜5の星でスコアを選択してください。"
-
-#: addons/usercraft-captcha/class-captcha-service.php:84
-msgid "Cloudflare Turnstile"
-msgstr "Cloudflare Turnstile"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:214
-msgid "Comment trophies"
-msgstr "コメントのトロフィー"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:237
-msgid "Comments — bronze"
-msgstr "コメント — ブロンズ"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:246
-msgid "Comments — gold"
-msgstr "コメント — ゴールド"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:242
-msgid "Comments — silver"
-msgstr "コメント — シルバー"
-
-#: addons/usercraft-verification/class-verification-addon.php:140
-msgid "Confirmation"
-msgstr "確認"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:163
-msgid "Create a member account when a provider address is not registered yet"
-msgstr "プロバイダーのアドレスがまだ登録されていない場合にメンバーアカウントを作成する"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:129
-msgid ""
-"Create an application with the provider and paste its keys here. The "
-"redirect URI it asks for is listed at the bottom of this tab."
-msgstr ""
-"プロバイダーでアプリケーションを作成し、そのキーをここに貼り付けてください。要求されるリダイレクトURIは、このタブの下部に記載されています。"
-
-#: addons/usercraft-verification/class-verification-addon.php:145
-msgid "Criteria"
-msgstr "基準"
-
-#: addons/usercraft-submission/class-submission-service.php:968
-msgid "Decline edit"
-msgstr "編集を却下"
-
-#: addons/usercraft-submission/class-submission-addon.php:144
-msgid "Default status of new submissions"
-msgstr "新規投稿のデフォルトステータス"
-
-#: addons/usercraft-submission/class-submission-service.php:582
-msgid "Deletion"
-msgstr "削除"
-
-#: addons/usercraft-submission/class-submission-addon.php:167
-msgid "Deletion needs approval"
-msgstr "削除には承認が必要"
-
-#: addons/usercraft-submission/class-submission-service.php:1008
-msgid "Deletion requested"
-msgstr "削除リクエスト中"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:118
-msgid "Design"
-msgstr "デザイン"
-
-#: addons/usercraft-ratings/class-trophies-service.php:532
-msgid "Earned on %s."
-msgstr "%s に獲得。"
-
-#: addons/usercraft-submission/class-submission-service.php:1012
-msgid "Edit awaiting review"
-msgstr "編集承認待ち"
-
-#: addons/usercraft-submission/class-submission-addon.php:157
-msgid "Edited posts need approval"
-msgstr "編集された投稿には承認が必要"
-
-#: addons/usercraft-submission/class-submission-addon.php:120
-msgid "Editing and deleting"
-msgstr "編集と削除"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:137
-msgid ""
-"Every kind of form is switched on its own. A form that is not ticked keeps "
-"the built-in honeypot and submit delay under General, and nothing else."
-msgstr "フォームの種類ごとに有効化できます。チェックが入っていないフォームは、「一般」設定の組み込みハニーポットと送信遅延のみが適用されます。"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:144
-msgid "Every post and page can override this on its own edit screen."
-msgstr "すべての投稿や固定ページで、個別の編集画面から上書き可能です。"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:174
-msgid "Facebook app ID"
-msgstr "FacebookアプリID"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:178
-msgid "Facebook app secret"
-msgstr "Facebookアプリシークレット"
-
-#: addons/usercraft-ratings/class-trophies-service.php:153
-msgid "Fifty comments"
-msgstr "50件のコメント"
-
-#: addons/usercraft-ratings/class-trophies-service.php:135
-msgid "First comment"
-msgstr "初コメント"
-
-#: addons/usercraft-ratings/class-trophies-service.php:108
-msgid "First post"
-msgstr "最初の投稿"
-
-#: addons/usercraft-social-login/class-social-login-service.php:91
-msgid "GitHub"
-msgstr "GitHub"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:182
-msgid "GitHub client ID"
-msgstr "GitHubクライアントID"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:186
-msgid "GitHub client secret"
-msgstr "GitHubクライアントシークレット"
-
-#: addons/usercraft-social-login/class-social-login-service.php:65
-msgid "Google"
-msgstr "Google"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:166
-msgid "Google client ID"
-msgstr "GoogleクライアントID"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:170
-msgid "Google client secret"
-msgstr "Googleクライアントシークレット"
-
-#: addons/usercraft-ratings/class-trophies-service.php:586
-msgid "Granted trophies"
-msgstr "授与されたトロフィー"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:154
-msgid "Heart (♡ / ♥)"
-msgstr "ハート (♡ / ♥)"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:124
-msgid "Icon only"
-msgstr "アイコンのみ"
-
-#: addons/usercraft-submission/class-submission-service.php:988
-msgid "Keep the post"
-msgstr "投稿を保持"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:132
-msgid "Keys"
-msgstr "キー"
-
-#: addons/usercraft-presence/class-presence-service.php:219
-msgid "Last seen %s ago"
-msgstr "最終アクセス %s 前"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:122
-msgid "Leave a box empty to use the wording the plugin ships with."
-msgstr "プラグイン標準の文言を使用する場合は、空欄のままにしてください。"
-
-#: addons/usercraft-ratings/class-trophies-service.php:154
-msgid "Left fifty approved comments."
-msgstr "50件の承認済みコメントを残しました。"
-
-#: addons/usercraft-ratings/class-trophies-service.php:145
-msgid "Left ten approved comments."
-msgstr "10件の承認済みコメントを残しました。"
-
-#: addons/usercraft-ratings/class-trophies-service.php:136
-msgid "Left their first approved comment."
-msgstr "最初の承認済みコメントを残しました。"
-
-#: addons/usercraft-social-links/class-social-links-addon.php:128
-msgid "Let members add their social network links to the profile form"
-msgstr "メンバーがプロフィールフォームにソーシャルネットワークのリンクを追加できるようにする"
-
-#: addons/usercraft-verification/class-verification-addon.php:136
-msgid "Let members ask for a verification check from their account"
-msgstr "メンバーがアカウントから検証チェックをリクエストできるようにする"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:169
-msgid "Let members rate a post or a recipe with one to five stars"
-msgstr "メンバーが投稿やレシピを1〜5の星で評価できるようにする"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:175
-msgid "Let members rate another member with one to five stars"
-msgstr "メンバーが他のメンバーを1〜5の星で評価できるようにする"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:137
-msgid "Let members save posts and recipes for later"
-msgstr "メンバーが投稿やレシピを後で見るために保存できるようにする"
-
-#: addons/usercraft-submission/class-submission-addon.php:177
-msgid "Maximum uploads per submission"
-msgstr "投稿ごとの最大アップロード数"
-
-#: addons/usercraft-ratings/class-rating-service.php:625
-msgid "Member rating"
-msgstr "メンバー評価"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:173
-msgid "Member rating on profiles"
-msgstr "プロフィールのメンバー評価"
-
-#: addons/usercraft-submission/class-submission-addon.php:163
-msgid "Members can delete their submissions"
-msgstr "メンバーによる自身の投稿の削除を許可する"
-
-#: addons/usercraft-submission/class-submission-addon.php:153
-msgid "Members can edit their submissions"
-msgstr "メンバーによる自身の投稿の編集を許可する"
-
-#: addons/usercraft-verification/class-verification-addon.php:142
-msgid "Members must confirm they meet the criteria before sending a request"
-msgstr "メンバーはリクエストを送信する前に、基準を満たしていることを確認する必要があります"
-
-#: addons/usercraft-presence/class-presence-addon.php:135
-msgid "Minutes a member stays “online”"
-msgstr "「オンライン」とみなす時間 (分)"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:252
-msgid ""
-"Minutes after a post goes live in which the first answer earns the trophy. "
-"Zero switches the trophy off without touching the other two."
-msgstr "投稿の公開後、最初の返信がトロフィーを獲得するまでの分数。0 にすると他の二つに触れずこのトロフィーだけを止めます。"
-
-#: addons/usercraft-social-links/class-social-links-addon.php:116
-msgid "Networks on profiles"
-msgstr "プロフィールのネットワーク"
-
-#: addons/usercraft-social-login/class-social-login-service.php:803
-msgid ""
-"No account on this site is linked to this profile yet. Please sign in with "
-"your email address and password."
-msgstr "このサイトには、このプロフィールにリンクされたアカウントはまだありません。メールアドレスとパスワードでサインインしてください。"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:164
-msgid "No icon"
-msgstr "アイコンなし"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:179
-msgid "Number of votes"
-msgstr "投票数"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:138
-msgid ""
-"Off by default. The profile tab is a separate switch under Appearance → "
-"Profile tabs, and members can keep their saved list off their own profile "
-"from the privacy tab."
-msgstr ""
-"デフォルトではオフです。プロフィールタブは「外観」→「プロフィールタブ」で個別に切り替え可能で、メンバーはプライバシー設定から自分のプロフィール上の保存リストを非表示にできます。"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:117
-msgid "Off — no captcha"
-msgstr "オフ — キャプチャなし"
-
-#: addons/usercraft-social-links/class-social-links-addon.php:132
-msgid "Offered networks"
-msgstr "提供するネットワーク"
-
-#: addons/usercraft-presence/class-presence-service.php:202
-msgid "Offline"
-msgstr "オフライン"
-
-#: addons/usercraft-verification/class-verification-addon.php:147
-msgid "One criterion per line. Shown above the request form."
-msgstr "1行に1つの基準を入力してください。リクエストフォームの上に表示されます。"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:129
-msgid ""
-"One service at a time. The keys of the others are kept, so switching back "
-"never means typing them again."
-msgstr "一度に1つのサービスのみ使用可能です。他のサービスのキーは保持されるため、切り替えても再入力の必要はありません。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:188
-msgid ""
-"One short line under the name on a directory card. Turning it off keeps the "
-"rating on the profile only."
-msgstr "ディレクトリのカードで名前の下に出す一行。オフにすると評価はプロフィールだけに残ります。"
-
-#: addons/usercraft-presence/class-presence-service.php:199
-msgid "Online"
-msgstr "オンライン"
-
-#: addons/usercraft-presence/class-presence-addon.php:115
-msgid "Online status"
-msgstr "オンライン状態"
-
-#: addons/usercraft-presence/class-presence-addon.php:132
-msgid ""
-"Only signed-in members ever see the status, and every member can switch it "
-"off for their own profile under Account → Privacy."
-msgstr ""
-"サインイン中のメンバーのみがステータスを閲覧でき、各メンバーは「アカウント」→「プライバシー」から自分のプロフィールの表示をオフにできます。"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:137
-msgid "Only where I place the [usercraft_bookmark] shortcode"
-msgstr "ショートコード [usercraft_bookmark] を配置した場所のみ"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:122
-msgid "Outlined button"
-msgstr "枠線ボタン"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:123
-msgid "Plain text link"
-msgstr "プレーンテキストリンク"
-
-#: addons/usercraft-captcha/class-captcha-service.php:276
-msgid "Please complete the spam check and try again."
-msgstr "スパムチェックを完了してから、もう一度お試しください。"
-
-#: addons/usercraft-verification/class-verification-service.php:521
-msgid "Please confirm that you meet the criteria."
-msgstr "基準を満たしていることを確認してください。"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:390
-msgid "Please sign in to bookmark this."
-msgstr "ブックマークするにはサインインしてください。"
-
-#: addons/usercraft-ratings/class-rating-service.php:701
-msgid "Please sign in to rate this."
-msgstr "評価するにはサインインしてください。"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:548
-msgid "Please sign in to see your bookmarks."
-msgstr "ブックマークを表示するにはサインインしてください。"
-
-#: addons/usercraft-submission/class-submission-addon.php:139
-msgid "Post types members may submit"
-msgstr "メンバーが投稿可能な投稿タイプ"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:226
-msgid "Posts a member has to publish to earn the first writing trophy."
-msgstr "最初の執筆トロフィーを得るために必要な公開記事数。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:224
-msgid "Posts — bronze"
-msgstr "投稿 — ブロンズ"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:233
-msgid "Posts — gold"
-msgstr "投稿 — ゴールド"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:229
-msgid "Posts — silver"
-msgstr "投稿 — シルバー"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:181
-msgid "Print the number of members who voted beside the average"
-msgstr "平均の横に投票したメンバー数を表示"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:155
-msgid "Providers"
-msgstr "プロバイダー"
-
-#: addons/usercraft-submission/class-submission-service.php:954
-msgid "Publish now"
-msgstr "今すぐ公開"
-
-#: addons/usercraft-ratings/class-trophies-service.php:118
-msgid "Published ten posts."
-msgstr "10件の投稿を公開しました。"
-
-#: addons/usercraft-ratings/class-trophies-service.php:109
-msgid "Published their first post."
-msgstr "最初の投稿を公開しました。"
-
-#: addons/usercraft-ratings/class-trophies-service.php:127
-msgid "Published twenty-five posts."
-msgstr "25件の投稿を公開しました。"
-
-#: addons/usercraft-submission/class-submission-addon.php:111
-msgid "Publishing"
-msgstr "公開設定"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:219
-msgid "Quick reply"
-msgstr "クイック返信"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:250
-msgid "Quick reply within"
-msgstr "クイック返信の期限"
-
-#: addons/usercraft-ratings/class-rating-service.php:541
 #, php-format
-msgid "Rate %d star"
-msgid_plural "Rate %d stars"
-msgstr[0] "%dつ星の評価"
-
-#: addons/usercraft-ratings/class-rating-service.php:505
-msgid "Rate this member"
-msgstr "このメンバーを評価"
-
-#: addons/usercraft-ratings/class-rating-service.php:505
-msgid "Rate this post"
-msgstr "この投稿を評価"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:130
-msgid "Ratings"
-msgstr "評価"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:126
-msgid "Ratings and trophies"
-msgstr "評価とトロフィー"
-
-#: addons/usercraft-recipes/class-recipes-addon.php:123
-msgid "Recipes"
-msgstr "レシピ"
-
-#: addons/usercraft-recipes/class-recipes-addon.php:127
-msgid "Recipes on this site"
-msgstr "このサイトのレシピ"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:199
-msgid "Redirect URIs"
-msgstr "リダイレクトURI"
-
-#: addons/usercraft-social-login/class-social-login-service.php:811
-msgid "Registration is closed on this site."
-msgstr "このサイトでは登録が停止されています。"
-
-#: addons/usercraft-verification/class-verification-addon.php:119
-msgid "Requests and criteria"
-msgstr "リクエストと基準"
-
-#: addons/usercraft-submission/class-submission-addon.php:149
-msgid "Require sign-in to submit"
-msgstr "投稿にサインインを必須にする"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:120
-msgid "Rounded pill (icon + text)"
-msgstr "丸型ピル (アイコン + テキスト)"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:187
-msgid "Show a member’s average as a line on their card in the directory"
-msgstr "メンバーの平均をディレクトリのカードに一行で表示"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:152
-msgid "Show social sign-in buttons on the login and registration forms"
-msgstr "ログインフォームと登録フォームにソーシャルログインボタンを表示する"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:193
-msgid "Show the average of every rated post a member wrote on their profile"
-msgstr "メンバーが書いた評価対象の全記事の平均をプロフィールに表示"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:205
-msgid "Show the name of each trophy beside its icon"
-msgstr "各トロフィーの名前をアイコンの横に表示"
-
-#: addons/usercraft-presence/class-presence-addon.php:131
-msgid "Show whether a member is online on profiles and in directories"
-msgstr "プロフィールやディレクトリでオンライン状態を表示する"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:159
-msgid "Shown before the member saves the item. Leave empty for “Bookmark”."
-msgstr "メンバーがアイテムを保存する前に表示されます。「ブックマーク」とする場合は空欄にしてください。"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:164
-msgid "Shown when the item is already saved. Leave empty for “Bookmarked”."
-msgstr "アイテムが既に保存されている場合に表示されます。「ブックマーク済み」とする場合は空欄にしてください。"
-
-#: addons/usercraft-ratings/class-rating-service.php:614
-msgid "Sign in to rate this member."
-msgstr "このメンバーを評価するにはサインインしてください。"
-
-#: addons/usercraft-ratings/class-rating-service.php:576
-msgid "Sign in to rate this post."
-msgstr "この投稿を評価するにはサインインしてください。"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:212
-msgid "Sign-in"
-msgstr "サインイン"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:124
-msgid "Signing in"
-msgstr "サインイン"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:164
-msgid "Smallest reCAPTCHA v3 score accepted"
-msgstr "許可する最小の reCAPTCHA v3 スコア"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:118
-msgid "Social login"
-msgstr "ソーシャルログイン"
-
-#: addons/usercraft-social-links/class-social-links-addon.php:126
-msgid "Social networks on profiles"
-msgstr "プロフィールのソーシャルネットワーク"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:150
-msgid "Social sign-in"
-msgstr "ソーシャルログイン"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:121
-msgid "Solid button"
-msgstr "塗りつぶしボタン"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:149
-msgid "Star (☆ / ★)"
-msgstr "星 (☆ / ★)"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:167
-msgid "Star rating on posts"
-msgstr "投稿の星評価"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:223
-msgid "Submissions"
-msgstr "投稿"
-
-#: addons/usercraft-social-login/class-social-login-service.php:105
-msgid "Telegram"
-msgstr "Telegram"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:190
-msgid "Telegram bot token"
-msgstr "Telegramボットトークン"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:194
-msgid "Telegram bot username"
-msgstr "Telegramボットユーザー名"
-
-#: addons/usercraft-social-login/class-social-login-service.php:707
-msgid "Telegram did not send a valid login."
-msgstr "Telegramから有効なログイン情報が送信されませんでした。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:685
-msgid "Telegram is not configured."
-msgstr "Telegramが設定されていません。"
-
-#: addons/usercraft-verification/class-verification-service.php:528
-msgid "Tell us how we can verify you, or attach a document."
-msgstr "検証方法を記載するか、書類を添付してください。"
-
-#: addons/usercraft-ratings/class-trophies-service.php:144
-msgid "Ten comments"
-msgstr "10件のコメント"
-
-#: addons/usercraft-ratings/class-trophies-service.php:117
-msgid "Ten posts"
-msgstr "10件の投稿"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:162
-msgid "Text once saved"
-msgstr "保存後のテキスト"
-
-#: addons/usercraft-verification/class-verification-service.php:287
-msgid "That document is no longer available."
-msgstr "そのドキュメントは利用できなくなりました。"
-
-#: addons/usercraft-bookmarks/class-bookmarks-service.php:401
-msgid "That item could not be found."
-msgstr "アイテムが見つかりませんでした。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:821
-msgid ""
-"That provider has not confirmed this email address, so an account cannot be "
-"created from it. Please register with your email address and password "
-"instead."
-msgstr ""
-"そのプロバイダーはこのメールアドレスを確認していないため、アカウントを作成できません。代わりにメールアドレスとパスワードで登録してください。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:790
-msgid ""
-"That provider has not confirmed this email address, so we cannot tell that "
-"this account is yours. Please sign in with your email address and password "
-"instead."
-msgstr ""
-"そのプロバイダーはこのメールアドレスを確認していないため、このアカウントがあなたのものであると判断できません。代わりにメールアドレスとパスワードでサインインしてください。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:727
-msgid "The Telegram login could not be verified."
-msgstr "Telegramログインを検証できませんでした。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:176
-msgid ""
-"The average sits under the member’s name, next to the average of the posts "
-"they wrote. A member never rates their own profile."
-msgstr "平均値はメンバー名の直下、投稿の平均評価の隣に表示されます。自分のプロフィールを評価することはできません。"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:114
-msgid "The button"
-msgstr "ボタン"
-
-#: addons/usercraft-captcha/class-captcha-service.php:392
-msgid "The captcha service answered with HTTP %d."
-msgstr "キャプチャサービスが HTTP %d を返しました。"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:133
-msgid ""
-"The chosen service needs both of its keys. The site key is public and is "
-"printed on the page; the secret key stays on the server and is never shown "
-"to a visitor."
-msgstr ""
-"選択したサービスには2つのキーが必要です。サイトキーは公開用でページ上に表示されます。シークレットキーはサーバー内に保持され、訪問者には表示されません。"
-
-#: addons/usercraft-submission/class-submission-service.php:823
-msgid "The deletion request was declined and the post was kept."
-msgstr "削除リクエストは却下され、投稿は保持されました。"
-
-#: addons/usercraft-submission/class-submission-service.php:857
-msgid "The edit is live and the member has been told."
-msgstr "編集が公開され、メンバーに通知されました。"
-
-#: addons/usercraft-submission/class-submission-service.php:888
-msgid "The edit was declined and the post was kept as it was."
-msgstr "編集は却下され、投稿は元の状態で保持されました。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:182
-msgid ""
-"The figure in brackets after the average. Turn it off to show the score "
-"alone."
-msgstr "平均の後ろの括弧内の数字。オフにするとスコアだけを表示します。"
-
-#: addons/usercraft-social-links/class-social-links-addon.php:129
-msgid "The links appear under the member’s name on the public profile."
-msgstr "リンクは公開プロフィール上のメンバー名の下に表示されます。"
-
-#: addons/usercraft-social-links/class-social-links-addon.php:117
-msgid ""
-"The networks you tick here are the ones a member may fill in, and the only "
-"ones drawn under a name."
-msgstr "ここでチェックしたネットワークのみがメンバー入力対象となり、名前の下に表示されます。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:143
-msgid ""
-"The number a member reaches before that trophy is handed over. A trophy "
-"already earned stays earned when a number is raised later, so changing a "
-"threshold never takes a badge away from somebody who did the work."
-msgstr ""
-"トロフィーが贈られるまでにメンバーが到達する数。すでに獲得したトロフィーは後から数値を上げても残るので、しきい値を変えても努力した人からバッジを奪うことはありません。"
-
-#: addons/usercraft-submission/class-submission-addon.php:170
-msgid ""
-"The post stays visible until you decide. Requests appear in the posts list "
-"with an “Approve deletion” action and a “Deletion requested” state."
-msgstr ""
-"承認されるまで投稿は表示されたままになります。リクエストは投稿一覧に「削除リクエスト中」の状態で表示され、「削除を承認」アクションが追加されます。"
-
-#: addons/usercraft-verification/class-verification-addon.php:153
-msgid ""
-"The profile keeps its current details while the request waits under "
-"Usercraft → Profile changes. The member and the site owner are both told by "
-"email."
-msgstr ""
-"リクエストが「UserCraft → "
-"プロフィール変更」で待機している間、プロフィールは現在の詳細を保持します。メンバーとサイト管理者の両方にメールで通知されます。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:464
-msgid "The provider did not return an authorization code."
-msgstr "プロバイダーから認証コードが返されませんでした。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:582
-msgid "The provider did not send a profile."
-msgstr "プロバイダーからプロフィールが送信されませんでした。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:761
-msgid "The provider did not send an account id."
-msgstr "プロバイダーからアカウントIDが送信されませんでした。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:815
-msgid ""
-"The provider did not share an email address, so an account cannot be "
-"created."
-msgstr "プロバイダーからメールアドレスが共有されなかったため、アカウントを作成できません。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:546
-msgid "The provider refused the sign-in request."
-msgstr "プロバイダーがサインイン要求を拒否しました。"
-
-#: addons/usercraft-submission/class-submission-addon.php:160
-msgid ""
-"The published post keeps its text while the edit waits. The posts list marks"
-" it “Edit awaiting review” with “Approve edit” and “Decline edit” actions, "
-"and you hear about it by email."
-msgstr ""
-"編集が承認待ちの間、公開済み投稿は元のテキストを保持します。投稿一覧には「編集承認待ち」と表示され、「編集を承認」「編集を却下」のアクションが追加されます。また、メールで通知が届きます。"
-
-#: addons/usercraft-recipes/class-recipes-addon.php:128
-msgid ""
-"The recipe form is arranged like any other form, field by field, under "
-"Usercraft → Forms."
-msgstr "レシピフォームは他のフォームと同様に、UserCraft → フォームから項目ごとに設定できます。"
-
-#: addons/usercraft-verification/class-verification-addon.php:120
-msgid ""
-"The request form lives in the member’s account area, and every request waits"
-" under Usercraft → Verifications until it is decided."
-msgstr "リクエストフォームはメンバーのアカウントエリアにあり、すべてのリクエストは承認されるまで「UserCraft → 検証」で待機します。"
-
-#: addons/usercraft-submission/class-submission-service.php:792
-msgid "The requested post has been moved to the trash."
-msgstr "リクエストされた投稿はゴミ箱に移動されました。"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:220
-msgid ""
-"The screen where the new password is typed is not covered: the link that "
-"opens it is already proof enough."
-msgstr "新しいパスワードを入力する画面は対象外です。そこへ至るリンクのクリック自体が十分な証明となるためです。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:194
-msgid ""
-"The second figure under the name. It is read-only, because it is an answer "
-"about their writing rather than a score the site gives them."
-msgstr "名前の下の二つ目の数字。サイトが与える評価ではなく書いたものへの反応なので、読み取り専用です。"
-
-#: addons/usercraft-captcha/class-captcha-service.php:317
-msgid "The spam check could not be reached. Please try again in a moment."
-msgstr "スパムチェックに接続できませんでした。しばらくしてからもう一度お試しください。"
-
-#: addons/usercraft-captcha/class-captcha-service.php:324
-msgid "The spam check failed. Please try again."
-msgstr "スパムチェックに失敗しました。もう一度お試しください。"
-
-#: addons/usercraft-captcha/class-captcha-service.php:350
-msgid "The spam check was not convinced. Please try again."
-msgstr "スパムチェックで確認できませんでした。もう一度お試しください。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:170
-msgid ""
-"The stars are drawn at the end of the post together with the average and the"
-" number of members who rated it. Nobody may rate their own post."
-msgstr "星は投稿の最後に、平均値および評価したメンバー数とともに表示されます。自分の投稿を評価することはできません。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:135
-msgid ""
-"The stars are the rating itself and always show. Every figure around them is"
-" its own switch here, so a site may show the number of votes under a post "
-"and keep it off a member card."
-msgstr ""
-"星は評価そのもので常に表示されます。その周りの数字はそれぞれ独立したスイッチなので、記事の下では投票数を表示し、メンバーカードでは非表示にできます。"
-
-#: addons/usercraft-submission/class-submission-service.php:920
-msgid "The submission is live and its author has been told."
-msgstr "投稿が公開され、作成者に通知されました。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:716
-msgid "This Telegram login expired. Please try again."
-msgstr "このTelegramログインは期限切れです。もう一度お試しください。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:735
-msgid "This Telegram login was already used. Please try again."
-msgstr "この Telegram ログインはすでに使用されています。もう一度お試しください。"
-
-#: addons/usercraft-verification/class-verification-service.php:276
-msgid "This document link has expired. Please open the request again."
-msgstr "このドキュメントリンクの有効期限が切れています。リクエストを再度開いてください。"
-
-#: addons/usercraft-ratings/class-rating-service.php:719
-msgid "This post cannot be rated."
-msgstr "この投稿は評価できません。"
-
-#: addons/usercraft-ratings/class-rating-service.php:725
-msgid "This profile cannot be rated."
-msgstr "このプロフィールは評価できません。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:455
-msgid "This sign-in did not start in this browser. Please try again."
-msgstr "このログインはこのブラウザで開始されていません。もう一度お試しください。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:432
-msgid "This sign-in link expired. Please try again."
-msgstr "このサインインリンクは期限切れです。もう一度お試しください。"
-
-#: addons/usercraft-ratings/class-trophies-service.php:576
-msgid ""
-"Ticked trophies are handed to this member from here; unticking one takes it "
-"back. What the member earned by writing is listed above and is not changed "
-"here."
-msgstr ""
-"チェックを入れるとトロフィーが授与され、外すと取り消されます。メンバーが活動によって獲得したトロフィーは上記にリストされ、ここでの変更は受けません。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:138
-msgid "Trophies and badges"
-msgstr "トロフィーとバッジ"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:200
-msgid ""
-"Trophies are shown on the member’s profile. Each of them also appears on "
-"that member’s edit screen in the dashboard, where the site owner may hand "
-"one over — or take one back — by ticking it."
-msgstr ""
-"トロフィーはメンバーのプロフィールに表示されます。各トロフィーはダッシュボードのメンバー編集画面にも表示され、サイト管理者がチェックを入れることで授与したり、外すことで取り消したりできます。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:203
-msgid "Trophy names"
-msgstr "トロフィー名"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:142
-msgid "Trophy thresholds"
-msgstr "トロフィーのしきい値"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:195
-msgid "Turnstile secret key"
-msgstr "Turnstile シークレットキー"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:191
-msgid "Turnstile site key"
-msgstr "Turnstile サイトキー"
-
-#: addons/usercraft-ratings/class-trophies-service.php:126
-msgid "Twenty-five posts"
-msgstr "25件の投稿"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:131
-msgid ""
-"Two things can be rated: a post, and the member who wrote it. A rating is "
-"one to five stars, and each box keeps its own average and its own number of "
-"votes."
-msgstr "投稿と、それを書いたメンバーの2つを評価できます。評価は1〜5の星で、各項目で平均と投票数が保持されます。"
-
-#: addons/usercraft-submission/class-submission-addon.php:123
-msgid "Uploads"
-msgstr "アップロード"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:172
-msgid ""
-"Used by reCAPTCHA v3 only: a decimal between 0 and 1, to one decimal place. "
-"Google scores a visitor from 0 (a bot) to 1 (certainly a person); an answer "
-"below this number is refused. 0.5 is the usual starting point: raise it if "
-"spam still gets through, lower it if real members are turned away."
-msgstr ""
-"reCAPTCHA v3 "
-"でのみ使用されます。0から1までの小数点第1位までの数値です。Googleは訪問者を0（ボット）から1（人間）でスコアリングします。この数値を下回ると拒否されます。0.5が一般的な開始点です。スパムが通過する場合は数値を上げ、実際のメンバーが拒否される場合は下げてください。"
-
-#: addons/usercraft-verification/class-verification-service.php:166
-msgid "Verified member"
-msgstr "検証済みメンバー"
-
-#: addons/usercraft-verification/class-verification-addon.php:150
-msgid "Verified profile changes"
-msgstr "検証済みプロフィールの変更"
-
-#: addons/usercraft-recipes/class-recipes-addon.php:119
-msgid ""
-"WP Recipe Maker is active on this site, so a recipe submitted from the front"
-" end is stored as a real recipe and opens in its editor like one made there."
-msgstr ""
-"WP Recipe Maker が有効なため、フロントエンドから送信されたレシピは実際のレシピとして保存され、エディタで開くことができます。"
-
-#: addons/usercraft-recipes/class-recipes-addon.php:120
-msgid ""
-"WP Recipe Maker is not active on this site. Recipes can still be submitted: "
-"their values are stored as ordinary post meta, and every other feature works"
-" unchanged. Install WP Recipe Maker and the same submissions become real "
-"recipes."
-msgstr ""
-"WP Recipe Maker が無効です。レシピは引き続き送信可能ですが、通常の投稿メタとして保存されます。WP Recipe Maker "
-"をインストールすれば、送信されたデータは実際のレシピとして扱われます。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:52
-msgid "We could not sign you in with that provider. Please try again."
-msgstr "そのプロバイダーでサインインできませんでした。もう一度お試しください。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:134
-msgid "What is shown"
-msgstr "表示する内容"
-
-#: addons/usercraft-submission/class-submission-addon.php:117
-msgid "What members may submit"
-msgstr "メンバーが投稿できるもの"
-
-#: addons/usercraft-recipes/class-recipes-addon.php:133
-msgid "What the add-on found"
-msgstr "アドオンの検出結果"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:132
-msgid "What the provider asks for"
-msgstr "プロバイダーによる要求事項"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:141
-msgid "Where the button sits"
-msgstr "ボタンの配置場所"
-
-#: addons/usercraft-bookmarks/class-bookmarks-addon.php:115
-msgid "Whether the button is offered at all, and where it sits on a post."
-msgstr "ボタンを提供するかどうか、また投稿のどこに配置するか。"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:136
-msgid "Which forms"
-msgstr "対象フォーム"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:128
-msgid "Which service"
-msgstr "使用するサービス"
-
-#: addons/usercraft-presence/class-presence-addon.php:119
-msgid "Who is online"
-msgstr "オンラインメンバー"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:161
-msgid ""
-"With no service chosen — or with a key of the chosen one left empty — no "
-"widget is drawn and no form is checked."
-msgstr "サービスが未選択、または選択したサービスのキーが空の場合、ウィジェットは表示されず、フォームのチェックも行われません。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:206
-msgid ""
-"With this off a profile carries the icons alone, and the name still appears "
-"when a visitor points at one."
-msgstr "オフにするとプロフィールにはアイコンだけが並び、ポイントしたときに名前が表示されます。"
-
-#: addons/usercraft-social-login/class-social-login-addon.php:196
-msgid "Without the @. Also set /setdomain for the bot with @BotFather."
-msgstr "@は含めないでください。また、@BotFatherを使用してボットの/setdomainを設定してください。"
-
-#: addons/usercraft-ratings/class-ratings-addon.php:209
-msgid "Writing trophies"
-msgstr "執筆のトロフィー"
-
-#: addons/usercraft-verification/class-verification-service.php:112
-msgid "You are a real person or represent a genuine organisation."
-msgstr "実在の人物であるか、正当な組織を代表していること。"
-
-#: addons/usercraft-submission/class-submission-service.php:661
-msgid "You are not allowed to delete this post."
-msgstr "この投稿を削除する権限がありません。"
-
-#: addons/usercraft-verification/class-verification-service.php:280
-msgid "You are not allowed to open this document."
-msgstr "このドキュメントを開く権限がありません。"
-
-#: addons/usercraft-submission/class-submission-service.php:162
-msgid "You are not allowed to publish this post."
-msgstr "この投稿を公開する権限がありません。"
-
-#: addons/usercraft-social-login/class-social-login-service.php:53
-msgid "You are now signed in."
-msgstr "サインインしました。"
-
-#: addons/usercraft-verification/class-verification-service.php:113
-msgid "You can provide a document or a link that proves your identity."
-msgstr "身元を証明する書類またはリンクを提供できること。"
-
-#: addons/usercraft-submission/class-submission-service.php:88
-msgid ""
-"Your edit is with the site owner. The published post keeps its current text "
-"until the change is approved."
-msgstr "編集内容をサイト管理者に送信しました。変更が承認されるまで、公開中の投稿は現在のテキストを保持します。"
-
-#: addons/usercraft-verification/class-verification-service.php:111
-msgid "Your profile is complete, with a photo and a short biography."
-msgstr "写真と短い経歴を含む、プロフィールが完成していること。"
-
-#: addons/usercraft-submission/class-submission-service.php:87
-msgid ""
-"Your request to delete this post is with the site owner. The post stays as "
-"it is until it is approved."
-msgstr "この投稿の削除リクエストをサイト管理者に送信しました。承認されるまで投稿はそのままの状態となります。"
-
-#: addons/usercraft-verification/class-verification-service.php:720
-msgid "[%s] New verification request"
-msgstr "[%s] 新しい検証リクエスト"
-
-#: addons/usercraft-captcha/class-captcha-service.php:91
-msgid "hCaptcha"
-msgstr "hCaptcha"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:203
-msgid "hCaptcha secret key"
-msgstr "hCaptcha シークレットキー"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:199
-msgid "hCaptcha site key"
-msgstr "hCaptcha サイトキー"
-
-#: addons/usercraft-captcha/class-captcha-service.php:69
-msgid "reCAPTCHA v2 (checkbox)"
-msgstr "reCAPTCHA v2 (チェックボックス)"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:179
-msgid "reCAPTCHA v2 secret key"
-msgstr "reCAPTCHA v2 シークレットキー"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:175
-msgid "reCAPTCHA v2 site key"
-msgstr "reCAPTCHA v2 サイトキー"
-
-#: addons/usercraft-captcha/class-captcha-service.php:76
-msgid "reCAPTCHA v3 (score, no checkbox)"
-msgstr "reCAPTCHA v3 (スコア、チェックボックスなし)"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:187
-msgid "reCAPTCHA v3 secret key"
-msgstr "reCAPTCHA v3 シークレットキー"
-
-#: addons/usercraft-captcha/class-captcha-addon.php:183
-msgid "reCAPTCHA v3 site key"
-msgstr "reCAPTCHA v3 サイトキー"
-
-#: src/Admin/Addons_Admin.php:462
-msgid "Update now"
-msgstr "今すぐ更新"
-
-#: src/Admin/Addons_Admin.php:464
-msgid ""
-"The new version is installed in place, with the add-on’s settings kept."
-msgstr "新しいバージョンはその場でインストールされ、アドオンの設定は保持されます。"
-
-#: src/Admin/Addons_Admin.php:327
-msgid "The add-on was updated. Reload the page to see its new version."
-msgstr "アドオンを更新しました。新しいバージョンを確認するにはページを再読み込みしてください。"
-
-#: src/Admin/Addons_Admin.php:329
-msgid "No release was offered for that add-on, so nothing was changed."
-msgstr "このアドオンには提供されたバージョンがないため、何も変更されていません。"
-
-#: src/Admin/Addons_Admin.php:331
-msgid ""
-"The update could not be installed. The add-on is still on the version it "
-"had."
-msgstr "更新をインストールできませんでした。アドオンは元のバージョンのままです。"
+#~ msgid "Version %s is available."
+#~ msgstr "バージョン %s が利用可能です。"
+
+#~ msgid "Download update"
+#~ msgstr "更新をダウンロード"
+
+#~ msgid "Download it, then install it from Plugins → Add New → Upload Plugin."
+#~ msgstr "ダウンロードしてから、Plugins → Add New → Upload Plugin からインストールしてください。"
+
+#~ msgid "This site cannot download it yet."
+#~ msgstr "このサイトではまだダウンロードできません。"
+
+#~ msgid ""
+#~ "Puts every UserCraft setting back to the way the plugin ships: colours, "
+#~ "tabs, limits, wording and the rest. The pages you chose stay as they are, "
+#~ "and forms, directories, members and their data are never touched."
+#~ msgstr ""
+#~ "すべてのUserCraft設定をプラグインの初期状態（色、タブ、制限、文言など）に戻します。選択したページはそのまま保持され、フォーム、ディレクトリ、メンバー、およびそのデータは変更されません。"
+
+#~ msgid "Custom CSS"
+#~ msgstr "カスタムCSS"
+
+#~ msgid ""
+#~ "Loaded after UserCraft’s own stylesheet, on UserCraft pages only. Anything "
+#~ "that could run code or load a remote stylesheet (@import, expression(), "
+#~ "javascript:) is removed before the CSS is saved."
+#~ msgstr ""
+#~ "UserCraftページでのみ、UserCraft独自のスタイルシートの後に読み込まれます。コードを実行したりリモートスタイルシートを読み込んだりする可能性のあるもの"
+#~ " (@import, expression(), javascript:) は、CSSが保存される前に削除されます。"
+
+#~ msgid ""
+#~ "A member asked to be verified.\n"
+#~ "\n"
+#~ "Name: %1$s\n"
+#~ "Profile: %2$s\n"
+#~ "Review: %3$s"
+#~ msgstr ""
+#~ "メンバーから検証リクエストがありました。\n"
+#~ "\n"
+#~ "名前: %1$s\n"
+#~ "プロフィール: %2$s\n"
+#~ "レビュー: %3$s"
+
+#~ msgid ""
+#~ "A member counts as online while their last activity is newer than the window"
+#~ " below. The status is only ever shown to signed-in members."
+#~ msgstr "最終アクティビティが以下の期間内である場合、オンラインとみなされます。ステータスはサインイン中のメンバーにのみ表示されます。"
+
+#~ msgid "A member’s delete request waits for me to approve it"
+#~ msgstr "メンバーからの削除リクエストは、管理者の承認待ちとなります"
+
+#~ msgid "A member’s edit of a published post waits for me to review it"
+#~ msgstr "公開済み投稿に対するメンバーの編集は、管理者のレビュー待ちとなります"
+
+#~ msgid ""
+#~ "A provider with no credentials is not offered: fill its two boxes under "
+#~ "“Application credentials” and it appears on the forms by itself."
+#~ msgstr "認証情報がないプロバイダーは表示されません。「アプリケーション認証情報」の2つのボックスに入力すると、自動的にフォームに表示されます。"
+
+#~ msgid "A provider with no credentials stays hidden on the front end."
+#~ msgstr "認証情報が設定されていないプロバイダーは、フロントエンドでは非表示になります。"
+
+#~ msgid ""
+#~ "A trophy is a badge a member earns, in three tiers the way the long-running "
+#~ "badge systems do it: bronze for the first step, silver for steady work, gold"
+#~ " for the long run. Each condition is its own switch, and every threshold is "
+#~ "yours to set."
+#~ msgstr ""
+#~ "トロフィーはメンバーが獲得するバッジで、長く使われてきたバッジ制度と同じく三段階です。ブロンズは最初の一歩、シルバーは継続的な活動、ゴールドは長期の実績に。条件ごとにスイッチがあり、しきい値はすべて設定できます。"
+
+#~ msgid "A verified member’s profile change waits for me to approve it"
+#~ msgstr "検証済みメンバーのプロフィール変更は、管理者の承認待ちとなります"
+
+#~ msgid "Above the content"
+#~ msgstr "コンテンツの上"
+
+#~ msgid "Account creation"
+#~ msgstr "アカウント作成"
+
+#~ msgid ""
+#~ "After this many minutes without activity the member is shown as “last seen "
+#~ "…”. Values from 1 to 120."
+#~ msgstr "アクティビティがない状態がこの分数続くと、「最終アクセス…」と表示されます。1〜120の間で指定してください。"
+
+#~ msgid "Allow file uploads in submission forms"
+#~ msgstr "投稿フォームでのファイルアップロードを許可する"
+
+#~ msgid ""
+#~ "Answered somebody else’s post within ten minutes of it being published."
+#~ msgstr "投稿公開から10分以内に返信しました。"
+
+#~ msgid "Application credentials"
+#~ msgstr "アプリケーション認証情報"
+
+#~ msgid "Approve deletion"
+#~ msgstr "削除を承認"
+
+#~ msgid "Approve edit"
+#~ msgstr "編集を承認"
+
+#~ msgid "Approved comments a member has to leave for each comment trophy."
+#~ msgstr "コメントのトロフィーごとに必要な、承認済みコメントの数。"
+
+#~ msgid ""
+#~ "Approved members show a blue check next to their name; the account header "
+#~ "links to the request form instead of showing a generic status."
+#~ msgstr ""
+#~ "承認されたメンバーの名前の横には青いチェックマークが表示されます。アカウントヘッダーには、一般的なステータスの代わりにリクエストフォームへのリンクが表示されます。"
+
+#~ msgid "Ask for the captcha on the post and recipe forms"
+#~ msgstr "投稿およびレシピフォームでキャプチャを要求する"
+
+#~ msgid "Ask for the captcha on the sign-in form"
+#~ msgstr "サインインフォームでキャプチャを要求する"
+
+#~ msgid "Ask for the captcha when a reset link is requested"
+#~ msgstr "リセットリンク要求時にキャプチャを要求する"
+
+#~ msgid "Ask for the captcha when somebody creates an account"
+#~ msgstr "アカウント作成時にキャプチャを要求する"
+
+#~ msgid "Average of their posts"
+#~ msgstr "投稿の平均"
+
+#~ msgid "Average on member cards"
+#~ msgstr "メンバーカードの平均"
+
+#~ msgid "Award the bronze, silver and gold trophies for approved comments"
+#~ msgstr "承認済みコメントにブロンズ・シルバー・ゴールドのトロフィーを授与"
+
+#~ msgid "Award the bronze, silver and gold trophies for published posts"
+#~ msgstr "公開された投稿にブロンズ・シルバー・ゴールドのトロフィーを授与"
+
+#~ msgid "Award the quick reply trophy"
+#~ msgstr "クイック返信のトロフィーを授与"
+
+#~ msgid "Award trophies for posts, comments and quick replies"
+#~ msgstr "投稿、コメント、クイック返信に対してトロフィーを授与する"
+
+#~ msgid "Back to plugin settings"
+#~ msgstr "プラグイン設定に戻る"
+
+#~ msgid "Below the content"
+#~ msgstr "コンテンツの下"
+
+#~ msgid "Blue-check verification"
+#~ msgstr "青いチェックマークによる検証"
+
+#~ msgid "Bookmark ribbon (🏷 / 🔖)"
+#~ msgstr "ブックマークリボン (🏷 / 🔖)"
+
+#~ msgid "Button icon"
+#~ msgstr "ボタンのアイコン"
+
+#~ msgid "Button text"
+#~ msgstr "ボタンのテキスト"
+
+#~ msgid "Captcha"
+#~ msgstr "Captcha"
+
+#~ msgid "Captcha service"
+#~ msgstr "キャプチャサービス"
+
+#~ msgid "Choose a score from one to five stars."
+#~ msgstr "1〜5の星でスコアを選択してください。"
+
+#~ msgid "Cloudflare Turnstile"
+#~ msgstr "Cloudflare Turnstile"
+
+#~ msgid "Comment trophies"
+#~ msgstr "コメントのトロフィー"
+
+#~ msgid "Comments — bronze"
+#~ msgstr "コメント — ブロンズ"
+
+#~ msgid "Comments — gold"
+#~ msgstr "コメント — ゴールド"
+
+#~ msgid "Comments — silver"
+#~ msgstr "コメント — シルバー"
+
+#~ msgid "Confirmation"
+#~ msgstr "確認"
+
+#~ msgid "Create a member account when a provider address is not registered yet"
+#~ msgstr "プロバイダーのアドレスがまだ登録されていない場合にメンバーアカウントを作成する"
+
+#~ msgid ""
+#~ "Create an application with the provider and paste its keys here. The "
+#~ "redirect URI it asks for is listed at the bottom of this tab."
+#~ msgstr ""
+#~ "プロバイダーでアプリケーションを作成し、そのキーをここに貼り付けてください。要求されるリダイレクトURIは、このタブの下部に記載されています。"
+
+#~ msgid "Criteria"
+#~ msgstr "基準"
+
+#~ msgid "Decline edit"
+#~ msgstr "編集を却下"
+
+#~ msgid "Default status of new submissions"
+#~ msgstr "新規投稿のデフォルトステータス"
+
+#~ msgid "Deletion"
+#~ msgstr "削除"
+
+#~ msgid "Deletion needs approval"
+#~ msgstr "削除には承認が必要"
+
+#~ msgid "Deletion requested"
+#~ msgstr "削除リクエスト中"
+
+#~ msgid "Design"
+#~ msgstr "デザイン"
+
+#~ msgid "Earned on %s."
+#~ msgstr "%s に獲得。"
+
+#~ msgid "Edit awaiting review"
+#~ msgstr "編集承認待ち"
+
+#~ msgid "Edited posts need approval"
+#~ msgstr "編集された投稿には承認が必要"
+
+#~ msgid "Editing and deleting"
+#~ msgstr "編集と削除"
+
+#~ msgid ""
+#~ "Every kind of form is switched on its own. A form that is not ticked keeps "
+#~ "the built-in honeypot and submit delay under General, and nothing else."
+#~ msgstr "フォームの種類ごとに有効化できます。チェックが入っていないフォームは、「一般」設定の組み込みハニーポットと送信遅延のみが適用されます。"
+
+#~ msgid "Every post and page can override this on its own edit screen."
+#~ msgstr "すべての投稿や固定ページで、個別の編集画面から上書き可能です。"
+
+#~ msgid "Facebook app ID"
+#~ msgstr "FacebookアプリID"
+
+#~ msgid "Facebook app secret"
+#~ msgstr "Facebookアプリシークレット"
+
+#~ msgid "Fifty comments"
+#~ msgstr "50件のコメント"
+
+#~ msgid "First comment"
+#~ msgstr "初コメント"
+
+#~ msgid "First post"
+#~ msgstr "最初の投稿"
+
+#~ msgid "GitHub"
+#~ msgstr "GitHub"
+
+#~ msgid "GitHub client ID"
+#~ msgstr "GitHubクライアントID"
+
+#~ msgid "GitHub client secret"
+#~ msgstr "GitHubクライアントシークレット"
+
+#~ msgid "Google"
+#~ msgstr "Google"
+
+#~ msgid "Google client ID"
+#~ msgstr "GoogleクライアントID"
+
+#~ msgid "Google client secret"
+#~ msgstr "Googleクライアントシークレット"
+
+#~ msgid "Granted trophies"
+#~ msgstr "授与されたトロフィー"
+
+#~ msgid "Heart (♡ / ♥)"
+#~ msgstr "ハート (♡ / ♥)"
+
+#~ msgid "Icon only"
+#~ msgstr "アイコンのみ"
+
+#~ msgid "Keep the post"
+#~ msgstr "投稿を保持"
+
+#~ msgid "Keys"
+#~ msgstr "キー"
+
+#~ msgid "Last seen %s ago"
+#~ msgstr "最終アクセス %s 前"
+
+#~ msgid "Leave a box empty to use the wording the plugin ships with."
+#~ msgstr "プラグイン標準の文言を使用する場合は、空欄のままにしてください。"
+
+#~ msgid "Left fifty approved comments."
+#~ msgstr "50件の承認済みコメントを残しました。"
+
+#~ msgid "Left ten approved comments."
+#~ msgstr "10件の承認済みコメントを残しました。"
+
+#~ msgid "Left their first approved comment."
+#~ msgstr "最初の承認済みコメントを残しました。"
+
+#~ msgid "Let members add their social network links to the profile form"
+#~ msgstr "メンバーがプロフィールフォームにソーシャルネットワークのリンクを追加できるようにする"
+
+#~ msgid "Let members ask for a verification check from their account"
+#~ msgstr "メンバーがアカウントから検証チェックをリクエストできるようにする"
+
+#~ msgid "Let members rate a post or a recipe with one to five stars"
+#~ msgstr "メンバーが投稿やレシピを1〜5の星で評価できるようにする"
+
+#~ msgid "Let members rate another member with one to five stars"
+#~ msgstr "メンバーが他のメンバーを1〜5の星で評価できるようにする"
+
+#~ msgid "Let members save posts and recipes for later"
+#~ msgstr "メンバーが投稿やレシピを後で見るために保存できるようにする"
+
+#~ msgid "Maximum uploads per submission"
+#~ msgstr "投稿ごとの最大アップロード数"
+
+#~ msgid "Member rating"
+#~ msgstr "メンバー評価"
+
+#~ msgid "Member rating on profiles"
+#~ msgstr "プロフィールのメンバー評価"
+
+#~ msgid "Members can delete their submissions"
+#~ msgstr "メンバーによる自身の投稿の削除を許可する"
+
+#~ msgid "Members can edit their submissions"
+#~ msgstr "メンバーによる自身の投稿の編集を許可する"
+
+#~ msgid "Members must confirm they meet the criteria before sending a request"
+#~ msgstr "メンバーはリクエストを送信する前に、基準を満たしていることを確認する必要があります"
+
+#~ msgid "Minutes a member stays “online”"
+#~ msgstr "「オンライン」とみなす時間 (分)"
+
+#~ msgid ""
+#~ "Minutes after a post goes live in which the first answer earns the trophy. "
+#~ "Zero switches the trophy off without touching the other two."
+#~ msgstr "投稿の公開後、最初の返信がトロフィーを獲得するまでの分数。0 にすると他の二つに触れずこのトロフィーだけを止めます。"
+
+#~ msgid "Networks on profiles"
+#~ msgstr "プロフィールのネットワーク"
+
+#~ msgid ""
+#~ "No account on this site is linked to this profile yet. Please sign in with "
+#~ "your email address and password."
+#~ msgstr "このサイトには、このプロフィールにリンクされたアカウントはまだありません。メールアドレスとパスワードでサインインしてください。"
+
+#~ msgid "No icon"
+#~ msgstr "アイコンなし"
+
+#~ msgid "Number of votes"
+#~ msgstr "投票数"
+
+#~ msgid ""
+#~ "Off by default. The profile tab is a separate switch under Appearance → "
+#~ "Profile tabs, and members can keep their saved list off their own profile "
+#~ "from the privacy tab."
+#~ msgstr ""
+#~ "デフォルトではオフです。プロフィールタブは「外観」→「プロフィールタブ」で個別に切り替え可能で、メンバーはプライバシー設定から自分のプロフィール上の保存リストを非表示にできます。"
+
+#~ msgid "Off — no captcha"
+#~ msgstr "オフ — キャプチャなし"
+
+#~ msgid "Offered networks"
+#~ msgstr "提供するネットワーク"
+
+#~ msgid "Offline"
+#~ msgstr "オフライン"
+
+#~ msgid "One criterion per line. Shown above the request form."
+#~ msgstr "1行に1つの基準を入力してください。リクエストフォームの上に表示されます。"
+
+#~ msgid ""
+#~ "One service at a time. The keys of the others are kept, so switching back "
+#~ "never means typing them again."
+#~ msgstr "一度に1つのサービスのみ使用可能です。他のサービスのキーは保持されるため、切り替えても再入力の必要はありません。"
+
+#~ msgid ""
+#~ "One short line under the name on a directory card. Turning it off keeps the "
+#~ "rating on the profile only."
+#~ msgstr "ディレクトリのカードで名前の下に出す一行。オフにすると評価はプロフィールだけに残ります。"
+
+#~ msgid "Online"
+#~ msgstr "オンライン"
+
+#~ msgid "Online status"
+#~ msgstr "オンライン状態"
+
+#~ msgid ""
+#~ "Only signed-in members ever see the status, and every member can switch it "
+#~ "off for their own profile under Account → Privacy."
+#~ msgstr ""
+#~ "サインイン中のメンバーのみがステータスを閲覧でき、各メンバーは「アカウント」→「プライバシー」から自分のプロフィールの表示をオフにできます。"
+
+#~ msgid "Only where I place the [usercraft_bookmark] shortcode"
+#~ msgstr "ショートコード [usercraft_bookmark] を配置した場所のみ"
+
+#~ msgid "Outlined button"
+#~ msgstr "枠線ボタン"
+
+#~ msgid "Plain text link"
+#~ msgstr "プレーンテキストリンク"
+
+#~ msgid "Please complete the spam check and try again."
+#~ msgstr "スパムチェックを完了してから、もう一度お試しください。"
+
+#~ msgid "Please confirm that you meet the criteria."
+#~ msgstr "基準を満たしていることを確認してください。"
+
+#~ msgid "Please sign in to bookmark this."
+#~ msgstr "ブックマークするにはサインインしてください。"
+
+#~ msgid "Please sign in to rate this."
+#~ msgstr "評価するにはサインインしてください。"
+
+#~ msgid "Please sign in to see your bookmarks."
+#~ msgstr "ブックマークを表示するにはサインインしてください。"
+
+#~ msgid "Post types members may submit"
+#~ msgstr "メンバーが投稿可能な投稿タイプ"
+
+#~ msgid "Posts a member has to publish to earn the first writing trophy."
+#~ msgstr "最初の執筆トロフィーを得るために必要な公開記事数。"
+
+#~ msgid "Posts — bronze"
+#~ msgstr "投稿 — ブロンズ"
+
+#~ msgid "Posts — gold"
+#~ msgstr "投稿 — ゴールド"
+
+#~ msgid "Posts — silver"
+#~ msgstr "投稿 — シルバー"
+
+#~ msgid "Print the number of members who voted beside the average"
+#~ msgstr "平均の横に投票したメンバー数を表示"
+
+#~ msgid "Providers"
+#~ msgstr "プロバイダー"
+
+#~ msgid "Publish now"
+#~ msgstr "今すぐ公開"
+
+#~ msgid "Published ten posts."
+#~ msgstr "10件の投稿を公開しました。"
+
+#~ msgid "Published their first post."
+#~ msgstr "最初の投稿を公開しました。"
+
+#~ msgid "Published twenty-five posts."
+#~ msgstr "25件の投稿を公開しました。"
+
+#~ msgid "Publishing"
+#~ msgstr "公開設定"
+
+#~ msgid "Quick reply"
+#~ msgstr "クイック返信"
+
+#~ msgid "Quick reply within"
+#~ msgstr "クイック返信の期限"
+
+#, php-format
+#~ msgid "Rate %d star"
+#~ msgid_plural "Rate %d stars"
+#~ msgstr[0] "%dつ星の評価"
+
+#~ msgid "Rate this member"
+#~ msgstr "このメンバーを評価"
+
+#~ msgid "Rate this post"
+#~ msgstr "この投稿を評価"
+
+#~ msgid "Ratings"
+#~ msgstr "評価"
+
+#~ msgid "Ratings and trophies"
+#~ msgstr "評価とトロフィー"
+
+#~ msgid "Recipes"
+#~ msgstr "レシピ"
+
+#~ msgid "Recipes on this site"
+#~ msgstr "このサイトのレシピ"
+
+#~ msgid "Redirect URIs"
+#~ msgstr "リダイレクトURI"
+
+#~ msgid "Registration is closed on this site."
+#~ msgstr "このサイトでは登録が停止されています。"
+
+#~ msgid "Requests and criteria"
+#~ msgstr "リクエストと基準"
+
+#~ msgid "Require sign-in to submit"
+#~ msgstr "投稿にサインインを必須にする"
+
+#~ msgid "Rounded pill (icon + text)"
+#~ msgstr "丸型ピル (アイコン + テキスト)"
+
+#~ msgid "Show a member’s average as a line on their card in the directory"
+#~ msgstr "メンバーの平均をディレクトリのカードに一行で表示"
+
+#~ msgid "Show social sign-in buttons on the login and registration forms"
+#~ msgstr "ログインフォームと登録フォームにソーシャルログインボタンを表示する"
+
+#~ msgid "Show the average of every rated post a member wrote on their profile"
+#~ msgstr "メンバーが書いた評価対象の全記事の平均をプロフィールに表示"
+
+#~ msgid "Show the name of each trophy beside its icon"
+#~ msgstr "各トロフィーの名前をアイコンの横に表示"
+
+#~ msgid "Show whether a member is online on profiles and in directories"
+#~ msgstr "プロフィールやディレクトリでオンライン状態を表示する"
+
+#~ msgid "Shown before the member saves the item. Leave empty for “Bookmark”."
+#~ msgstr "メンバーがアイテムを保存する前に表示されます。「ブックマーク」とする場合は空欄にしてください。"
+
+#~ msgid "Shown when the item is already saved. Leave empty for “Bookmarked”."
+#~ msgstr "アイテムが既に保存されている場合に表示されます。「ブックマーク済み」とする場合は空欄にしてください。"
+
+#~ msgid "Sign in to rate this member."
+#~ msgstr "このメンバーを評価するにはサインインしてください。"
+
+#~ msgid "Sign in to rate this post."
+#~ msgstr "この投稿を評価するにはサインインしてください。"
+
+#~ msgid "Sign-in"
+#~ msgstr "サインイン"
+
+#~ msgid "Signing in"
+#~ msgstr "サインイン"
+
+#~ msgid "Smallest reCAPTCHA v3 score accepted"
+#~ msgstr "許可する最小の reCAPTCHA v3 スコア"
+
+#~ msgid "Social login"
+#~ msgstr "ソーシャルログイン"
+
+#~ msgid "Social networks on profiles"
+#~ msgstr "プロフィールのソーシャルネットワーク"
+
+#~ msgid "Social sign-in"
+#~ msgstr "ソーシャルログイン"
+
+#~ msgid "Solid button"
+#~ msgstr "塗りつぶしボタン"
+
+#~ msgid "Star (☆ / ★)"
+#~ msgstr "星 (☆ / ★)"
+
+#~ msgid "Star rating on posts"
+#~ msgstr "投稿の星評価"
+
+#~ msgid "Submissions"
+#~ msgstr "投稿"
+
+#~ msgid "Telegram"
+#~ msgstr "Telegram"
+
+#~ msgid "Telegram bot token"
+#~ msgstr "Telegramボットトークン"
+
+#~ msgid "Telegram bot username"
+#~ msgstr "Telegramボットユーザー名"
+
+#~ msgid "Telegram did not send a valid login."
+#~ msgstr "Telegramから有効なログイン情報が送信されませんでした。"
+
+#~ msgid "Telegram is not configured."
+#~ msgstr "Telegramが設定されていません。"
+
+#~ msgid "Tell us how we can verify you, or attach a document."
+#~ msgstr "検証方法を記載するか、書類を添付してください。"
+
+#~ msgid "Ten comments"
+#~ msgstr "10件のコメント"
+
+#~ msgid "Ten posts"
+#~ msgstr "10件の投稿"
+
+#~ msgid "Text once saved"
+#~ msgstr "保存後のテキスト"
+
+#~ msgid "That document is no longer available."
+#~ msgstr "そのドキュメントは利用できなくなりました。"
+
+#~ msgid "That item could not be found."
+#~ msgstr "アイテムが見つかりませんでした。"
+
+#~ msgid ""
+#~ "That provider has not confirmed this email address, so an account cannot be "
+#~ "created from it. Please register with your email address and password "
+#~ "instead."
+#~ msgstr ""
+#~ "そのプロバイダーはこのメールアドレスを確認していないため、アカウントを作成できません。代わりにメールアドレスとパスワードで登録してください。"
+
+#~ msgid ""
+#~ "That provider has not confirmed this email address, so we cannot tell that "
+#~ "this account is yours. Please sign in with your email address and password "
+#~ "instead."
+#~ msgstr ""
+#~ "そのプロバイダーはこのメールアドレスを確認していないため、このアカウントがあなたのものであると判断できません。代わりにメールアドレスとパスワードでサインインしてください。"
+
+#~ msgid "The Telegram login could not be verified."
+#~ msgstr "Telegramログインを検証できませんでした。"
+
+#~ msgid ""
+#~ "The average sits under the member’s name, next to the average of the posts "
+#~ "they wrote. A member never rates their own profile."
+#~ msgstr "平均値はメンバー名の直下、投稿の平均評価の隣に表示されます。自分のプロフィールを評価することはできません。"
+
+#~ msgid "The button"
+#~ msgstr "ボタン"
+
+#~ msgid "The captcha service answered with HTTP %d."
+#~ msgstr "キャプチャサービスが HTTP %d を返しました。"
+
+#~ msgid ""
+#~ "The chosen service needs both of its keys. The site key is public and is "
+#~ "printed on the page; the secret key stays on the server and is never shown "
+#~ "to a visitor."
+#~ msgstr ""
+#~ "選択したサービスには2つのキーが必要です。サイトキーは公開用でページ上に表示されます。シークレットキーはサーバー内に保持され、訪問者には表示されません。"
+
+#~ msgid "The deletion request was declined and the post was kept."
+#~ msgstr "削除リクエストは却下され、投稿は保持されました。"
+
+#~ msgid "The edit is live and the member has been told."
+#~ msgstr "編集が公開され、メンバーに通知されました。"
+
+#~ msgid "The edit was declined and the post was kept as it was."
+#~ msgstr "編集は却下され、投稿は元の状態で保持されました。"
+
+#~ msgid ""
+#~ "The figure in brackets after the average. Turn it off to show the score "
+#~ "alone."
+#~ msgstr "平均の後ろの括弧内の数字。オフにするとスコアだけを表示します。"
+
+#~ msgid "The links appear under the member’s name on the public profile."
+#~ msgstr "リンクは公開プロフィール上のメンバー名の下に表示されます。"
+
+#~ msgid ""
+#~ "The networks you tick here are the ones a member may fill in, and the only "
+#~ "ones drawn under a name."
+#~ msgstr "ここでチェックしたネットワークのみがメンバー入力対象となり、名前の下に表示されます。"
+
+#~ msgid ""
+#~ "The number a member reaches before that trophy is handed over. A trophy "
+#~ "already earned stays earned when a number is raised later, so changing a "
+#~ "threshold never takes a badge away from somebody who did the work."
+#~ msgstr ""
+#~ "トロフィーが贈られるまでにメンバーが到達する数。すでに獲得したトロフィーは後から数値を上げても残るので、しきい値を変えても努力した人からバッジを奪うことはありません。"
+
+#~ msgid ""
+#~ "The post stays visible until you decide. Requests appear in the posts list "
+#~ "with an “Approve deletion” action and a “Deletion requested” state."
+#~ msgstr ""
+#~ "承認されるまで投稿は表示されたままになります。リクエストは投稿一覧に「削除リクエスト中」の状態で表示され、「削除を承認」アクションが追加されます。"
+
+#~ msgid ""
+#~ "The profile keeps its current details while the request waits under "
+#~ "Usercraft → Profile changes. The member and the site owner are both told by "
+#~ "email."
+#~ msgstr ""
+#~ "リクエストが「UserCraft → "
+#~ "プロフィール変更」で待機している間、プロフィールは現在の詳細を保持します。メンバーとサイト管理者の両方にメールで通知されます。"
+
+#~ msgid "The provider did not return an authorization code."
+#~ msgstr "プロバイダーから認証コードが返されませんでした。"
+
+#~ msgid "The provider did not send a profile."
+#~ msgstr "プロバイダーからプロフィールが送信されませんでした。"
+
+#~ msgid "The provider did not send an account id."
+#~ msgstr "プロバイダーからアカウントIDが送信されませんでした。"
+
+#~ msgid ""
+#~ "The provider did not share an email address, so an account cannot be "
+#~ "created."
+#~ msgstr "プロバイダーからメールアドレスが共有されなかったため、アカウントを作成できません。"
+
+#~ msgid "The provider refused the sign-in request."
+#~ msgstr "プロバイダーがサインイン要求を拒否しました。"
+
+#~ msgid ""
+#~ "The published post keeps its text while the edit waits. The posts list marks"
+#~ " it “Edit awaiting review” with “Approve edit” and “Decline edit” actions, "
+#~ "and you hear about it by email."
+#~ msgstr ""
+#~ "編集が承認待ちの間、公開済み投稿は元のテキストを保持します。投稿一覧には「編集承認待ち」と表示され、「編集を承認」「編集を却下」のアクションが追加されます。また、メールで通知が届きます。"
+
+#~ msgid ""
+#~ "The recipe form is arranged like any other form, field by field, under "
+#~ "Usercraft → Forms."
+#~ msgstr "レシピフォームは他のフォームと同様に、UserCraft → フォームから項目ごとに設定できます。"
+
+#~ msgid ""
+#~ "The request form lives in the member’s account area, and every request waits"
+#~ " under Usercraft → Verifications until it is decided."
+#~ msgstr "リクエストフォームはメンバーのアカウントエリアにあり、すべてのリクエストは承認されるまで「UserCraft → 検証」で待機します。"
+
+#~ msgid "The requested post has been moved to the trash."
+#~ msgstr "リクエストされた投稿はゴミ箱に移動されました。"
+
+#~ msgid ""
+#~ "The screen where the new password is typed is not covered: the link that "
+#~ "opens it is already proof enough."
+#~ msgstr "新しいパスワードを入力する画面は対象外です。そこへ至るリンクのクリック自体が十分な証明となるためです。"
+
+#~ msgid ""
+#~ "The second figure under the name. It is read-only, because it is an answer "
+#~ "about their writing rather than a score the site gives them."
+#~ msgstr "名前の下の二つ目の数字。サイトが与える評価ではなく書いたものへの反応なので、読み取り専用です。"
+
+#~ msgid "The spam check could not be reached. Please try again in a moment."
+#~ msgstr "スパムチェックに接続できませんでした。しばらくしてからもう一度お試しください。"
+
+#~ msgid "The spam check failed. Please try again."
+#~ msgstr "スパムチェックに失敗しました。もう一度お試しください。"
+
+#~ msgid "The spam check was not convinced. Please try again."
+#~ msgstr "スパムチェックで確認できませんでした。もう一度お試しください。"
+
+#~ msgid ""
+#~ "The stars are drawn at the end of the post together with the average and the"
+#~ " number of members who rated it. Nobody may rate their own post."
+#~ msgstr "星は投稿の最後に、平均値および評価したメンバー数とともに表示されます。自分の投稿を評価することはできません。"
+
+#~ msgid ""
+#~ "The stars are the rating itself and always show. Every figure around them is"
+#~ " its own switch here, so a site may show the number of votes under a post "
+#~ "and keep it off a member card."
+#~ msgstr ""
+#~ "星は評価そのもので常に表示されます。その周りの数字はそれぞれ独立したスイッチなので、記事の下では投票数を表示し、メンバーカードでは非表示にできます。"
+
+#~ msgid "The submission is live and its author has been told."
+#~ msgstr "投稿が公開され、作成者に通知されました。"
+
+#~ msgid "This Telegram login expired. Please try again."
+#~ msgstr "このTelegramログインは期限切れです。もう一度お試しください。"
+
+#~ msgid "This Telegram login was already used. Please try again."
+#~ msgstr "この Telegram ログインはすでに使用されています。もう一度お試しください。"
+
+#~ msgid "This document link has expired. Please open the request again."
+#~ msgstr "このドキュメントリンクの有効期限が切れています。リクエストを再度開いてください。"
+
+#~ msgid "This post cannot be rated."
+#~ msgstr "この投稿は評価できません。"
+
+#~ msgid "This profile cannot be rated."
+#~ msgstr "このプロフィールは評価できません。"
+
+#~ msgid "This sign-in did not start in this browser. Please try again."
+#~ msgstr "このログインはこのブラウザで開始されていません。もう一度お試しください。"
+
+#~ msgid "This sign-in link expired. Please try again."
+#~ msgstr "このサインインリンクは期限切れです。もう一度お試しください。"
+
+#~ msgid ""
+#~ "Ticked trophies are handed to this member from here; unticking one takes it "
+#~ "back. What the member earned by writing is listed above and is not changed "
+#~ "here."
+#~ msgstr ""
+#~ "チェックを入れるとトロフィーが授与され、外すと取り消されます。メンバーが活動によって獲得したトロフィーは上記にリストされ、ここでの変更は受けません。"
+
+#~ msgid "Trophies and badges"
+#~ msgstr "トロフィーとバッジ"
+
+#~ msgid ""
+#~ "Trophies are shown on the member’s profile. Each of them also appears on "
+#~ "that member’s edit screen in the dashboard, where the site owner may hand "
+#~ "one over — or take one back — by ticking it."
+#~ msgstr ""
+#~ "トロフィーはメンバーのプロフィールに表示されます。各トロフィーはダッシュボードのメンバー編集画面にも表示され、サイト管理者がチェックを入れることで授与したり、外すことで取り消したりできます。"
+
+#~ msgid "Trophy names"
+#~ msgstr "トロフィー名"
+
+#~ msgid "Trophy thresholds"
+#~ msgstr "トロフィーのしきい値"
+
+#~ msgid "Turnstile secret key"
+#~ msgstr "Turnstile シークレットキー"
+
+#~ msgid "Turnstile site key"
+#~ msgstr "Turnstile サイトキー"
+
+#~ msgid "Twenty-five posts"
+#~ msgstr "25件の投稿"
+
+#~ msgid ""
+#~ "Two things can be rated: a post, and the member who wrote it. A rating is "
+#~ "one to five stars, and each box keeps its own average and its own number of "
+#~ "votes."
+#~ msgstr "投稿と、それを書いたメンバーの2つを評価できます。評価は1〜5の星で、各項目で平均と投票数が保持されます。"
+
+#~ msgid "Uploads"
+#~ msgstr "アップロード"
+
+#~ msgid ""
+#~ "Used by reCAPTCHA v3 only: a decimal between 0 and 1, to one decimal place. "
+#~ "Google scores a visitor from 0 (a bot) to 1 (certainly a person); an answer "
+#~ "below this number is refused. 0.5 is the usual starting point: raise it if "
+#~ "spam still gets through, lower it if real members are turned away."
+#~ msgstr ""
+#~ "reCAPTCHA v3 "
+#~ "でのみ使用されます。0から1までの小数点第1位までの数値です。Googleは訪問者を0（ボット）から1（人間）でスコアリングします。この数値を下回ると拒否されます。0.5が一般的な開始点です。スパムが通過する場合は数値を上げ、実際のメンバーが拒否される場合は下げてください。"
+
+#~ msgid "Verified member"
+#~ msgstr "検証済みメンバー"
+
+#~ msgid "Verified profile changes"
+#~ msgstr "検証済みプロフィールの変更"
+
+#~ msgid ""
+#~ "WP Recipe Maker is active on this site, so a recipe submitted from the front"
+#~ " end is stored as a real recipe and opens in its editor like one made there."
+#~ msgstr ""
+#~ "WP Recipe Maker が有効なため、フロントエンドから送信されたレシピは実際のレシピとして保存され、エディタで開くことができます。"
+
+#~ msgid ""
+#~ "WP Recipe Maker is not active on this site. Recipes can still be submitted: "
+#~ "their values are stored as ordinary post meta, and every other feature works"
+#~ " unchanged. Install WP Recipe Maker and the same submissions become real "
+#~ "recipes."
+#~ msgstr ""
+#~ "WP Recipe Maker が無効です。レシピは引き続き送信可能ですが、通常の投稿メタとして保存されます。WP Recipe Maker "
+#~ "をインストールすれば、送信されたデータは実際のレシピとして扱われます。"
+
+#~ msgid "We could not sign you in with that provider. Please try again."
+#~ msgstr "そのプロバイダーでサインインできませんでした。もう一度お試しください。"
+
+#~ msgid "What is shown"
+#~ msgstr "表示する内容"
+
+#~ msgid "What members may submit"
+#~ msgstr "メンバーが投稿できるもの"
+
+#~ msgid "What the add-on found"
+#~ msgstr "アドオンの検出結果"
+
+#~ msgid "What the provider asks for"
+#~ msgstr "プロバイダーによる要求事項"
+
+#~ msgid "Where the button sits"
+#~ msgstr "ボタンの配置場所"
+
+#~ msgid "Whether the button is offered at all, and where it sits on a post."
+#~ msgstr "ボタンを提供するかどうか、また投稿のどこに配置するか。"
+
+#~ msgid "Which forms"
+#~ msgstr "対象フォーム"
+
+#~ msgid "Which service"
+#~ msgstr "使用するサービス"
+
+#~ msgid "Who is online"
+#~ msgstr "オンラインメンバー"
+
+#~ msgid ""
+#~ "With no service chosen — or with a key of the chosen one left empty — no "
+#~ "widget is drawn and no form is checked."
+#~ msgstr "サービスが未選択、または選択したサービスのキーが空の場合、ウィジェットは表示されず、フォームのチェックも行われません。"
+
+#~ msgid ""
+#~ "With this off a profile carries the icons alone, and the name still appears "
+#~ "when a visitor points at one."
+#~ msgstr "オフにするとプロフィールにはアイコンだけが並び、ポイントしたときに名前が表示されます。"
+
+#~ msgid "Without the @. Also set /setdomain for the bot with @BotFather."
+#~ msgstr "@は含めないでください。また、@BotFatherを使用してボットの/setdomainを設定してください。"
+
+#~ msgid "Writing trophies"
+#~ msgstr "執筆のトロフィー"
+
+#~ msgid "You are a real person or represent a genuine organisation."
+#~ msgstr "実在の人物であるか、正当な組織を代表していること。"
+
+#~ msgid "You are not allowed to delete this post."
+#~ msgstr "この投稿を削除する権限がありません。"
+
+#~ msgid "You are not allowed to open this document."
+#~ msgstr "このドキュメントを開く権限がありません。"
+
+#~ msgid "You are not allowed to publish this post."
+#~ msgstr "この投稿を公開する権限がありません。"
+
+#~ msgid "You are now signed in."
+#~ msgstr "サインインしました。"
+
+#~ msgid "You can provide a document or a link that proves your identity."
+#~ msgstr "身元を証明する書類またはリンクを提供できること。"
+
+#~ msgid ""
+#~ "Your edit is with the site owner. The published post keeps its current text "
+#~ "until the change is approved."
+#~ msgstr "編集内容をサイト管理者に送信しました。変更が承認されるまで、公開中の投稿は現在のテキストを保持します。"
+
+#~ msgid "Your profile is complete, with a photo and a short biography."
+#~ msgstr "写真と短い経歴を含む、プロフィールが完成していること。"
+
+#~ msgid ""
+#~ "Your request to delete this post is with the site owner. The post stays as "
+#~ "it is until it is approved."
+#~ msgstr "この投稿の削除リクエストをサイト管理者に送信しました。承認されるまで投稿はそのままの状態となります。"
+
+#~ msgid "[%s] New verification request"
+#~ msgstr "[%s] 新しい検証リクエスト"
+
+#~ msgid "hCaptcha"
+#~ msgstr "hCaptcha"
+
+#~ msgid "hCaptcha secret key"
+#~ msgstr "hCaptcha シークレットキー"
+
+#~ msgid "hCaptcha site key"
+#~ msgstr "hCaptcha サイトキー"
+
+#~ msgid "reCAPTCHA v2 (checkbox)"
+#~ msgstr "reCAPTCHA v2 (チェックボックス)"
+
+#~ msgid "reCAPTCHA v2 secret key"
+#~ msgstr "reCAPTCHA v2 シークレットキー"
+
+#~ msgid "reCAPTCHA v2 site key"
+#~ msgstr "reCAPTCHA v2 サイトキー"
+
+#~ msgid "reCAPTCHA v3 (score, no checkbox)"
+#~ msgstr "reCAPTCHA v3 (スコア、チェックボックスなし)"
+
+#~ msgid "reCAPTCHA v3 secret key"
+#~ msgstr "reCAPTCHA v3 シークレットキー"
+
+#~ msgid "reCAPTCHA v3 site key"
+#~ msgstr "reCAPTCHA v3 サイトキー"
+
+#~ msgid "Update now"
+#~ msgstr "今すぐ更新"
+
+#~ msgid ""
+#~ "The new version is installed in place, with the add-on’s settings kept."
+#~ msgstr "新しいバージョンはその場でインストールされ、アドオンの設定は保持されます。"
+
+#~ msgid "The add-on was updated. Reload the page to see its new version."
+#~ msgstr "アドオンを更新しました。新しいバージョンを確認するにはページを再読み込みしてください。"
+
+#~ msgid "No release was offered for that add-on, so nothing was changed."
+#~ msgstr "このアドオンには提供されたバージョンがないため、何も変更されていません。"
+
+#~ msgid ""
+#~ "The update could not be installed. The add-on is still on the version it "
+#~ "had."
+#~ msgstr "更新をインストールできませんでした。アドオンは元のバージョンのままです。"
+
+#~ msgid "The preview follows the color rows above as you edit them."
+#~ msgstr "プレビューは上の色の行を編集すると即座に反映されます。"
+
+#~ msgid "UserCraft Membership"
+#~ msgstr "UserCraft Membership"
+
+#~ msgid "https://usercraft.org"
+#~ msgstr "https://usercraft.org"
+
+#~ msgid ""
+#~ "Membership, user profiles and member directories for WordPress. Multilingual"
+#~ " (RTL ready) and extendable through add-ons."
+#~ msgstr ""
+#~ "WordPress 向けのメンバーシップ、ユーザープロフィール、メンバーディレクトリ。多言語対応（RTL 対応）で、アドオンによる拡張が可能です。"
 
 #~ msgid "There is no update to install for this add-on."
 #~ msgstr "このアドオンにインストールできる更新はありません。"

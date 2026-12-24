@@ -683,7 +683,9 @@
 						if ( label && payload.data.label ) {
 							label.textContent = payload.data.label;
 						}
-						const icon = qs( '.uc-bookmark-icon', button );
+						// Only an add-on's own character pair is swapped: the plugin's own
+						// bookmark is an SVG and keeps its shape, filled through CSS.
+						const icon = qs( '.uc-bookmark-glyph', button );
 						if ( icon ) {
 							const activeIcon = button.getAttribute( 'data-uc-icon-active' );
 							const idleIcon = button.getAttribute( 'data-uc-icon-inactive' );
@@ -1984,6 +1986,17 @@
 		body.append( 'user', scope.getAttribute( 'data-uc-tab-user' ) || '0' );
 
 		panel.classList.add( 'uc-is-loading' );
+		panel.setAttribute( 'aria-busy', 'true' );
+
+		// The panel keeps its shape while the tab is fetched: a skeleton card
+		// says “still loading”, where the old dimmed content said “broken” to
+		// anyone who looked away for a moment. It is the panel's last child,
+		// so the swap below removes it with the old markup.
+		const skeleton = document.createElement( 'div' );
+		skeleton.className = 'uc-tab-skeleton';
+		skeleton.setAttribute( 'aria-hidden', 'true' );
+		skeleton.innerHTML = '<div class="uc-skeleton-card"><div class="uc-skeleton-row"><span class="uc-skeleton uc-skeleton-avatar"></span><span class="uc-skeleton uc-skeleton-line" style="flex:1"></span></div><div class="uc-skeleton uc-skeleton-line is-title"></div><div class="uc-skeleton uc-skeleton-line"></div><div class="uc-skeleton uc-skeleton-line is-short"></div></div>';
+		panel.appendChild( skeleton );
 
 		window.fetch( data.ajaxUrl, {
 			method: 'POST',
@@ -2027,6 +2040,11 @@
 			} )
 			.finally( function () {
 				panel.classList.remove( 'uc-is-loading' );
+				panel.removeAttribute( 'aria-busy' );
+
+				if ( skeleton.parentNode ) {
+					skeleton.parentNode.removeChild( skeleton );
+				}
 			} );
 	}
 

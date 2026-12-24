@@ -1343,8 +1343,8 @@ input.uc-input,
 }
 .uc-media-edit-icon { font-size: 1rem; line-height: 1; }
 
-/* The photo keeps its badge always visible; only the scrim waits for the
- * pointer, so the control is discoverable without hovering. */
+/* The photo is the target: nothing sits on top of it, and the scrim appears
+ * when the pointer or the keyboard reaches the control. */
 .uc-profile-avatar .uc-media-edit-avatar,
 .uc-account-avatar .uc-media-edit-avatar { border-radius: 50%; background: transparent; }
 .uc-profile-avatar .uc-media-edit-avatar:hover,
@@ -1879,4 +1879,1911 @@ input.uc-input,
 	}
 
 	.uc-trophies { justify-content: flex-start; }
+}
+/* ======================================================= UserCraft signature
+ *
+ * The design system every front-end screen shares.
+ *
+ * The rules above are the foundation the plugin grew on: one palette, one set
+ * of controls, one responsive layout. This layer sets the product's own
+ * visual identity on top of them — a tighter type scale, layered elevation,
+ * gradient accents, ringed surfaces and deliberate motion — without touching
+ * a single class name, hook or form control. Everything here is scoped to the
+ * plugin's own `uc-*` components; `:root` holds inert custom properties that
+ * a theme may read or replace, exactly as the tokens above do.
+ *
+ * Shadcn/ui contributed the token vocabulary (surface / muted / ring /
+ * radius), Radix the interaction states (focus rings, disabled, pressed),
+ * Ant Design the form and control patterns, and the WordPress design system
+ * the accessibility floor (44px targets, visible focus, reduced motion).
+ */
+
+:root {
+	/* Type scale: seven steps, one rhythm. Weight carries hierarchy, not size
+	 * alone, so a card title and a page title can sit two steps apart and still
+	 * read as a family. */
+	--uc-text-xs: .75rem;
+	--uc-text-sm: .8125rem;
+	--uc-text-base: .9375rem;
+	--uc-text-lg: 1.0625rem;
+	--uc-text-xl: 1.375rem;
+	--uc-text-2xl: 1.75rem;
+	--uc-text-3xl: 2.25rem;
+
+	--uc-weight-normal: 400;
+	--uc-weight-medium: 500;
+	--uc-weight-semibold: 600;
+
+	--uc-leading-tight: 1.25;
+	--uc-leading-snug: 1.4;
+	--uc-leading-normal: 1.6;
+
+	/* Radius: one base, derived. A card, a field and a chip share a family
+	 * instead of three unrelated corner sizes. */
+	--uc-radius-base: 10px;
+	--uc-radius-xs: 6px;
+	--uc-radius-sm: 8px;
+	--uc-radius-md: var(--uc-radius-base);
+	--uc-radius-lg: 14px;
+	--uc-radius-xl: 18px;
+
+	/* Elevation is ambient light, not a drop shadow: translucent, layered and
+	 * almost invisible until it separates two surfaces. */
+	--uc-shadow-xs: 0 1px 2px rgb(16 24 40 / .04);
+	--uc-elev-1: 0 1px 2px rgb(16 24 40 / .04), 0 1px 1px rgb(16 24 40 / .03);
+	--uc-elev-2: 0 2px 4px rgb(16 24 40 / .03), 0 6px 16px -6px rgb(16 24 40 / .10);
+	--uc-elev-3: 0 8px 24px -8px rgb(16 24 40 / .14), 0 2px 6px rgb(16 24 40 / .04);
+	--uc-elev-4: 0 24px 48px -16px rgb(16 24 40 / .22);
+
+	/* One hairline, drawn once on the edge of a surface: the shadow above it
+	 * stays translucent, so an intersection never doubles into a darker line. */
+	--uc-hairline: color-mix(in srgb, var(--uc-text) 9%, transparent);
+	--uc-hairline-strong: color-mix(in srgb, var(--uc-text) 16%, transparent);
+	--uc-surface-2: color-mix(in srgb, var(--uc-text) 3%, var(--uc-bg));
+
+	/* Focus is a ring that hugs the control, offset by a hair of surface. */
+	--uc-ring-width: 3px;
+	--uc-ring-color: color-mix(in srgb, var(--uc-primary) 28%, transparent);
+	--uc-ring: 0 0 0 var(--uc-ring-width) var(--uc-ring-color);
+
+	/* The brand wash: used by the cover, the avatar ring and the aside. */
+	--uc-primary-soft: color-mix(in srgb, var(--uc-primary) 12%, var(--uc-bg));
+	--uc-accent-soft: color-mix(in srgb, var(--uc-accent) 14%, var(--uc-bg));
+	--uc-wash: linear-gradient(135deg,
+		color-mix(in srgb, var(--uc-primary) 14%, var(--uc-bg)) 0%,
+		color-mix(in srgb, var(--uc-accent) 12%, var(--uc-bg)) 55%,
+		var(--uc-bg) 100%);
+	--uc-brand-gradient: linear-gradient(135deg,
+		var(--uc-primary) 0%,
+		color-mix(in srgb, var(--uc-accent) 70%, var(--uc-primary)) 100%);
+
+	--uc-ease: cubic-bezier(.22, 1, .36, 1);
+	--uc-ease-in-out: cubic-bezier(.4, 0, .2, 1);
+	--uc-duration: 180ms;
+
+	--uc-container: 1120px;
+	--uc-control-height: 2.75rem;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--uc-elev-1: 0 1px 2px rgb(0 0 0 / .35), 0 1px 3px rgb(0 0 0 / .3);
+		--uc-elev-2: 0 2px 6px rgb(0 0 0 / .35), 0 10px 24px -8px rgb(0 0 0 / .45);
+		--uc-elev-3: 0 12px 32px -8px rgb(0 0 0 / .55), 0 2px 8px rgb(0 0 0 / .35);
+		--uc-elev-4: 0 28px 64px -16px rgb(0 0 0 / .7);
+		--uc-shadow-xs: 0 1px 2px rgb(0 0 0 / .35);
+		--uc-wash: linear-gradient(135deg,
+			color-mix(in srgb, var(--uc-primary) 20%, var(--uc-bg)) 0%,
+			color-mix(in srgb, var(--uc-accent) 14%, var(--uc-bg)) 55%,
+			var(--uc-bg) 100%);
+	}
+}
+
+:root[data-theme="dark"],
+:root[data-uc-theme="dark"] {
+	--uc-elev-1: 0 1px 2px rgb(0 0 0 / .35), 0 1px 3px rgb(0 0 0 / .3);
+	--uc-elev-2: 0 2px 6px rgb(0 0 0 / .35), 0 10px 24px -8px rgb(0 0 0 / .45);
+	--uc-elev-3: 0 12px 32px -8px rgb(0 0 0 / .55), 0 2px 8px rgb(0 0 0 / .35);
+	--uc-elev-4: 0 28px 64px -16px rgb(0 0 0 / .7);
+	--uc-wash: linear-gradient(135deg,
+		color-mix(in srgb, var(--uc-primary) 20%, var(--uc-bg)) 0%,
+		color-mix(in srgb, var(--uc-accent) 14%, var(--uc-bg)) 55%,
+		var(--uc-bg) 100%);
+}
+
+:root[data-theme="light"],
+:root[data-uc-theme="light"] {
+	--uc-elev-1: 0 1px 2px rgb(16 24 40 / .05), 0 1px 3px rgb(16 24 40 / .06);
+	--uc-elev-2: 0 2px 4px rgb(16 24 40 / .04), 0 6px 16px -4px rgb(16 24 40 / .10);
+	--uc-elev-3: 0 8px 24px -6px rgb(16 24 40 / .16), 0 2px 6px rgb(16 24 40 / .06);
+}
+
+/* ------------------------------------------------------------ type & rhythm */
+
+.uc-auth,
+.uc-profile,
+.uc-profile-edit,
+.uc-submission,
+.uc-account,
+.uc-directory,
+.uc-my-posts,
+.uc-form,
+.uc-panel,
+.uc-member-card {
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+.uc-form-title,
+.uc-panel-title,
+.uc-profile-name,
+.uc-account-name,
+.uc-member-name,
+.uc-directory-title,
+.uc-section-title {
+	letter-spacing: -.02em;
+	text-wrap: balance;
+}
+
+.uc-form-title { font-size: var(--uc-text-xl); }
+.uc-directory-title { font-size: var(--uc-text-2xl); letter-spacing: -.025em; }
+.uc-profile-name { font-size: clamp(1.5rem, 1.1rem + 1.4vw, var(--uc-text-3xl)); }
+.uc-panel-description { font-size: var(--uc-text-sm); line-height: 1.65; }
+
+/* A section title is text with its own glyph, not a label with a decoration
+ * dropped in front of it: the icon in the set already says what the section
+ * is about, and one mark is enough. */
+.uc-panel-title {
+	display: flex;
+	align-items: center;
+	gap: .5rem;
+	font-weight: var(--uc-weight-semibold);
+}
+
+/* ---------------------------------------------------------------- surfaces */
+
+/* A surface is one flat plane with one hairline and, only where it floats,
+ * ambient light under it. No gradient fills, no second border, no inner card
+ * drawn for decoration: the content is the contrast. */
+.uc-form,
+.uc-panel,
+.uc-member-card {
+	border-radius: var(--uc-radius-lg);
+	border-color: var(--uc-hairline);
+	box-shadow: var(--uc-elev-1);
+	background: var(--uc-bg);
+	transition: box-shadow var(--uc-duration) var(--uc-ease), border-color var(--uc-duration) var(--uc-ease), transform var(--uc-duration) var(--uc-ease);
+}
+
+.uc-panel,
+.uc-form {
+	position: relative;
+}
+
+/* A card lifts only when it is a target, and only by a pixel: a list of
+ * members should not move under the pointer as it is scanned. */
+@media (hover: hover) {
+	.uc-member-card:hover {
+		transform: translateY(-1px);
+		border-color: var(--uc-hairline-strong);
+		box-shadow: var(--uc-elev-2);
+	}
+}
+
+/* ------------------------------------------------------------------ buttons
+ *
+ * shadcn's button anatomy: a solid fill, a 1px inner edge, a ring on focus,
+ * and a pressed state that moves nothing but the shadow. The primary action
+ * carries the brand gradient; everything else stays quiet.
+ */
+
+/* One action colour, one shape. The primary button is a flat fill that
+ * darkens on hover and presses by a pixel; every other button is a hairline
+ * on the surface. Nothing here wears a gradient, so a row of buttons reads as
+ * a set of choices rather than a light show. */
+.uc-button {
+	min-block-size: 2.5rem;
+	padding: .55rem 1rem;
+	border-radius: var(--uc-radius-md);
+	font-size: var(--uc-text-base);
+	font-weight: var(--uc-weight-medium);
+	letter-spacing: -.005em;
+	box-shadow: none;
+	transition: background-color var(--uc-duration) var(--uc-ease),
+		border-color var(--uc-duration) var(--uc-ease),
+		color var(--uc-duration) var(--uc-ease),
+		box-shadow var(--uc-duration) var(--uc-ease),
+		opacity var(--uc-duration) var(--uc-ease);
+}
+
+.uc-button:hover { box-shadow: none; border-color: var(--uc-hairline-strong); }
+.uc-button:active { box-shadow: none; transform: none; }
+.uc-button:focus-visible {
+	outline: none;
+	box-shadow: var(--uc-ring);
+}
+
+.uc-button-primary {
+	background: var(--uc-primary);
+	border-color: color-mix(in srgb, var(--uc-primary) 82%, #000);
+	color: var(--uc-primary-contrast);
+	text-shadow: none;
+}
+
+.uc-button-primary:hover {
+	background: var(--uc-primary-hover);
+	border-color: color-mix(in srgb, var(--uc-primary) 72%, #000);
+}
+
+.uc-button-primary:active { filter: brightness(.97); }
+
+.uc-button-ghost {
+	background: transparent;
+	border-color: transparent;
+	box-shadow: none;
+	color: var(--uc-text-muted);
+}
+
+.uc-button-ghost:hover {
+	background: var(--uc-bg-sunken);
+	color: var(--uc-text);
+	box-shadow: none;
+}
+
+.uc-button-danger {
+	background: var(--uc-danger);
+	border-color: color-mix(in srgb, var(--uc-danger) 78%, #000);
+	box-shadow: 0 1px 2px color-mix(in srgb, var(--uc-danger) 35%, transparent);
+}
+
+.uc-button-small {
+	min-block-size: 2rem;
+	padding: .35rem .75rem;
+	font-size: var(--uc-text-sm);
+	border-radius: var(--uc-radius-sm);
+}
+
+/* A button that is working says so: a spinner replaces nothing, it sits in
+ * front of the label, and the pointer cannot fire it twice. */
+.uc-button.is-busy { cursor: progress; }
+.uc-button.is-busy::before {
+	content: "";
+	inline-size: .9rem;
+	block-size: .9rem;
+	border: 2px solid currentColor;
+	border-block-start-color: transparent;
+	border-radius: 50%;
+	animation: uc-spin .7s linear infinite;
+}
+
+.uc-button[disabled],
+.uc-button[aria-disabled="true"] {
+	opacity: .55;
+	box-shadow: none;
+	cursor: not-allowed;
+	transform: none;
+	filter: none;
+}
+
+/* ------------------------------------------------------------------- fields */
+
+.uc-label {
+	font-size: var(--uc-text-sm);
+	font-weight: 600;
+	letter-spacing: .005em;
+	color: var(--uc-text);
+}
+
+.uc-form .uc-input,
+.uc-form .uc-select,
+.uc-form .uc-textarea,
+.uc-form .uc-file,
+.uc-repeater-row .uc-input,
+.uc-repeater-row .uc-select,
+.uc-about-add-form .uc-textarea,
+.uc-input,
+.uc-select,
+.uc-textarea {
+	min-block-size: var(--uc-control-height);
+	border-radius: var(--uc-radius-md);
+	background-color: var(--uc-bg);
+	box-shadow: inset 0 1px 1px rgb(16 24 40 / .02);
+	transition: border-color var(--uc-duration) var(--uc-ease),
+		box-shadow var(--uc-duration) var(--uc-ease),
+		background-color var(--uc-duration) var(--uc-ease);
+}
+
+.uc-form .uc-input:hover,
+.uc-form .uc-select:hover,
+.uc-form .uc-textarea:hover,
+.uc-input:hover { border-color: var(--uc-border-strong); }
+
+.uc-form .uc-input:focus,
+.uc-form .uc-select:focus,
+.uc-form .uc-textarea:focus,
+.uc-input:focus,
+.uc-select:focus,
+.uc-textarea:focus {
+	outline: none;
+	border-color: color-mix(in srgb, var(--uc-primary) 70%, var(--uc-border));
+	box-shadow: var(--uc-ring);
+}
+
+.uc-form .uc-textarea,
+.uc-about-add-form .uc-textarea {
+	border-radius: var(--uc-radius-lg);
+	background-color: var(--uc-bg-soft);
+}
+
+.uc-form .uc-textarea:focus,
+.uc-about-add-form .uc-textarea:focus {
+	background-color: var(--uc-bg);
+	box-shadow: var(--uc-ring);
+}
+
+.uc-field-help,
+.uc-field-hint-check {
+	font-size: var(--uc-text-sm);
+	line-height: 1.55;
+}
+
+.uc-field-error {
+	display: flex;
+	align-items: flex-start;
+	gap: .35rem;
+	font-size: var(--uc-text-sm);
+	font-weight: 600;
+	animation: uc-slide-in var(--uc-duration) var(--uc-ease);
+}
+
+.uc-field-error::before {
+	content: "!";
+	display: inline-grid;
+	place-items: center;
+	flex: 0 0 auto;
+	inline-size: 1rem;
+	block-size: 1rem;
+	margin-block-start: .1em;
+	border-radius: 50%;
+	background: var(--uc-danger);
+	color: #fff;
+	font-size: .62rem;
+	font-weight: 800;
+}
+
+/* --------------------------------------------------------------------- tabs
+ *
+ * One segmented surface instead of loose pills: the active tab sits on the
+ * card, the rest are quiet, and the strip scrolls instead of wrapping when
+ * there is no room.
+ */
+
+.uc-profile-tabs {
+	padding: .3rem;
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius-lg);
+	background: color-mix(in srgb, var(--uc-bg-soft) 75%, transparent);
+	box-shadow: var(--uc-shadow-xs);
+}
+
+.uc-profile-tab-list { gap: .15rem; }
+
+.uc-profile-tab-item a {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: 2.35rem;
+	border-radius: var(--uc-radius-md);
+	font-size: var(--uc-text-sm);
+	transition: background-color var(--uc-duration) var(--uc-ease),
+		color var(--uc-duration) var(--uc-ease),
+		box-shadow var(--uc-duration) var(--uc-ease);
+}
+
+.uc-profile-tab-item a:hover {
+	background: color-mix(in srgb, var(--uc-bg) 70%, transparent);
+}
+
+.uc-profile-tab-item.is-active a {
+	background: var(--uc-bg);
+	color: var(--uc-text);
+	box-shadow: var(--uc-elev-1), inset 0 0 0 1px color-mix(in srgb, var(--uc-border) 80%, transparent);
+}
+
+/* The account sidebar: a quiet list where the open row is the only one with
+ * a fill. No bar, no dot, no arrow — the fill and the weight carry it. */
+.uc-account-nav-item a {
+	position: relative;
+	border-radius: var(--uc-radius-sm);
+	font-weight: var(--uc-weight-medium);
+	transition: background-color var(--uc-duration) var(--uc-ease), color var(--uc-duration) var(--uc-ease);
+}
+
+.uc-account-nav-item.is-active a {
+	box-shadow: none;
+	font-weight: var(--uc-weight-semibold);
+}
+
+/* ------------------------------------------------------------------ notices */
+
+.uc-notice {
+	gap: .75rem;
+	padding: .8rem .9rem;
+	border-radius: var(--uc-radius-md);
+	border-color: color-mix(in srgb, var(--uc-border) 85%, transparent);
+	box-shadow: var(--uc-shadow-xs);
+	font-size: var(--uc-text-base);
+	line-height: 1.55;
+}
+
+.uc-notice-icon {
+	inline-size: 1.5rem;
+	block-size: 1.5rem;
+	border-radius: var(--uc-radius-xs);
+	font-size: .78rem;
+}
+
+.uc-notice-success,
+.uc-notice-error,
+.uc-notice-info,
+.uc-notice-warning {
+	border-inline-start-width: 3px;
+	border-inline-start-style: solid;
+}
+
+.uc-notice-success { border-inline-start-color: var(--uc-success); }
+.uc-notice-error { border-inline-start-color: var(--uc-danger); }
+.uc-notice-info { border-inline-start-color: var(--uc-primary); }
+.uc-notice-warning { border-inline-start-color: var(--uc-warning); }
+
+/* A raised toast, not a second card in the page: it arrives, it is readable,
+ * and it leaves without moving the page under the pointer. */
+.uc-notices .uc-notice {
+	border-radius: var(--uc-radius-md);
+	box-shadow: var(--uc-elev-4);
+	animation: uc-toast-in 240ms var(--uc-ease);
+}
+
+.uc-empty,
+.uc-restricted,
+.uc-about-empty {
+	position: relative;
+	border: 1px dashed color-mix(in srgb, var(--uc-border-strong) 80%, transparent);
+	border-radius: var(--uc-radius-lg);
+	background:
+		radial-gradient(circle at 50% 0%, var(--uc-primary-soft) 0%, transparent 62%),
+		var(--uc-bg-soft);
+	padding: clamp(1.75rem, 5vw, 2.75rem) var(--uc-space-5);
+	text-align: center;
+	color: var(--uc-text-muted);
+	font-size: var(--uc-text-base);
+	line-height: 1.6;
+}
+
+/* A dotted “nothing here yet” mark used to be drawn here, on top of the panel's
+ * own glyph: two marks for one message. The empty state and the restricted
+ * placeholder draw their icon from the set now, so only that one is shown. */
+
+/* ------------------------------------------------------- dialogs & overlays */
+
+.uc-dialog-backdrop {
+	background: rgb(10 14 20 / .55);
+	backdrop-filter: blur(3px) saturate(.9);
+	animation: uc-fade-in 160ms var(--uc-ease);
+}
+
+.uc-dialog {
+	width: min(28rem, 100%);
+	padding: 1.5rem;
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius-xl);
+	box-shadow: var(--uc-elev-4);
+	animation: uc-dialog-in 220ms var(--uc-ease);
+}
+
+.uc-dialog-text { font-size: var(--uc-text-lg); line-height: 1.55; }
+.uc-dialog-actions { gap: .6rem; }
+
+/* --------------------------------------------------------------- profile hero */
+
+.uc-profile-cover {
+	border-color: color-mix(in srgb, var(--uc-border) 80%, transparent);
+	background: var(--uc-brand-gradient);
+}
+
+/* A cover bar with no photo is the brand's own wash, not an empty frame. */
+.uc-profile-cover:not(.has-cover) {
+	background:
+		radial-gradient(120% 160% at 0% 0%, color-mix(in srgb, var(--uc-primary) 42%, transparent) 0%, transparent 60%),
+		radial-gradient(120% 180% at 100% 0%, color-mix(in srgb, var(--uc-accent) 40%, transparent) 0%, transparent 62%),
+		linear-gradient(120deg, var(--uc-primary), color-mix(in srgb, var(--uc-accent) 65%, var(--uc-primary)));
+}
+
+.uc-profile-header {
+	border-color: color-mix(in srgb, var(--uc-border) 80%, transparent);
+	box-shadow: var(--uc-elev-1);
+	background: var(--uc-bg);
+}
+
+/* The photo sits on the card, framed by the surface it belongs to: a hair of
+ * background as a gap, then the card's own edge. The palette appears in the
+ * cover, once, instead of being repeated around the face. */
+.uc-profile-avatar {
+	position: relative;
+	isolation: isolate;
+}
+
+.uc-profile-avatar img {
+	border: 3px solid var(--uc-bg);
+	box-shadow: 0 0 0 1px var(--uc-hairline), var(--uc-elev-1);
+}
+
+.uc-profile-summary { padding-block-start: .15rem; }
+
+.uc-profile-detail {
+	padding: .18rem .55rem;
+	border-radius: 999px;
+	background: color-mix(in srgb, var(--uc-bg-soft) 80%, transparent);
+	font-size: var(--uc-text-sm);
+}
+
+.uc-profile-detail-icon { opacity: .75; }
+
+.uc-social-link {
+	border-color: var(--uc-hairline);
+	background: transparent;
+	box-shadow: none;
+	font-size: var(--uc-text-xs);
+	font-weight: var(--uc-weight-medium);
+}
+
+.uc-social-link:hover {
+	box-shadow: none;
+	transform: none;
+	border-color: var(--uc-hairline-strong);
+	background: var(--uc-surface-2);
+}
+
+.uc-social-link-icon {
+	background: var(--uc-primary-soft);
+	color: var(--uc-primary-text);
+}
+
+/* The rating figures read as stat chips instead of plain text. */
+.uc-profile-stats { gap: .5rem; }
+
+.uc-profile-stats .uc-rating {
+	padding: .35rem .7rem;
+	border: 1px solid color-mix(in srgb, var(--uc-border) 85%, transparent);
+	border-radius: 999px;
+	background: var(--uc-bg-soft);
+	font-size: var(--uc-text-sm);
+}
+
+.uc-rating-bar { border-block-start-color: color-mix(in srgb, var(--uc-border) 80%, transparent); }
+
+/* ------------------------------------------------------- badges & achievements */
+
+.uc-trophy {
+	padding: .3rem .7rem .3rem .35rem;
+	border-color: color-mix(in srgb, var(--uc-border) 80%, transparent);
+	background: var(--uc-bg);
+	box-shadow: var(--uc-shadow-xs);
+	font-size: var(--uc-text-sm);
+	transition: transform var(--uc-duration) var(--uc-ease), box-shadow var(--uc-duration) var(--uc-ease);
+}
+
+.uc-trophy:hover { transform: translateY(-1px); box-shadow: var(--uc-elev-1); }
+
+/* The tier is a small struck disc in front of the badge's name: one flat
+ * metal per tier, with its own hairline, so a row of achievements reads as a
+ * collection without four competing gradients. */
+.uc-trophy::before {
+	content: "";
+	flex: 0 0 auto;
+	inline-size: .8rem;
+	block-size: .8rem;
+	border-radius: 50%;
+	background: #cfa93c;
+	box-shadow: inset 0 0 0 1px rgb(0 0 0 / .18);
+}
+
+.uc-trophy-tier-silver::before { background: #9aa3ad; }
+.uc-trophy-tier-gold::before { background: #cfa93c; }
+.uc-trophy-tier-bronze::before { background: #b9753c; }
+
+.uc-verified-badge {
+	background: var(--uc-primary);
+	box-shadow: 0 0 0 2px color-mix(in srgb, var(--uc-primary) 25%, transparent);
+}
+
+.uc-status-badge,
+.uc-account-status {
+	padding: .15rem .6rem;
+	font-size: var(--uc-text-xs);
+	letter-spacing: .01em;
+	box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 18%, transparent);
+}
+
+/* --------------------------------------------------------- account dashboard */
+
+.uc-account-header {
+	border-color: var(--uc-hairline);
+	box-shadow: var(--uc-elev-1);
+	background: var(--uc-bg);
+}
+
+.uc-account-body {
+	border-color: var(--uc-hairline);
+	background: var(--uc-bg-soft);
+}
+
+.uc-account-nav {
+	align-self: start;
+	position: sticky;
+	inset-block-start: var(--uc-space-4);
+}
+
+.uc-account-nav-list {
+	padding: .35rem;
+	border: 1px solid color-mix(in srgb, var(--uc-border) 80%, transparent);
+	border-radius: var(--uc-radius-md);
+	background: color-mix(in srgb, var(--uc-bg) 70%, transparent);
+}
+
+.uc-account-avatar img {
+	box-shadow: var(--uc-elev-1);
+	border: 2px solid var(--uc-bg);
+}
+
+/* ------------------------------------------------------------- directory */
+
+.uc-directory-toolbar {
+	padding: .75rem;
+	border: 1px solid color-mix(in srgb, var(--uc-border) 80%, transparent);
+	border-radius: var(--uc-radius-lg);
+	background: color-mix(in srgb, var(--uc-bg) 80%, transparent);
+	box-shadow: var(--uc-shadow-xs);
+	margin-block-end: var(--uc-space-3);
+}
+
+.uc-directory-toolbar:empty { display: none; }
+
+.uc-member-card-grid { gap: .85rem; }
+
+.uc-member-avatar {
+	position: relative;
+	display: inline-block;
+	border-radius: 50%;
+	padding: 2px;
+	background: var(--uc-brand-gradient);
+}
+
+.uc-member-card .uc-member-avatar img { border: 2px solid var(--uc-bg); }
+
+.uc-member-card-grid .uc-member-name { font-size: var(--uc-text-lg); }
+.uc-member-card-grid .uc-member-actions { width: 100%; }
+
+.uc-member-card-grid .uc-member-actions .uc-button-primary {
+	flex: 1 1 auto;
+	background: color-mix(in srgb, var(--uc-primary) 8%, var(--uc-bg));
+	border-color: color-mix(in srgb, var(--uc-primary) 30%, var(--uc-border));
+	color: var(--uc-primary-text);
+	box-shadow: none;
+	text-shadow: none;
+}
+
+.uc-member-card-grid .uc-member-actions .uc-button-primary:hover {
+	background: var(--uc-primary);
+	border-color: var(--uc-primary);
+	color: var(--uc-primary-contrast);
+	box-shadow: var(--uc-elev-2);
+}
+
+/* ------------------------------------------------------- posts & activity */
+
+.uc-post-item,
+.uc-comment-item,
+.uc-bookmark-item,
+.uc-my-post {
+	border-color: color-mix(in srgb, var(--uc-border) 80%, transparent);
+	border-radius: var(--uc-radius-md);
+	background: var(--uc-bg);
+	box-shadow: var(--uc-shadow-xs);
+	transition: border-color var(--uc-duration) var(--uc-ease),
+		box-shadow var(--uc-duration) var(--uc-ease),
+		transform var(--uc-duration) var(--uc-ease);
+}
+
+.uc-post-item:hover,
+.uc-comment-item:hover,
+.uc-bookmark-item:hover,
+.uc-my-post:hover {
+	border-color: color-mix(in srgb, var(--uc-primary) 30%, var(--uc-border));
+	box-shadow: var(--uc-elev-1);
+}
+
+.uc-post-title { font-size: var(--uc-text-lg); letter-spacing: -.01em; }
+.uc-post-meta,
+.uc-comment-meta,
+.uc-bookmark-item-meta { font-size: var(--uc-text-xs); }
+
+.uc-post-excerpt { color: var(--uc-text-muted); font-size: var(--uc-text-base); line-height: 1.65; }
+
+/* ---------------------------------------------------------------- bookmarks */
+
+.uc-bookmark {
+	border-radius: var(--uc-radius-md);
+	font-size: var(--uc-text-sm);
+}
+
+.uc-bookmark.is-active { background: var(--uc-primary-soft); }
+
+/* --------------------------------------------------------------- auth screens
+ *
+ * Sign-in, registration and password reset share one shell: a brand aside on
+ * a wide screen, a centred card on a narrow one. The aside is decorative and
+ * away from the tab order; the form is always the first thing a keyboard
+ * reaches.
+ */
+
+.uc-auth-shell {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: clamp(1.25rem, 3vw, 2.5rem);
+	max-inline-size: var(--uc-container);
+	margin-inline: auto;
+	align-items: stretch;
+}
+
+/* The modern shell replaces the single centred column with a two-panel
+ * layout, so the wrapper stops constraining the width itself. */
+.uc-auth { max-inline-size: none; margin-inline: 0; }
+
+.uc-auth-aside { display: none; }
+
+.uc-auth-card {
+	display: flex;
+	flex-direction: column;
+	gap: var(--uc-space-3);
+	min-width: 0;
+	inline-size: 100%;
+	max-inline-size: 34rem;
+	margin-inline: auto;
+}
+
+.uc-auth-brand {
+	display: flex;
+	align-items: center;
+	gap: .65rem;
+	margin-block-end: .25rem;
+	color: var(--uc-text);
+	text-decoration: none;
+}
+
+.uc-auth-mark {
+	display: inline-grid;
+	place-items: center;
+	flex: 0 0 auto;
+	inline-size: 2.4rem;
+	block-size: 2.4rem;
+	border-radius: var(--uc-radius-md);
+	background: var(--uc-brand-gradient);
+	color: #fff;
+	box-shadow: var(--uc-elev-2);
+}
+
+.uc-auth-mark svg { inline-size: 1.25rem; block-size: 1.25rem; display: block; }
+
+.uc-auth-brand-name {
+	font-size: var(--uc-text-base);
+	font-weight: 700;
+	letter-spacing: -.01em;
+	line-height: 1.2;
+}
+
+.uc-auth-brand-note {
+	display: block;
+	font-size: var(--uc-text-xs);
+	font-weight: 500;
+	color: var(--uc-text-muted);
+}
+
+/* The form card itself: raised, round, with a soft brand halo behind it. */
+.uc-auth-card .uc-form {
+	padding: clamp(1.35rem, 4vw, 2rem);
+	border-radius: var(--uc-radius-xl);
+	box-shadow: var(--uc-elev-3);
+}
+
+.uc-auth-card .uc-form-title {
+	font-size: var(--uc-text-2xl);
+	margin-block-end: .25rem;
+}
+
+.uc-auth-card .uc-form-title + .uc-fields { margin-block-start: .75rem; }
+
+.uc-auth-card .uc-submit {
+	min-block-size: 2.9rem;
+	font-size: var(--uc-text-base);
+}
+
+.uc-auth-card .uc-form-links {
+	justify-content: center;
+	gap: .35rem 1.25rem;
+	padding-block-start: .35rem;
+}
+
+.uc-auth-footnote {
+	margin: 0;
+	text-align: center;
+	font-size: var(--uc-text-xs);
+	color: var(--uc-text-muted);
+}
+
+@media (min-width: 900px) {
+	.uc-auth-shell { grid-template-columns: minmax(0, 1.05fr) minmax(360px, .95fr); }
+
+	.uc-auth-card { max-inline-size: none; margin-inline: 0; }
+
+	.uc-auth-aside {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: var(--uc-space-5);
+		padding: clamp(1.75rem, 3vw, 2.75rem);
+		border: 1px solid color-mix(in srgb, var(--uc-border) 70%, transparent);
+		border-radius: var(--uc-radius-xl);
+		background:
+			radial-gradient(120% 120% at 0% 0%, color-mix(in srgb, var(--uc-primary) 30%, transparent) 0%, transparent 55%),
+			radial-gradient(100% 100% at 100% 100%, color-mix(in srgb, var(--uc-accent) 26%, transparent) 0%, transparent 55%),
+			var(--uc-wash);
+		box-shadow: var(--uc-elev-1);
+		overflow: hidden;
+		position: relative;
+	}
+
+	/* A quiet grid of dots over the wash: texture, not noise. */
+	.uc-auth-aside::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		background-image: radial-gradient(circle, color-mix(in srgb, var(--uc-text) 12%, transparent) 1px, transparent 1px);
+		background-size: 18px 18px;
+		opacity: .35;
+		mask-image: linear-gradient(180deg, #000 0%, transparent 75%);
+		pointer-events: none;
+	}
+
+	.uc-auth-aside > * { position: relative; z-index: 1; }
+
+	.uc-auth-aside-title {
+		margin: 0;
+		font-size: clamp(1.3rem, 1rem + 1vw, var(--uc-text-2xl));
+		font-weight: 700;
+		letter-spacing: -.025em;
+		line-height: 1.25;
+		color: var(--uc-text);
+		text-wrap: balance;
+	}
+
+	.uc-auth-aside-text {
+		margin: var(--uc-space-3) 0 0;
+		max-inline-size: 34ch;
+		font-size: var(--uc-text-base);
+		line-height: 1.65;
+		color: var(--uc-text-muted);
+	}
+
+	.uc-auth-aside-list {
+		display: grid;
+		gap: .7rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.uc-auth-aside-list li {
+		position: relative;
+		padding-inline-start: 1.75rem;
+		font-size: var(--uc-text-sm);
+		line-height: 1.5;
+		color: var(--uc-text);
+	}
+
+	/* The tick sits in a small ring; both are drawn, no asset is fetched. */
+	.uc-auth-aside-list li::before {
+		content: "";
+		position: absolute;
+		inset-inline-start: 0;
+		inset-block-start: .1rem;
+		inline-size: 1.2rem;
+		block-size: 1.2rem;
+		border-radius: 50%;
+		background-color: color-mix(in srgb, var(--uc-primary) 22%, var(--uc-bg));
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232f6fed' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E");
+		background-repeat: no-repeat;
+		background-position: center;
+		background-size: .72rem .72rem;
+		box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--uc-primary) 45%, transparent);
+	}
+}
+
+/* ------------------------------------------------------------- loading states
+ *
+ * Skeletons keep the page's shape while data arrives, so a slow request reads
+ * as a page still loading rather than a page that failed.
+ */
+
+.uc-skeleton {
+	position: relative;
+	overflow: hidden;
+	border-radius: var(--uc-radius-sm);
+	background: color-mix(in srgb, var(--uc-text-muted) 12%, var(--uc-bg));
+	color: transparent !important;
+	user-select: none;
+}
+
+.uc-skeleton::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	transform: translateX(-100%);
+	background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--uc-bg) 65%, transparent), transparent);
+	animation: uc-shimmer 1.4s var(--uc-ease-in-out) infinite;
+}
+
+.uc-skeleton-line { block-size: .85rem; margin-block: .45rem; }
+.uc-skeleton-line.is-title { block-size: 1.35rem; inline-size: 42%; }
+.uc-skeleton-line.is-short { inline-size: 60%; }
+.uc-skeleton-line.is-medium { inline-size: 80%; }
+
+.uc-skeleton-card {
+	display: grid;
+	gap: .65rem;
+	padding: var(--uc-space-4);
+	border: 1px solid var(--uc-border);
+	border-radius: var(--uc-radius-md);
+	background: var(--uc-bg);
+}
+
+.uc-skeleton-card .uc-skeleton-line:last-child { margin-block-end: 0; }
+
+.uc-skeleton-avatar {
+	inline-size: 3rem;
+	block-size: 3rem;
+	border-radius: 50%;
+}
+
+.uc-skeleton-row { display: flex; align-items: center; gap: .85rem; }
+
+/* ------------------------------------------------------------- motion */
+
+@keyframes uc-shimmer {
+	100% { transform: translateX(100%); }
+}
+
+@keyframes uc-toast-in {
+	from { opacity: 0; transform: translateY(-8px) scale(.98); }
+	to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes uc-dialog-in {
+	from { opacity: 0; transform: translateY(10px) scale(.97); }
+	to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes uc-fade-in {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+
+@keyframes uc-slide-in {
+	from { opacity: 0; transform: translateY(-3px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.uc-button,
+	.uc-input,
+	.uc-select,
+	.uc-textarea,
+	.uc-member-card,
+	.uc-trophy,
+	.uc-post-item,
+	.uc-comment-item,
+	.uc-bookmark-item,
+	.uc-my-post { transition: none; }
+
+	.uc-button:hover,
+	.uc-member-card:hover,
+	.uc-trophy:hover,
+	.uc-social-link:hover { transform: none; }
+
+	.uc-skeleton::after { animation: none; }
+	.uc-notices .uc-notice,
+	.uc-dialog,
+	.uc-dialog-backdrop,
+	.uc-field-error { animation: none; }
+}
+
+/* --------------------------------------------------------------- responsive */
+
+@media (max-width: 782px) {
+	.uc-account-nav { position: static; }
+
+	.uc-profile-tabs { border-radius: var(--uc-radius-md); }
+	.uc-profile-tab-item a { min-block-size: 2.25rem; padding: .5rem .8rem; }
+
+	/* Touch targets: the smallest control the plugin draws is 44px tall. */
+	.uc-button,
+	.uc-button-small,
+	.uc-input,
+	.uc-select { min-block-size: 2.75rem; }
+
+	.uc-button-small { font-size: var(--uc-text-sm); }
+	.uc-dialog { border-radius: var(--uc-radius-lg); }
+}
+
+/* ------------------------------------------------------------------- print */
+
+@media print {
+	.uc-profile-tabs,
+	.uc-profile-actions,
+	.uc-account-nav,
+	.uc-notices { display: none !important; }
+
+	.uc-profile-header,
+	.uc-panel,
+	.uc-form { box-shadow: none; }
+}
+
+/* The aside's decoration: three soft orbs in the palette, behind everything. */
+@media (min-width: 900px) {
+	.uc-auth-card > .uc-auth-brand { display: none; }
+
+	.uc-auth-orb {
+		position: absolute;
+		border-radius: 50%;
+		filter: blur(1px);
+		opacity: .45;
+		pointer-events: none;
+		background: radial-gradient(circle at 30% 30%, color-mix(in srgb, var(--uc-accent) 55%, #fff), color-mix(in srgb, var(--uc-primary) 35%, transparent));
+	}
+
+	.uc-auth-orb-1 { inline-size: 11rem; block-size: 11rem; inset-block-end: -3rem; inset-inline-end: -2.5rem; }
+	.uc-auth-orb-2 { inline-size: 5.5rem; block-size: 5.5rem; inset-block-start: 38%; inset-inline-end: 12%; opacity: .3; }
+	.uc-auth-orb-3 { inline-size: 3.5rem; block-size: 3.5rem; inset-block-end: 18%; inset-inline-start: -1.25rem; opacity: .25; }
+}
+
+/* While a tab is fetched, the panel keeps its frame and shows the skeleton
+ * instead of ghosting the previous tab: the old markup is hidden, not dimmed,
+ * so two screens are never visible at once. */
+.uc-tab-skeleton { display: none; }
+
+[data-uc-tab-panel].uc-is-loading { opacity: 1; }
+
+[data-uc-tab-panel].uc-is-loading > *:not(.uc-tab-skeleton) { display: none !important; }
+
+[data-uc-tab-panel].uc-is-loading .uc-tab-skeleton { display: block; animation: uc-fade-in 160ms var(--uc-ease); }
+
+/* ==================================================================== icons
+ *
+ * One icon system for the whole front end.
+ *
+ * Every glyph is an inline SVG drawn by Usercraft\Icons: a 24×24 box, a 1.75
+ * stroke, round caps and `currentColor`. Nothing here draws a picture of its
+ * own any more — the old empty tiles and CSS-drawn dots are gone, so an icon
+ * can never be a placeholder, and a glyph added by an add-on lands in the same
+ * grid as the rest. Sizing is in `em`, so an icon follows the text it sits
+ * beside: a nav row, a notice and a button all keep the same weight without a
+ * size being passed around.
+ */
+
+.uc-icon {
+	display: inline-block;
+	flex: 0 0 auto;
+	inline-size: 1.15em;
+	block-size: 1.15em;
+	vertical-align: -.16em;
+	overflow: visible;
+	color: currentColor;
+	pointer-events: none;
+}
+
+/* An arrow or a chevron points where the text reads: in a right-to-left
+ * language that is the other way, and the glyph follows instead of lying. */
+[dir="rtl"] .uc-icon-flip { transform: scaleX(-1); }
+
+/* Contextual colour: an icon says what it means, not just that it exists. */
+.uc-icon-tone-danger { color: var(--uc-danger-text); }
+
+/* Icons that sit beside a label in a button or a link keep their own weight:
+ * a filled primary button paints them in its own contrast colour. */
+.uc-button .uc-icon { opacity: .95; }
+.uc-button-primary .uc-icon,
+.uc-button-danger .uc-icon { color: currentColor; }
+
+/* ------------------------------------------------------- account navigation */
+
+/* The section tile: the icon lives in a rounded square that takes the accent
+ * when its row is open. This replaces the empty spans the CSS used to draw
+ * dots inside. */
+.uc-tab-icon {
+	display: inline-grid;
+	place-items: center;
+	flex: 0 0 auto;
+	inline-size: 2rem;
+	block-size: 2rem;
+	border-radius: var(--uc-radius-sm);
+	background: color-mix(in srgb, var(--uc-text-muted) 11%, transparent);
+	color: var(--uc-text-muted);
+	font-size: 1rem;
+	transition: background-color var(--uc-duration) var(--uc-ease),
+		color var(--uc-duration) var(--uc-ease),
+		box-shadow var(--uc-duration) var(--uc-ease);
+}
+
+.uc-tab-icon .uc-icon { inline-size: 1.05rem; block-size: 1.05rem; }
+
+.uc-account-nav-item.is-active .uc-tab-icon,
+.uc-account-nav-item a:hover .uc-tab-icon {
+	background: var(--uc-primary-soft);
+	color: var(--uc-primary-text);
+}
+
+.uc-account-nav-item.is-active .uc-tab-icon { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--uc-primary) 22%, transparent); }
+
+/* --------------------------------------------------------- profile tabs */
+
+.uc-profile-tab-item a .uc-icon { color: var(--uc-text-muted); }
+
+.uc-profile-tab-item.is-active .uc-icon,
+.uc-profile-tab-item a:hover .uc-icon { color: var(--uc-primary-text); }
+
+/* ------------------------------------------------------------- notices */
+
+/* The badge on a notice is the message's own glyph on its colour: a tick, a
+ * cross, an “i” or a triangle — never a letter in a circle. */
+.uc-notice-icon {
+	inline-size: 1.6rem;
+	block-size: 1.6rem;
+	border-radius: var(--uc-radius-sm);
+	display: inline-grid;
+	place-items: center;
+	flex: 0 0 auto;
+}
+
+.uc-notice-icon .uc-icon { inline-size: 1rem; block-size: 1rem; }
+
+/* ------------------------------------------------------------- search */
+
+.uc-search-icon {
+	display: inline-flex;
+	align-items: center;
+	color: var(--uc-text-muted);
+	opacity: 1;
+}
+
+.uc-search-icon .uc-icon { inline-size: 1.05rem; block-size: 1.05rem; }
+
+/* --------------------------------------------------------- profile detail */
+
+.uc-profile-detail-icon {
+	display: inline-flex;
+	align-items: center;
+	color: var(--uc-text-muted);
+	opacity: 1;
+}
+
+.uc-profile-detail-icon .uc-icon { inline-size: .95rem; block-size: .95rem; }
+
+.uc-profile-detail a:hover .uc-icon { color: var(--uc-primary-text); }
+
+/* ------------------------------------------------------- empty and locked */
+
+.uc-empty .uc-icon,
+.uc-about-empty .uc-icon {
+	display: block;
+	margin-inline: auto;
+	margin-block-end: var(--uc-space-2);
+	color: var(--uc-text-muted);
+	opacity: .7;
+	inline-size: 1.6rem;
+	block-size: 1.6rem;
+}
+
+.uc-restricted-icon {
+	display: inline-grid;
+	place-items: center;
+	inline-size: 2.6rem;
+	block-size: 2.6rem;
+	margin-inline: auto;
+	margin-block-end: var(--uc-space-3);
+	border-radius: 50%;
+	background: color-mix(in srgb, var(--uc-text-muted) 12%, transparent);
+	color: var(--uc-text-muted);
+}
+
+.uc-restricted-icon .uc-icon { inline-size: 1.3rem; block-size: 1.3rem; }
+
+/* ----------------------------------------------------------- uploads */
+
+.uc-upload-cam .uc-icon,
+.uc-upload-icon-btn .uc-icon { inline-size: 1rem; block-size: 1rem; }
+
+.uc-upload-drop { display: inline-flex; flex-direction: column; align-items: center; gap: .4rem; }
+.uc-upload-cam { display: inline-flex; color: var(--uc-primary-text); }
+
+.uc-upload-icon-btn {
+	display: inline-grid;
+	place-items: center;
+	inline-size: 2rem;
+	block-size: 2rem;
+}
+
+/* ------------------------------------------------------- social chips */
+
+.uc-social-link-icon .uc-icon { inline-size: .95rem; block-size: .95rem; }
+
+/* --------------------------------------------------------- panel headings */
+
+.uc-panel-title .uc-icon { color: var(--uc-primary-text); }
+
+/* ---------------------------------------------------------- bookmarks */
+
+.uc-bookmark .uc-bookmark-icon { display: inline-flex; color: currentColor; }
+
+.uc-bookmark .uc-bookmark-icon .uc-icon {
+	inline-size: 1.05rem;
+	block-size: 1.05rem;
+	transition: fill var(--uc-duration) var(--uc-ease);
+}
+
+.uc-bookmark.is-active .uc-bookmark-icon .uc-icon { fill: currentColor; fill-opacity: .16; }
+
+/* ------------------------------------------------------- media edit */
+
+.uc-media-edit-icon {
+	display: inline-flex;
+	align-items: center;
+	color: currentColor;
+}
+
+.uc-media-edit-icon .uc-icon { inline-size: 1rem; block-size: 1rem; }
+
+/* --------------------------------------------------------- sign out etc. */
+
+.uc-signout .uc-icon { opacity: .85; }
+
+/* -------------------------------------------------------------- motion */
+
+@media (prefers-reduced-motion: reduce) {
+	.uc-icon,
+	.uc-tab-icon,
+	.uc-bookmark .uc-bookmark-icon .uc-icon { transition: none; }
+}
+
+/* An empty panel shows what it is waiting for: the inbox glyph is a block of
+ * its own above the sentence, so the list line is never a bare paragraph with
+ * a dot. */
+.uc-empty-icon { display: block; }
+.uc-search-reset .uc-icon { inline-size: .95em; block-size: .95em; margin-inline-end: .3rem; }
+.uc-pagination-list .uc-icon { vertical-align: -.2em; }
+
+/* The sign-in mark is the same shield as the rest of the set, at the size the
+ * panel gives it, so the icon is drawn with the shared stroke and weight. */
+.uc-auth-mark .uc-icon { inline-size: 60%; block-size: 60%; }
+
+/* ====================================================== UserCraft ink (v1.2)
+ *
+ * The product's second visual generation: quiet chrome, flat planes, one
+ * accent and type that carries the hierarchy.
+ *
+ * What changed, and why:
+ *
+ * - Surfaces are flat with a single hairline. A gradient behind a card, a
+ *   second border inside it and a scrim under a list made every screen look
+ *   busier than the content in it; the content is the contrast now.
+ * - Weight carries rank. Titles are 600, controls and labels 500, body 400 —
+ *   instead of nearly everything being bold and then shouting with shadows.
+ * - One radius family (a 10px base, derived) and one elevation family, so a
+ *   card, a field and a chip belong to the same object language.
+ * - States are designed, not inherited: hover shifts one surface step, focus
+ *   is a soft ring around the control, pressing moves the fill — never the
+ *   layout. Everything is a transition on colour, so nothing jumps.
+ * - The palette stays the site owner's: every colour below is a `--uc-*`
+ *   token, so the appearance screen, a preset and a dark device all move the
+ *   whole system at once. No literal colour appears in a component.
+ *
+ * Riding on top of the layers above keeps every class name, hook and control
+ * exactly where it was: this is the same interface, drawn once more.
+ */
+
+/* ------------------------------------------------------------ type & rhythm */
+
+.uc-auth,
+.uc-profile,
+.uc-profile-edit,
+.uc-submission,
+.uc-account,
+.uc-directory,
+.uc-my-posts,
+.uc-form,
+.uc-panel,
+.uc-member-card {
+	letter-spacing: -.005em;
+	line-height: var(--uc-leading-normal);
+}
+
+/* A title is one step louder than its body, never two sizes and a shadow. */
+.uc-form-title,
+.uc-panel-title,
+.uc-section-title,
+.uc-heading {
+	font-size: var(--uc-text-lg);
+	font-weight: var(--uc-weight-semibold);
+	line-height: var(--uc-leading-tight);
+	letter-spacing: -.015em;
+}
+
+.uc-directory-title {
+	font-size: var(--uc-text-2xl);
+	font-weight: var(--uc-weight-semibold);
+	line-height: var(--uc-leading-tight);
+	letter-spacing: -.025em;
+}
+
+.uc-profile-name,
+.uc-account-name {
+	font-weight: var(--uc-weight-semibold);
+	letter-spacing: -.025em;
+	line-height: 1.15;
+}
+
+.uc-member-name,
+.uc-post-title,
+.uc-my-post-title {
+	font-weight: var(--uc-weight-semibold);
+	letter-spacing: -.012em;
+	line-height: var(--uc-leading-snug);
+}
+
+/* Prose keeps its paragraphs off the ragged edge. */
+.uc-panel-description,
+.uc-about-value,
+.uc-post-excerpt,
+.uc-field-help {
+	text-wrap: pretty;
+}
+
+.uc-panel-description,
+.uc-field-help,
+.uc-field-hint-check,
+.uc-applies {
+	color: var(--uc-text-muted);
+	font-size: var(--uc-text-sm);
+	line-height: var(--uc-leading-snug);
+}
+
+/* Figures that are scanned in a column line up: statistics, counters, dates. */
+.uc-profile-stats,
+.uc-rating,
+.uc-trophy,
+.uc-post-meta time,
+.uc-comment-meta time,
+.uc-bookmark-item-meta {
+	font-variant-numeric: tabular-nums;
+}
+
+/* --------------------------------------------------------------- surfaces */
+
+/* A panel inside the account area is a section, not a card inside a card:
+ * the account body already draws the plane, so the panel drops its own
+ * border and shadow instead of stacking a second frame. */
+.uc-account-body .uc-panel,
+.uc-account-body .uc-form {
+	border-color: transparent;
+	box-shadow: none;
+	background: transparent;
+}
+
+.uc-panel-description { margin-block-start: 0; }
+
+/* A hairline, then air. */
+.uc-divider {
+	border-block-start-color: var(--uc-hairline);
+	margin-block: var(--uc-space-5);
+}
+
+/* ------------------------------------------------------------------ buttons */
+
+.uc-button-danger:hover {
+	background: color-mix(in srgb, var(--uc-danger) 88%, #000);
+	border-color: color-mix(in srgb, var(--uc-danger) 72%, #000);
+}
+
+.uc-button-ghost { font-weight: var(--uc-weight-medium); }
+
+.uc-button-ghost:hover {
+	background: var(--uc-surface-2);
+	color: var(--uc-text);
+}
+
+/* The icon in a button sits on the text's baseline, at the text's weight. */
+.uc-button .uc-icon { opacity: .9; }
+
+/* ------------------------------------------------------------------- fields */
+
+/* A field is a plane with a hairline, and focus is the only thing that
+ * changes its colour: the ring is outside the box, so it never resizes it. */
+.uc-form .uc-input,
+.uc-form .uc-select,
+.uc-form .uc-textarea,
+.uc-form .uc-file,
+.uc-repeater-row .uc-input,
+.uc-repeater-row .uc-select,
+.uc-about-add-form .uc-textarea,
+.uc-input,
+.uc-select,
+.uc-textarea {
+	border-color: var(--uc-hairline-strong);
+	background-color: var(--uc-bg);
+	box-shadow: none;
+}
+
+.uc-form .uc-input:hover,
+.uc-form .uc-select:hover,
+.uc-form .uc-textarea:hover,
+.uc-input:hover {
+	border-color: color-mix(in srgb, var(--uc-text) 26%, transparent);
+}
+
+.uc-form .uc-input:focus,
+.uc-form .uc-select:focus,
+.uc-form .uc-textarea:focus,
+.uc-input:focus,
+.uc-select:focus,
+.uc-textarea:focus {
+	border-color: var(--uc-primary);
+	box-shadow: var(--uc-ring);
+}
+
+/* A box that is showing a stored value, not asking a question. */
+.uc-form .uc-textarea,
+.uc-about-add-form .uc-textarea {
+	background-color: var(--uc-surface-2);
+}
+
+.uc-form .uc-textarea:focus,
+.uc-about-add-form .uc-textarea:focus {
+	background-color: var(--uc-bg);
+}
+
+.uc-label {
+	font-size: var(--uc-text-sm);
+	font-weight: var(--uc-weight-medium);
+	letter-spacing: 0;
+	color: var(--uc-text);
+}
+
+/* An error is a sentence under its box, tinted, not a badge in the gutter. */
+.uc-field-error {
+	font-weight: var(--uc-weight-medium);
+	color: var(--uc-danger-text);
+}
+
+/* --------------------------------------------------------------------- tabs */
+
+/* The strip belongs to the card: one hairline under the header, the tabs on
+ * the same plane, and the open one marked by weight and a soft fill rather
+ * than by a floating pill with its own frame. */
+.uc-profile-tabs {
+	margin-block-start: 0;
+	padding: .4rem clamp(var(--uc-space-4), 3vw, var(--uc-space-5));
+	border: 0;
+	border-block-start: 1px solid var(--uc-hairline);
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+}
+
+/* The glyph and its label are two parts of one control: without a gap of its
+ * own the title sat against the icon's tile. */
+.uc-profile-tab-item a {
+	gap: .5rem;
+	color: var(--uc-text-muted);
+	font-weight: var(--uc-weight-medium);
+}
+
+.uc-profile-tab-item a:hover {
+	background: var(--uc-surface-2);
+	color: var(--uc-text);
+}
+
+.uc-profile-tab-item.is-active a {
+	background: var(--uc-bg-soft);
+	color: var(--uc-text);
+	font-weight: var(--uc-weight-semibold);
+	box-shadow: inset 0 0 0 1px var(--uc-hairline);
+}
+
+/* ------------------------------------------------------------------ notices */
+
+/* A notice is a tinted plane of its own colour, with one edge to say which
+ * colour it is — not a white card wearing a coloured stripe. */
+.uc-notice {
+	border-color: var(--uc-hairline);
+	border-radius: var(--uc-radius-md);
+	box-shadow: none;
+}
+
+.uc-notice-success { background: color-mix(in srgb, var(--uc-success) 7%, var(--uc-bg)); }
+.uc-notice-error { background: color-mix(in srgb, var(--uc-danger) 7%, var(--uc-bg)); }
+.uc-notice-info { background: color-mix(in srgb, var(--uc-primary) 7%, var(--uc-bg)); }
+.uc-notice-warning { background: color-mix(in srgb, var(--uc-warning) 9%, var(--uc-bg)); }
+
+.uc-notice-success,
+.uc-notice-error,
+.uc-notice-info,
+.uc-notice-warning {
+	border-inline-start-width: 2px;
+	border-inline-start-style: solid;
+}
+
+/* ------------------------------------------------------- dialogs & overlays */
+
+.uc-dialog-backdrop {
+	background: rgb(10 14 20 / .42);
+	backdrop-filter: blur(4px) saturate(.96);
+}
+
+.uc-dialog {
+	width: min(27rem, 100%);
+	padding: 1.4rem;
+	border-color: var(--uc-hairline);
+	border-radius: var(--uc-radius-lg);
+	box-shadow: var(--uc-elev-4);
+}
+
+.uc-dialog-text {
+	font-size: var(--uc-text-base);
+	line-height: var(--uc-leading-snug);
+	color: var(--uc-text-muted);
+}
+
+.uc-dialog-actions { justify-content: flex-end; }
+
+/* --------------------------------------------------------------- empty states */
+
+/* Nothing here yet is a quiet fact, not a dashed box: the plane stays, the
+ * glyph says what is missing, and the sentence is the size of the rest. */
+.uc-empty,
+.uc-restricted,
+.uc-about-empty {
+	border-style: solid;
+	border-color: var(--uc-hairline);
+	border-radius: var(--uc-radius-lg);
+	background: var(--uc-bg-soft);
+	color: var(--uc-text-muted);
+	font-size: var(--uc-text-sm);
+}
+
+/* ------------------------------------------------------------------ profile
+ *
+ * One card, not a picture pasted above a boxed block: the cover, the header,
+ * the tab strip and everything under them are drawn on the profile's own
+ * plane. The frame is drawn once, at the root, so no seam can open between
+ * the cover and the header — and the palette's background is what the page
+ * shows instead of the site theme's while every component stayed white, which
+ * is why a new theme looked like it had not applied. */
+
+.uc-profile,
+.uc-account {
+	position: relative;
+	background: var(--uc-bg);
+	border: 1px solid var(--uc-hairline);
+	border-radius: var(--uc-radius-lg);
+	/* `clip` rounds the cover's corners without turning the profile into a
+	 * scroll container, so the account sidebar keeps sticking. */
+	overflow: clip;
+}
+
+.uc-profile-cover,
+.uc-account-cover {
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+}
+
+.uc-profile-header,
+.uc-account-header,
+.uc-account-header.has-media {
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+	background: transparent;
+}
+
+/* The account body is the card's own lower half: the panel colour separates
+ * it from the header with one hairline, not with a frame of its own. */
+.uc-account-body {
+	border: 0;
+	border-block-start: 1px solid var(--uc-hairline);
+	border-radius: 0;
+}
+
+.uc-profile-body { margin-block-start: var(--uc-space-3); }
+
+.uc-profile-body .uc-panel,
+.uc-profile-body .uc-form {
+	border-color: transparent;
+	box-shadow: none;
+	background: transparent;
+}
+
+.uc-profile-body .uc-panel + .uc-panel,
+.uc-profile-body .uc-form + .uc-form {
+	border-block-start: 1px solid var(--uc-hairline);
+	border-radius: 0;
+}
+
+/* The name is the loudest text on the card, and that is all it is: at 1.6rem
+ * it shouted over the cover and the panel titles under it. */
+.uc-profile-name {
+	font-size: 1.35rem;
+}
+
+/* Details are a quiet line of facts under the name, not a row of pills: the
+ * chips were competing with the actions on the same line. */
+.uc-profile-detail {
+	padding: 0;
+	border-radius: 0;
+	background: transparent;
+	color: var(--uc-text-muted);
+	font-size: var(--uc-text-sm);
+}
+
+.uc-profile-detail-icon { opacity: 1; color: var(--uc-text-muted); }
+.uc-profile-detail:hover .uc-icon,
+.uc-profile-detail a:hover .uc-icon { color: var(--uc-primary-text); }
+
+/* The statistics are one inline row of numbers with their own labels, using
+ * the accent for the value and the muted ink for the name. */
+.uc-profile-stats .uc-rating {
+	padding: .2rem .6rem .2rem 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	color: var(--uc-text-muted);
+}
+
+.uc-profile-stats .uc-rating strong,
+.uc-profile-stats .uc-rating b {
+	color: var(--uc-text);
+	font-weight: var(--uc-weight-semibold);
+}
+
+/* An engine that does not know `overflow: clip` drops the whole declaration,
+ * so the card stays square at the top and the cover's photo pokes out of the
+ * frame. There the cover rounds its own top corners and does the clipping
+ * itself: the same shape, drawn by the element that needs it. */
+@supports not (overflow: clip) {
+	.uc-profile,
+	.uc-account { overflow: visible; }
+
+	.uc-profile-cover,
+	.uc-account-cover {
+		border-radius: var(--uc-radius-lg) var(--uc-radius-lg) 0 0;
+		overflow: hidden;
+	}
+}
+
+/* ------------------------------------------------------------ page planes
+ *
+ * The palette's background is a screen surface, not a property of the profile
+ * alone: on a theme whose page is white, a preset with a tinted background
+ * changed the profile and nothing else, so the directory, a member's own
+ * submissions and the sign-in screens still looked like the site they had been
+ * dropped into. Each of those screens paints the same plane at its own root, with
+ * the rounding the profile card uses, and the rows inside step up one surface
+ * so a card is still a card on it. */
+
+.uc-directory,
+.uc-my-posts,
+.uc-auth {
+	background: var(--uc-bg);
+	border-radius: var(--uc-radius-lg);
+	padding: clamp(var(--uc-space-3), 3vw, var(--uc-space-5));
+}
+
+/* Inside the profile's or the account's own card the plane is already drawn,
+ * so a tab's list stays flush instead of stacking a second frame. */
+.uc-profile-body .uc-directory,
+.uc-profile-body .uc-my-posts,
+.uc-account-body .uc-directory,
+.uc-account-body .uc-my-posts {
+	background: transparent;
+	border-radius: 0;
+	padding: 0;
+}
+
+.uc-directory .uc-directory-toolbar,
+.uc-directory .uc-member-card,
+.uc-my-posts .uc-my-post,
+.uc-auth-card .uc-form {
+	background: var(--uc-bg-soft);
+}
+
+/* ------------------------------------------------------------- directory */
+
+.uc-directory-toolbar {
+	border-color: var(--uc-hairline);
+	background: var(--uc-bg);
+	box-shadow: none;
+}
+
+.uc-member-avatar {
+	padding: 0;
+	background: none;
+	box-shadow: 0 0 0 1px var(--uc-hairline);
+}
+
+.uc-member-card .uc-member-avatar img { border: 2px solid var(--uc-bg); }
+
+/* A member card's own action is the quiet one: the accent belongs to the
+ * single primary action on the screen, not to every card in a grid. */
+.uc-member-card-grid .uc-member-actions .uc-button-primary {
+	background: var(--uc-surface-2);
+	border-color: var(--uc-hairline);
+	color: var(--uc-text);
+}
+
+.uc-member-card-grid .uc-member-actions .uc-button-primary:hover {
+	background: var(--uc-primary-soft);
+	border-color: color-mix(in srgb, var(--uc-primary) 28%, var(--uc-border));
+	color: var(--uc-primary-text);
+}
+
+/* ------------------------------------------------------- posts and activity */
+
+.uc-post-item,
+.uc-comment-item,
+.uc-bookmark-item,
+.uc-my-post {
+	border-color: var(--uc-hairline);
+	box-shadow: none;
+}
+
+.uc-post-item:hover,
+.uc-comment-item:hover,
+.uc-bookmark-item:hover,
+.uc-my-post:hover {
+	border-color: var(--uc-hairline-strong);
+	box-shadow: var(--uc-shadow-xs);
+}
+
+/* -------------------------------------------------------------- auth screens */
+
+.uc-auth-mark {
+	background: var(--uc-primary);
+	box-shadow: none;
+}
+
+/* The sign-in panel keeps the palette as its one flourish; the orbs and the
+ * dotted field behind them were a second decoration on the same idea. */
+.uc-auth-orb { display: none; }
+
+/* --------------------------------------------------------------- motion & RTL */
+
+/* Colour and shadow move; geometry does not. A pointer that returns to the
+ * same pixel finds the same element. */
+@media (prefers-reduced-motion: no-preference) {
+	.uc-button,
+	.uc-input,
+	.uc-select,
+	.uc-textarea,
+	.uc-profile-tab-item a,
+	.uc-social-link,
+	.uc-member-card,
+	.uc-post-item {
+		transition-timing-function: var(--uc-ease);
+	}
+}
+
+/* In a right-to-left language the same rules hold: every inset, margin and
+ * padding above is logical, so only the glyphs mirror (see the icon layer). */
+
+/* --------------------------------------------------------------- small screens */
+
+/* The flat planes need a little less padding on a phone, and the header's
+ * details wrap as a list rather than a line of pills. */
+@media (max-width: 600px) {
+	.uc-form-title,
+	.uc-panel-title,
+	.uc-section-title,
+	.uc-heading { font-size: var(--uc-text-base); }
+
+	.uc-dialog {
+		width: min(24rem, calc(100vw - 1.5rem));
+		padding: 1.15rem;
+	}
+
+	.uc-notice { padding: .7rem .8rem; }
+
+	.uc-profile-name { font-size: 1.15rem; }
+	.uc-profile-tabs { padding-inline: var(--uc-space-4); }
+}
+
+/* ---------------------------------------------------------- the name block
+ *
+ * The name, the details, the networks and the rating figures are the children
+ * of one column, and the column's own `gap` is the space between them. The
+ * spacing used to live on the name's bottom margin and on each row's top
+ * margin, so switching the ratings or the social networks off left an empty
+ * gap behind them and pulled the name away from the photo. With the gaps on
+ * the column instead, a feature that is off simply is not there, and a
+ * feature that is on — one more badge, one more network, one more detailed
+ * line — makes the column taller instead of wider.
+ *
+ * Every child may shrink and break, so a long name or a full line of details
+ * wraps inside the card: it cannot run under the actions beside it, and it
+ * cannot reach the cover above it, which the header begins below. */
+
+.uc-profile-summary {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	gap: var(--uc-space-2);
+	min-width: 0;
+	max-width: 100%;
+	padding-block-start: 0;
+	overflow-wrap: anywhere;
+	text-align: center;
+}
+
+/* The name and its badges share a line while they fit and stack by a hair
+ * when they do not: the row's own gaps do that, not a margin on the heading. */
+.uc-profile-name-row {
+	gap: .15rem var(--uc-space-2);
+	margin: 0;
+	min-width: 0;
+	max-width: 100%;
+}
+
+.uc-profile-name {
+	margin: 0;
+	min-width: 0;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+}
+
+/* The rows under the name keep their own spacing from the column, and they
+ * are never allowed to be wider than it. */
+.uc-profile-meta,
+.uc-profile-stats {
+	margin-block-start: 0;
+	min-width: 0;
+	max-width: 100%;
+}
+
+/* No markup at all means nothing to draw; a row that did render empty would
+ * still take the column's gap. */
+.uc-profile-stats:empty { display: none; }
+
+/* A computer reads the same column from the edge the language starts on, so
+ * the name's first line sits at the photo's top edge instead of sliding to
+ * the middle of a narrower column. */
+@media (min-width: 783px) {
+	.uc-profile-summary {
+		align-items: flex-start;
+		text-align: start;
+	}
+
+	.uc-profile-name-row,
+	.uc-profile-meta,
+	.uc-profile-stats {
+		justify-content: flex-start;
+		text-align: start;
+	}
 }

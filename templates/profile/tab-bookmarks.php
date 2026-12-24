@@ -21,7 +21,7 @@ $posts    = isset( $args['posts'] ) ? (array) $args['posts'] : array();
 $is_owner = ! empty( $args['is_owner'] );
 ?>
 <section class="uc-panel uc-panel-bookmarks uc-panel-profile-bookmarks">
-	<h2 class="uc-panel-title"><?php esc_html_e( 'Bookmarks', 'usercraft-membership' ); ?></h2>
+	<h2 class="uc-panel-title"><?php echo usercraft_icon( 'bookmark' ); ?><?php esc_html_e( 'Bookmarks', 'usercraft-membership' ); ?></h2>
 	<p class="uc-panel-description">
 		<?php
 		echo esc_html(
@@ -34,6 +34,7 @@ $is_owner = ! empty( $args['is_owner'] );
 
 	<?php if ( ! $posts ) : ?>
 		<p class="uc-empty">
+			<span class="uc-empty-icon" aria-hidden="true"><?php echo usercraft_icon( 'bookmark' ); ?></span>
 			<?php
 			echo esc_html(
 				$is_owner
@@ -69,6 +70,7 @@ $is_owner = ! empty( $args['is_owner'] );
 	<?php if ( $is_owner ) : ?>
 		<p class="uc-panel-footer">
 			<a class="uc-button uc-button-small" href="<?php echo esc_url( usercraft_get_account_url( $user_id, 'bookmarks' ) ); ?>">
+				<?php echo usercraft_icon( 'bookmark' ); ?>
 				<?php esc_html_e( 'Manage your bookmarks', 'usercraft-membership' ); ?>
 			</a>
 		</p>

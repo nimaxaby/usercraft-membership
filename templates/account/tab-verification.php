@@ -22,7 +22,7 @@ $note      = get_user_meta( $user_id, 'usercraft_verification_note', true );
 $documents = $verification->documents( $user_id );
 ?>
 <section class="uc-panel uc-panel-verification">
-	<h2 class="uc-panel-title"><?php esc_html_e( 'Verification', 'usercraft-membership' ); ?></h2>
+	<h2 class="uc-panel-title"><?php echo usercraft_icon( 'badge-check' ); ?><?php esc_html_e( 'Verification', 'usercraft-membership' ); ?></h2>
 
 	<?php
 	if ( $errors ) {
@@ -114,7 +114,7 @@ $documents = $verification->documents( $user_id );
 			<?php endif; ?>
 
 			<div class="uc-form-actions">
-				<button type="submit" class="uc-button uc-button-primary"><?php esc_html_e( 'Send verification request', 'usercraft-membership' ); ?></button>
+				<button type="submit" class="uc-button uc-button-primary"><?php echo usercraft_icon( 'send' ); ?><?php esc_html_e( 'Send verification request', 'usercraft-membership' ); ?></button>
 			</div>
 		</form>
 	<?php endif; ?>

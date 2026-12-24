@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-hidden="true">
+  <title>Support &amp; tickets</title>
+  <defs>
+    <linearGradient id="ucg-support" x1="6" y1="44" x2="42" y2="4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4338ca"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 12h32v22H26l-8 7v-7H8Z" fill="url(#ucg-support)" fill-opacity=".18" stroke="none"/>
+  <g fill="none" stroke="url(#ucg-support)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 12h32v22H26l-8 7v-7H8Z"/>
+    <path d="M16 21h16"/>
+    <path d="M16 28h10"/>
+  </g>
+</svg>

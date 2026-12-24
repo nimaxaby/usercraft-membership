@@ -458,6 +458,11 @@ final class Plugin {
 			wp_schedule_event( time() + HOUR_IN_SECONDS, 'daily', 'usercraft_cron' );
 		}
 
+		// The owner lands on the dashboard that says what to do next, not on
+		// the Plugins list with no idea whether anything happened. The flag is
+		// read once by Admin::maybe_activation_redirect().
+		set_transient( 'usercraft_activated', 1, 5 * MINUTE_IN_SECONDS );
+
 		flush_rewrite_rules();
 	}
 

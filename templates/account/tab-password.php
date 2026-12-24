@@ -16,7 +16,7 @@ $flash = Usercraft()->auth()->flash_get( 'usercraft_account_password' );
 $errors = isset( $flash['errors'] ) ? $flash['errors'] : array();
 ?>
 <section class="uc-panel uc-panel-password">
-	<h2 class="uc-panel-title"><?php esc_html_e( 'Change password', 'usercraft-membership' ); ?></h2>
+	<h2 class="uc-panel-title"><?php echo usercraft_icon( 'key' ); ?><?php esc_html_e( 'Change password', 'usercraft-membership' ); ?></h2>
 
 	<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" class="uc-form uc-form-account">
 		<input type="hidden" name="action" value="usercraft_account" />
@@ -60,7 +60,7 @@ $errors = isset( $flash['errors'] ) ? $flash['errors'] : array();
 		</div>
 
 		<div class="uc-form-actions">
-			<button type="submit" class="uc-button uc-button-primary"><?php esc_html_e( 'Update password', 'usercraft-membership' ); ?></button>
+			<button type="submit" class="uc-button uc-button-primary"><?php echo usercraft_icon( 'key' ); ?><?php esc_html_e( 'Update password', 'usercraft-membership' ); ?></button>
 		</div>
 	</form>
 </section>

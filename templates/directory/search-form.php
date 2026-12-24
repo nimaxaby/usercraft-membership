@@ -18,7 +18,7 @@ $roles   = isset( $args['roles'] ) ? (array) $args['roles'] : array();
 <form class="uc-search-form" method="get" action="<?php echo esc_url( $args['action'] ); ?>" role="search">
 	<div class="uc-search-fields">
 		<div class="uc-search-input-wrap">
-			<span class="uc-search-icon" aria-hidden="true">🔍</span>
+			<span class="uc-search-icon"><?php echo usercraft_icon( 'search' ); ?></span>
 			<label class="screen-reader-text" for="uc-search"><?php esc_html_e( 'Search members', 'usercraft-membership' ); ?></label>
 			<input type="search" id="uc-search" class="uc-input uc-search-input" name="usercraft_search" value="<?php echo esc_attr( $args['search_value'] ); ?>" placeholder="<?php esc_attr_e( 'Search by name, username or email…', 'usercraft-membership' ); ?>" />
 		</div>
@@ -47,8 +47,8 @@ $roles   = isset( $args['roles'] ) ? (array) $args['roles'] : array();
 			</div>
 		<?php endforeach; ?>
 
-		<button type="submit" class="uc-button uc-button-primary uc-search-submit"><?php esc_html_e( 'Search', 'usercraft-membership' ); ?></button>
+		<button type="submit" class="uc-button uc-button-primary uc-search-submit"><?php echo usercraft_icon( 'search' ); ?><?php esc_html_e( 'Search', 'usercraft-membership' ); ?></button>
 
-		<a class="uc-search-reset" href="<?php echo esc_url( $args['action'] ); ?>"><?php esc_html_e( 'Reset', 'usercraft-membership' ); ?></a>
+		<a class="uc-search-reset" href="<?php echo esc_url( $args['action'] ); ?>"><?php echo usercraft_icon( 'rotate-ccw' ); ?><?php esc_html_e( 'Reset', 'usercraft-membership' ); ?></a>
 	</div>
 </form>
